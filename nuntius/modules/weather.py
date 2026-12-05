@@ -78,11 +78,13 @@ def parse(raw: dict, ctx: EditionContext, daily_days: int = 7) -> dict:
     """Turn an Open-Meteo response into the weather data payload."""
     tz = ctx.window_start.tzinfo
     start = ctx.window_start.replace(minute=0, second=0, microsecond=0)
+    # tomorrow starts at the same hour as today (no small hours of the night)
+    tomorrow_start = start + dt.timedelta(days=1)
     h = raw["hourly"]
     hourly = []
     for i, t in enumerate(h["time"]):
         when = dt.datetime.fromisoformat(t).replace(tzinfo=tz)
-        if start <= when <= ctx.hourly_until:
+        if (start.date() == when.date() and when >= start) or (tomorrow_start <= when <= ctx.hourly_until):
             is_day = bool(h.get("is_day", [1] * len(h["time"]))[i])
             text, icon = condition(h["weather_code"][i], is_day)
             pp = h.get("precipitation_probability", [None] * len(h["time"]))[i]

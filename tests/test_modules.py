@@ -27,7 +27,8 @@ def test_weather_window(ctx, weather_raw):
     data = weather.parse(weather_raw, ctx)
     assert data["hourly"][0]["time"] == "05:00"
     assert data["hourly"][-1] == {**data["hourly"][-1], "time": "10:00", "date": "2026-12-07"}
-    assert len(data["hourly"]) == 30
+    assert len(data["hourly"]) == 25  # 05-23 today, 05-10 tomorrow (no small hours)
+    assert [h["time"] for h in data["hourly"] if h["date"] == "2026-12-07"][0] == "05:00"
     assert len(data["daily"]) == 7 and data["daily"][0]["date"] == "2026-12-06"
 
 
