@@ -1,0 +1,31 @@
+# Reader's routine: events that happen (almost) every week and need no mention
+# in the paper. The Agenda module leaves out every event whose title matches one
+# of these patterns (case-insensitive regular expressions, matched against the
+# whole title). Everything else is news: meetings with specific people, classes,
+# trips to the centre, one-off tasks.
+#
+# Built from the calendar of Dec 6–12, 2026 and reviewed by Diego on Dec 5.
+
+routine:
+  # waking up, sleeping, free time
+  - "☀️|☀"
+  - "🌙"
+  - "tempo livre"
+  - "reset|dobrar roupa.*|organizar a casa"
+  # meals and kitchen
+  - "☕|hiro \\+ ☕"
+  - "almo[cç]o( \\+ lou[cç]a)?|jantar|lanche"
+  - "lou[cç]a( \\+ .*)?"
+  # house and laundry
+  - "(trocar|lavar|estender) .*"
+  - "lavar roupa|estender roupa"
+  # dog
+  - "hiro"
+  - "volta \\+ hiro.*"
+  # work (Daily, gym, market and street market stay visible on purpose)
+  - "trabalho"
+  # daily norms of piety
+  - "ora[cç][aã]o( \\+ (missa|visita))?"
+  - "leituras \\+ normas.*"
+  # weekly review
+  - "revis[aã]o semanal"

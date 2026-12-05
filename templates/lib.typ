@@ -1,0 +1,332 @@
+// Nuntius Aurorae — shared components.
+// Everything here is pure: given data, return content. Geometry (mm) comes
+// from Python (nuntius/layout.py) so both sides agree on every width.
+
+#import "styles.typ": styles
+
+#let mm-of(x) = x * 1mm
+
+// ---------------------------------------------------------------------------
+// Small helpers
+// ---------------------------------------------------------------------------
+
+#let paras(text-str) = {
+  let parts = text-str.split("\n\n").map(p => p.trim()).filter(p => p != "")
+  for (i, p) in parts.enumerate() {
+    par(p)
+  }
+}
+
+#let rule(st, weight: 0.4pt) = line(length: 100%, stroke: weight + st.ink)
+
+#let small-caps-label(st, body, size: 6.8pt, tracking: 0.08em) = text(
+  font: st.sans, size: size, weight: "semibold", tracking: tracking, upper(body),
+)
+
+#let section-header(st, title, aside: none) = block(width: 100%, spacing: 0pt, inset: (bottom: 2.2mm))[
+  #rule(st, weight: 1.1pt)
+  #v(0.4mm)
+  #grid(
+    columns: (1fr, auto),
+    align: (left + bottom, right + bottom),
+    text(font: st.head, size: 13pt, weight: "bold", title),
+    if aside != none { text(font: st.sans, size: 7pt, aside) },
+  )
+  #v(-1.6mm)
+  #rule(st, weight: 0.3pt)
+]
+
+// Columns separated by a thin vertical rule centred in the gutter.
+#let ruled-columns(st, widths, cells, gutter: 5mm) = {
+  let cols = ()
+  let body = ()
+  let lines = ()
+  for (i, w) in widths.enumerate() {
+    if i > 0 {
+      cols += (gutter / 2, gutter / 2)
+      body += ([], [])
+      lines.push(grid.vline(x: cols.len() - 1, stroke: 0.35pt + st.ink))
+    }
+    cols.push(w)
+    body.push(cells.at(i))
+  }
+  grid(columns: cols, ..lines, ..body)
+}
+
+// Fixed-height separator between stacked items; Python adds the same height.
+#let separator(st, h, line-on: true) = block(height: h, width: 100%, spacing: 0pt, {
+  if line-on { align(horizon, rule(st, weight: 0.35pt)) }
+})
+
+// ---------------------------------------------------------------------------
+// Weather icons (simple line drawings, fine in black and white)
+// ---------------------------------------------------------------------------
+
+#let icon-svgs = (
+  sun: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'><circle cx='12' cy='12' r='4.2'/><path d='M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1'/></svg>",
+  moon: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'><path d='M19 14.5A8 8 0 0 1 9.5 5a8 8 0 1 0 9.5 9.5z'/></svg>",
+  partly: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='8.5' cy='8.5' r='3.2'/><path d='M8.5 1.8v1.6M1.8 8.5h1.6M3.8 3.8l1.1 1.1M13.2 3.8l-1.1 1.1'/><path d='M8 20h10a3.6 3.6 0 0 0 .4-7.2A5 5 0 0 0 9 13.4 3.3 3.3 0 0 0 8 20z' fill='white'/></svg>",
+  partly-night: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'><path d='M12 7.5A5 5 0 0 1 5.5 2.3a5 5 0 1 0 6.5 5.2z'/><path d='M8 20h10a3.6 3.6 0 0 0 .4-7.2A5 5 0 0 0 9 13.4 3.3 3.3 0 0 0 8 20z' fill='white'/></svg>",
+  cloud: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'><path d='M6.5 19h11a4.2 4.2 0 0 0 .5-8.4A6 6 0 0 0 6.6 11.4 3.8 3.8 0 0 0 6.5 19z'/></svg>",
+  fog: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'><path d='M4 8h16M2.5 12h19M4 16h16M6.5 20h11'/></svg>",
+  drizzle: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M6.5 15h11a4.2 4.2 0 0 0 .5-8.4A6 6 0 0 0 6.6 7.4 3.8 3.8 0 0 0 6.5 15z'/><path d='M9 18.5v1M13 18.5v1M17 18.5v1'/></svg>",
+  rain: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M6.5 14h11a4.2 4.2 0 0 0 .5-8.4A6 6 0 0 0 6.6 6.4 3.8 3.8 0 0 0 6.5 14z'/><path d='M8.5 17l-1 3M12.5 17l-1 3M16.5 17l-1 3'/></svg>",
+  storm: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M6.5 14h11a4.2 4.2 0 0 0 .5-8.4A6 6 0 0 0 6.6 6.4 3.8 3.8 0 0 0 6.5 14z'/><path d='M12.5 14.5l-2.5 4h3.5l-2 4'/></svg>",
+  snow: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'><path d='M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9'/></svg>",
+)
+
+#let wicon(name, size: 3.4mm) = box(
+  baseline: 18%,
+  image(bytes(icon-svgs.at(name, default: icon-svgs.cloud)), format: "svg", height: size),
+)
+
+// ---------------------------------------------------------------------------
+// Masthead
+// ---------------------------------------------------------------------------
+
+#let ear(st, top, bottom) = box(
+  width: 100%, stroke: 0.4pt + st.ink, inset: (x: 1.6mm, y: 1.4mm),
+  align(center, {
+    text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, upper(top))
+    linebreak()
+    text(font: st.body, size: 7.2pt, style: "italic", ligatures: false, bottom)
+  }),
+)
+
+#let masthead(st, m) = block(width: 100%, spacing: 0pt, {
+  grid(
+    columns: (30mm, 1fr, 30mm),
+    align: (left + horizon, center + horizon, right + horizon),
+    column-gutter: 3mm,
+    ear(st, "No. " + str(m.number), m.at("left_ear", default: m.weekday)),
+    text(font: st.masthead, size: st.masthead-size, m.name),
+    ear(st, m.at("right_ear_top", default: "Weather"), m.at("right_ear", default: "—")),
+  )
+  v(1.2mm)
+  rule(st, weight: 1.4pt)
+  v(-1.6mm)
+  rule(st, weight: 0.4pt)
+  v(0.4mm)
+  grid(
+    columns: (1fr, auto, 1fr),
+    align: (left, center, right),
+    text(font: st.sans, size: 7.2pt, weight: "semibold", tracking: 0.04em, upper(m.date_long)),
+    text(font: st.body, size: 8.6pt, style: "italic", ligatures: false, m.at("liturgical_day", default: "") ),
+    text(font: st.sans, size: 7.2pt, m.city),
+  )
+  v(-1.0mm)
+  rule(st, weight: 0.4pt)
+  v(-1.6mm)
+  rule(st, weight: 1.4pt)
+  if m.at("index", default: none) != none {
+    v(0.2mm)
+    align(center, text(font: st.sans, size: 6.6pt, tracking: 0.05em,
+      [#text(weight: "semibold", "TODAY") #h(1mm) #m.index]))
+  }
+})
+
+#let brief(st, summary) = block(width: 100%, spacing: 0pt, inset: (y: 1.2mm), {
+  set par(justify: true, leading: 0.45em)
+  text(font: st.sans, size: 6.6pt, weight: "semibold", tracking: 0.06em, "IN BRIEF  ")
+  text(font: st.body, size: 8.6pt, style: "italic", ligatures: false, summary)
+  v(1mm)
+  rule(st, weight: 0.4pt)
+})
+
+// ---------------------------------------------------------------------------
+// Stories
+// ---------------------------------------------------------------------------
+// style: "lead" | "top" | "normal" | "cont"
+// paras-limit: show only the first N paragraphs (used for the lead jump)
+// paras-from: start at paragraph N (continuation on an inside page)
+
+#let headline-size = (lead: 25pt, top: 15.5pt, normal: 12pt, cont: 11pt)
+
+#let story(st, c, size, style: "normal", paras-limit: none, paras-from: none, jump: none) = block(
+  width: 100%, breakable: false, spacing: 0pt, {
+    set par(justify: true, leading: st.leading, spacing: st.leading, first-line-indent: (amount: 0.9em, all: false))
+    set text(font: st.body, size: st.body-size, hyphenate: true, lang: "en")
+    if style == "cont" {
+      text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, "CONTINUED FROM PAGE 1")
+      v(0.4mm)
+    } else if c.at("kicker", default: none) != none {
+      text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.08em, upper(c.kicker))
+      v(0.3mm)
+    }
+    {
+      set par(justify: false, leading: 0.22em, first-line-indent: 0pt)
+      text(font: st.head, size: headline-size.at(style), weight: st.head-weight, hyphenate: false, c.title)
+    }
+    if style in ("lead", "top") and c.at("deck", default: none) != none {
+      v(1mm)
+      set par(justify: false, leading: 0.32em, first-line-indent: 0pt)
+      text(font: st.body, size: if style == "lead" { 11pt } else { 9.6pt }, style: "italic", ligatures: false, c.deck)
+    }
+    v(1.1mm)
+    let body = c.body.at(size, default: none)
+    if body == none { body = c.body.at("medium", default: none) }
+    if body == none { body = c.body.short }
+    let parts = body.split("\n\n").map(p => p.trim()).filter(p => p != "")
+    if paras-from != none { parts = parts.slice(calc.min(paras-from, parts.len())) }
+    if paras-limit != none { parts = parts.slice(0, calc.min(paras-limit, parts.len())) }
+    if style == "lead" { set text(size: st.body-size + 0.8pt); for p in parts { par(p) } }
+    else { for p in parts { par(p) } }
+    let srcs = c.at("sources", default: ())
+    if jump != none {
+      v(0.6mm)
+      align(right, text(font: st.sans, size: 6.4pt, style: "italic", ligatures: false, weight: "semibold", jump))
+    } else if srcs.len() > 0 {
+      v(0.6mm)
+      set par(justify: false, first-line-indent: 0pt, leading: 0.3em)
+      text(font: st.sans, size: 5.8pt, fill: st.ink-soft,
+        "Sources: " + srcs.map(s => s.name).join(", "))
+    }
+  },
+)
+
+// ---------------------------------------------------------------------------
+// Weather
+// ---------------------------------------------------------------------------
+
+#let weather-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
+  let d = c.data
+  let step = (long: 1, medium: 2, short: 3).at(size)
+  let hours = d.hourly.enumerate().filter(((i, _)) => calc.rem(i, step) == 0).map(((_, h)) => h)
+  section-header(st, "Weather", aside: d.city + " · hour by hour until 10:00 tomorrow")
+  set text(font: st.sans, size: 7pt)
+  set par(justify: false, first-line-indent: 0pt)
+  let today = d.daily.at(0).date
+  let strips = (
+    ("Today", hours.filter(h => h.date == today)),
+    ("Tomorrow morning", hours.filter(h => h.date != today)),
+  ).filter(((_, hs)) => hs.len() > 0)
+  let label-w = 9mm
+  let ncells = calc.max(..strips.map(((_, hs)) => hs.len()))
+  let cell-w = (width - label-w) / ncells
+  // One row per strip, read left to right: hour, sky, temperature, chance of rain.
+  let strip(title, hs) = {
+    text(weight: "semibold", size: 6.4pt, tracking: 0.06em, upper(title))
+    v(0.2mm)
+    table(
+      columns: (label-w,) + (cell-w,) * hs.len(),
+      stroke: (x, y) => if y == 0 { (bottom: 0.3pt + st.ink) } else { none },
+      inset: (x: 0pt, y: 0.8mm),
+      align: (x, y) => if x == 0 { left + horizon } else { center + horizon },
+      [], ..hs.map(h => text(weight: "semibold", h.time.slice(0, 2) + "h")),
+      [], ..hs.map(h => wicon(h.icon, size: 3.6mm)),
+      text(size: 5.8pt, fill: st.ink-soft, "°C"), ..hs.map(h => text(size: 8.2pt, weight: "semibold", str(h.temp) + "°")),
+      text(size: 5.8pt, fill: st.ink-soft, "Rain"),
+      ..hs.map(h => if h.precip != none { text(size: 6.4pt, fill: st.ink-soft, str(h.precip) + "%") } else { [] }),
+    )
+  }
+  for (i, (title, hs)) in strips.enumerate() {
+    if i > 0 { v(2mm) }
+    strip(title, hs)
+  }
+  // Next days: one cell per day, also read left to right.
+  v(2mm)
+  text(weight: "semibold", size: 6.4pt, tracking: 0.06em, "NEXT 7 DAYS")
+  v(0.2mm)
+  let day-w = width / d.daily.len()
+  table(
+    columns: (day-w,) * d.daily.len(),
+    stroke: (x, y) => (
+      top: if y == 0 { 0.3pt + st.ink } else { none },
+      left: if x > 0 { 0.3pt + st.ink } else { none },
+    ),
+    inset: (x: 1mm, y: 0.9mm),
+    align: center + horizon,
+    ..d.daily.map(x => text(weight: "semibold", x.weekday)),
+    ..d.daily.map(x => wicon(x.icon, size: 4mm)),
+    ..d.daily.map(x => text(size: 6.4pt, x.condition)),
+    ..d.daily.map(x => text(size: 7.6pt, weight: "semibold", str(x.tmin) + "° / " + str(x.tmax) + "°")),
+    ..d.daily.map(x => if x.precip != none { text(size: 6.4pt, fill: st.ink-soft, "Rain " + str(x.precip) + "%") } else { [] }),
+  )
+  v(0.6mm)
+  text(size: 5.8pt, fill: st.ink-soft, "Hours in local time. Rain: chance of rain. Data: Open-Meteo.")
+})
+
+// ---------------------------------------------------------------------------
+// Agenda
+// ---------------------------------------------------------------------------
+
+#let agenda-block(st, c, size, width, date-label: "") = block(width: width, breakable: false, spacing: 0pt, {
+  let d = c.data
+  section-header(st, "Agenda", aside: date-label)
+  set par(justify: false, first-line-indent: 0pt, leading: 0.38em)
+  let ev-table(items, notes) = table(
+    columns: (auto, 1fr),
+    stroke: none,
+    inset: (x: 0.8mm, y: 0.6mm),
+    align: (right + top, left + top),
+    ..items.map(e => (
+      text(font: st.sans, size: 7pt, weight: "semibold", if e.time == none { "All day" } else { e.time }),
+      {
+        text(font: st.body, size: 8.2pt, e.title)
+        if e.at("end", default: none) != none {
+          text(font: st.sans, size: 6pt, fill: st.ink-soft, " –" + e.end)
+        }
+        if e.at("prep", default: none) != none {
+          linebreak()
+          text(font: st.sans, size: 6.4pt, weight: "semibold", "▸ " + e.prep)
+        }
+        if notes and e.at("note", default: none) != none {
+          linebreak()
+          text(font: st.body, size: 7pt, style: "italic", ligatures: false, fill: st.ink-soft, e.note)
+        }
+      },
+    )).flatten()
+  )
+  let label(t) = { v(0.8mm); text(font: st.sans, size: 6.4pt, weight: "semibold", tracking: 0.07em, upper(t)); v(0.2mm) }
+  let tomorrow = if size == "short" { d.tomorrow.slice(0, calc.min(6, d.tomorrow.len())) } else { d.tomorrow }
+  let more = d.tomorrow.len() - tomorrow.len()
+  let inner = width - 5mm
+  ruled-columns(st, (inner * 0.6, inner * 0.4), (
+    {
+      label("Today")
+      if d.all_day.len() > 0 {
+        text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
+      }
+      if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
+      else { ev-table(d.today, size == "long") }
+      if d.at("hidden_routine", default: 0) > 0 {
+        v(0.4mm)
+        text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
+      }
+    },
+    {
+      label("Tomorrow: prepare today")
+      if d.tomorrow_all_day.len() > 0 {
+        text(font: st.body, size: 7.6pt, style: "italic", ligatures: false, d.tomorrow_all_day.join(" · "))
+      }
+      if tomorrow.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing that needs preparing.") }
+      else { ev-table(tomorrow, false) }
+      if more > 0 { text(font: st.sans, size: 6.2pt, style: "italic", ligatures: false, "and " + str(more) + " more") }
+      for (key, title) in (("intentions", "Prayer intentions"), ("birthdays", "Birthdays"), ("holidays", "Holidays")) {
+        if d.at(key).len() > 0 {
+          label(title)
+          text(font: st.body, size: 8pt, d.at(key).join(" · "))
+        }
+      }
+    },
+  ))
+})
+
+// ---------------------------------------------------------------------------
+// Quote
+// ---------------------------------------------------------------------------
+
+#let quote-block(st, c, width) = block(width: width, breakable: false, spacing: 0pt, {
+  v(1.5mm)
+  align(center, text(font: st.head, size: 10pt, "❦"))
+  v(1mm)
+  set par(justify: false, first-line-indent: 0pt, leading: 0.5em)
+  align(center, block(width: 78%, {
+    set text(lang: "pt")
+    text(font: st.body, size: 9.6pt, style: "italic", ligatures: false, c.body.short.replace("\n\n", "\n"))
+    v(1.4mm)
+    text(font: st.sans, size: 6.6pt, tracking: 0.05em,
+      upper(c.data.author) + " · " + c.data.work + ", " + str(c.data.number))
+  }))
+  v(1mm)
+})

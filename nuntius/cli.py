@@ -1,0 +1,135 @@
+"""Command line used by the daily Claude session (see prompts/daily-edition.md).
+
+    python -m nuntius context  [--date D]          # what to do today (JSON)
+    python -m nuntius weather  [--date D] [--raw-file F]
+    python -m nuntius quote    [--date D]
+    python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
+    python -m nuntius validate [--date D]          # check every inputs/*.json
+    python -m nuntius build    [--date D] [--style S]
+    python -m nuntius commit   [--date D] [--sent] # save state after delivery
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import sys
+
+from .config import load_config
+from .context import build_context
+from .contract import Editorial, ModuleOutput
+
+
+def _print(obj) -> None:
+    print(json.dumps(obj, indent=2, ensure_ascii=False, default=str))
+
+
+def cmd_context(cfg, ctx, args) -> int:
+    from .state import published_news
+    ncfg = cfg.module("news")
+    since = ctx.date - dt.timedelta(days=ncfg.get("avoid_repeat_days", 14))
+    _print({
+        **ctx.as_dict(),
+        "paused": ctx.paused_reason is not None,
+        "language": cfg.newspaper.language,
+        "calendars": [c for c in cfg.module("agenda").get("calendars", []) if c.get("enabled", True)],
+        "news": {
+            "max_stories": ncfg.get("max_stories", 8),
+            "min_stories": ncfg.get("min_stories", 3),
+            "topics": ncfg.get("topics", []),
+            "recently_published": [{"title": i["title"], "key": i["key"], "url": i.get("url")}
+                                   for i in published_news(since)
+                                   if i["date"] != ctx.date.isoformat()],
+        },
+        "delivery": cfg.delivery.model_dump(),
+        "printing": cfg.printing.model_dump(),
+    })
+    return 0
+
+
+def cmd_weather(cfg, ctx, args) -> int:
+    from .modules import weather
+    out = weather.run(ctx, cfg.module("weather"), args.raw_file)
+    out.write(ctx.inputs / "weather.json")
+    print(f"weather: {out.status} {out.error or ''}".strip())
+    return 0
+
+
+def cmd_quote(cfg, ctx, args) -> int:
+    from .modules import quote
+    out = quote.run(ctx, cfg.module("quote"))
+    out.write(ctx.inputs / "quote.json")
+    print(f"quote: {out.status} {out.error or ''}".strip())
+    return 0
+
+
+def cmd_agenda(cfg, ctx, args) -> int:
+    from .modules import agenda
+    raw = ctx.inputs / "agenda_raw.json"
+    out = agenda.run(ctx, cfg.module("agenda"), raw)
+    out.write(ctx.inputs / "agenda.json")
+    print(f"agenda: {out.status} {out.error or ''}".strip())
+    return 0
+
+
+def cmd_validate(cfg, ctx, args) -> int:
+    ok = True
+    for path in sorted(ctx.inputs.glob("*.json")):
+        if path.name == "agenda_raw.json":
+            continue
+        try:
+            if path.name == "editorial.json":
+                Editorial.model_validate_json(path.read_text(encoding="utf-8"))
+            else:
+                out = ModuleOutput.read(path)
+                print(f"{path.name}: {out.status}, {len(out.candidates)} candidate(s)")
+                continue
+            print(f"{path.name}: ok")
+        except Exception as exc:
+            ok = False
+            print(f"{path.name}: INVALID\n{exc}")
+    return 0 if ok else 1
+
+
+def cmd_build(cfg, ctx, args) -> int:
+    from .edition import build
+    rec = build(cfg, ctx, args.style, args.template)
+    _print({k: rec[k] for k in ("date", "number", "pages", "template", "pdf", "sha256", "errors", "email", "log")})
+    return 0
+
+
+def cmd_commit(cfg, ctx, args) -> int:
+    from . import state
+    rec = json.loads((ctx.dir / "edition.json").read_text(encoding="utf-8"))
+    state.record_news(ctx.date, rec["stories"])
+    if rec.get("quote"):
+        state.record_quote(ctx.date, rec["quote"]["book"], rec["quote"]["number"])
+    state.record_edition({"date": rec["date"], "number": rec["number"], "pages": rec["pages"],
+                          "template": rec["template"], "errors": rec["errors"], "sent": args.sent})
+    print(f"state saved for {ctx.date} ({len(rec['stories'])} stories)")
+    return 0
+
+
+COMMANDS = {
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda,
+    "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
+}
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(prog="nuntius")
+    p.add_argument("command", choices=COMMANDS)
+    p.add_argument("--date", type=dt.date.fromisoformat, help="edition date (default: today, local time)")
+    p.add_argument("--config", help="path to newspaper.yaml")
+    p.add_argument("--raw-file", type=lambda s: __import__("pathlib").Path(s), help="weather: use a saved Open-Meteo response")
+    p.add_argument("--style", help="build: font set (classic, victorian, telegraph)")
+    p.add_argument("--template", help="build: force a front template (lead, trio)")
+    p.add_argument("--sent", action="store_true", help="commit: the e-mail was sent")
+    args = p.parse_args(argv)
+    cfg = load_config(args.config)
+    ctx = build_context(cfg, args.date)
+    if ctx.paused_reason and args.command not in ("context",):
+        print(f"generation paused: {ctx.paused_reason}", file=sys.stderr)
+        return 3
+    return COMMANDS[args.command](cfg, ctx, args)

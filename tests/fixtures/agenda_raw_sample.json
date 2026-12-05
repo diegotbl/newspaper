@@ -1,0 +1,342 @@
+{
+ "metadata": {
+  "liturgical_day": "Second Sunday of Advent",
+  "liturgical_notes": [
+   "St Nicholas (optional memorial, omitted)"
+  ]
+ },
+ "events": [
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-06T06:25:00-03:00",
+   "end": "2026-12-06T07:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trocar roupa de cama + lavar roupa",
+   "start": "2026-12-06T07:05:00-03:00",
+   "end": "2026-12-06T07:15:00-03:00",
+   "note": "Hoje: brancas + roupa de cama."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-06T07:15:00-03:00",
+   "end": "2026-12-06T09:20:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Cocada",
+   "start": "2026-12-06T09:00:00-03:00",
+   "end": "2026-12-06T10:15:00-03:00",
+   "note": "Separar antes: balança, 2 panelas médias, 1 panela grande (mandioca), frigideira, liquidificador, peneira fina"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-06T09:20:00-03:00",
+   "end": "2026-12-06T09:50:00-03:00",
+   "note": "Lavar tigelas de água e comida → passeio ~15 min → limpar a pata → dar comida → encher a água."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-06T09:50:00-03:00",
+   "end": "2026-12-06T10:05:00-03:00",
+   "note": "Recolher a roupa seca do varal → estender a nova."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-06T10:05:00-03:00",
+   "end": "2026-12-06T10:35:00-03:00",
+   "note": "Guardar a louça seca enquanto a água do café esquenta."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Caldinho (sem o camarão)",
+   "start": "2026-12-06T10:15:00-03:00",
+   "end": "2026-12-06T12:35:00-03:00",
+   "note": "1. Aquecer 20 g de azeite. Refogar o saquinho A (cebola e alho)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-06T11:45:00-03:00",
+   "end": "2026-12-06T12:15:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Ângelus + Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Escondidinho: purê, recheio e montagem",
+   "start": "2026-12-06T14:00:00-03:00",
+   "end": "2026-12-06T16:15:00-03:00",
+   "note": "14h00 — Purê e recheio"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Teste do maçarico na cocada",
+   "start": "2026-12-06T16:15:00-03:00",
+   "end": "2026-12-06T16:30:00-03:00",
+   "note": "1. Pegar o ramekin pequeno de cocada (já frio, como estará na escola)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-06T18:00:00-03:00",
+   "end": "2026-12-06T19:05:00-03:00",
+   "note": "Visita ao Santíssimo + oração da tarde (30 min); terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-06T19:05:00-03:00",
+   "end": "2026-12-06T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-06T19:30:00-03:00",
+   "end": "2026-12-06T19:45:00-03:00",
+   "note": "Louça + bancada/fogão — único bloco de louça do dia."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Reset",
+   "start": "2026-12-06T19:45:00-03:00",
+   "end": "2026-12-06T20:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Revisão semanal",
+   "start": "2026-12-06T20:00:00-03:00",
+   "end": "2026-12-06T20:30:00-03:00",
+   "note": "Revisar a semana que passou + agenda da próxima."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-06T20:30:00-03:00",
+   "end": "2026-12-06T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-06T21:00:00-03:00",
+   "end": "2026-12-06T21:30:00-03:00",
+   "note": "Exame de consciência + 3 ave-marias + Santo Anjo + água benta; depois desacelerar (leitura livre)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-07T06:00:00-03:00",
+   "end": "2026-12-07T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-07T06:40:00-03:00",
+   "end": "2026-12-07T06:45:00-03:00",
+   "note": "Hoje: coloridas."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-07T06:45:00-03:00",
+   "end": "2026-12-07T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-07T08:30:00-03:00",
+   "end": "2026-12-07T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-07T09:00:00-03:00",
+   "end": "2026-12-07T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-07T09:15:00-03:00",
+   "end": "2026-12-07T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-07T09:45:00-03:00",
+   "end": "2026-12-07T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-07T10:30:00-03:00",
+   "end": "2026-12-07T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-07T11:45:00-03:00",
+   "end": "2026-12-07T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Descongelar camarão e separar o que levar",
+   "start": "2026-12-07T12:00:00-03:00",
+   "end": "2026-12-07T12:30:00-03:00",
+   "prep": "Tuesday's school presentation: shrimp from freezer to fridge, pack the kit"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia + almoço",
+   "start": "2026-12-07T12:15:00-03:00",
+   "end": "2026-12-07T14:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-07T14:15:00-03:00",
+   "end": "2026-12-07T17:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-07T16:00:00-03:00",
+   "end": "2026-12-07T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-07T17:15:00-03:00",
+   "end": "2026-12-07T17:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa -> centro",
+   "start": "2026-12-07T17:40:00-03:00",
+   "end": "2026-12-07T18:15:00-03:00",
+   "note": "Terço no trajeto. De Uber, sair ~18h."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Confissão + Oração + Visita",
+   "start": "2026-12-07T18:15:00-03:00",
+   "end": "2026-12-07T19:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Círculo",
+   "start": "2026-12-07T19:00:00-03:00",
+   "end": "2026-12-07T19:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Centro -> casa",
+   "start": "2026-12-07T19:45:00-03:00",
+   "end": "2026-12-07T20:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-07T20:15:00-03:00",
+   "end": "2026-12-07T20:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-07T20:40:00-03:00",
+   "end": "2026-12-07T20:55:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-07T20:55:00-03:00",
+   "end": "2026-12-07T21:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-07T21:05:00-03:00",
+   "end": "2026-12-07T22:00:00-03:00"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "Segundo Domingo do Advento",
+   "start": "2026-12-06",
+   "all_day": true
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] S. Nicolau (omitida)",
+   "start": "2026-12-06",
+   "all_day": true
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[M] S. Ambrósio",
+   "start": "2026-12-07",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Cooperadores",
+   "start": "2026-12-06",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Parte financeira da Obra",
+   "start": "2026-12-06",
+   "all_day": true
+  }
+ ]
+}

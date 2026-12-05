@@ -1,0 +1,77 @@
+"""Edition context: date, number, time window, city, paths.
+
+Built in a short step before the modules run, so every module sees the same
+values.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+from dataclasses import dataclass
+from pathlib import Path
+
+from . import ROOT
+from .config import Config
+
+EDITIONS_DIR = ROOT / "editions"
+
+
+@dataclass(frozen=True)
+class EditionContext:
+    date: dt.date
+    number: int
+    window_start: dt.datetime          # delivery time, local, tz-aware
+    hourly_until: dt.datetime          # next day at modules.weather.hourly_until_next_day
+    city: str
+    latitude: float
+    longitude: float
+    paused_reason: str | None
+
+    @property
+    def dir(self) -> Path:
+        return EDITIONS_DIR / self.date.isoformat()
+
+    @property
+    def inputs(self) -> Path:
+        return self.dir / "inputs"
+
+    @property
+    def date_long(self) -> str:
+        return self.date.strftime("%A, %B ") + str(self.date.day) + self.date.strftime(", %Y")
+
+    def as_dict(self) -> dict:
+        return {
+            "date": self.date.isoformat(),
+            "date_long": self.date_long,
+            "number": self.number,
+            "window_start": self.window_start.isoformat(),
+            "hourly_until": self.hourly_until.isoformat(),
+            "tomorrow": (self.date + dt.timedelta(days=1)).isoformat(),
+            "city": self.city,
+            "paused_reason": self.paused_reason,
+            "inputs_dir": str(self.inputs.relative_to(ROOT)),
+        }
+
+
+def today_local(cfg: Config) -> dt.date:
+    return dt.datetime.now(cfg.schedule.tz).date()
+
+
+def build_context(cfg: Config, date: dt.date | None = None) -> EditionContext:
+    date = date or today_local(cfg)
+    tz = cfg.schedule.tz
+    start = dt.datetime.combine(date, cfg.schedule.delivery_time, tz)
+    until_t = dt.time.fromisoformat(cfg.module("weather").get("hourly_until_next_day", "10:00"))
+    until = dt.datetime.combine(date + dt.timedelta(days=1), until_t, tz)
+    city = cfg.location.default_city
+    number = (date - cfg.newspaper.first_edition_date).days + 1
+    return EditionContext(
+        date=date,
+        number=max(number, 1),
+        window_start=start,
+        hourly_until=until,
+        city=city.name,
+        latitude=city.latitude,
+        longitude=city.longitude,
+        paused_reason=cfg.pause_for(date),
+    )

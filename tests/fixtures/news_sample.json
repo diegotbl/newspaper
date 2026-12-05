@@ -1,0 +1,223 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-05T16:59:59.910715+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "hormuz-f16-mines",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Iran War",
+   "title": "U.S. Jet Goes Down Near Hormuz as Iran Claims New Mine Strikes",
+   "deck": "The pilot is safe; the cause of the crash is still unknown, and Iran’s tanker claims remain unverified.",
+   "body": {
+    "short": "A U.S. F-16 crashed near the Strait of Hormuz on Friday. President Trump said the pilot was rescued in good shape; the cause is under investigation. Iran claims three more tankers hit mines in the strait, but no ship has been named.",
+    "medium": "A U.S. F-16 crashed near the Strait of Hormuz on Friday. President Trump said the pilot was rescued in good shape and that it was not yet clear whether enemy fire or a malfunction brought the jet down.\n\nIran’s military command says its radar data shows another U.S. fighter shot the plane down. Separately, the Revolutionary Guards claim three tankers struck mines overnight. Reuters and AP could not verify the claim, and no ship has been named.",
+    "long": "A U.S. F-16 crashed near the Strait of Hormuz on Friday, the latest incident in the war between the United States, Israel and Iran. President Trump said the pilot was rescued in good shape and that it was not yet clear whether enemy fire or a technical failure brought the jet down. An investigation is under way.\n\nIran’s joint military command claimed that its air-defence data showed the jet was hit by another U.S. fighter. An Iranian news agency had first said Iran shot the plane down, then withdrew the report.\n\nAt sea, the Revolutionary Guards said three oil tankers struck naval mines overnight north of Oman’s Khasab port and off the Musandam Peninsula, and that two more turned back toward the Gulf. Iran has now reported six damaged tankers in four days without naming a single ship. Reuters and the Associated Press could not verify the incidents, and the UK’s maritime security centre issued no matching alerts.\n\nIran calls the U.S.-escorted shipping lane near Oman unauthorised and has warned that escorts will not prevent losses. Yemen’s Houthis, meanwhile, targeted Riyadh for a third night running."
+   },
+   "relevance": 0.95,
+   "reason": "",
+   "tags": [
+    "iran",
+    "hormuz",
+    "usa",
+    "shipping"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html"
+    }
+   ]
+  },
+  {
+   "id": "kyiv-missile-strike",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Ukraine",
+   "title": "Russian Ballistic Missiles Kill at Least Four in Kyiv and Kaniv",
+   "deck": null,
+   "body": {
+    "short": "Russian ballistic missiles struck Kyiv and the central town of Kaniv overnight, killing at least four people. A dam on the Dnipro near Kaniv was damaged and closed to traffic.",
+    "medium": "Russian ballistic missiles struck Kyiv and the central town of Kaniv overnight into Saturday, killing at least four people, President Zelenskyy said. Air defences stopped all 25 cruise missiles and most of 123 drones, but Ukraine lacks interceptors for ballistic missiles and renewed its plea for Patriots.\n\nA dam on the Dnipro near Kaniv was damaged and closed to traffic.",
+    "long": "Russian ballistic missiles struck Kyiv and the town of Kaniv in central Ukraine overnight into Saturday, killing at least four people, President Volodymyr Zelenskyy said.\n\nUkrainian air defences shot down all 25 cruise missiles and most of the 123 long-range drones launched, but several ballistic missiles got through. Zelenskyy said Ukraine has no interceptors left for them and again asked allies for Patriot missiles.\n\nThe governor of Cherkasy said a dam across the Dnipro near Kaniv suffered structural damage and was closed to traffic. Moscow called the attack a “massive strike” on military-industrial and transport targets.\n\nThe attacks are intensifying as winter approaches, while U.S.-led peace efforts remain stalled."
+   },
+   "relevance": 0.85,
+   "reason": "",
+   "tags": [
+    "ukraine",
+    "russia"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    }
+   ]
+  },
+  {
+   "id": "patriarchs-removed",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Church",
+   "title": "Pope Confirms Removal of Two Eastern Catholic Patriarchs",
+   "deck": null,
+   "body": {
+    "short": "Pope Leo XIV approved decisions by the Syriac and Armenian Catholic synods to remove their patriarchs after years of internal strife. Both sees are now vacant.",
+    "medium": "Pope Leo XIV approved decisions by the synods of the Syriac Catholic and Armenian Catholic Churches to remove their patriarchs, Ignace Youssif III Younan and Raphaël Bedros XXI Minassian.\n\nThe Vatican cited years of strife between patriarchs and synods. Both votes far exceeded the two-thirds majority required. Administrators will govern until new patriarchs are elected.",
+    "long": "Pope Leo XIV has approved decisions by the synods of the Syriac Catholic and Armenian Catholic Churches to remove their patriarchs: Ignace Youssif III Younan, Patriarch of Antioch of the Syrians since 2009, and Raphaël Bedros XXI Minassian, Patriarch of Cilicia of the Armenians since 2021.\n\nThe Dicastery for the Eastern Churches said both Churches had suffered years of conflict between patriarch and synod, making governance impractical. Both patriarchs had declined to resign and were heard before the vote, which passed well above the two-thirds majority canon law requires.\n\nThe process relied on Mutua concordia, the Pope’s August motu proprio strengthening synods where communion is seriously compromised. Administrators will govern both sees until new patriarchs are elected."
+   },
+   "relevance": 0.8,
+   "reason": "",
+   "tags": [
+    "vatican",
+    "eastern-churches"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html"
+    }
+   ]
+  },
+  {
+   "id": "shadow-fleet-paris",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Sanctions",
+   "title": "Allies Agree to Board More of Russia’s ‘Shadow Fleet’ Tankers",
+   "deck": null,
+   "body": {
+    "short": "About 40 countries met in Paris to tighten action against the tankers that carry most of Russia’s oil exports; 18 signed a pledge to step up boardings and inspections.",
+    "medium": "About 40 countries met in Paris, led by France and Britain, to tighten action against Russia’s “shadow fleet”, the tankers that carry about 80% of its oil exports. Ukraine, the EU and 16 others pledged more boardings and inspections and studied sanctions on flag, insurance and port providers.",
+    "long": "About 40 countries met in Paris, led by France and Britain, to tighten action against Russia’s “shadow fleet” — the ageing tankers Moscow uses to sell oil around sanctions. France says the fleet carries about 80% of Russia’s oil exports.\n\nUkraine, the EU and 16 other countries signed a statement pledging closer coordination on boardings and inspections and new measures, including limits on petroleum supplies to Russia. Sanctions on providers of flags, insurance and port services were also discussed.\n\nBritain has sanctioned 655 vessels and the EU 677, but hundreds more are believed to operate."
+   },
+   "relevance": 0.7,
+   "reason": "",
+   "tags": [
+    "russia",
+    "oil",
+    "sanctions"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet"
+    }
+   ]
+  },
+  {
+   "id": "oil-glut-forecasts",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Markets",
+   "title": "Oil Falls as Banks Forecast a Glut in 2027",
+   "deck": null,
+   "body": {
+    "short": "Brent fell about 2% to near $91 on Friday despite the Gulf fighting. Macquarie now sees a 3 million barrel-a-day surplus next year and cut its 2027 Brent forecast to $78.",
+    "medium": "Brent fell about 2% to near $91 a barrel on Friday, WTI to about $82, despite the fighting around Hormuz.\n\nMacquarie now expects supply to exceed demand by about 3 million barrels a day in 2027 and cut its Brent forecast to $78. Rystad warns of a surplus of up to 5 million, which could push OPEC+ to cut output.",
+    "long": "Brent crude fell about 2% to near $91 a barrel on Friday and WTI to about $82, even as Iran claimed new mine strikes on tankers in the Strait of Hormuz.\n\nForecasters increasingly expect a glut. Macquarie sees supply exceeding demand by about 3 million barrels a day in 2027 and cut its average Brent forecast to $78 from $82. Goldman Sachs sees a 2 million-barrel surplus and Brent averaging $88, easing to $78 by the end of 2027; Rystad Energy warns the surplus could reach 5 million barrels a day, which could push OPEC+ to cut output.\n\nAll of these forecasts assume no major escalation in the Middle East."
+   },
+   "relevance": 0.65,
+   "reason": "",
+   "tags": [
+    "oil",
+    "opec"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html"
+    }
+   ]
+  },
+  {
+   "id": "sspx-declaration",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Church",
+   "title": "Vatican Declares Lefebvrist Ordinations a Schismatic Act",
+   "deck": null,
+   "body": {
+    "short": "In the declaration Gravis vulneris, approved by the Pope, the Dicastery for the Doctrine of the Faith called July’s ordination of four bishops by the Society of St Pius X a schismatic act.",
+    "medium": "In the declaration Gravis vulneris, approved by Pope Leo XIV, the Dicastery for the Doctrine of the Faith called the July ordination of four bishops by the Society of St Pius X, without papal mandate, a schismatic act.\n\nThe Society’s clergy are considered schismatic and cannot validly hear confessions or assist at marriages. Cardinal Fernández said the door to dialogue is not closed.",
+    "long": "In the declaration Gravis vulneris, approved by Pope Leo XIV, the Dicastery for the Doctrine of the Faith ruled that the ordination of four bishops by the Society of St Pius X on July 1, without a papal mandate, was a schismatic act, and rejected the Society’s appeal to a “state of necessity”.\n\nThe ordaining and ordained bishops incurred automatic excommunication. The Society’s priests and deacons are considered schismatic and cannot validly absolve or assist at marriages; lay faithful are invited to seek guidance from their local bishop.\n\nCardinal Víctor Manuel Fernández said the ruling does not close the door to future dialogue."
+   },
+   "relevance": 0.6,
+   "reason": "",
+   "tags": [
+    "vatican",
+    "sspx"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html"
+    }
+   ]
+  },
+  {
+   "id": "reko-diq-hostages",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Mining",
+   "title": "Gunmen Seize Hostages at Barrick’s Reko Diq Copper Project",
+   "deck": null,
+   "body": {
+    "short": "Armed fighters attacked a camp at Barrick’s Reko Diq copper-gold project in Balochistan, Pakistan, and took several hostages, including foreigners.",
+    "medium": "Armed fighters attacked a camp at Barrick’s Reko Diq copper-gold project in Balochistan, Pakistan, and took several hostages, including foreign nationals. Security forces are working to free them.\n\nReko Diq is one of the world’s largest undeveloped copper-gold deposits; Barrick had already slowed work over security.",
+    "long": "Armed fighters attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Chagai, Balochistan, and took several people hostage, including foreign nationals. The provincial chief minister said security forces were working to free them; no group has been named.\n\nSeparatist rebels in the province accuse Islamabad of exploiting its resources, and gunmen recently killed 11 coal miners there.\n\nReko Diq is one of the world’s largest undeveloped copper-gold deposits and a pillar of Pakistan’s export hopes. Barrick had already slowed development and extended its review to mid-2027 because of security."
+   },
+   "relevance": 0.55,
+   "reason": "",
+   "tags": [
+    "copper",
+    "gold",
+    "pakistan"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+    }
+   ]
+  },
+  {
+   "id": "pope-immaculate-rome",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Rome",
+   "title": "Pope to Honour the Immaculate Conception at the Spanish Steps",
+   "deck": null,
+   "body": {
+    "short": "On Tuesday, the Solemnity of the Immaculate Conception, Pope Leo XIV will lay a wreath at the statue of Mary near the Spanish Steps, following a Roman tradition.",
+    "medium": "On Tuesday, the Solemnity of the Immaculate Conception, Pope Leo XIV will lay flowers at the column of the Immaculate near the Spanish Steps, a tradition of the Popes in Rome on December 8.",
+    "long": null
+   },
+   "relevance": 0.4,
+   "reason": "",
+   "tags": [
+    "rome",
+    "advent"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-to-honour-the-immaculate-conception-in-rome.html"
+    }
+   ]
+  }
+ ]
+}
