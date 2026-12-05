@@ -116,6 +116,10 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
     liturgical_raw: list[str] = []
     for ev in raw.get("events", []):
         day, start = _parse_start(ev, tz)
+        if start is None and ev.get("end") and day < ctx.date:
+            # multi-day all-day event (end date is exclusive), e.g. a novena
+            if dt.date.fromisoformat(ev["end"][:10]) > ctx.date:
+                day = ctx.date
         role = ev.get("role", "events")
         if day not in (ctx.date, tomorrow):
             continue

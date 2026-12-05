@@ -50,11 +50,13 @@ modules:
     frequency: daily
     tomorrow_preview: true
     # Calendars read through the Google Calendar connector. Toggle with `enabled`.
-    # `role` tells the module what the calendar is for.
+    # `role` tells the module what the calendar is for. `id` is needed for calendars
+    # shared with you that the connector does not list (use it as calendarId).
+    # All calendars are READ ONLY for the newspaper: never create or change events.
     calendars:
       - {name: "diegotblima@gmail.com", role: events, enabled: true}
       - {name: "Calendário Litúrgico", role: liturgical, enabled: true}
-      - {name: "Opus Dei", role: liturgical, enabled: true}
+      - {name: "Opus Dei", id: "c40olud1gr79qneonlhu5rvh90@group.calendar.google.com", role: liturgical, enabled: true}  # shared with Diego; appears as "Casa" in the connector
       - {name: "Intenções de oração", role: intentions, enabled: true}
       - {name: "Aniversários", role: birthdays, enabled: true}   # primary calendar BIRTHDAY events
       - {name: "Feriados no Brasil", role: holidays, enabled: true}
