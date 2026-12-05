@@ -200,11 +200,9 @@
     ("Today", hours.filter(h => h.date == today)),
     ("Tonight and tomorrow morning", hours.filter(h => h.date != today)),
   ).filter(((_, hs)) => hs.len() > 0)
-  let wide = width - 5mm
-  let left-w = wide * 0.64
-  let label-w = 8mm
+  let label-w = 9mm
   let ncells = calc.max(..strips.map(((_, hs)) => hs.len()))
-  let cell-w = (left-w - label-w) / ncells
+  let cell-w = (width - label-w) / ncells
   // One row per strip, read left to right: hour, sky, temperature, chance of rain.
   let strip(title, hs) = {
     text(weight: "semibold", size: 6.4pt, tracking: 0.06em, upper(title))
@@ -212,39 +210,38 @@
     table(
       columns: (label-w,) + (cell-w,) * hs.len(),
       stroke: (x, y) => if y == 0 { (bottom: 0.3pt + st.ink) } else { none },
-      inset: (x: 0pt, y: 0.7mm),
+      inset: (x: 0pt, y: 0.8mm),
       align: (x, y) => if x == 0 { left + horizon } else { center + horizon },
-      [], ..hs.map(h => text(weight: "semibold", h.time.slice(0, 2))),
-      [], ..hs.map(h => wicon(h.icon, size: 3.2mm)),
-      text(size: 5.6pt, fill: st.ink-soft, "°C"), ..hs.map(h => text(size: 7.4pt, weight: "semibold", str(h.temp) + "°")),
-      text(size: 5.6pt, fill: st.ink-soft, "Rain"),
-      ..hs.map(h => if h.precip != none { text(size: 6pt, fill: st.ink-soft, str(h.precip) + "%") } else { [] }),
+      [], ..hs.map(h => text(weight: "semibold", h.time.slice(0, 2) + "h")),
+      [], ..hs.map(h => wicon(h.icon, size: 3.6mm)),
+      text(size: 5.8pt, fill: st.ink-soft, "°C"), ..hs.map(h => text(size: 8.2pt, weight: "semibold", str(h.temp) + "°")),
+      text(size: 5.8pt, fill: st.ink-soft, "Rain"),
+      ..hs.map(h => if h.precip != none { text(size: 6.4pt, fill: st.ink-soft, str(h.precip) + "%") } else { [] }),
     )
   }
-  ruled-columns(st, (left-w, wide - left-w), (
-    {
-      for (i, (title, hs)) in strips.enumerate() {
-        if i > 0 { v(1.6mm) }
-        strip(title, hs)
-      }
-    },
-    {
-      text(weight: "semibold", size: 6.4pt, tracking: 0.06em, "NEXT 7 DAYS")
-      v(0.3mm)
-      table(
-        columns: (auto, auto, 1fr, auto),
-        stroke: none,
-        inset: (x: 0.7mm, y: 0.55mm),
-        align: (left, center, left, right),
-        ..d.daily.map(x => (
-          text(weight: "semibold", x.weekday),
-          wicon(x.icon, size: 3mm),
-          text(size: 6.4pt, x.condition),
-          [#x.tmin°/#x.tmax°#if x.precip != none { text(fill: st.ink-soft, " " + str(x.precip) + "%") }],
-        )).flatten()
-      )
-    },
-  ), gutter: 5mm)
+  for (i, (title, hs)) in strips.enumerate() {
+    if i > 0 { v(2mm) }
+    strip(title, hs)
+  }
+  // Next days: one cell per day, also read left to right.
+  v(2mm)
+  text(weight: "semibold", size: 6.4pt, tracking: 0.06em, "NEXT 7 DAYS")
+  v(0.2mm)
+  let day-w = width / d.daily.len()
+  table(
+    columns: (day-w,) * d.daily.len(),
+    stroke: (x, y) => (
+      top: if y == 0 { 0.3pt + st.ink } else { none },
+      left: if x > 0 { 0.3pt + st.ink } else { none },
+    ),
+    inset: (x: 1mm, y: 0.9mm),
+    align: center + horizon,
+    ..d.daily.map(x => text(weight: "semibold", x.weekday)),
+    ..d.daily.map(x => wicon(x.icon, size: 4mm)),
+    ..d.daily.map(x => text(size: 6.4pt, x.condition)),
+    ..d.daily.map(x => text(size: 7.6pt, weight: "semibold", str(x.tmin) + "° / " + str(x.tmax) + "°")),
+    ..d.daily.map(x => if x.precip != none { text(size: 6.4pt, fill: st.ink-soft, "Rain " + str(x.precip) + "%") } else { [] }),
+  )
   v(0.6mm)
   text(size: 5.8pt, fill: st.ink-soft, "Hours in local time. Rain: chance of rain. Data: Open-Meteo.")
 })

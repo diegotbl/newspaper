@@ -4,7 +4,7 @@
 # whole title). Everything else is news: meetings with specific people, classes,
 # trips to the centre, one-off tasks.
 #
-# DRAFT built from the calendar of Dec 6–12, 2026. To be confirmed by Diego.
+# Built from the calendar of Dec 6–12, 2026 and reviewed by Diego on Dec 5.
 
 routine:
   # waking up, sleeping, free time
@@ -13,19 +13,17 @@ routine:
   - "tempo livre"
   - "reset|dobrar roupa.*|organizar a casa"
   # meals and kitchen
-  - "☕|hiro \\+ ☕|feira \\+ ☕"
+  - "☕|hiro \\+ ☕"
   - "almo[cç]o( \\+ lou[cç]a)?|jantar|lanche"
   - "lou[cç]a( \\+ .*)?"
-  - "geladeira.*|guardar mercado|guardar feira.*"
   # house and laundry
   - "(trocar|lavar|estender) .*"
   - "lavar roupa|estender roupa"
   # dog
   - "hiro"
   - "volta \\+ hiro.*"
-  # work
-  - "trabalho|daily"
-  - "academia( \\+ almo[cç]o)?"
+  # work (Daily, gym, market and street market stay visible on purpose)
+  - "trabalho"
   # daily norms of piety
   - "ora[cç][aã]o( \\+ (missa|visita))?"
   - "leituras \\+ normas.*"
