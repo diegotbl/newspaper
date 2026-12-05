@@ -192,27 +192,42 @@
   let d = c.data
   let step = (long: 1, medium: 2, short: 3).at(size)
   let hours = d.hourly.enumerate().filter(((i, _)) => calc.rem(i, step) == 0).map(((_, h)) => h)
-  section-header(st, "Weather", aside: d.city + " · hourly until 10:00 tomorrow")
+  section-header(st, "Weather", aside: d.city + " · hour by hour until 10:00 tomorrow")
   set text(font: st.sans, size: 7pt)
   set par(justify: false, first-line-indent: 0pt)
-  let ncols = 3
-  let per = calc.ceil(hours.len() / ncols)
-  let chunks = range(ncols).map(k => hours.slice(calc.min(k * per, hours.len()), calc.min((k + 1) * per, hours.len())))
-  let hour-table(rows) = table(
-    columns: (auto, auto, auto, auto),
-    stroke: none,
-    inset: (x: 0.8mm, y: 0.55mm),
-    align: (left, center, right, right),
-    ..rows.map(h => (
-      text(weight: "semibold", h.time + if h.date != d.daily.at(0).date { "⁺" } else { "" }),
-      wicon(h.icon, size: 3mm),
-      [#h.temp°],
-      if h.precip != none { text(fill: st.ink-soft, str(h.precip) + "%") } else { "" },
-    )).flatten()
-  )
+  let today = d.daily.at(0).date
+  let strips = (
+    ("Today", hours.filter(h => h.date == today)),
+    ("Tonight and tomorrow morning", hours.filter(h => h.date != today)),
+  ).filter(((_, hs)) => hs.len() > 0)
   let wide = width - 5mm
-  ruled-columns(st, (wide * 0.205, wide * 0.205, wide * 0.205, wide * 0.385), (
-    ..chunks.map(hour-table),
+  let left-w = wide * 0.64
+  let label-w = 8mm
+  let ncells = calc.max(..strips.map(((_, hs)) => hs.len()))
+  let cell-w = (left-w - label-w) / ncells
+  // One row per strip, read left to right: hour, sky, temperature, chance of rain.
+  let strip(title, hs) = {
+    text(weight: "semibold", size: 6.4pt, tracking: 0.06em, upper(title))
+    v(0.2mm)
+    table(
+      columns: (label-w,) + (cell-w,) * hs.len(),
+      stroke: (x, y) => if y == 0 { (bottom: 0.3pt + st.ink) } else { none },
+      inset: (x: 0pt, y: 0.7mm),
+      align: (x, y) => if x == 0 { left + horizon } else { center + horizon },
+      [], ..hs.map(h => text(weight: "semibold", h.time.slice(0, 2))),
+      [], ..hs.map(h => wicon(h.icon, size: 3.2mm)),
+      text(size: 5.6pt, fill: st.ink-soft, "°C"), ..hs.map(h => text(size: 7.4pt, weight: "semibold", str(h.temp) + "°")),
+      text(size: 5.6pt, fill: st.ink-soft, "Rain"),
+      ..hs.map(h => if h.precip != none { text(size: 6pt, fill: st.ink-soft, str(h.precip) + "%") } else { [] }),
+    )
+  }
+  ruled-columns(st, (left-w, wide - left-w), (
+    {
+      for (i, (title, hs)) in strips.enumerate() {
+        if i > 0 { v(1.6mm) }
+        strip(title, hs)
+      }
+    },
     {
       text(weight: "semibold", size: 6.4pt, tracking: 0.06em, "NEXT 7 DAYS")
       v(0.3mm)
@@ -229,9 +244,9 @@
         )).flatten()
       )
     },
-  ), gutter: 1.6mm)
+  ), gutter: 5mm)
   v(0.6mm)
-  text(size: 5.8pt, fill: st.ink-soft, "⁺ tomorrow. Percentages: chance of rain. Data: Open-Meteo.")
+  text(size: 5.8pt, fill: st.ink-soft, "Hours in local time. Rain: chance of rain. Data: Open-Meteo.")
 })
 
 // ---------------------------------------------------------------------------
@@ -248,7 +263,7 @@
     inset: (x: 0.8mm, y: 0.6mm),
     align: (right + top, left + top),
     ..items.map(e => (
-      text(font: st.sans, size: 7pt, weight: "semibold", e.time),
+      text(font: st.sans, size: 7pt, weight: "semibold", if e.time == none { "All day" } else { e.time }),
       {
         text(font: st.body, size: 8.2pt, e.title)
         if e.at("end", default: none) != none {
@@ -275,15 +290,19 @@
       if d.all_day.len() > 0 {
         text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
       }
-      if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing scheduled.") }
+      if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
       else { ev-table(d.today, size == "long") }
+      if d.at("hidden_routine", default: 0) > 0 {
+        v(0.4mm)
+        text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
+      }
     },
     {
-      label("Tomorrow")
+      label("Tomorrow: prepare today")
       if d.tomorrow_all_day.len() > 0 {
         text(font: st.body, size: 7.6pt, style: "italic", ligatures: false, d.tomorrow_all_day.join(" · "))
       }
-      if tomorrow.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing scheduled.") }
+      if tomorrow.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing that needs preparing.") }
       else { ev-table(tomorrow, false) }
       if more > 0 { text(font: st.sans, size: 6.2pt, style: "italic", ligatures: false, "and " + str(more) + " more") }
       for (key, title) in (("intentions", "Prayer intentions"), ("birthdays", "Birthdays"), ("holidays", "Holidays")) {

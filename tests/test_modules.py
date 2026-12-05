@@ -53,10 +53,10 @@ def test_agenda_build(ctx):
             {"calendar": "i", "role": "intentions", "title": "Cooperadores", "start": "2026-12-06", "all_day": True},
         ],
     }
-    data, md = agenda.build(raw, ctx)
+    data, md = agenda.build(raw, ctx, routine=[])
     assert [e["title"] for e in data["today"]] == ["Wake up", "Recipe"]
     assert data["today"][1]["note"] is None  # multi-line descriptions are not notes
-    assert [e["title"] for e in data["tomorrow"]] == ["Mass"]
+    assert data["tomorrow"] == []  # tomorrow only lists what needs preparation
     assert data["intentions"] == ["Cooperadores"]
     assert md.liturgical_day == "Second Sunday of Advent"
 
@@ -83,3 +83,27 @@ def test_contract_roundtrip(tmp_path):
     path = tmp_path / "n.json"
     out.write(path)
     assert ModuleOutput.read(path).candidates[0].id == out.candidates[0].id
+
+
+def test_agenda_hides_routine_and_keeps_prep(ctx):
+    raw = {"events": [
+        {"calendar": "x", "role": "events", "title": "Hiro", "start": "2026-12-06T09:20:00-03:00"},
+        {"calendar": "x", "role": "events", "title": "Preceptoria: Pietro ~ Diego", "start": "2026-12-06T10:00:00-03:00"},
+        {"calendar": "x", "role": "events", "title": "Jantar", "start": "2026-12-06T19:00:00-03:00", "routine": False},
+        {"calendar": "x", "role": "events", "title": "Casa -> centro", "start": "2026-12-07T17:40:00-03:00",
+         "prep": "Leave by 17:40"},
+        {"calendar": "x", "role": "events", "title": "Trabalho", "start": "2026-12-07T09:45:00-03:00"},
+    ]}
+    data, _ = agenda.build(raw, ctx)
+    assert [e["title"] for e in data["today"]] == ["Preceptoria: Pietro ~ Diego", "Jantar"]
+    assert data["hidden_routine"] == 1
+    assert [e["title"] for e in data["tomorrow"]] == ["Casa -> centro"]
+
+
+def test_routine_file_matches_whole_titles():
+    pats = agenda.load_routine()
+    assert agenda.is_routine({"title": "Oração + Missa"}, pats)
+    assert agenda.is_routine({"title": "Hiro"}, pats)
+    assert not agenda.is_routine({"title": "Preceptoria: Rafael ~ Diego"}, pats)
+    assert not agenda.is_routine({"title": "Casa -> centro"}, pats)
+    assert not agenda.is_routine({"title": "[TIF] Cocada"}, pats)

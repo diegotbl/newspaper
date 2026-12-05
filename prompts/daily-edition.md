@@ -61,12 +61,20 @@ Write `<inputs_dir>/agenda_raw.json`:
 Rules:
 - `role` comes from the `calendars` list in the context.
 - Copy event titles exactly as they are (they are the reader's own words, in Portuguese).
+- Include every event; the module hides the reader's routine using
+  `config/routine.yaml`. The paper only shows what differs from the routine:
+  meetings with specific people, classes he gives, trips to the centre,
+  one-off tasks. If an event is clearly routine but not covered by the list,
+  add `"routine": true`; if it matches the list but is clearly unusual today
+  (e.g. a different place or person in the description), add `"routine": false`.
 - `liturgical_day`: the day's celebration from the liturgical calendars,
   **translated into English** with its usual English name (e.g. "Solemnity of
   the Immaculate Conception"). Put minor memorials in `liturgical_notes`.
-- Optional `"prep"` on a tomorrow event: one short English line, only when the
-  event clearly needs preparation today (a trip, an early departure, something
-  to bring). Never invent details.
+- Tomorrow: the paper lists **only** tomorrow's non-routine events that need
+  preparation today. Mark them with `"prep"`: one short English line saying
+  what to prepare (a trip, an early departure, something to bring, something
+  to defrost), taken from the event and its description. Never invent details.
+  Events without `prep` are not printed for tomorrow.
 
 Then run `python -m nuntius agenda`.
 

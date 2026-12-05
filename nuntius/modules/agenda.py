@@ -27,10 +27,29 @@ import json
 import re
 from pathlib import Path
 
+import yaml
+
+from .. import ROOT
 from ..context import EditionContext
 from ..contract import Body, Candidate, EditionMetadata, ModuleOutput
 
 NOTE_MAX = 90
+ROUTINE_FILE = ROOT / "config" / "routine.yaml"
+
+
+def load_routine(path: Path = ROUTINE_FILE) -> list[re.Pattern]:
+    if not path.exists():
+        return []
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return [re.compile(p, re.IGNORECASE) for p in data.get("routine", [])]
+
+
+def is_routine(ev: dict, patterns: list[re.Pattern]) -> bool:
+    """The Claude session may decide explicitly with "routine": true/false."""
+    if "routine" in ev and ev["routine"] is not None:
+        return bool(ev["routine"])
+    title = ev["title"].strip()
+    return any(p.fullmatch(title) for p in patterns)
 
 # The print fonts have no emoji. Common emoji-only titles get words instead;
 # any other emoji is removed.
@@ -87,11 +106,13 @@ def _item(ev: dict, start: dt.datetime | None, tz) -> dict:
     }
 
 
-def build(raw: dict, ctx: EditionContext) -> tuple[dict, EditionMetadata]:
+def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = None) -> tuple[dict, EditionMetadata]:
+    """Today: only what differs from the routine. Tomorrow: only what needs preparation today."""
     tz = ctx.window_start.tzinfo
+    routine = load_routine() if routine is None else routine
     tomorrow = ctx.date + dt.timedelta(days=1)
     data: dict = {"today": [], "tomorrow": [], "all_day": [], "intentions": [],
-                  "birthdays": [], "holidays": [], "tomorrow_all_day": []}
+                  "birthdays": [], "holidays": [], "tomorrow_all_day": [], "hidden_routine": 0}
     liturgical_raw: list[str] = []
     for ev in raw.get("events", []):
         day, start = _parse_start(ev, tz)
@@ -103,6 +124,10 @@ def build(raw: dict, ctx: EditionContext) -> tuple[dict, EditionMetadata]:
                 liturgical_raw.append(ev["title"])
             continue
         item = _item(ev, start, tz)
+        if role == "events" and is_routine(ev, routine):
+            if day == ctx.date:
+                data["hidden_routine"] += 1
+            continue
         if day == ctx.date:
             if role in ("intentions", "birthdays", "holidays"):
                 data[role].append(item["title"])
@@ -113,11 +138,11 @@ def build(raw: dict, ctx: EditionContext) -> tuple[dict, EditionMetadata]:
         else:
             if role in ("birthdays", "holidays"):
                 data["tomorrow_all_day"].append(item["title"])
-            elif role == "events":
-                (data["tomorrow"] if start else data["tomorrow_all_day"]).append(
-                    item if start else item["title"])
-    data["today"].sort(key=lambda i: i["time"])
-    data["tomorrow"].sort(key=lambda i: i["time"])
+            elif role == "events" and item["prep"]:
+                # tomorrow only shows what needs preparation today
+                data["tomorrow"].append(item)
+    data["today"].sort(key=lambda i: i["time"] or "")
+    data["tomorrow"].sort(key=lambda i: i["time"] or "")
     md = EditionMetadata.model_validate(raw.get("metadata") or {})
     if not md.liturgical_day and liturgical_raw:
         md.liturgical_day = liturgical_raw[0]
@@ -126,10 +151,9 @@ def build(raw: dict, ctx: EditionContext) -> tuple[dict, EditionMetadata]:
 
 def summary(data: dict) -> str:
     n = len(data["today"])
-    first = data["today"][0] if n else None
-    if not first:
-        return "No events today."
-    return f"{n} events today, starting {first['time']} with {first['title']}."
+    if not n:
+        return "Nothing out of the routine today."
+    return f"{n} out of the routine today, starting {data['today'][0]['time']} with {data['today'][0]['title']}."
 
 
 def run(ctx: EditionContext, module_cfg: dict, raw_file: Path) -> ModuleOutput:
