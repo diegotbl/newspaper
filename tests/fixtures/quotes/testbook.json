@@ -1,0 +1,17 @@
+{
+ "book": "Test Book",
+ "author": "Test Author",
+ "language": "en",
+ "points": [
+  {
+   "number": 1,
+   "chapter": "One",
+   "text": "Short test point one, used only by the automated tests."
+  },
+  {
+   "number": 2,
+   "chapter": "One",
+   "text": "Short test point two, used only by the automated tests."
+  }
+ ]
+}

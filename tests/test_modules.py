@@ -1,0 +1,85 @@
+import datetime as dt
+import json
+
+from nuntius.contract import ModuleOutput
+from nuntius.modules import agenda, quote, weather
+
+from .conftest import FIX
+
+
+def test_context_numbers_and_window(ctx):
+    assert ctx.number == 1
+    assert ctx.window_start.isoformat() == "2026-12-06T05:30:00-03:00"
+    assert ctx.hourly_until.isoformat() == "2026-12-07T10:00:00-03:00"
+    assert ctx.date_long == "Sunday, December 6, 2026"
+
+
+def test_pause(cfg):
+    from nuntius.config import Pause
+    cfg.generation.pauses = [Pause.model_validate({"from": "2026-12-24", "to": "2026-12-26", "reason": "Christmas"})]
+    assert cfg.pause_for(dt.date(2026, 12, 25)) == "Christmas"
+    assert cfg.pause_for(dt.date(2026, 12, 27)) is None
+    cfg.generation.active = False
+    assert cfg.pause_for(dt.date(2026, 12, 27))
+
+
+def test_weather_window(ctx, weather_raw):
+    data = weather.parse(weather_raw, ctx)
+    assert data["hourly"][0]["time"] == "05:00"
+    assert data["hourly"][-1] == {**data["hourly"][-1], "time": "10:00", "date": "2026-12-07"}
+    assert len(data["hourly"]) == 30
+    assert len(data["daily"]) == 7 and data["daily"][0]["date"] == "2026-12-06"
+
+
+def test_weather_failure_does_not_raise(ctx, tmp_path):
+    bad = tmp_path / "bad.json"
+    bad.write_text("{}")
+    out = weather.run(ctx, {}, bad)
+    assert out.status == "error" and "KeyError" in out.error
+
+
+def test_agenda_build(ctx):
+    raw = {
+        "metadata": {"liturgical_day": "Second Sunday of Advent"},
+        "events": [
+            {"calendar": "x", "role": "events", "title": "☀️", "start": "2026-12-06T06:25:00-03:00",
+             "end": "2026-12-06T07:00:00-03:00"},
+            {"calendar": "x", "role": "events", "title": "Too early", "start": "2026-12-06T04:00:00-03:00"},
+            {"calendar": "x", "role": "events", "title": "Recipe", "start": "2026-12-06T09:00:00-03:00",
+             "note": "1. a\n2. b\n3. c"},
+            {"calendar": "x", "role": "events", "title": "Mass", "start": "2026-12-07T07:00:00-03:00"},
+            {"calendar": "l", "role": "liturgical", "title": "Segundo Domingo do Advento", "start": "2026-12-06",
+             "all_day": True},
+            {"calendar": "i", "role": "intentions", "title": "Cooperadores", "start": "2026-12-06", "all_day": True},
+        ],
+    }
+    data, md = agenda.build(raw, ctx)
+    assert [e["title"] for e in data["today"]] == ["Wake up", "Recipe"]
+    assert data["today"][1]["note"] is None  # multi-line descriptions are not notes
+    assert [e["title"] for e in data["tomorrow"]] == ["Mass"]
+    assert data["intentions"] == ["Cooperadores"]
+    assert md.liturgical_day == "Second Sunday of Advent"
+
+
+def test_quote_pick_is_deterministic_and_skips_used(ctx):
+    cfg = {"books": ["testbook"], "avoid_repeat_days": 365}
+    a = quote.run(ctx, cfg, base=FIX / "quotes")
+    b = quote.run(ctx, cfg, base=FIX / "quotes")
+    assert a.candidates[0].id == b.candidates[0].id
+    from nuntius import state
+    n = a.candidates[0].data["number"]
+    state.record_quote(ctx.date - dt.timedelta(days=1), "testbook", n)
+    c = quote.run(ctx, cfg, base=FIX / "quotes")
+    assert c.candidates[0].data["number"] != n
+
+
+def test_quote_without_books_is_skipped(ctx, tmp_path):
+    out = quote.run(ctx, {"books": ["missing"]}, base=tmp_path)
+    assert out.status == "skipped"
+
+
+def test_contract_roundtrip(tmp_path):
+    out = ModuleOutput.model_validate(json.loads((FIX / "news_sample.json").read_text()))
+    path = tmp_path / "n.json"
+    out.write(path)
+    assert ModuleOutput.read(path).candidates[0].id == out.candidates[0].id

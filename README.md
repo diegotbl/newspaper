@@ -1,0 +1,84 @@
+# Nuntius Aurorae
+
+Jornal diário pessoal, em inglês, com até 3 páginas A4, montado toda madrugada
+e entregue por e-mail em PDF. A especificação do produto está no Claude Doc
+"Jornal Diário Personalizado — Especificação do Produto".
+
+## Como funciona
+
+```
+tarefa agendada do Claude Code (≈ 04:00)
+  ├─ python -m nuntius context          contexto da edição (data, número, janela, pausa)
+  ├─ python -m nuntius weather          Tempo: Open-Meteo, hora a hora até 10h de amanhã + 7 dias
+  ├─ python -m nuntius quote            Citação: ponto de Caminho que não saiu recentemente
+  ├─ Claude lê o Google Calendar  ──►   inputs/agenda_raw.json ──► python -m nuntius agenda
+  ├─ Claude pesquisa notícias     ──►   inputs/news.json + inputs/editorial.json
+  ├─ python -m nuntius build             editor (regras) + Typst (mede, diagrama, confere ≤ 3 páginas)
+  ├─ Claude envia o PDF pelo Gmail
+  └─ python -m nuntius commit --sent    grava o histórico (notícias e citações publicadas)
+```
+
+O roteiro completo da tarefa diária está em [`prompts/daily-edition.md`](prompts/daily-edition.md).
+
+Todo módulo entrega o mesmo contrato (`nuntius/contract.py`): candidatos com
+título, corpo em três tamanhos (`short`, `medium`, `long`), relevância e
+fontes, mais metadados da edição (dia litúrgico, cidade). Um módulo que falha
+não derruba a edição: ela sai sem ele e o rodapé avisa o que faltou.
+
+## Diagramação
+
+O Python nunca chuta a altura de um texto. O fluxo é:
+
+1. O Typst mede cada peça (cada notícia em cada tamanho e estilo, o Tempo, a
+   Agenda, a citação) com as fontes e larguras reais.
+2. O editor (`nuntius/editor.py`) escolhe um modelo de capa do catálogo e
+   preenche os blocos com notícias inteiras:
+   - `lead`: manchete grande em 2 colunas + coluna lateral + 2 colunas abaixo.
+     Se a manchete for longa, continua na página 2 ("Continued on page 2").
+   - `trio`: três notícias equivalentes abrindo as três colunas.
+3. Páginas internas: mais notícias (3 colunas equilibradas) → Tempo → Agenda →
+   Citação, só se sobrar espaço na última página.
+4. Se passar de 3 páginas, encurta (long → medium → short), depois corta as
+   notícias menos relevantes. Nunca acrescenta página.
+5. Renderiza e confere o número de páginas do PDF.
+
+## Configuração
+
+Tudo em [`config/newspaper.yaml`](config/newspaper.yaml): horário de entrega,
+fuso, cidade padrão, pausas (`generation.pauses`), liga/desliga da geração,
+e-mail de destino, impressão, calendários da Agenda, temas e fontes de
+notícias, limite de notícias e o estilo tipográfico.
+
+## Tipografia
+
+Fontes livres (SIL Open Font License) em `fonts/`, com três combinações para
+testar impressas (`layout.style` ou `--style`):
+
+| estilo | nome do jornal | texto | títulos |
+|---|---|---|---|
+| `classic` (padrão) | Chomsky | Libre Caslon Text | Playfair Display |
+| `victorian` | UnifrakturMaguntia | Old Standard TT | Old Standard TT |
+| `telegraph` | Chomsky | Old Standard TT | Playfair Display Black |
+
+Dados e legendas usam Libre Franklin. As versões estáticas de Libre Caslon,
+Playfair Display e Libre Franklin foram geradas das fontes variáveis do
+Google Fonts com `fonttools varLib.instancer`.
+
+## Uso local
+
+```bash
+pip install -r requirements.txt
+python -m nuntius context --date 2026-12-06
+python -m nuntius weather --date 2026-12-06 --raw-file tests/fixtures/open_meteo_sample.json
+python -m nuntius build --date 2026-12-06 --style victorian
+python scripts/preview.py editions/2026-12-06/nuntius-aurorae-2026-12-06.pdf /tmp/preview
+pip install pytest pypdfium2 && python -m pytest
+```
+
+## Citações (Caminho)
+
+O texto de Caminho não vem no repositório pronto: rode uma vez, de uma máquina
+com acesso a escriva.org, `pip install beautifulsoup4 && python scripts/import_caminho.py`.
+Ele grava `data/quotes/caminho.json` (999 pontos, em português). Uso pessoal,
+repositório privado, sem publicar. Até lá o módulo de citação fica de fora da
+edição, sem erro.

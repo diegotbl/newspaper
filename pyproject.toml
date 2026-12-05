@@ -1,0 +1,22 @@
+[project]
+name = "nuntius-aurorae"
+version = "0.1.0"
+description = "A personal daily newspaper, laid out with Typst"
+requires-python = ">=3.11"
+dependencies = [
+  "typst==0.15.2",
+  "pydantic>=2.6",
+  "PyYAML>=6",
+  "requests>=2.31",
+  "pypdf>=4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pypdfium2>=4", "fonttools>=4.50"]
+import = ["beautifulsoup4>=4.12"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["nuntius", "nuntius.modules"]

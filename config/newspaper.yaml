@@ -1,0 +1,86 @@
+# Nuntius Aurorae — global configuration.
+# Every module reads these values instead of keeping its own copy.
+
+newspaper:
+  name: "Nuntius Aurorae"
+  motto: "A daily paper for one reader"
+  language: en
+  first_edition_date: 2026-12-06   # edition number = days since this date + 1
+
+schedule:
+  delivery_time: "05:30"           # edition ready at this time; also the start of the Agenda/Weather window
+  timezone: America/Sao_Paulo
+
+generation:
+  active: true                     # false = paused indefinitely
+  pauses: []                       # list of {from: YYYY-MM-DD, to: YYYY-MM-DD, reason: "..."} (inclusive)
+  #  - {from: 2026-12-24, to: 2026-12-26, reason: "Christmas"}
+
+delivery:
+  email_enabled: true
+  email_to: "diegotblima@gmail.com"   # in phase 3 this becomes the printer's e-mail address
+  subject: "{name} — No. {number} — {date_long}"
+
+printing:
+  enabled: false                   # phase 3; the PDF is always generated
+
+location:
+  default_city:
+    name: "São José dos Campos"
+    latitude: -23.1794
+    longitude: -45.8869
+  travel_detection: false          # phase 2
+
+layout:
+  max_pages: 3
+  style: classic                   # font set, see templates/styles.typ
+  # Front-page templates the editor may choose from, in order of preference
+  front_templates: [lead, trio]
+
+modules:
+  weather:
+    enabled: true
+    required: true
+    frequency: daily
+    hourly_until_next_day: "10:00"
+    daily_days: 7
+  agenda:
+    enabled: true
+    required: true
+    frequency: daily
+    tomorrow_preview: true
+    # Calendars read through the Google Calendar connector. Toggle with `enabled`.
+    # `role` tells the module what the calendar is for.
+    calendars:
+      - {name: "diegotblima@gmail.com", role: events, enabled: true}
+      - {name: "Calendário Litúrgico", role: liturgical, enabled: true}
+      - {name: "Opus Dei", role: liturgical, enabled: true}
+      - {name: "Intenções de oração", role: intentions, enabled: true}
+      - {name: "Aniversários", role: birthdays, enabled: true}   # primary calendar BIRTHDAY events
+      - {name: "Feriados no Brasil", role: holidays, enabled: true}
+  quote:
+    enabled: true
+    required: false
+    frequency: if_space            # only when there is room on the last page
+    books: [caminho]
+    avoid_repeat_days: 365
+  news:
+    enabled: true
+    required: true
+    frequency: daily
+    max_stories: 8
+    min_stories: 3
+    avoid_repeat_days: 14
+    # Starting points for the daily search. Pages verified to give fresh results
+    # through WebFetch from Claude's cloud environment are marked (ok).
+    sources:
+      - {url: "https://www.aljazeera.com/news/", for: [world, geopolitics]}        # ok
+      - {url: "https://www.vaticannews.va/en.html", for: [church]}                 # ok
+      - {url: "https://oilprice.com/", for: [commodities]}                        # ok
+      - {url: "https://opusdei.org/en/", for: [church]}
+      - {url: "https://www.catholicnewsagency.com/headlines", for: [church]}
+    topics:
+      - {id: world, label: "World", description: "Major world events of the last 24 hours"}
+      - {id: church, label: "Church", description: "Catholic Church: Vatican, the Pope, Opus Dei and other relevant Church news"}
+      - {id: geopolitics, label: "Geopolitics", description: "Global geopolitics, conflicts, diplomacy"}
+      - {id: commodities, label: "Markets", description: "Facts that move commodity markets (oil, grains, metals, coffee, sugar)"}
