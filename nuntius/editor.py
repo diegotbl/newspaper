@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import copy
 import datetime as dt
+import json
 from dataclasses import dataclass, field
 
 from .config import Config
@@ -185,6 +186,13 @@ class Planner:
                          "width": "full"})
         self.h = measure(self.geo, self.style, self.meta, self.cands, reqs)
 
+    def mh(self, item: dict) -> float:
+        """Height of an arbitrary item, measured through Typst on demand (cached)."""
+        key = "item|" + json.dumps(item, sort_keys=True)
+        if key not in self.h:
+            self.h.update(measure(self.geo, self.style, self.meta, self.cands, [{**item, "key": key}]))
+        return self.h[key]
+
     def sh(self, c: Candidate, size: str, style: str) -> float:
         return self.h[self.key("story", c.id, size, style)]
 
@@ -302,6 +310,15 @@ class Planner:
             cols, taken = trial, n
         if not taken:
             return None, 0.0, items
+        if taken < 3:
+            # fewer stories than columns: widen them so no column is left empty
+            # (one story spreads over the full width, two share it half and half)
+            width = "full" if taken == 1 else "half"
+            wide = [{**it, "width": width, **({"spread": True} if taken == 1 else {})} for it, _ in items[:taken]]
+            hs = [self.mh(it) for it in wide]
+            block = {"type": "columns", "cols": [{"items": [it]} for it in wide], "widths": [width] * taken,
+                     "header": "More News"}
+            return block, header + max(hs), items[taken:]
         block_h = header + max(c.used for c in cols)
         block = {"type": "columns", "cols": [{"items": c.items} for c in cols], "widths": ["col"] * 3,
                  "header": "More News"}

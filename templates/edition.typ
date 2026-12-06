@@ -46,7 +46,7 @@
 )
 #set text(font: st.body, size: st.body-size, fill: st.ink, lang: "en")
 
-#let width-of(w) = if w == "wide" { 2 * COL + GUT } else if w == "full" { W } else { COL }
+#let width-of(w) = if w == "wide" { 2 * COL + GUT } else if w == "full" { W } else if w == "half" { (W - GUT) / 2 } else { COL }
 
 #let render-item(it) = {
   let kind = it.kind
@@ -54,7 +54,8 @@
     story(st, cands.at(it.id), it.size, style: it.style,
       paras-limit: it.at("paras_limit", default: none),
       paras-from: it.at("paras_from", default: none),
-      jump: it.at("jump", default: none))
+      jump: it.at("jump", default: none),
+      spread: if it.at("spread", default: false) { (3, COL, GUT) } else { none })
   } else if kind == "weather" {
     weather-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "agenda" {

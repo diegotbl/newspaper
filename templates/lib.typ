@@ -137,7 +137,8 @@
 
 #let headline-size = (lead: 25pt, top: 15.5pt, normal: 12pt, cont: 11pt)
 
-#let story(st, c, size, style: "normal", paras-limit: none, paras-from: none, jump: none) = block(
+#let story(st, c, size, style: "normal", paras-limit: none, paras-from: none, jump: none,
+            spread: none) = block(
   width: 100%, breakable: false, spacing: 0pt, {
     set par(justify: true, leading: st.leading, spacing: st.leading, first-line-indent: (amount: 0.9em, all: false))
     set text(font: st.body, size: st.body-size, hyphenate: true, lang: "en")
@@ -166,10 +167,12 @@
     let parts = body.split("\n\n").map(p => p.trim()).filter(p => p != "")
     if paras-from != none { parts = parts.slice(calc.min(paras-from, parts.len())) }
     if paras-limit != none { parts = parts.slice(0, calc.min(paras-limit, parts.len())) }
-    if style == "lead" { set text(size: st.body-size + 0.8pt); for p in parts { par(p) } }
-    else { for p in parts { par(p) } }
+    let body-text = {
+      if style == "lead" { set text(size: st.body-size + 0.8pt); for p in parts { par(p) } }
+      else { for p in parts { par(p) } }
+    }
     let srcs = c.at("sources", default: ())
-    if jump != none {
+    let foot = if jump != none {
       v(0.6mm)
       align(right, text(font: st.sans, size: 6.4pt, style: "italic", ligatures: false, weight: "semibold", jump))
     } else if srcs.len() > 0 {
@@ -179,6 +182,24 @@
       text(font: st.sans, size: 5.8pt, fill: st.ink-soft,
         "Sources: " + srcs.map(s => s.name).join(", ")
         + if tags.len() > 0 { "  ·  " + tags.slice(0, calc.min(4, tags.len())).map(t => "#" + t).join(" ") } else { "" })
+    }
+    if spread == none { body-text; foot } else {
+      // The body flows across n balanced columns. Paragraph spacing equals the leading and
+      // widow/orphan control is off, so the text sits on a uniform line grid: count its lines
+      // and give each column ceil(lines / n) of them. Sources go below, full width.
+      let (n, colw, gut) = spread
+      set text(costs: (widow: 0%, orphan: 0%))
+      context {
+        let one = measure(block(width: colw, par[x])).height
+        let pitch = measure(block(width: colw, par[x \ x])).height - one
+        let total = measure(block(width: colw, body-text)).height
+        let lines = calc.round((total - one) / pitch) + 1
+        let per = calc.ceil(lines / n)
+        v(1mm)
+        block(height: one + (per - 1) * pitch + 0.5pt, width: 100%, spacing: 0pt, columns(n, gutter: gut, body-text))
+        v(pitch - one)  // room for the last line's descenders
+      }
+      foot
     }
   },
 )
