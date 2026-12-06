@@ -7,4 +7,5 @@
 - Module outputs must follow `nuntius/contract.py`. Run `python -m nuntius validate` after writing any JSON.
 - The paper is in English; event titles stay as the reader wrote them; quotes from Caminho stay in Portuguese.
 - Never print facts that are not in a fetched source.
-- Hard limit: 3 pages. Shrink or drop content, never add pages.
+- Hard limit: 3 pages. Shrink or drop content, never add pages. Only the news may be shrunk or dropped;
+  every other module (weather, agenda, e-mail, weight, votes) always prints whole. The quote only appears if there is room.
