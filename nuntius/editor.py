@@ -373,8 +373,9 @@ class Planner:
         if not self.stories:
             order = ["empty"]
         # degrade ladder: (news size, weather size, agenda size)
-        ladder = [("medium", "long", "long"), ("short", "long", "long"), ("short", "medium", "long"),
-                  ("short", "medium", "medium"), ("short", "short", "short")]
+        # Weather always stays complete (today hour by hour, tomorrow morning, next 7 days): never shrink it.
+        ladder = [("medium", "long", "long"), ("short", "long", "long"), ("short", "long", "medium"),
+                  ("short", "long", "short")]
         best = None
         for tpl in order:
             found = self._fit(tpl, ladder)

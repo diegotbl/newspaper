@@ -54,6 +54,8 @@ def test_too_much_news_respects_page_limit(ctx, cfg):
     prepare(ctx, cfg, n_copies=3)
     rec = build(cfg, ctx)
     assert rec["pages"] <= cfg.layout.max_pages
+    # even when the page limit is tight, the weather stays complete (never shrunk)
+    assert rec["plan"]["sizes"]["weather"] == "long"
 
 
 def test_no_news_and_failed_weather(ctx, cfg, tmp_path):
