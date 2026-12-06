@@ -10,7 +10,7 @@ Claude session finds the photo, reads the marks and writes
      "votes": [{"code": "3", "vote": "more"}, {"code": "5", "vote": "less"},
                {"code": "6", "vote": "weak"}],   # weak: good subject, poor story
      "more_about": ["lithium prices"], "less_about": ["football"],
-     "unclear": ["No. 6: both boxes ticked"], "source": "<gmail message id>"}
+     "unclear": ["No. 6: both boxes ticked"], "source": "upload:<id>"}
 
 `python -m nuntius feedback` maps the codes to the stories of that edition
 (editions/<date>/edition.json), updates the interest profile and records the

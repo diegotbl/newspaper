@@ -98,7 +98,7 @@ edição, sem erro.
   Configuração única: `scripts/google_health_auth.py` (projeto do Google Cloud
   em modo pessoal) e três segredos no ambiente da tarefa.
 - **Folha de votos:** no fim do jornal, uma linha por notícia (MORE / LESS /
-  WEAK). Foto por e-mail para si mesmo com o assunto "Nuntius votes".
+  WEAK). Mande a foto da folha no chat do projeto no Claude.
   `nuntius feedback` atualiza `state/interests.yaml` (editável à mão).
 - **Recomendação:** a relevância das notícias é ajustada pelo perfil (peso por
   tema, nota por tag) e os pedidos "more about" viram buscas extras.

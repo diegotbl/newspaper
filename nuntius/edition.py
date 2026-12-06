@@ -123,8 +123,6 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
             if v:
                 setattr(md, k, v)
 
-    present = [n for n, c in (("news", stories), ("weather", weather), ("agenda", agenda),
-                              *[(c.module, c) for c in extras], ("quote", quote)) if c]
     years = ctx.date.year - cfg.newspaper.first_edition_date.year + 1
     meta = {
         "name": cfg.newspaper.name,
@@ -133,7 +131,6 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "date_long": ctx.date_long,
         "liturgical_day": md.liturgical_day or "",
         "city": md.city_of_day or ctx.city,
-        "index": " · ".join(MODULE_LABELS[n] for n in present),
         "summary": editorial.summary,
         "errors": errors,
         "left_ear": f"Vol. {roman(years)}",
