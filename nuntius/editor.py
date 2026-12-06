@@ -91,6 +91,14 @@ def select_stories(cfg: Config, ctx: EditionContext, news: ModuleOutput | None,
             log.append(f"news: dropped '{c.title}' (already published)")
             continue
         stories.append(c)
+    if ncfg.get("recommendation", True):
+        from .feedback import adjusted_relevance, load_profile
+        profile = load_profile()
+        for c in stories:
+            new = adjusted_relevance(c.relevance, c.topic, c.tags, profile)
+            if new != c.relevance:
+                log.append(f"news: '{c.title}' relevance {c.relevance:.2f} -> {new:.2f} (reader profile)")
+                c.relevance = new
     order = {sid: i for i, sid in enumerate(editorial.story_order)}
     stories.sort(key=lambda c: (order.get(c.id, len(order)), -c.relevance))
     if editorial.lead_id:

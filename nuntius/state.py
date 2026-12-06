@@ -89,3 +89,15 @@ def save_place(key: str, place: dict) -> None:
     STATE_DIR.mkdir(parents=True, exist_ok=True)
     (STATE_DIR / "places.json").write_text(json.dumps(items, indent=2, ensure_ascii=False, sort_keys=True) + "\n",
                                            encoding="utf-8")
+
+
+# --- reader feedback (vote sheets already applied) -----------------------------
+
+def feedback_log() -> list[dict]:
+    return _load("feedback.json")
+
+
+def record_feedback(receipt: dict) -> None:
+    items = [i for i in feedback_log() if i["edition"] != receipt["edition"]]
+    items.append(receipt)
+    _save("feedback.json", items)

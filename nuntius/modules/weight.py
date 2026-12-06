@@ -98,6 +98,8 @@ def analyse(rows: list[tuple[dt.date, float]], today: dt.date, window_weeks: int
         tol = max(abs(rate) * 0.5, 0.1)
         verdict = ("on track" if abs(slope_week - rate) <= tol
                    else "below goal" if slope_week < rate else "above goal")
+    flat = float(goal.get("flat_kg_per_week", 0.1))
+    direction = "gaining" if slope_week > flat else "losing" if slope_week < -flat else "flat"
     latest = series[-1]
     weeks_to_target = None
     if target is not None and slope_week and (target - latest[1]) / slope_week > 0:
@@ -119,13 +121,14 @@ def analyse(rows: list[tuple[dt.date, float]], today: dt.date, window_weeks: int
         "goal_rate": rate,
         "goal_target": target,
         "verdict": verdict,
+        "direction": direction,      # gaining | flat | losing (|slope| <= flat_kg_per_week is flat)
         "weeks_to_target": weeks_to_target,
         "count": len(series),
     }
 
 
 def summary(d: dict) -> str:
-    s = f"Trend {d['slope_kg_week']:+.2f} kg/week over {d['window_weeks']} weeks"
+    s = f"{d['direction'].capitalize()}: trend {d['slope_kg_week']:+.2f} kg/week over {d['window_weeks']} weeks"
     if d["goal_rate"] is not None:
         s += f" (goal {d['goal_rate']:+.2f}, {d['verdict']})"
     return s + f"; latest {d['latest']['kg']} kg."

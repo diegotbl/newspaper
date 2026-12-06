@@ -75,8 +75,9 @@ modules:
     # `csv` (date,kg) is an alternative inside the repository.
     sheet: null                    # e.g. {id: "<spreadsheet id>", range: "Peso!A:B"}
     csv: null
-    goal:
-      rate_kg_per_week: null       # e.g. 0.25 to gain a quarter kilo a week
+    goal:                          # lean bulk: the alert fires when the trend is flat or down
+      flat_kg_per_week: 0.1        # |trend| up to this is "flat"
+      rate_kg_per_week: null       # optional, e.g. 0.25 to gain a quarter kilo a week
       target_kg: null
   votes:
     enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)
@@ -91,6 +92,7 @@ modules:
     required: true
     frequency: daily
     max_stories: 8
+    recommendation: true           # nudge relevance with state/interests.yaml (vote sheets)
     min_stories: 3
     avoid_repeat_days: 14
     # Starting points for the daily search. Pages verified to give fresh results

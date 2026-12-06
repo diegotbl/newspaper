@@ -77,11 +77,14 @@ def votes_candidate(cfg: Config, ctx: EditionContext, stories: list[Candidate]) 
     vcfg = cfg.module("votes")
     if not stories or not vcfg.get("enabled", False):
         return None
+    from .feedback import receipt_line
+    from .state import feedback_log
+    today = [r for r in feedback_log() if r.get("applied_on") == ctx.date.isoformat() and r.get("votes") is not None]
+    receipt = " ".join(receipt_line(r) for r in today) or None
     rows = [{"id": c.id, "code": "00", "title": clip(c.title, VOTE_TITLE_CHARS), "topic": c.topic or ""}
             for c in stories]
     return Candidate(id="votes", module="votes", kind="votes", title="Your votes",
-                     data={"stories": rows, "edition": ctx.number,
-                           "how": vcfg.get("how", "")},
+                     data={"stories": rows, "edition": ctx.number, "receipt": receipt},
                      relevance=1.0, reason="reader feedback")
 
 

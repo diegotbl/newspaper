@@ -432,6 +432,12 @@
         v(0.6mm)
       }
       row("Trend", signed(d.slope_kg_week) + " kg/week")
+      let dir = d.at("direction", default: none)
+      if dir != none and dir != "gaining" {
+        block(stroke: 0.6pt + st.ink, inset: 1mm, spacing: 0pt,
+          text(font: st.sans, size: 6.8pt, weight: "bold", upper(dir) + ": not gaining weight"))
+        v(0.8mm)
+      }
       if d.goal_rate != none { row("Goal", signed(d.goal_rate) + " kg/week · " + d.verdict) }
       row("This week", fmt1(d.this_week) + " kg (" + signed(d.week_change, digits: 1) + ")")
       row("Latest", fmt1(d.latest.kg) + " kg")
@@ -504,17 +510,18 @@
   let rows = d.stories
   let half = calc.ceil(rows.len() / 2)
   let col(rs) = table(
-    columns: (6mm, 1fr, 9mm, 9mm),
+    columns: (6mm, 1fr, 8mm, 8mm, 8mm),
     stroke: none,
     inset: (x: 0.6mm, y: 0.9mm),
-    align: (right + horizon, left + horizon, center + horizon, center + horizon),
+    align: (right + horizon, left + horizon, center + horizon, center + horizon, center + horizon),
     text(font: st.sans, size: 5.8pt, weight: "semibold", "No."), [],
     text(font: st.sans, size: 5.8pt, weight: "semibold", "MORE"),
     text(font: st.sans, size: 5.8pt, weight: "semibold", "LESS"),
+    text(font: st.sans, size: 5.8pt, weight: "semibold", "WEAK"),
     ..rs.map(r => (
       text(font: st.sans, size: 8pt, weight: "bold", r.code),
       text(font: st.body, size: 7.6pt, hyphenate: false, r.title),
-      vote-box(st), vote-box(st),
+      vote-box(st), vote-box(st), vote-box(st),
     )).flatten(),
   )
   ruled-columns(st, ((width - 5mm) / 2, (width - 5mm) / 2), (col(rows.slice(0, half)), col(rows.slice(half))))
@@ -524,4 +531,12 @@
     text(weight: "semibold", "MORE ABOUT"), align(bottom, line(length: 100%, stroke: 0.4pt + st.ink-soft)),
     text(weight: "semibold", "LESS ABOUT"), align(bottom, line(length: 100%, stroke: 0.4pt + st.ink-soft)),
   )
+  v(1mm)
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft,
+    "MORE: more of this subject. LESS: not interested. WEAK: good subject, poor story. "
+    + "E-mail a photo to yourself with the subject \"Nuntius votes\". No photo, no change.")
+  if d.at("receipt", default: none) != none {
+    linebreak()
+    text(font: st.sans, size: 5.8pt, style: "italic", ligatures: false, d.receipt)
+  }
 })

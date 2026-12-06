@@ -6,6 +6,7 @@
     python -m nuntius weight   [--date D]          # weight_raw.json -> weight.json (weekly)
     python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
+    python -m nuntius feedback [--date D]          # votes_raw.json -> state/interests.yaml
     python -m nuntius validate [--date D]          # check every inputs/*.json
     python -m nuntius build    [--date D] [--style S]
     python -m nuntius commit   [--date D] [--sent] # save state after delivery
@@ -28,8 +29,10 @@ def _print(obj) -> None:
 
 
 def cmd_context(cfg, ctx, args) -> int:
+    from .feedback import load_profile, profile_summary
     from .state import published_news
     ncfg = cfg.module("news")
+    interests = profile_summary(load_profile(), ctx.date)
     since = ctx.date - dt.timedelta(days=ncfg.get("avoid_repeat_days", 14))
     _print({
         **ctx.as_dict(),
@@ -40,6 +43,7 @@ def cmd_context(cfg, ctx, args) -> int:
             "max_stories": ncfg.get("max_stories", 8),
             "min_stories": ncfg.get("min_stories", 3),
             "topics": ncfg.get("topics", []),
+            "interests": interests,
             "recently_published": [{"title": i["title"], "key": i["key"], "url": i.get("url")}
                                    for i in published_news(since)
                                    if i["date"] != ctx.date.isoformat()],
@@ -98,7 +102,18 @@ def cmd_travel(cfg, ctx, args) -> int:
     return 0
 
 
-RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json"}
+RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "votes_raw.json"}
+
+
+def cmd_feedback(cfg, ctx, args) -> int:
+    from .context import EDITIONS_DIR
+    from .feedback import apply
+    raw = ctx.inputs / "votes_raw.json"
+    if not raw.exists():
+        print("feedback: no votes_raw.json today (nothing to do)")
+        return 0
+    _print(apply(json.loads(raw.read_text(encoding="utf-8")), EDITIONS_DIR, ctx.date))
+    return 0
 
 
 def cmd_validate(cfg, ctx, args) -> int:
@@ -141,7 +156,7 @@ def cmd_commit(cfg, ctx, args) -> int:
 
 
 COMMANDS = {
-    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight,
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "feedback": cmd_feedback,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 

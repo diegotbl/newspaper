@@ -51,3 +51,35 @@ def test_weight_waits_for_wednesday(ctx, cfg):
     weight.run(ctx, cfg.module("weight"), ctx.inputs / "weight_raw.json").write(ctx.inputs / "weight.json")
     rec = build(cfg, ctx)
     assert "weight" not in rec["modules"]
+
+
+def test_flat_weight_is_flagged(ctx):
+    rows = [(dt.date(2026, 11, 1) + dt.timedelta(days=i), 70 + (0.1 if i % 2 else -0.1)) for i in range(30)]
+    d = weight.analyse(rows, dt.date(2026, 12, 5), 8, {})
+    assert d["direction"] == "flat" and d["verdict"] is None
+
+
+def test_votes_update_profile_and_ranking(cfg, ctx):
+    from nuntius import feedback
+    from nuntius.context import EDITIONS_DIR  # noqa: F401
+    from nuntius import context as cm
+    prepare(ctx, cfg)
+    rec = build(cfg, ctx)
+    by_code = {s["code"]: s for s in rec["stories"]}
+    church = next(s for s in rec["stories"] if s["topic"] == "church")
+    world = next(s for s in rec["stories"] if s["topic"] != "church")
+    raw = {"edition": rec["number"], "votes": [
+        {"code": church["code"], "vote": "less"}, {"code": world["code"], "vote": "more"},
+        {"code": "99", "vote": "more"}, {"code": "1", "vote": "weak"}],
+        "more_about": ["lithium prices"]}
+    nxt = ctx.date + dt.timedelta(days=1)
+    r = feedback.apply(raw, cm.EDITIONS_DIR, nxt)
+    assert r["status"] == "applied" and r["unknown_codes"] == ["99"]
+    assert feedback.apply(raw, cm.EDITIONS_DIR, nxt)["status"] == "already applied"
+    p = feedback.load_profile()
+    assert p["topics"]["church"] < 1.0 and p["topics"][world["topic"]] > 1.0
+    assert all(p["tags"][t] < 0 for t in church["tags"])
+    assert feedback.profile_summary(p, nxt)["more_about"] == ["lithium prices"]
+    assert "1 weak" in feedback.receipt_line(r)
+    assert feedback.adjusted_relevance(0.8, "church", church["tags"], p) < 0.8
+    assert by_code  # codes exist
