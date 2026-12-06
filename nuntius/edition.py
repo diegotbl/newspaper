@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 from .config import Config
-from .context import EditionContext
+from .context import EditionContext, volume_number
 from .contract import Candidate, Editorial, EditionMetadata, ModuleOutput
 from .editor import Planner, make_edition, module_due, select_stories, story_key
 from .layout import Geometry
@@ -123,7 +123,6 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
             if v:
                 setattr(md, k, v)
 
-    years = ctx.date.year - cfg.newspaper.first_edition_date.year + 1
     meta = {
         "name": cfg.newspaper.name,
         "number": ctx.number,
@@ -133,7 +132,8 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "city": md.city_of_day or ctx.city,
         "summary": editorial.summary,
         "errors": errors,
-        "left_ear": f"Vol. {roman(years)}",
+        "left_ear_top": f"Vol. {volume_number(cfg.newspaper.first_edition_date, ctx.date)}",
+        "left_ear": str(ctx.date.year),
         "right_ear_top": "Today's weather",
         "right_ear": summary_line(weather.data) if weather else "—",
     }

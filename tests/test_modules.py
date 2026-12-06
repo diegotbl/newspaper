@@ -166,3 +166,13 @@ def test_uploads_lists_new_images_once(tmp_repo, tmp_path):
     assert [f["id"] for f in found] == ["photo1"] and found[0]["kind"] == "jpeg"
     uploads.mark_seen("photo1", "votes, edition 1")
     assert uploads.new_images(base) == []
+
+
+def test_volume_number_counts_days_and_resets_each_year():
+    from nuntius.context import volume_number
+    first = dt.date(2026, 12, 6)
+    assert volume_number(first, dt.date(2026, 12, 6)) == 1
+    assert volume_number(first, dt.date(2026, 12, 7)) == 2
+    assert volume_number(first, dt.date(2026, 12, 31)) == 26
+    assert volume_number(first, dt.date(2027, 1, 1)) == 1
+    assert volume_number(first, dt.date(2027, 12, 31)) == 365
