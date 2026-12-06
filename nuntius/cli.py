@@ -98,7 +98,8 @@ def cmd_weight(cfg, ctx, args) -> int:
     if wcfg.get("source") == "google_health" and not raw.exists():
         from .sources import google_health
         try:
-            since = ctx.date - dt.timedelta(weeks=int(wcfg.get("window_weeks", 8)) + 1)
+            # more than the chart shows: the 7-day average and the 21-point trend need ~27 days
+            since = ctx.date - dt.timedelta(days=max(int(wcfg.get("fetch_days", 60)), 35))
             rows = google_health.fetch(since, cfg.schedule.tz)
             raw.parent.mkdir(parents=True, exist_ok=True)
             raw.write_text(json.dumps({"measurements": rows}, indent=1), encoding="utf-8")

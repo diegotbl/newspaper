@@ -77,7 +77,8 @@ modules:
     enabled: true
     required: false
     frequency: {weekdays: [wed]}   # weekly, on Wednesdays
-    window_weeks: 8
+    window_weeks: 3                # the chart shows the last 3 weeks
+    fetch_days: 60                 # data read for the analysis (moving average + 21-point trend need ~27 days)
     # Source: google_health reads the Google Health app through its API
     # (one-time setup: scripts/google_health_auth.py; without credentials the
     # module is skipped quietly). Alternatives: `sheet` (Google Sheet read by

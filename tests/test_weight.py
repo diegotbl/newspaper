@@ -73,3 +73,13 @@ def test_csv_with_weight_column(tmp_path):
     f = tmp_path / "peso.csv"
     f.write_text("date,weight\n2026-12-01,70.2\n2026-12-02,x\n2026-12-03,70.5\n")
     assert weight.load_measurements(None, f) == [(dt.date(2026, 12, 1), 70.2), (dt.date(2026, 12, 3), 70.5)]
+
+
+def test_chart_shows_three_weeks_but_analysis_uses_all():
+    rows = [(D0 + dt.timedelta(days=i), 70 + 0.03 * i) for i in range(60)]
+    today = rows[-1][0]
+    d = weight.analyse(rows, today, 3)
+    assert d["start"] == (today - dt.timedelta(weeks=3)).isoformat()
+    assert len(d["points"]) == 21 and d["points"][0]["date"] > d["start"]
+    assert len(d["average"]) == 21          # the 7-day average exists from the first day shown
+    assert d["trend_points"] == 21 and abs(d["slope_kg_week"] - 0.21) < 0.01   # daily values are rounded to 0.1 kg

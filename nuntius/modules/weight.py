@@ -18,6 +18,8 @@ Same logic as Diego's own `analyze.py` (and the cleaning of `export.py`):
 Input: `inputs/weight_raw.json` (`{"measurements": [{"date": ..., "kg": ...}]}`,
 in time order; written by the Google Health reader) or a CSV with `date` and
 `kg` (or `weight`) columns. Every number printed comes from the measurements.
+The analysis uses every weighing it is given; the chart shows only the last
+`window_weeks` (3).
 """
 
 from __future__ import annotations
@@ -206,7 +208,7 @@ def run(ctx: EditionContext, module_cfg: dict, raw_file: Path | None = None) -> 
         rows = load_measurements(raw_file, ROOT / csv_cfg if csv_cfg else None)
         if not rows:
             raise ValueError("no measurements (inputs/weight_raw.json or modules.weight.csv)")
-        data = analyse(rows, ctx.date, int(module_cfg.get("window_weeks", 8)), module_cfg.get("control") or {})
+        data = analyse(rows, ctx.date, int(module_cfg.get("window_weeks", 3)), module_cfg.get("control") or {})
     except Exception as exc:
         return ModuleOutput(module="weight", generated_at=now, status="error", error=f"{type(exc).__name__}: {exc}")
     cand = Candidate(id="weight", module="weight", kind="weight", title="Weight",
