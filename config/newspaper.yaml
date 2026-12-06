@@ -29,7 +29,12 @@ location:
     name: "São José dos Campos"
     latitude: -23.1794
     longitude: -45.8869
-  travel_detection: false          # phase 2
+  # Travel detection: the session marks events in another city ("city" in agenda_raw.json);
+  # `python -m nuntius travel` picks the city of the day. Printing is never switched off.
+  travel_detection: true
+  travel_min_km: 50                # closer than this is not a trip
+  known_places:                    # fixed coordinates, used before the geocoding API
+    - {name: "São Paulo", latitude: -23.5505, longitude: -46.6333, aliases: ["Sao Paulo", "SP"]}
 
 layout:
   max_pages: 3

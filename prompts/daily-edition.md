@@ -20,20 +20,7 @@ Read the JSON. If `"paused": true`, stop here and do nothing else.
 Note `date`, `tomorrow`, `window_start`, `inputs_dir`, `calendars`, `news` and
 `delivery`. All files below go in `inputs_dir` (e.g. `editions/2026-12-06/inputs/`).
 
-## 1. Script modules (run them first; they need no judgment)
-
-```bash
-python -m nuntius weather
-python -m nuntius quote
-```
-
-If `weather` reports an error because the network blocks Open-Meteo, try to
-fetch the forecast URL with your web tool, save the raw JSON to
-`<inputs_dir>/open_meteo_raw.json` and run
-`python -m nuntius weather --raw-file <inputs_dir>/open_meteo_raw.json`.
-If that also fails, move on: the paper notes the missing module.
-
-## 2. Agenda (Google Calendar connector)
+## 1. Agenda and travel (Google Calendar connector)
 
 Calendars are **read only**: never create, change, delete or answer events.
 
@@ -57,7 +44,7 @@ Write `<inputs_dir>/agenda_raw.json`:
      "start": "2026-12-06", "all_day": true},
     {"calendar": "diegotblima@gmail.com", "role": "events", "title": "Oração + Missa",
      "start": "2026-12-06T07:15:00-03:00", "end": "2026-12-06T09:20:00-03:00",
-     "note": "<the event description, as is>"}
+     "note": "<the event description, as is>", "location": "<the event location, as is>"}
   ]
 }
 ```
@@ -79,8 +66,37 @@ Rules:
   what to prepare (a trip, an early departure, something to bring, something
   to defrost), taken from the event and its description. Never invent details.
   Events without `prep` are not printed for tomorrow.
+- Travel: copy each event's `location` as is. When the reader will be in
+  **another city** during an event of the `events` calendar (an address in
+  another city, a hotel, a trip; for a flight, the destination), add
+  `"city": "<City, State or Country>"`. Leave `city` out for events at home or
+  when the location says nothing about the city. Do not guess.
 
-Then run `python -m nuntius agenda`.
+Then run:
+
+```bash
+python -m nuntius travel     # city of the day; Weather and the masthead follow it
+python -m nuntius agenda
+```
+
+If `travel` prints `"status": "unlocated"` because the geocoding API is
+blocked, fetch
+`https://geocoding-api.open-meteo.com/v1/search?name=<city>&count=1` with your
+web tool and run `python -m nuntius travel --lat <latitude> --lon <longitude>`.
+
+
+## 2. Script modules (they need no judgment)
+
+```bash
+python -m nuntius weather
+python -m nuntius quote
+```
+
+If `weather` reports an error because the network blocks Open-Meteo, try to
+fetch the forecast URL with your web tool, save the raw JSON to
+`<inputs_dir>/open_meteo_raw.json` and run
+`python -m nuntius weather --raw-file <inputs_dir>/open_meteo_raw.json`.
+If that also fails, move on: the paper notes the missing module.
 
 ## 3. News (web)
 

@@ -107,8 +107,9 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "right_ear_top": "Today's weather",
         "right_ear": summary_line(weather.data) if weather else "—",
     }
-    if md.travel_notice:
-        meta["summary"] = (md.travel_notice + " " + (meta["summary"] or "")).strip()
+    notice = md.travel_notice or ctx.travel_notice
+    if notice:
+        meta["summary"] = (notice + " " + (meta["summary"] or "")).strip()
     cands = {c.id: c.model_dump(exclude_none=True) for c in [*stories, weather, agenda, quote] if c}
 
     geo = Geometry()

@@ -68,3 +68,20 @@ def record_edition(entry: dict) -> None:
     items.append(entry)
     items.sort(key=lambda i: i["date"])
     _save("editions.json", items)
+
+
+# --- places (geocoding cache for travel detection) ---------------------------
+
+def places() -> dict[str, dict]:
+    path = STATE_DIR / "places.json"
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_place(key: str, place: dict) -> None:
+    items = places()
+    items[key] = place
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    (STATE_DIR / "places.json").write_text(json.dumps(items, indent=2, ensure_ascii=False, sort_keys=True) + "\n",
+                                           encoding="utf-8")

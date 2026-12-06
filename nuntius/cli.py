@@ -3,6 +3,7 @@
     python -m nuntius context  [--date D]          # what to do today (JSON)
     python -m nuntius weather  [--date D] [--raw-file F]
     python -m nuntius quote    [--date D]
+    python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
     python -m nuntius validate [--date D]          # check every inputs/*.json
     python -m nuntius build    [--date D] [--style S]
@@ -73,10 +74,24 @@ def cmd_agenda(cfg, ctx, args) -> int:
     return 0
 
 
+def cmd_travel(cfg, ctx, args) -> int:
+    from . import travel
+    if not cfg.location.travel_detection:
+        print("travel: detection is off (location.travel_detection)")
+        return 0
+    res = travel.run(cfg, ctx.date, ctx.inputs / "agenda_raw.json", ctx.inputs / "travel.json",
+                     lat=args.lat, lon=args.lon)
+    _print(res)
+    return 0
+
+
+RAW_FILES = {"agenda_raw.json", "travel.json"}
+
+
 def cmd_validate(cfg, ctx, args) -> int:
     ok = True
     for path in sorted(ctx.inputs.glob("*.json")):
-        if path.name == "agenda_raw.json":
+        if path.name in RAW_FILES:
             continue
         try:
             if path.name == "editorial.json":
@@ -112,7 +127,7 @@ def cmd_commit(cfg, ctx, args) -> int:
 
 
 COMMANDS = {
-    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda,
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 
@@ -125,6 +140,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--raw-file", type=lambda s: __import__("pathlib").Path(s), help="weather: use a saved Open-Meteo response")
     p.add_argument("--style", help="build: font set (classic, victorian, telegraph)")
     p.add_argument("--template", help="build: force a front template (lead, trio)")
+    p.add_argument("--lat", type=float, help="travel: latitude of the detected city (if geocoding is blocked)")
+    p.add_argument("--lon", type=float, help="travel: longitude of the detected city")
     p.add_argument("--sent", action="store_true", help="commit: the e-mail was sent")
     args = p.parse_args(argv)
     cfg = load_config(args.config)
