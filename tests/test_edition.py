@@ -67,3 +67,16 @@ def test_no_news_and_failed_weather(ctx, cfg, tmp_path):
     assert rec["pages"] == 1 or rec["pages"] == 2
     assert any("Weather" in e for e in rec["errors"])
     assert any("News" in e for e in rec["errors"])
+
+
+@pytest.mark.parametrize("n_stories", [3, 4, 5, 6, 7, 8])
+def test_inside_news_never_leaves_empty_columns(ctx, cfg, n_stories):
+    cfg.modules["news"]["max_stories"] = n_stories
+    prepare(ctx, cfg)
+    rec = build(cfg, ctx, template="trio")
+    for page in rec["plan"]["pages"][1:]:
+        for b in page["blocks"]:
+            if b.get("type") == "columns":
+                assert all(col.get("items") or col.get("sub") for col in b["cols"]), b["widths"]
+                if len(b["cols"]) < 3:  # fewer stories than columns: they share the full width
+                    assert b["widths"] in (["full"], ["half", "half"])
