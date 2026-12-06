@@ -3,6 +3,7 @@
     python -m nuntius context  [--date D]          # what to do today (JSON)
     python -m nuntius weather  [--date D] [--raw-file F]
     python -m nuntius quote    [--date D]
+    python -m nuntius weight   [--date D]          # weight_raw.json -> weight.json (weekly)
     python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
     python -m nuntius validate [--date D]          # check every inputs/*.json
@@ -65,6 +66,18 @@ def cmd_quote(cfg, ctx, args) -> int:
     return 0
 
 
+def cmd_weight(cfg, ctx, args) -> int:
+    from .editor import module_due
+    from .modules import weight
+    if not module_due(cfg, "weight", ctx.date):
+        print("weight: not due today")
+        return 0
+    out = weight.run(ctx, cfg.module("weight"), ctx.inputs / "weight_raw.json")
+    out.write(ctx.inputs / "weight.json")
+    print(f"weight: {out.status} {out.error or ''}".strip())
+    return 0
+
+
 def cmd_agenda(cfg, ctx, args) -> int:
     from .modules import agenda
     raw = ctx.inputs / "agenda_raw.json"
@@ -85,7 +98,7 @@ def cmd_travel(cfg, ctx, args) -> int:
     return 0
 
 
-RAW_FILES = {"agenda_raw.json", "travel.json"}
+RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json"}
 
 
 def cmd_validate(cfg, ctx, args) -> int:
@@ -128,7 +141,7 @@ def cmd_commit(cfg, ctx, args) -> int:
 
 
 COMMANDS = {
-    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel,
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 

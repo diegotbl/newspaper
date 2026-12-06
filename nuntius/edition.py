@@ -65,12 +65,20 @@ def load_editorial(ctx: EditionContext) -> Editorial:
     return Editorial()
 
 
+VOTE_TITLE_CHARS = 44   # one line in half the page width
+
+
+def clip(text: str, n: int) -> str:
+    return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def votes_candidate(cfg: Config, ctx: EditionContext, stories: list[Candidate]) -> Candidate | None:
     """The vote sheet at the end of the paper: one line per printed story (see feedback.py)."""
     vcfg = cfg.module("votes")
     if not stories or not vcfg.get("enabled", False):
         return None
-    rows = [{"id": c.id, "code": "00", "title": c.title, "topic": c.topic or ""} for c in stories]
+    rows = [{"id": c.id, "code": "00", "title": clip(c.title, VOTE_TITLE_CHARS), "topic": c.topic or ""}
+            for c in stories]
     return Candidate(id="votes", module="votes", kind="votes", title="Your votes",
                      data={"stories": rows, "edition": ctx.number,
                            "how": vcfg.get("how", "")},

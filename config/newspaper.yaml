@@ -65,6 +65,21 @@ modules:
       - {name: "Intenções de oração", role: intentions, enabled: true}
       - {name: "Aniversários", role: birthdays, enabled: true}   # primary calendar BIRTHDAY events
       - {name: "Feriados no Brasil", role: holidays, enabled: true}
+  weight:
+    enabled: true
+    required: false
+    frequency: {weekdays: [wed]}   # weekly, on Wednesdays
+    window_weeks: 8
+    # Source: the session copies the weighings into inputs/weight_raw.json
+    # (see prompts/daily-edition.md). `sheet` is the Google Sheet to read;
+    # `csv` (date,kg) is an alternative inside the repository.
+    sheet: null                    # e.g. {id: "<spreadsheet id>", range: "Peso!A:B"}
+    csv: null
+    goal:
+      rate_kg_per_week: null       # e.g. 0.25 to gain a quarter kilo a week
+      target_kg: null
+  votes:
+    enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)
   quote:
     enabled: true
     required: false

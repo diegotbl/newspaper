@@ -149,8 +149,10 @@
     if style == "cont" {
       text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, "CONTINUED FROM PAGE 1")
       v(0.4mm)
-    } else if c.at("kicker", default: none) != none {
-      text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.08em, upper(c.kicker))
+    } else if c.at("kicker", default: none) != none or c.at("code", default: none) != none {
+      let code = c.at("code", default: none)
+      if code != none { text(font: st.sans, size: 6.2pt, weight: "bold", "No. " + code + "  ") }
+      text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.08em, upper(c.at("kicker", default: "")))
       v(0.3mm)
     }
     {
@@ -178,8 +180,10 @@
     } else if srcs.len() > 0 {
       v(0.6mm)
       set par(justify: false, first-line-indent: 0pt, leading: 0.3em)
+      let tags = c.at("tags", default: ())
       text(font: st.sans, size: 5.8pt, fill: st.ink-soft,
-        "Sources: " + srcs.map(s => s.name).join(", "))
+        "Sources: " + srcs.map(s => s.name).join(", ")
+        + if tags.len() > 0 { "  ·  " + tags.slice(0, calc.min(4, tags.len())).map(t => "#" + t).join(" ") } else { "" })
     }
   },
 )
@@ -329,4 +333,195 @@
       upper(c.data.author) + " · " + c.data.work + ", " + str(c.data.number))
   }))
   v(1mm)
+})
+
+// ---------------------------------------------------------------------------
+// Weight (weekly): daily dots, 7-day average, trend line, goal
+// ---------------------------------------------------------------------------
+
+#let day-num(s) = {
+  let p = s.split("-").map(int)
+  datetime(year: p.at(0), month: p.at(1), day: p.at(2)).ordinal() + p.at(0) * 366
+}
+
+#let fmt1(v) = if v == none { "—" } else {
+  let r = calc.round(v, digits: 1)
+  let s = str(r)
+  if not s.contains(".") { s + ".0" } else { s }
+}
+
+#let signed(v, digits: 2) = if v == none { "—" } else {
+  let r = calc.round(v, digits: digits)
+  (if r > 0 { "+" } else if r < 0 { "−" } else { "±" }) + str(calc.abs(r))
+}
+
+#let weight-chart(st, d, w, h) = {
+  let pts = d.points
+  let avg = d.average
+  let x0 = day-num(d.start)
+  let x1 = day-num(d.end)
+  let ys = pts.map(p => p.kg) + d.trend.map(p => p.kg)
+  let target = d.at("goal_target", default: none)
+  let lo = calc.min(..ys)
+  let hi = calc.max(..ys)
+  let show-target = target != none and target >= lo - 1.5 and target <= hi + 1.5
+  if show-target { lo = calc.min(lo, target); hi = calc.max(hi, target) }
+  let pad = calc.max((hi - lo) * 0.12, 0.2)
+  lo -= pad
+  hi += pad
+  let lw = 8mm   // room for the kg labels
+  let pw = w - lw
+  let ph = h - 4mm
+  let X(s) = lw + pw * (day-num(s) - x0) / calc.max(x1 - x0, 1)
+  let Y(kg) = ph * (1 - (kg - lo) / (hi - lo))
+  box(width: w, height: h, {
+    // frame and horizontal guides with labels
+    let step = if hi - lo > 6 { 2 } else if hi - lo > 2.5 { 1 } else { 0.5 }
+    let g = calc.ceil(lo / step) * step
+    while g <= hi {
+      place(dx: lw, dy: Y(g), line(length: pw, stroke: 0.2pt + st.ink-soft))
+      place(dx: 0pt, dy: Y(g) - 1.2mm, box(width: lw - 1mm, align(right, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, str(g)))))
+      g += step
+    }
+    place(dx: lw, dy: ph, line(length: pw, stroke: 0.4pt + st.ink))
+    // week ticks (one per Monday-free week boundary from the start)
+    let k = 0
+    while k * 7 <= x1 - x0 {
+      let dx = lw + pw * (k * 7) / calc.max(x1 - x0, 1)
+      place(dx: dx, dy: ph, line(length: 1mm, angle: 90deg, stroke: 0.4pt + st.ink))
+      k += 1
+    }
+    place(dx: lw, dy: ph + 1mm, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, d.start.slice(5).replace("-", "/")))
+    place(dx: w - 7mm, dy: ph + 1mm, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, d.end.slice(5).replace("-", "/")))
+    if show-target {
+      place(dx: lw, dy: Y(target), line(length: pw, stroke: (paint: st.ink, thickness: 0.5pt, dash: "dotted")))
+      place(dx: lw + 1mm, dy: Y(target) - 2.6mm, text(font: st.sans, size: 5.6pt, "goal " + fmt1(target)))
+    }
+    // trend line (dashed)
+    let t0 = d.trend.at(0)
+    let t1 = d.trend.at(1)
+    place(line(start: (X(t0.date), Y(t0.kg)), end: (X(t1.date), Y(t1.kg)),
+      stroke: (paint: st.ink, thickness: 0.6pt, dash: "dashed")))
+    // 7-day average (solid)
+    for i in range(1, avg.len()) {
+      let a = avg.at(i - 1)
+      let b = avg.at(i)
+      place(line(start: (X(a.date), Y(a.kg)), end: (X(b.date), Y(b.kg)), stroke: 0.9pt + st.ink))
+    }
+    // daily weighings (dots)
+    for p in pts {
+      place(dx: X(p.date) - 0.45mm, dy: Y(p.kg) - 0.45mm, circle(radius: 0.45mm, fill: st.ink-soft, stroke: none))
+    }
+  })
+}
+
+#let weight-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
+  let d = c.data
+  section-header(st, "Weight", aside: "last " + str(d.window_weeks) + " weeks · " + str(d.count) + " weighings")
+  let h = (long: 40mm, medium: 32mm, short: 24mm).at(size)
+  let cw = width * 0.64
+  grid(columns: (cw, 4mm, 1fr),
+    weight-chart(st, d, cw, h),
+    [],
+    {
+      set par(justify: false, first-line-indent: 0pt, leading: 0.4em)
+      let row(label, value) = {
+        text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, upper(label))
+        linebreak()
+        text(font: st.body, size: 10pt, value)
+        v(0.6mm)
+      }
+      row("Trend", signed(d.slope_kg_week) + " kg/week")
+      if d.goal_rate != none { row("Goal", signed(d.goal_rate) + " kg/week · " + d.verdict) }
+      row("This week", fmt1(d.this_week) + " kg (" + signed(d.week_change, digits: 1) + ")")
+      row("Latest", fmt1(d.latest.kg) + " kg")
+      if d.at("weeks_to_target", default: none) != none and d.goal_target != none {
+        text(font: st.sans, size: 6.2pt, fill: st.ink-soft,
+          "At this pace, " + fmt1(d.goal_target) + " kg in about " + str(d.weeks_to_target) + " weeks.")
+      }
+    },
+  )
+  v(0.6mm)
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: trend.")
+})
+
+// ---------------------------------------------------------------------------
+// E-mail: messages that ask for an action
+// ---------------------------------------------------------------------------
+
+#let email-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
+  let d = c.data
+  section-header(st, "E-mail", aside: d.at("window", default: ""))
+  let items = d.items
+  let n = (long: 8, medium: 5, short: 3).at(size)
+  let shown = items.slice(0, calc.min(n, items.len()))
+  set par(justify: false, first-line-indent: 0pt, leading: 0.36em)
+  if shown.len() == 0 {
+    text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing waiting for an answer.")
+  } else {
+    table(
+      columns: (28mm, 1fr),
+      stroke: (x, y) => if y > 0 { (top: 0.2pt + st.ink-soft) } else { none },
+      inset: (x: 0.8mm, y: 0.8mm),
+      align: (left + top, left + top),
+      ..shown.map(e => (
+        {
+          text(font: st.sans, size: 7pt, weight: "semibold", e.from)
+          if e.at("received", default: none) != none {
+            linebreak()
+            text(font: st.sans, size: 5.8pt, fill: st.ink-soft, e.received)
+          }
+        },
+        {
+          if e.at("priority", default: "normal") == "high" { text(font: st.sans, size: 6.4pt, weight: "bold", "URGENT  ") }
+          text(font: st.body, size: 8.2pt, e.subject)
+          linebreak()
+          text(font: st.sans, size: 6.6pt, "▸ " + e.action)
+          if e.at("due", default: none) != none { text(font: st.sans, size: 6.6pt, weight: "semibold", " · by " + e.due) }
+        },
+      )).flatten(),
+    )
+  }
+  let more = items.len() - shown.len()
+  let skipped = d.at("others", default: 0)
+  if more > 0 or skipped > 0 {
+    v(0.4mm)
+    text(font: st.sans, size: 6pt, fill: st.ink-soft,
+      (if more > 0 { "and " + str(more) + " more that need an answer. " } else { "" })
+      + (if skipped > 0 { str(skipped) + " other new messages need nothing from you." } else { "" }))
+  }
+})
+
+// ---------------------------------------------------------------------------
+// Vote sheet: mark with a pen, photograph later
+// ---------------------------------------------------------------------------
+
+#let vote-box(st) = box(width: 3.2mm, height: 3.2mm, stroke: 0.6pt + st.ink, baseline: 0.6mm)
+
+#let votes-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
+  let d = c.data
+  section-header(st, "Your Votes", aside: "Edition No. " + str(d.edition) + " · tick one box per story, photograph this page later")
+  let rows = d.stories
+  let half = calc.ceil(rows.len() / 2)
+  let col(rs) = table(
+    columns: (6mm, 1fr, 9mm, 9mm),
+    stroke: none,
+    inset: (x: 0.6mm, y: 0.9mm),
+    align: (right + horizon, left + horizon, center + horizon, center + horizon),
+    text(font: st.sans, size: 5.8pt, weight: "semibold", "No."), [],
+    text(font: st.sans, size: 5.8pt, weight: "semibold", "MORE"),
+    text(font: st.sans, size: 5.8pt, weight: "semibold", "LESS"),
+    ..rs.map(r => (
+      text(font: st.sans, size: 8pt, weight: "bold", r.code),
+      text(font: st.body, size: 7.6pt, hyphenate: false, r.title),
+      vote-box(st), vote-box(st),
+    )).flatten(),
+  )
+  ruled-columns(st, ((width - 5mm) / 2, (width - 5mm) / 2), (col(rows.slice(0, half)), col(rows.slice(half))))
+  v(1.2mm)
+  set text(font: st.sans, size: 6.8pt)
+  grid(columns: (auto, 1fr), column-gutter: 1.5mm, row-gutter: 3.6mm,
+    text(weight: "semibold", "MORE ABOUT"), align(bottom, line(length: 100%, stroke: 0.4pt + st.ink-soft)),
+    text(weight: "semibold", "LESS ABOUT"), align(bottom, line(length: 100%, stroke: 0.4pt + st.ink-soft)),
+  )
 })
