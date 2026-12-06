@@ -202,7 +202,7 @@
   let today = d.daily.at(0).date
   let strips = (
     ("Today", hours.filter(h => h.date == today)),
-    ("Tomorrow morning", if size == "short" { () } else { hours.filter(h => h.date != today) }),
+    ("Tomorrow morning", hours.filter(h => h.date != today)),  // always shown
   ).filter(((_, hs)) => hs.len() > 0)
   let label-w = 9mm
   let ncells = calc.max(..strips.map(((_, hs)) => hs.len()))
