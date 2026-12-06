@@ -10,16 +10,6 @@ from .conftest import FIX
 from .test_edition import prepare
 
 
-def test_weight_trend(ctx):
-    rows = [(dt.date(2026, 11, 1) + dt.timedelta(days=i), 70 + 0.05 * i) for i in range(35)]
-    rows.append((dt.date(2026, 12, 5), 80.0))   # another weighing on the same day is averaged
-    d = weight.analyse(rows, dt.date(2026, 12, 5), 8, {"rate_kg_per_week": 0.25, "target_kg": 73})
-    assert d["count"] == 35
-    assert d["points"][-1]["kg"] == round((70 + 0.05 * 34 + 80) / 2, 2)
-    assert 0.3 < d["slope_kg_week"] < 0.6
-    assert d["verdict"] in ("on track", "above goal")
-
-
 def test_weight_needs_data(ctx, tmp_path):
     out = weight.run(ctx, {}, tmp_path / "missing.json")
     assert out.status == "error"
@@ -27,7 +17,7 @@ def test_weight_needs_data(ctx, tmp_path):
 
 def test_weight_csv(ctx, tmp_path, monkeypatch):
     f = tmp_path / "w.csv"
-    f.write_text("date,kg\n2026-12-01,70,2\n2026-12-02,70.4\n2026-12-03,70.5\n".replace("70,2", '"70,2"'))
+    f.write_text("date,kg\n2026-12-01,\"70,2\"\n2026-12-02,70.4\n")
     rows = weight.load_measurements(None, f)
     assert rows[0] == (dt.date(2026, 12, 1), 70.2)
 
@@ -51,12 +41,6 @@ def test_weight_waits_for_wednesday(ctx, cfg):
     weight.run(ctx, cfg.module("weight"), ctx.inputs / "weight_raw.json").write(ctx.inputs / "weight.json")
     rec = build(cfg, ctx)
     assert "weight" not in rec["modules"]
-
-
-def test_flat_weight_is_flagged(ctx):
-    rows = [(dt.date(2026, 11, 1) + dt.timedelta(days=i), 70 + (0.1 if i % 2 else -0.1)) for i in range(30)]
-    d = weight.analyse(rows, dt.date(2026, 12, 5), 8, {})
-    assert d["direction"] == "flat" and d["verdict"] is None
 
 
 def test_votes_update_profile_and_ranking(cfg, ctx):
@@ -117,7 +101,7 @@ def test_google_health_parsing(cfg):
            {"weight": {"weightGrams": 70900}, "sampleTime": {"civilTime": {"date": "2026-12-04"}}},
            {"nothing": 1}]
     rows = gh.parse_points(pts, cfg.schedule.tz)
-    assert rows == [{"date": "2026-12-05", "kg": 71.23}, {"date": "2026-12-04", "kg": 70.9}]
+    assert rows == [{"date": "2026-12-04", "kg": 70.9}, {"date": "2026-12-05", "kg": 71.23}]   # time order
 
 
 def test_weight_without_google_health_is_skipped(cfg, ctx, monkeypatch, capsys):

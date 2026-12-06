@@ -85,10 +85,18 @@ modules:
     source: google_health
     sheet: null                    # e.g. {id: "<spreadsheet id>", range: "Peso!A:B"}
     csv: null
-    goal:                          # lean bulk: the alert fires when the trend is flat or down
-      flat_kg_per_week: 0.1        # |trend| up to this is "flat"
-      rate_kg_per_week: null       # optional, e.g. 0.25 to gain a quarter kilo a week
-      target_kg: null
+    control:                       # Diego's maingaining control (same as his analyze.py)
+      target_kg_per_week: 0.15
+      target_range: 0.05           # ± around the target needs no change
+      kp: 1200                     # kcal/day per kg/week of error
+      max_kcal: 300                # the suggestion never goes beyond ±300 kcal/day
+      round_kcal: 50
+      huber_delta: 1.0             # kg; residuals above this weigh less
+      huber_iters: 20
+      half_life_days: 14           # time decay of the regression weights
+      trend_points: 21             # last 21 moving-average points (at least min_points)
+      min_points: 10
+      ma_window: 7
   votes:
     enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)
   quote:

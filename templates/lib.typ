@@ -394,7 +394,7 @@
     }
     // trend line (dashed)
     let t0 = d.trend.at(0)
-    let t1 = d.trend.at(1)
+    let t1 = d.trend.last()
     place(line(start: (X(t0.date), Y(t0.kg)), end: (X(t1.date), Y(t1.kg)),
       stroke: (paint: st.ink, thickness: 0.6pt, dash: "dashed")))
     // 7-day average (solid)
@@ -425,28 +425,30 @@
         linebreak()
         text(font: st.body, size: 9pt, value)
       }
+      let adj = d.kcal_adjustment
       let cells = (
-        cell("Trend", signed(d.slope_kg_week) + " kg/wk"),
-        cell("This week", fmt1(d.this_week) + " kg (" + signed(d.week_change, digits: 1) + ")"),
+        cell("Trend", signed(d.slope_kg_week) + " ± " + str(calc.round(d.slope_std_kg_week, digits: 2)) + " kg/wk"),
+        cell("Target", signed(d.target_kg_week) + " ± " + str(d.target_range) + " kg/wk"),
         cell("Latest", fmt1(d.latest.kg) + " kg"),
+        cell("Status", d.status),
       )
-      if d.goal_rate != none { cells.push(cell("Goal", signed(d.goal_rate) + " kg/wk · " + d.verdict)) }
       grid(columns: (1fr, 1fr), row-gutter: 1.6mm, column-gutter: 2mm, ..cells)
-      let dir = d.at("direction", default: none)
-      if dir != none and dir != "gaining" {
-        v(1.2mm)
-        block(stroke: 0.6pt + st.ink, inset: 1mm, spacing: 0pt,
-          text(font: st.sans, size: 6.8pt, weight: "bold", upper(dir) + ": not gaining weight"))
-      }
-      if d.at("weeks_to_target", default: none) != none and d.goal_target != none {
+      v(1.4mm)
+      block(stroke: 0.6pt + st.ink, inset: 1.2mm, spacing: 0pt, width: 100%, {
+        text(font: st.sans, size: 6pt, weight: "semibold", tracking: 0.06em, "CALORIES  ")
+        text(font: st.sans, size: 8pt, weight: "bold",
+          if adj == 0 { "keep as they are" } else { (if adj > 0 { "+" } else { "−" }) + str(calc.abs(adj)) + " kcal/day" })
+      })
+      let gs = d.at("gaps", default: ())
+      if gs.len() > 0 {
         v(1mm)
-        text(font: st.sans, size: 6.2pt, fill: st.ink-soft,
-          "At this pace, " + fmt1(d.goal_target) + " kg in about " + str(d.weeks_to_target) + " weeks.")
+        text(font: st.sans, size: 6pt, fill: st.ink-soft,
+          str(gs.map(g => g.missing).sum()) + " day(s) without a weighing.")
       }
     },
   )
   v(0.6mm)
-  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: trend.")
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the last " + str(d.trend_points) + " averages (recent days weigh more).")
 })
 
 // ---------------------------------------------------------------------------
