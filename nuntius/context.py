@@ -72,7 +72,7 @@ def build_context(cfg: Config, date: dt.date | None = None) -> EditionContext:
     if cfg.location.travel_detection and travel.exists():
         t = json.loads(travel.read_text(encoding="utf-8"))
         name, lat, lon, notice = t["city"], t["latitude"], t["longitude"], t.get("notice")
-    number = (date - cfg.newspaper.first_edition_date).days + 1
+    number = (date - cfg.newspaper.first_edition_date).days + 1  # since the first edition, never resets
     return EditionContext(
         date=date,
         number=max(number, 1),
@@ -84,3 +84,9 @@ def build_context(cfg: Config, date: dt.date | None = None) -> EditionContext:
         paused_reason=cfg.pause_for(date),
         travel_notice=notice,
     )
+
+
+def volume_number(first_edition: dt.date, date: dt.date) -> int:
+    """Edition number within the year: 1 on January 1 (or on the first edition), +1 each day."""
+    start = max(dt.date(date.year, 1, 1), first_edition)
+    return max((date - start).days + 1, 1)

@@ -98,7 +98,7 @@
     columns: (30mm, 1fr, 30mm),
     align: (left + horizon, center + horizon, right + horizon),
     column-gutter: 3mm,
-    ear(st, "No. " + str(m.number), m.at("left_ear", default: m.weekday)),
+    ear(st, m.at("left_ear_top", default: "No. " + str(m.number)), m.at("left_ear", default: m.weekday)),
     text(font: st.masthead, size: st.masthead-size, m.name),
     ear(st, m.at("right_ear_top", default: "Weather"), m.at("right_ear", default: "—")),
   )
