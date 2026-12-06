@@ -10,9 +10,10 @@ blocks with whole stories and fixed sizes, then stacks the inside pages:
 news continued -> weather -> agenda -> extras (e-mail, weight, ...) -> vote
 sheet -> quote (only if there is room left).
 If the result is longer than `max_pages`, it shrinks or drops content, never
-adds a page. Only the news may be shrunk or dropped: every other module
-(weather, agenda, e-mail, weight, votes) always prints whole, at full size.
-The quote is the one exception the other way: it only appears if there is room.
+adds a page. Only the news may be shrunk or lose stories. Every other module
+is never cut: it prints whole or, if optional, not at all. Optional modules
+(today only the quote) appear only when there is room; the rest (weather,
+agenda, e-mail, weight, votes) always print, at full size.
 """
 
 from __future__ import annotations
