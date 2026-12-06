@@ -282,7 +282,7 @@
     )).flatten()
   )
   let label(t) = { v(0.8mm); text(font: st.sans, size: 6.4pt, weight: "semibold", tracking: 0.07em, upper(t)); v(0.2mm) }
-  let tomorrow = if size == "short" { d.tomorrow.slice(0, calc.min(6, d.tomorrow.len())) } else { d.tomorrow }
+  let tomorrow = d.tomorrow  // modules other than news are never cut
   let more = d.tomorrow.len() - tomorrow.len()
   let inner = width - 5mm
   ruled-columns(st, (inner * 0.6, inner * 0.4), (
@@ -292,7 +292,7 @@
         text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
       }
       if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
-      else { ev-table(d.today, size == "long") }
+      else { ev-table(d.today, true) }
       if d.at("hidden_routine", default: 0) > 0 {
         v(0.4mm)
         text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
@@ -462,8 +462,7 @@
   let d = c.data
   section-header(st, "E-mail", aside: d.at("window", default: ""))
   let items = d.items
-  let n = (long: 8, medium: 5, short: 3).at(size)
-  let shown = items.slice(0, calc.min(n, items.len()))
+  let shown = items  // modules other than news are never cut
   set par(justify: false, first-line-indent: 0pt, leading: 0.36em)
   if shown.len() == 0 {
     text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing waiting for an answer.")

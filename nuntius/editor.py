@@ -10,7 +10,9 @@ blocks with whole stories and fixed sizes, then stacks the inside pages:
 news continued -> weather -> agenda -> extras (e-mail, weight, ...) -> vote
 sheet -> quote (only if there is room left).
 If the result is longer than `max_pages`, it shrinks or drops content, never
-adds a page.
+adds a page. Only the news may be shrunk or dropped: every other module
+(weather, agenda, e-mail, weight, votes) always prints whole, at full size.
+The quote is the one exception the other way: it only appears if there is room.
 """
 
 from __future__ import annotations
@@ -373,9 +375,8 @@ class Planner:
         if not self.stories:
             order = ["empty"]
         # degrade ladder: (news size, weather size, agenda size)
-        # Weather always stays complete (today hour by hour, tomorrow morning, next 7 days): never shrink it.
-        ladder = [("medium", "long", "long"), ("short", "long", "long"), ("short", "long", "medium"),
-                  ("short", "long", "short")]
+        # Only the news shrinks; weather, agenda and the extras always print whole (Diego's rule).
+        ladder = [("medium", "long", "long"), ("short", "long", "long")]
         best = None
         for tpl in order:
             found = self._fit(tpl, ladder)
