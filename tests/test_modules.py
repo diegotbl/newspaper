@@ -63,7 +63,7 @@ def test_agenda_build(ctx):
 
 
 def test_quote_pick_is_deterministic_and_skips_used(ctx):
-    cfg = {"books": ["testbook"], "avoid_repeat_days": 365}
+    cfg = {"books": ["testbook"], "avoid_repeat_days": 365, "order": "random"}
     a = quote.run(ctx, cfg, base=FIX / "quotes")
     b = quote.run(ctx, cfg, base=FIX / "quotes")
     assert a.candidates[0].id == b.candidates[0].id
@@ -72,6 +72,25 @@ def test_quote_pick_is_deterministic_and_skips_used(ctx):
     state.record_quote(ctx.date - dt.timedelta(days=1), "testbook", n)
     c = quote.run(ctx, cfg, base=FIX / "quotes")
     assert c.candidates[0].data["number"] != n
+
+
+def test_quote_sequential_advances_only_after_printing(ctx):
+    from nuntius import state
+    cfg = {"books": ["testbook"]}
+    first = quote.run(ctx, cfg, base=FIX / "quotes").candidates[0].data["number"]
+    numbers = sorted(p["number"] for p in quote.load_book("testbook", FIX / "quotes")["points"])
+    assert first == numbers[0]
+    # not printed yesterday (no record): same point again today
+    assert quote.run(ctx, cfg, base=FIX / "quotes").candidates[0].data["number"] == first
+    state.record_quote(ctx.date - dt.timedelta(days=1), "testbook", first)
+    assert quote.run(ctx, cfg, base=FIX / "quotes").candidates[0].data["number"] == numbers[1]
+    # a rebuild of today's edition ignores today's own record
+    state.record_quote(ctx.date, "testbook", numbers[1])
+    assert quote.run(ctx, cfg, base=FIX / "quotes").candidates[0].data["number"] == numbers[1]
+    # after the last point, start over
+    state.record_quote(ctx.date - dt.timedelta(days=1), "testbook", numbers[-1])
+    state.record_quote(ctx.date - dt.timedelta(days=2), "testbook", first)
+    assert quote.run(ctx, cfg, base=FIX / "quotes").candidates[0].data["number"] == numbers[0]
 
 
 def test_quote_without_books_is_skipped(ctx, tmp_path):
