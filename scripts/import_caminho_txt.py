@@ -116,7 +116,7 @@ POINT_FIXES = {  # (point, wrong, right): stray marks and footnote numbers
 
 
 def fix_ocr(n: int, text: str) -> str:
-    text = re.sub(r"(?<![\w-])(" + "|".join(map(re.escape, WORD_FIXES)) + r")(?![\w-])",
+    text = re.sub(r"(?<![\w-])(" + "|".join(map(re.escape, WORD_FIXES)) + r")(?!\w)",
                   lambda m: WORD_FIXES[m.group(1)], text)
     text = re.sub(r"(\w)- (me|te|se|lhe|lhes|lo|la|los|las|nos|vos)\b", r"\1-\2", text)  # "tê- lo"
     for wrong, right in POINT_FIXES.get(n, []):
