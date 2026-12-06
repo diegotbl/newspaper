@@ -108,3 +108,10 @@ def test_routine_file_matches_whole_titles():
     assert not agenda.is_routine({"title": "Preceptoria: Rafael ~ Diego"}, pats)
     assert not agenda.is_routine({"title": "Casa -> centro"}, pats)
     assert not agenda.is_routine({"title": "[TIF] Cocada"}, pats)
+
+
+def test_multi_day_all_day_event_counts_today(ctx):
+    raw = {"events": [{"calendar": "o", "role": "liturgical", "title": "Novena à Imaculada",
+                       "start": "2026-11-30", "end": "2026-12-09", "all_day": True}]}
+    _, md = agenda.build(raw, ctx, routine=[])
+    assert md.liturgical_day == "Novena à Imaculada"

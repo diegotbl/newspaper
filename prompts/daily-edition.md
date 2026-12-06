@@ -35,9 +35,13 @@ If that also fails, move on: the paper notes the missing module.
 
 ## 2. Agenda (Google Calendar connector)
 
-For every calendar in `calendars` (match by name with `list_calendars`; skip
-names that do not exist), list the events of `date` and `tomorrow`
-(00:00 of `date` to 00:00 of the day after `tomorrow`). For the calendar with
+Calendars are **read only**: never create, change, delete or answer events.
+
+For every calendar in `calendars`, list the events (use its `id` as `calendarId`
+when given; otherwise match by name with `list_calendars` and skip names that
+do not exist) of `date` and `tomorrow`
+(00:00 of `date` to 00:00 of the day after `tomorrow`). Multi-day all-day
+events that are running today (e.g. a novena) count as today. For the calendar with
 role `birthdays`, use the primary calendar with event type BIRTHDAY.
 
 Write `<inputs_dir>/agenda_raw.json`:
