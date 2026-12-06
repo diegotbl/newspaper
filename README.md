@@ -14,7 +14,7 @@ tarefa agendada do Claude Code (≈ 04:00)
   │     └─ python -m nuntius agenda
   ├─ python -m nuntius weather          Tempo: Open-Meteo, hora a hora até 10h de amanhã + 7 dias
   ├─ python -m nuntius quote            Citação: ponto de Caminho que não saiu recentemente
-  ├─ python -m nuntius weight           Peso (quartas): Google Health API, tendência em kg/semana
+  ├─ python -m nuntius weight           Peso (quartas): Google Health API, tendência ± incerteza e ajuste de kcal
   ├─ Claude lê o Gmail            ──►   inputs/email_raw.json ──► python -m nuntius email
   ├─ Claude lê a foto da folha    ──►   inputs/votes_raw.json ──► python -m nuntius feedback
   ├─ Claude pesquisa notícias     ──►   inputs/news.json + inputs/editorial.json
@@ -94,7 +94,11 @@ edição, sem erro.
   escolhe a cidade do dia (> 50 km da padrão) e o Tempo e o cabeçalho seguem.
 - **E-mail:** só remetente, assunto e uma linha do que fazer, dos e-mails das
   últimas 24 h que pedem ação.
-- **Peso:** semanal (quartas), lido do app Google Health pela Google Health API.
+- **Peso:** semanal (quartas), lido do app Google Health pela Google Health API, com a mesma
+  análise do `analyze.py` do Diego: média móvel de 7 dias, regressão robusta (Huber, meia-vida
+  de 14 dias, últimos 21 pontos), incerteza da inclinação, alvo +0,15 ± 0,05 kg/semana e ajuste
+  de calorias proporcional (KP 1200, até ±300 kcal/dia, de 50 em 50). Parâmetros em
+  `modules.weight.control`.
   Configuração única: `scripts/google_health_auth.py` (projeto do Google Cloud
   em modo pessoal) e três segredos no ambiente da tarefa.
 - **Folha de votos:** no fim do jornal, uma linha por notícia (MORE / LESS /
