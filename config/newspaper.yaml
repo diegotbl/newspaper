@@ -72,7 +72,7 @@ modules:
     window_hours: 24
     # Never printed (regular expressions, case-insensitive). The vote-sheet photos are not tasks.
     ignore_senders: []
-    ignore_subjects: ["^nuntius votes", "^nuntius aurorae"]
+    ignore_subjects: ["nuntius votes", "nuntius aurorae"]
   weight:
     enabled: true
     required: false

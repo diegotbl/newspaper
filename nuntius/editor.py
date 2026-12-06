@@ -397,11 +397,21 @@ class Planner:
 
     def _fit(self, tpl: str, ladder: list[tuple[str, str, str]]):
         """Shrink first (down the ladder); only drop stories when even the smallest sizes overflow."""
+        found = None
         for i, (n, w, a) in enumerate(ladder):
             plan = self._try(tpl, n, w, a)
-            if plan is not None:
+            if plan is None:
+                continue
+            # a smaller size is only worth it if it saves a whole page
+            if found is None or len(plan["pages"]) < len(found[0]["pages"]):
                 plan["dropped"], plan["sizes"] = [], {"news": n, "weather": w, "agenda": a}
-                return plan, list(self.stories), i
+                found = (plan, list(self.stories), i)
+            if len(found[0]["pages"]) <= 2:
+                break
+        if found:
+            if found[2] > 0:
+                self.log.append(f"layout: shrank to {found[0]['sizes']} to save a page")
+            return found
         backup = list(self.stories)
         dropped: list[str] = []
         n, w, a = ladder[-1]

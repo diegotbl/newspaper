@@ -202,7 +202,7 @@
   let today = d.daily.at(0).date
   let strips = (
     ("Today", hours.filter(h => h.date == today)),
-    ("Tomorrow morning", hours.filter(h => h.date != today)),
+    ("Tomorrow morning", if size == "short" { () } else { hours.filter(h => h.date != today) }),
   ).filter(((_, hs)) => hs.len() > 0)
   let label-w = 9mm
   let ncells = calc.max(..strips.map(((_, hs)) => hs.len()))
@@ -418,30 +418,33 @@
 #let weight-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
   let d = c.data
   section-header(st, "Weight", aside: "last " + str(d.window_weeks) + " weeks · " + str(d.count) + " weighings")
-  let h = (long: 40mm, medium: 32mm, short: 24mm).at(size)
+  let h = (long: 36mm, medium: 28mm, short: 22mm).at(size)
   let cw = width * 0.64
   grid(columns: (cw, 4mm, 1fr),
     weight-chart(st, d, cw, h),
     [],
     {
       set par(justify: false, first-line-indent: 0pt, leading: 0.4em)
-      let row(label, value) = {
-        text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, upper(label))
+      let cell(label, value) = {
+        text(font: st.sans, size: 6pt, weight: "semibold", tracking: 0.06em, upper(label))
         linebreak()
-        text(font: st.body, size: 10pt, value)
-        v(0.6mm)
+        text(font: st.body, size: 9pt, value)
       }
-      row("Trend", signed(d.slope_kg_week) + " kg/week")
+      let cells = (
+        cell("Trend", signed(d.slope_kg_week) + " kg/wk"),
+        cell("This week", fmt1(d.this_week) + " kg (" + signed(d.week_change, digits: 1) + ")"),
+        cell("Latest", fmt1(d.latest.kg) + " kg"),
+      )
+      if d.goal_rate != none { cells.push(cell("Goal", signed(d.goal_rate) + " kg/wk · " + d.verdict)) }
+      grid(columns: (1fr, 1fr), row-gutter: 1.6mm, column-gutter: 2mm, ..cells)
       let dir = d.at("direction", default: none)
       if dir != none and dir != "gaining" {
+        v(1.2mm)
         block(stroke: 0.6pt + st.ink, inset: 1mm, spacing: 0pt,
           text(font: st.sans, size: 6.8pt, weight: "bold", upper(dir) + ": not gaining weight"))
-        v(0.8mm)
       }
-      if d.goal_rate != none { row("Goal", signed(d.goal_rate) + " kg/week · " + d.verdict) }
-      row("This week", fmt1(d.this_week) + " kg (" + signed(d.week_change, digits: 1) + ")")
-      row("Latest", fmt1(d.latest.kg) + " kg")
       if d.at("weeks_to_target", default: none) != none and d.goal_target != none {
+        v(1mm)
         text(font: st.sans, size: 6.2pt, fill: st.ink-soft,
           "At this pace, " + fmt1(d.goal_target) + " kg in about " + str(d.weeks_to_target) + " weeks.")
       }
