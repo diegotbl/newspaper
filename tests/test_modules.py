@@ -154,3 +154,15 @@ def test_frequency_rules(cfg):
     assert module_due(cfg, "dollar", dt.date(2026, 12, 11), history=hist)
     cfg.modules["dollar"]["enabled"] = False
     assert not module_due(cfg, "dollar", dt.date(2026, 12, 11), history=hist)
+
+
+def test_uploads_lists_new_images_once(tmp_repo, tmp_path):
+    from nuntius import uploads
+    base = tmp_path / "uploads"
+    base.mkdir()
+    (base / "photo1").write_bytes(b"\xff\xd8\xff\xe0" + b"0" * 32)
+    (base / "notes").write_text("just text")
+    found = uploads.new_images(base)
+    assert [f["id"] for f in found] == ["photo1"] and found[0]["kind"] == "jpeg"
+    uploads.mark_seen("photo1", "votes, edition 1")
+    assert uploads.new_images(base) == []

@@ -7,6 +7,7 @@
     python -m nuntius weight   [--date D]          # weight_raw.json -> weight.json (weekly)
     python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
+    python -m nuntius uploads  [--seen ID]         # photos sent in the project chat (vote sheets)
     python -m nuntius feedback [--date D]          # votes_raw.json -> state/interests.yaml
     python -m nuntius validate [--date D]          # check every inputs/*.json
     python -m nuntius build    [--date D] [--style S]
@@ -135,6 +136,19 @@ def cmd_travel(cfg, ctx, args) -> int:
 RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "votes_raw.json", "email_raw.json"}
 
 
+def cmd_uploads(cfg, ctx, args) -> int:
+    from . import uploads
+    if args.seen:
+        uploads.mark_seen(args.seen, args.note or "")
+        print(f"uploads: {args.seen} marked as seen")
+        return 0
+    found = uploads.new_images()
+    if not uploads.UPLOADS_DIR.is_dir():
+        print(f"uploads: {uploads.UPLOADS_DIR} not found (no project files here)", file=sys.stderr)
+    _print(found)
+    return 0
+
+
 def cmd_feedback(cfg, ctx, args) -> int:
     from .context import EDITIONS_DIR
     from .feedback import apply
@@ -186,7 +200,7 @@ def cmd_commit(cfg, ctx, args) -> int:
 
 
 COMMANDS = {
-    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "feedback": cmd_feedback, "email": cmd_email,
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "feedback": cmd_feedback, "uploads": cmd_uploads, "email": cmd_email,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 
@@ -202,6 +216,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--lat", type=float, help="travel: latitude of the detected city (if geocoding is blocked)")
     p.add_argument("--lon", type=float, help="travel: longitude of the detected city")
     p.add_argument("--sent", action="store_true", help="commit: the e-mail was sent")
+    p.add_argument("--seen", help="uploads: mark this upload id as looked at")
+    p.add_argument("--note", help="uploads: what the upload was (with --seen)")
     args = p.parse_args(argv)
     cfg = load_config(args.config)
     ctx = build_context(cfg, args.date)

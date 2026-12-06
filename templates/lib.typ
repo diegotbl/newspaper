@@ -118,11 +118,6 @@
   rule(st, weight: 0.4pt)
   v(-1.6mm)
   rule(st, weight: 1.4pt)
-  if m.at("index", default: none) != none {
-    v(0.2mm)
-    align(center, text(font: st.sans, size: 6.6pt, tracking: 0.05em,
-      [#text(weight: "semibold", "TODAY") #h(1mm) #m.index]))
-  }
 })
 
 #let brief(st, summary) = block(width: 100%, spacing: 0pt, inset: (y: 1.2mm), {
@@ -536,7 +531,7 @@
   v(1mm)
   text(font: st.sans, size: 5.8pt, fill: st.ink-soft,
     "MORE: more of this subject. LESS: not interested. WEAK: good subject, poor story. "
-    + "E-mail a photo to yourself with the subject \"Nuntius votes\". No photo, no change.")
+    + "Send a photo of this page in the Claude project chat. No photo, no change.")
   if d.at("receipt", default: none) != none {
     linebreak()
     text(font: st.sans, size: 5.8pt, style: "italic", ligatures: false, d.receipt)

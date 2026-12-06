@@ -150,23 +150,28 @@ Write `<inputs_dir>/email_raw.json`:
 
 Then run `python -m nuntius email`. If the connector fails, move on.
 
-## 2c. Vote sheet (Gmail connector; only when `votes.enabled` is true)
+## 2c. Vote sheet (photos sent in the project chat; only when `votes.enabled` is true)
 
 The paper ends with a vote sheet: each printed story has a number and three
 boxes (MORE, LESS, WEAK), plus two handwritten lines (MORE ABOUT, LESS ABOUT).
-The reader e-mails a photo of it to himself with the subject "Nuntius votes".
+The reader sends a photo of it in the Claude project chat; uploaded files land
+in `/mnt/project-files/uploads/hearth/` (named by id, no extension).
 
-Search `subject:"Nuntius votes" has:attachment newer_than:7d`. For every such
-message not yet applied (`python -m nuntius feedback` says "already applied"
-otherwise), download the image (`download_gmail_attachment`), look at it and
-write `<inputs_dir>/votes_raw.json`:
+Run `python -m nuntius uploads`. It lists, oldest first, the image files of the
+last 7 days that no run has looked at yet. Look at each one:
+- not a vote sheet: `python -m nuntius uploads --seen <id> --note "not a vote sheet"`;
+- a vote sheet: write `<inputs_dir>/votes_raw.json` (below, with
+  `"source": "upload:<id>"`), run `python -m nuntius feedback`, then
+  `python -m nuntius uploads --seen <id> --note "votes, edition N"`.
+  `feedback` answers "already applied" for an edition that was already counted.
+If the folder does not exist in this session, say so in the run log and move on.
 
 ```json
 {"edition": 4,
  "votes": [{"code": "3", "vote": "more"}, {"code": "5", "vote": "less"}, {"code": "6", "vote": "weak"}],
  "more_about": ["lithium prices"], "less_about": [],
  "unclear": ["No. 7: two boxes ticked"],
- "source": "<gmail message id>"}
+ "source": "upload:<id>"}
 ```
 
 - `edition`: the number printed in the sheet's header ("Edition No. 4").
@@ -174,8 +179,8 @@ write `<inputs_dir>/votes_raw.json`:
   `unclear` instead of guessing. Copy the handwritten lines as written
   (translate them into short English topic phrases if written in Portuguese).
 
-Then run `python -m nuntius feedback`. With several photos, repeat the file
-and the command for each, oldest first. No photo: skip this step.
+With several sheets, repeat the file and the commands for each, oldest first.
+No new photo: skip this step.
 
 ## 3. News (web)
 
