@@ -92,6 +92,39 @@ for n in sorted(missing):
 FN = re.compile(r"(?<=[!?.”\"»…:;,])\d{1,2}(?=[\s!?.,;:)]|$)")
 END = re.compile(r"[.!?…:”\")»]$")
 out = []
+# OCR misreads found by scanning all 999 points (digits inside words, stray
+# letters, leftover footnote markers, "ü" read as "ii", lost hyphens).
+WORD_FIXES = {  # whole words, anywhere
+    "1sso": "isso", "1r": "ir", "1solar": "isolar", "1n": "in", "1ps1": "ipsi", "i1pse": "ipse",
+    "s1": "si", "S6": "Só", "Tu2": "Tu?", "PaiDeus": "Pai-Deus", "jJulgares": "julgares",
+    "dáme": "dá-me", "consegiiência": "consequência", "consegiiências": "consequências",
+    "auxilitum": "auxilium",
+}
+POINT_FIXES = {  # (point, wrong, right): stray marks and footnote numbers
+    52: [("\n\nr", "")],
+    56: [("\n\nx É", "\n\nÉ")],
+    166: [("\n\np??", "")],
+    326: [("\n\nr — Diz", "\n\n— Diz")],
+    333: [("multum?”1º.", "multum”.")],
+    390: [("— 6 paradoxo", "— ó paradoxo")],
+    493: [("“Serviam!”!S", "“Serviam!”")],
+    515: [("apostolorum”217", "apostolorum”?")],
+    704: [("te lo ten”!º.", "te lo ten”.")],
+    912: [("“fiat 29...", "“fiat”?...")],
+    973: [("Tudo r isso", "Tudo isso")],
+}
+
+
+def fix_ocr(n: int, text: str) -> str:
+    text = re.sub(r"(?<![\w-])(" + "|".join(map(re.escape, WORD_FIXES)) + r")(?![\w-])",
+                  lambda m: WORD_FIXES[m.group(1)], text)
+    text = re.sub(r"(\w)- (me|te|se|lhe|lhes|lo|la|los|las|nos|vos)\b", r"\1-\2", text)  # "tê- lo"
+    for wrong, right in POINT_FIXES.get(n, []):
+        assert wrong in text, (n, wrong)
+        text = text.replace(wrong, right)
+    return text
+
+
 for n in range(1, 1000):
     p = points.get(n)
     if not p: continue
@@ -108,6 +141,7 @@ for n in range(1, 1000):
     text = "\n\n".join(FN.sub("", re.sub(r"\s+", " ", para)).strip() for para in paras)
     # the OCR turned the book's dialogue em-dashes into hyphens
     text = re.sub(r"(^|(?<=\s))-(?=\s)", "\u2014", text, flags=re.M)
+    text = fix_ocr(n, text)
     out.append({"number": n, "chapter": p["chapter"], "text": text})
 
 still = [n for n in range(1, 1000) if n not in points]
