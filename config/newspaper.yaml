@@ -65,6 +65,7 @@ modules:
     required: false
     frequency: if_space            # only when there is room on the last page
     books: [caminho]
+    order: sequential              # 1, 2, 3...; advances only after a point is printed (random: seeded pick)
     avoid_repeat_days: 365
   news:
     enabled: true

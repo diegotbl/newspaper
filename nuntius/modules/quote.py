@@ -4,9 +4,12 @@ Books live in data/quotes/<book>.json:
     {"book": "Caminho", "author": "São Josemaria Escrivá", "language": "pt",
      "points": [{"number": 1, "chapter": "Caráter", "text": "..."}]}
 
-The pick is deterministic for a given date (seeded), skips points used in the
-last `avoid_repeat_days`, and prefers short points so it fits the leftover
-space at the end of the paper.
+Two orders (module config `order`):
+- sequential (default): the point after the last one actually printed, starting
+  at the first point. A point skipped for lack of space is offered again the
+  next day, because only printed quotes are recorded (`commit`).
+- random: a pick seeded by the date, skipping points used in the last
+  `avoid_repeat_days` and points too long for leftover space.
 """
 
 from __future__ import annotations
@@ -30,6 +33,22 @@ def load_book(name: str, base: Path = QUOTES_DIR) -> dict | None:
     if not path.exists():
         return None
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def next_in_sequence(ctx: EditionContext, books: list[dict]) -> tuple[dict, dict] | None:
+    """The point after the last printed one, before this edition's date.
+    Books are read in order; after the last point of the last book, start over."""
+    flat = [(b, p) for b in books for p in sorted(b["points"], key=lambda p: p["number"])]
+    if not flat:
+        return None
+    earlier = [u for u in state.used_quotes() if dt.date.fromisoformat(u["date"]) < ctx.date]
+    if not earlier:
+        return flat[0]
+    last = max(earlier, key=lambda u: u["date"])
+    for i, (b, p) in enumerate(flat):
+        if b["id"] == last["book"] and p["number"] == last["number"]:
+            return flat[(i + 1) % len(flat)]
+    return flat[0]
 
 
 def pick(ctx: EditionContext, books: list[dict], avoid_days: int) -> tuple[dict, dict] | None:
@@ -58,7 +77,10 @@ def run(ctx: EditionContext, module_cfg: dict, base: Path = QUOTES_DIR) -> Modul
     if not books:
         return ModuleOutput(module="quote", generated_at=now, status="skipped",
                             error="no quote books found in data/quotes (run scripts/import_caminho.py)")
-    chosen = pick(ctx, books, module_cfg.get("avoid_repeat_days", 365))
+    if module_cfg.get("order", "sequential") == "random":
+        chosen = pick(ctx, books, module_cfg.get("avoid_repeat_days", 365))
+    else:
+        chosen = next_in_sequence(ctx, books)
     if not chosen:
         return ModuleOutput(module="quote", generated_at=now, status="skipped", error="every point was used recently")
     book, point = chosen
