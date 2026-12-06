@@ -17,23 +17,10 @@ python -m nuntius context
 ```
 
 Read the JSON. If `"paused": true`, stop here and do nothing else.
-Note `date`, `tomorrow`, `window_start`, `inputs_dir`, `calendars`, `news` and
-`delivery`. All files below go in `inputs_dir` (e.g. `editions/2026-12-06/inputs/`).
+Note `date`, `tomorrow`, `window_start`, `inputs_dir`, `calendars`, `news`,
+`email_module`, `weight`, `votes` and `delivery`. All files below go in `inputs_dir` (e.g. `editions/2026-12-06/inputs/`).
 
-## 1. Script modules (run them first; they need no judgment)
-
-```bash
-python -m nuntius weather
-python -m nuntius quote
-```
-
-If `weather` reports an error because the network blocks Open-Meteo, try to
-fetch the forecast URL with your web tool, save the raw JSON to
-`<inputs_dir>/open_meteo_raw.json` and run
-`python -m nuntius weather --raw-file <inputs_dir>/open_meteo_raw.json`.
-If that also fails, move on: the paper notes the missing module.
-
-## 2. Agenda (Google Calendar connector)
+## 1. Agenda and travel (Google Calendar connector)
 
 Calendars are **read only**: never create, change, delete or answer events.
 
@@ -57,7 +44,7 @@ Write `<inputs_dir>/agenda_raw.json`:
      "start": "2026-12-06", "all_day": true},
     {"calendar": "diegotblima@gmail.com", "role": "events", "title": "Oração + Missa",
      "start": "2026-12-06T07:15:00-03:00", "end": "2026-12-06T09:20:00-03:00",
-     "note": "<the event description, as is>"}
+     "note": "<the event description, as is>", "location": "<the event location, as is>"}
   ]
 }
 ```
@@ -79,8 +66,116 @@ Rules:
   what to prepare (a trip, an early departure, something to bring, something
   to defrost), taken from the event and its description. Never invent details.
   Events without `prep` are not printed for tomorrow.
+- Travel: copy each event's `location` as is. When an event of the `events`
+  calendar shows the reader will be in **another city** during it, add
+  `"city": "<City, State or Country>"`. Signals: a city named in the title,
+  description or location ("Viagem para Campinas", "Hotel em BH"), the words
+  viagem / voo / ônibus / rodoviária / aeroporto / hotel, an address in
+  another city. For a flight or a bus trip, the city is the destination. Leave
+  `city` out for events at home or when nothing says which city. Do not guess.
 
-Then run `python -m nuntius agenda`.
+Then run:
+
+```bash
+python -m nuntius travel     # city of the day; Weather and the masthead follow it
+python -m nuntius agenda
+```
+
+If `travel` prints `"status": "unlocated"` because the geocoding API is
+blocked, fetch
+`https://geocoding-api.open-meteo.com/v1/search?name=<city>&count=1` with your
+web tool and run `python -m nuntius travel --lat <latitude> --lon <longitude>`.
+
+
+## 2. Script modules (they need no judgment)
+
+```bash
+python -m nuntius weather
+python -m nuntius quote
+```
+
+If `weather` reports an error because the network blocks Open-Meteo, try to
+fetch the forecast URL with your web tool, save the raw JSON to
+`<inputs_dir>/open_meteo_raw.json` and run
+`python -m nuntius weather --raw-file <inputs_dir>/open_meteo_raw.json`.
+If that also fails, move on: the paper notes the missing module.
+
+### Weight (only when `weight.due` is true; Wednesdays)
+
+Run `python -m nuntius weight`. With `weight.source: google_health` it reads
+the Google Health API by itself (it prints "skipped" when not connected yet;
+move on). Only if `weight.sheet` is set instead:
+read the weighings of the last 9 weeks from the Google Sheet in `weight.sheet`
+with the Google Sheets connector (`get_values` on its `range`; columns: date,
+kg; read only, never write to the sheet). Write
+`<inputs_dir>/weight_raw.json`:
+
+```json
+{"measurements": [{"date": "2026-12-01", "kg": 70.4}]}
+```
+
+Copy the numbers exactly; skip empty or unreadable rows, then run
+`python -m nuntius weight` again.
+
+## 2b. E-mail (Gmail connector; only when `email_module.enabled` is true)
+
+The inbox is **read only**: never send, reply, label, archive or delete
+anything here (the only e-mail you send is the paper, in step 6).
+
+Search the messages received in the last `email_module.window_hours` hours
+(`search_threads` with `newer_than:1d in:inbox`). Use good sense to decide
+which ones **ask the reader to do something**: a question addressed to him,
+a request, a document to review or sign, a bill or a deadline, a meeting to
+confirm. Leave out newsletters, promotions, notifications, receipts and
+automated messages that need nothing, and the paper itself and the vote
+photos (subjects starting with "Nuntius").
+
+Write `<inputs_dir>/email_raw.json`:
+
+```json
+{"window": "last 24 hours", "checked": 23,
+ "items": [{"from": "Ana Souza", "subject": "Contrato para revisão",
+            "action": "Review the contract and reply with comments",
+            "due": "Mon 8", "priority": "high",
+            "received": "2026-12-05T18:20:00-03:00"}]}
+```
+
+- `checked`: how many messages you looked at in the window.
+- `from`: the sender's display name only (no address). `subject`: as written.
+- `action`: one short English line saying what to do, taken from the message.
+  Never invent details. `due` only when the message states a date.
+- `priority`: `"high"` only for a stated deadline today or tomorrow, or a
+  clearly urgent matter; otherwise leave it out.
+- Nothing else from the message goes into the file.
+
+Then run `python -m nuntius email`. If the connector fails, move on.
+
+## 2c. Vote sheet (Gmail connector; only when `votes.enabled` is true)
+
+The paper ends with a vote sheet: each printed story has a number and three
+boxes (MORE, LESS, WEAK), plus two handwritten lines (MORE ABOUT, LESS ABOUT).
+The reader e-mails a photo of it to himself with the subject "Nuntius votes".
+
+Search `subject:"Nuntius votes" has:attachment newer_than:7d`. For every such
+message not yet applied (`python -m nuntius feedback` says "already applied"
+otherwise), download the image (`download_gmail_attachment`), look at it and
+write `<inputs_dir>/votes_raw.json`:
+
+```json
+{"edition": 4,
+ "votes": [{"code": "3", "vote": "more"}, {"code": "5", "vote": "less"}, {"code": "6", "vote": "weak"}],
+ "more_about": ["lithium prices"], "less_about": [],
+ "unclear": ["No. 7: two boxes ticked"],
+ "source": "<gmail message id>"}
+```
+
+- `edition`: the number printed in the sheet's header ("Edition No. 4").
+- Only boxes that are clearly marked count. Put anything doubtful in
+  `unclear` instead of guessing. Copy the handwritten lines as written
+  (translate them into short English topic phrases if written in Portuguese).
+
+Then run `python -m nuntius feedback`. With several photos, repeat the file
+and the command for each, oldest first. No photo: skip this step.
 
 ## 3. News (web)
 
@@ -88,7 +183,11 @@ Goal: a few important stories, not many. Topics and their descriptions are in
 `news.topics`; starting pages are in `config/newspaper.yaml` under
 `modules.news.sources`. Use your web tools (search and fetch).
 
-1. Collect candidate stories from the last ~24 hours for each topic.
+1. Collect candidate stories from the last ~24 hours for each topic. The
+   reader's profile is in `news.interests`: search also for each
+   `more_about` request (it counts as an extra topic), avoid `less_about`
+   and `disliked_tags`, and use `liked_tags` as a tie-breaker. Give your own
+   honest `relevance`; the editor applies the profile on top of it.
 2. Drop anything in `news.recently_published` (same event, even if the
    headline differs) unless there is a substantial new development — then
    write about the development.
@@ -133,6 +232,9 @@ Write `<inputs_dir>/news.json`:
 - Paragraphs inside a body are separated by a blank line (`\n\n`).
 - `kicker`: one or two words (a place or a subject), title case.
 - `title`: headline style, title case, at most ~12 words.
+- `topic`: one of the ids in `news.topics` (or `extra` for a `more_about` request).
+- `tags`: 2 to 4 lowercase words (places, people, subjects); reuse tags from
+  `news.interests` when they fit, so the reader's votes keep meaning something.
 
 ## 4. Editorial choices
 

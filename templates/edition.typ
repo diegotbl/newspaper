@@ -59,6 +59,12 @@
     weather-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "agenda" {
     agenda-block(st, cands.at(it.id), it.size, width-of(it.width), date-label: meta.date_long)
+  } else if kind == "weight" {
+    weight-block(st, cands.at(it.id), it.size, width-of(it.width))
+  } else if kind == "email" {
+    email-block(st, cands.at(it.id), it.size, width-of(it.width))
+  } else if kind == "votes" {
+    votes-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "quote" {
     quote-block(st, cands.at(it.id), width-of(it.width))
   } else if kind == "masthead" {

@@ -45,7 +45,7 @@ class Source(BaseModel):
 class Candidate(BaseModel):
     id: str = Field(pattern=r"^[a-z0-9][a-z0-9-]{1,80}$")
     module: str
-    kind: Literal["story", "weather", "agenda", "quote"]
+    kind: Literal["story", "weather", "agenda", "quote", "email", "weight", "votes"]
     title: str
     kicker: str | None = None          # small label above the headline (topic/section)
     deck: str | None = None            # optional sub-headline
@@ -62,7 +62,7 @@ class Candidate(BaseModel):
     def _payload(self) -> "Candidate":
         if self.kind in ("story", "quote") and self.body is None:
             raise ValueError(f"{self.kind} candidate '{self.id}' needs a body")
-        if self.kind in ("weather", "agenda") and self.data is None:
+        if self.kind in ("weather", "agenda", "email", "weight", "votes") and self.data is None:
             raise ValueError(f"{self.kind} candidate '{self.id}' needs data")
         return self
 

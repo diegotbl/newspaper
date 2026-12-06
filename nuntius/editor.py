@@ -7,7 +7,8 @@ Layer 2 (judgment, the Claude session): lead story, order, front template,
 
 Planning picks one front template from the catalog (`lead`, `trio`), fills its
 blocks with whole stories and fixed sizes, then stacks the inside pages:
-news continued -> weather -> agenda -> quote (only if there is room left).
+news continued -> weather -> agenda -> extras (e-mail, weight, ...) -> vote
+sheet -> quote (only if there is room left).
 If the result is longer than `max_pages`, it shrinks or drops content, never
 adds a page.
 """
@@ -31,16 +32,43 @@ FRONT_TEMPLATES = ("lead", "trio")
 # Layer 1: rules
 # ---------------------------------------------------------------------------
 
-def module_due(cfg: Config, module: str, date: dt.date) -> bool:
-    """Frequency rule. MVP formats: daily, if_space, weekdays:[mon,...]."""
+WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+
+
+def module_due(cfg: Config, module: str, date: dt.date, candidate: Candidate | None = None,
+               history: list[dict] | None = None) -> bool:
+    """Frequency rule.
+
+    Formats (``modules.<name>.frequency``):
+      daily | if_space
+      {weekdays: [wed]}         fixed days of the week
+      {times_per_week: 2}       until printed N times in the current week (Mon-Sun)
+      {every_days: 3}           at least X days since it was last printed
+    Exception trigger: with ``exception_relevance: 0.9``, a candidate at least that
+    relevant is printed on any day (e.g. the dollar moved more than 3% in a week).
+    ``history`` is state/editions.json (each entry lists the modules it printed).
+    """
     m = cfg.module(module)
     if not m.get("enabled", True):
         return False
-    freq = m.get("frequency", "daily")
-    if freq in ("daily", "if_space"):
+    threshold = m.get("exception_relevance")
+    if candidate is not None and threshold is not None and candidate.relevance >= threshold:
         return True
-    if isinstance(freq, dict) and "weekdays" in freq:
-        return date.strftime("%a").lower()[:3] in [d[:3].lower() for d in freq["weekdays"]]
+    freq = m.get("frequency", "daily")
+    if freq in ("daily", "if_space") or not isinstance(freq, dict):
+        return True
+    if history is None:
+        from .state import editions
+        history = editions()
+    printed = sorted(dt.date.fromisoformat(e["date"]) for e in history
+                     if module in e.get("modules", []) and dt.date.fromisoformat(e["date"]) < date)
+    if "weekdays" in freq:
+        return WEEKDAYS[date.weekday()] in [d[:3].lower() for d in freq["weekdays"]]
+    if "times_per_week" in freq:
+        monday = date - dt.timedelta(days=date.weekday())
+        return sum(1 for d in printed if d >= monday) < int(freq["times_per_week"])
+    if "every_days" in freq:
+        return not printed or (date - printed[-1]).days >= int(freq["every_days"])
     return True
 
 
@@ -63,6 +91,14 @@ def select_stories(cfg: Config, ctx: EditionContext, news: ModuleOutput | None,
             log.append(f"news: dropped '{c.title}' (already published)")
             continue
         stories.append(c)
+    if ncfg.get("recommendation", True):
+        from .feedback import adjusted_relevance, load_profile
+        profile = load_profile()
+        for c in stories:
+            new = adjusted_relevance(c.relevance, c.topic, c.tags, profile)
+            if new != c.relevance:
+                log.append(f"news: '{c.title}' relevance {c.relevance:.2f} -> {new:.2f} (reader profile)")
+                c.relevance = new
     order = {sid: i for i, sid in enumerate(editorial.story_order)}
     stories.sort(key=lambda c: (order.get(c.id, len(order)), -c.relevance))
     if editorial.lead_id:
@@ -99,10 +135,11 @@ class Col:
 class Planner:
     def __init__(self, geo: Geometry, style: str, meta: dict, cands: dict[str, dict],
                  stories: list[Candidate], weather: Candidate | None, agenda: Candidate | None,
-                 quote: Candidate | None, max_pages: int):
+                 quote: Candidate | None, max_pages: int, extras: list[Candidate] | None = None):
         self.geo, self.style, self.meta, self.cands = geo, style, meta, cands
         self.stories, self.weather, self.agenda, self.quote = stories, weather, agenda, quote
         self.max_pages = max_pages
+        self.extras = list(extras or [])   # full-width blocks after the agenda, in order
         self.h: dict[str, float] = {}
         self.log: list[str] = []
 
@@ -135,7 +172,7 @@ class Planner:
                                  "paras_limit": k, "jump": "Continued on page 2"})
                     reqs.append({"key": self.key("story", c.id, "long", "cont", f"from{k}"), "kind": "story",
                                  "id": c.id, "size": "long", "style": "cont", "width": "col", "paras_from": k})
-        for c in (self.weather, self.agenda):
+        for c in (self.weather, self.agenda, *self.extras):
             if c:
                 for size in SIZES:
                     reqs.append({"key": self.key(c.kind, c.id, size), "kind": c.kind, "id": c.id,
@@ -307,7 +344,8 @@ class Planner:
                 new_page()
                 continue
             put(block, h)  # the "More News" header is part of this block's height
-        for c, size in ((self.weather, weather_size), (self.agenda, agenda_size)):
+        for c, size in ((self.weather, weather_size), (self.agenda, agenda_size),
+                        *[(e, agenda_size) for e in self.extras]):
             if not c:
                 continue
             h = self.h[self.key(c.kind, c.id, size)]
@@ -359,11 +397,21 @@ class Planner:
 
     def _fit(self, tpl: str, ladder: list[tuple[str, str, str]]):
         """Shrink first (down the ladder); only drop stories when even the smallest sizes overflow."""
+        found = None
         for i, (n, w, a) in enumerate(ladder):
             plan = self._try(tpl, n, w, a)
-            if plan is not None:
+            if plan is None:
+                continue
+            # a smaller size is only worth it if it saves a whole page
+            if found is None or len(plan["pages"]) < len(found[0]["pages"]):
                 plan["dropped"], plan["sizes"] = [], {"news": n, "weather": w, "agenda": a}
-                return plan, list(self.stories), i
+                found = (plan, list(self.stories), i)
+            if len(found[0]["pages"]) <= 2:
+                break
+        if found:
+            if found[2] > 0:
+                self.log.append(f"layout: shrank to {found[0]['sizes']} to save a page")
+            return found
         backup = list(self.stories)
         dropped: list[str] = []
         n, w, a = ladder[-1]
@@ -436,15 +484,54 @@ def headers_into_columns(plan: dict) -> dict:
     return out
 
 
-def make_edition(planner: Planner, preferred: str | None, templates: list[str]) -> tuple[bytes, dict]:
-    """Plan, render and verify. Shrinks the usable height a little if Typst disagrees."""
+def story_codes(plan: dict) -> dict[str, str]:
+    """Number the printed stories 1..n in reading order (page, column, top to bottom)."""
+    order: list[str] = []
+
+    def visit(items):
+        for it in items:
+            if it.get("kind") == "story" and it["id"] not in order:
+                order.append(it["id"])
+
+    for page in plan["pages"]:
+        for b in page["blocks"]:
+            if b["type"] != "columns":
+                continue
+            for col in b["cols"]:
+                visit(col.get("top", []))
+                for sub in col.get("sub", []):
+                    visit(sub)
+                visit(col.get("items", []))
+    return {sid: str(i + 1) for i, sid in enumerate(order)}
+
+
+def apply_codes(cands: dict[str, dict], codes: dict[str, str]) -> None:
+    """Print each story's code next to it and list only printed stories on the vote sheet."""
+    for sid, code in codes.items():
+        cands[sid]["code"] = code
+    votes = cands.get("votes")
+    if votes:
+        rows = [{**r, "code": codes[r["id"]]} for r in votes["data"]["stories"] if r["id"] in codes]
+        votes["data"]["stories"] = sorted(rows, key=lambda r: int(r["code"]))
+
+
+def make_edition(planner: Planner, preferred: str | None, templates: list[str]) -> tuple[bytes, dict, dict]:
+    """Plan, render and verify. Shrinks the usable height a little if Typst disagrees.
+
+    Returns (pdf, plan, {story id: printed code}).
+    """
+    measured = copy.deepcopy(planner.cands)
     plan = planner.plan(preferred, templates)
     for attempt in range(3):
         rplan = headers_into_columns(plan)
-        pdf = render(planner.geo, planner.style, planner.meta, planner.cands, rplan)
+        codes = story_codes(rplan)
+        cands = copy.deepcopy(measured)
+        apply_codes(cands, codes)
+        pdf = render(planner.geo, planner.style, planner.meta, cands, rplan)
         pages = page_count(pdf)
         if pages == len(plan["pages"]):
-            return pdf, rplan
+            planner.cands.update(cands)
+            return pdf, rplan, codes
         planner.log.append(f"layout: render had {pages} pages, planned {len(plan['pages'])}; retrying tighter")
         planner.geo = Geometry(**{**planner.geo.__dict__, "safety": planner.geo.safety + 4})
         plan = planner.plan(preferred, templates)

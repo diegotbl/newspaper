@@ -7,6 +7,7 @@ values.
 from __future__ import annotations
 
 import datetime as dt
+import json
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -26,6 +27,7 @@ class EditionContext:
     latitude: float
     longitude: float
     paused_reason: str | None
+    travel_notice: str | None = None   # set when travel detection moved the paper to another city
 
     @property
     def dir(self) -> Path:
@@ -49,6 +51,7 @@ class EditionContext:
             "tomorrow": (self.date + dt.timedelta(days=1)).isoformat(),
             "city": self.city,
             "paused_reason": self.paused_reason,
+            "travel_notice": self.travel_notice,
             "inputs_dir": str(self.inputs.relative_to(ROOT)),
         }
 
@@ -64,14 +67,20 @@ def build_context(cfg: Config, date: dt.date | None = None) -> EditionContext:
     until_t = dt.time.fromisoformat(cfg.module("weather").get("hourly_until_next_day", "10:00"))
     until = dt.datetime.combine(date + dt.timedelta(days=1), until_t, tz)
     city = cfg.location.default_city
+    name, lat, lon, notice = city.name, city.latitude, city.longitude, None
+    travel = EDITIONS_DIR / date.isoformat() / "inputs" / "travel.json"
+    if cfg.location.travel_detection and travel.exists():
+        t = json.loads(travel.read_text(encoding="utf-8"))
+        name, lat, lon, notice = t["city"], t["latitude"], t["longitude"], t.get("notice")
     number = (date - cfg.newspaper.first_edition_date).days + 1
     return EditionContext(
         date=date,
         number=max(number, 1),
         window_start=start,
         hourly_until=until,
-        city=city.name,
-        latitude=city.latitude,
-        longitude=city.longitude,
+        city=name,
+        latitude=lat,
+        longitude=lon,
         paused_reason=cfg.pause_for(date),
+        travel_notice=notice,
     )

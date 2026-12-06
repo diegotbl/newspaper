@@ -61,9 +61,15 @@ class Printing(BaseModel):
     enabled: bool = False
 
 
+class KnownPlace(City):
+    aliases: list[str] = []
+
+
 class Location(BaseModel):
     default_city: City
     travel_detection: bool = False
+    travel_min_km: float = 50          # a city closer than this is not a trip
+    known_places: list[KnownPlace] = []  # cities with fixed coordinates (no geocoding needed)
 
 
 class Layout(BaseModel):

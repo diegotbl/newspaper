@@ -9,9 +9,14 @@ e entregue por e-mail em PDF. A especificação do produto está no Claude Doc
 ```
 tarefa agendada do Claude Code (≈ 04:00)
   ├─ python -m nuntius context          contexto da edição (data, número, janela, pausa)
+  ├─ Claude lê o Google Calendar  ──►   inputs/agenda_raw.json
+  │     ├─ python -m nuntius travel       cidade do dia (viagem) → Tempo e cabeçalho
+  │     └─ python -m nuntius agenda
   ├─ python -m nuntius weather          Tempo: Open-Meteo, hora a hora até 10h de amanhã + 7 dias
   ├─ python -m nuntius quote            Citação: ponto de Caminho que não saiu recentemente
-  ├─ Claude lê o Google Calendar  ──►   inputs/agenda_raw.json ──► python -m nuntius agenda
+  ├─ python -m nuntius weight           Peso (quartas): Google Health API, tendência em kg/semana
+  ├─ Claude lê o Gmail            ──►   inputs/email_raw.json ──► python -m nuntius email
+  ├─ Claude lê a foto da folha    ──►   inputs/votes_raw.json ──► python -m nuntius feedback
   ├─ Claude pesquisa notícias     ──►   inputs/news.json + inputs/editorial.json
   ├─ python -m nuntius build             editor (regras) + Typst (mede, diagrama, confere ≤ 3 páginas)
   ├─ Claude envia o PDF pelo Gmail
@@ -82,3 +87,20 @@ com acesso a escriva.org, `pip install beautifulsoup4 && python scripts/import_c
 Ele grava `data/quotes/caminho.json` (999 pontos, em português). Uso pessoal,
 repositório privado, sem publicar. Até lá o módulo de citação fica de fora da
 edição, sem erro.
+
+## Fase 2
+
+- **Viagem:** a sessão marca `city` nos eventos em outra cidade; `nuntius travel`
+  escolhe a cidade do dia (> 50 km da padrão) e o Tempo e o cabeçalho seguem.
+- **E-mail:** só remetente, assunto e uma linha do que fazer, dos e-mails das
+  últimas 24 h que pedem ação.
+- **Peso:** semanal (quartas), lido do app Google Health pela Google Health API.
+  Configuração única: `scripts/google_health_auth.py` (projeto do Google Cloud
+  em modo pessoal) e três segredos no ambiente da tarefa.
+- **Folha de votos:** no fim do jornal, uma linha por notícia (MORE / LESS /
+  WEAK). Foto por e-mail para si mesmo com o assunto "Nuntius votes".
+  `nuntius feedback` atualiza `state/interests.yaml` (editável à mão).
+- **Recomendação:** a relevância das notícias é ajustada pelo perfil (peso por
+  tema, nota por tag) e os pedidos "more about" viram buscas extras.
+- **Frequências:** `weekdays`, `times_per_week`, `every_days` e o gatilho
+  `exception_relevance`.

@@ -3,7 +3,11 @@
     python -m nuntius context  [--date D]          # what to do today (JSON)
     python -m nuntius weather  [--date D] [--raw-file F]
     python -m nuntius quote    [--date D]
+    python -m nuntius email    [--date D]          # email_raw.json -> email.json
+    python -m nuntius weight   [--date D]          # weight_raw.json -> weight.json (weekly)
+    python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
+    python -m nuntius feedback [--date D]          # votes_raw.json -> state/interests.yaml
     python -m nuntius validate [--date D]          # check every inputs/*.json
     python -m nuntius build    [--date D] [--style S]
     python -m nuntius commit   [--date D] [--sent] # save state after delivery
@@ -26,8 +30,11 @@ def _print(obj) -> None:
 
 
 def cmd_context(cfg, ctx, args) -> int:
+    from .editor import module_due
+    from .feedback import load_profile, profile_summary
     from .state import published_news
     ncfg = cfg.module("news")
+    interests = profile_summary(load_profile(), ctx.date)
     since = ctx.date - dt.timedelta(days=ncfg.get("avoid_repeat_days", 14))
     _print({
         **ctx.as_dict(),
@@ -38,10 +45,17 @@ def cmd_context(cfg, ctx, args) -> int:
             "max_stories": ncfg.get("max_stories", 8),
             "min_stories": ncfg.get("min_stories", 3),
             "topics": ncfg.get("topics", []),
+            "interests": interests,
             "recently_published": [{"title": i["title"], "key": i["key"], "url": i.get("url")}
                                    for i in published_news(since)
                                    if i["date"] != ctx.date.isoformat()],
         },
+        "email_module": {"enabled": module_due(cfg, "email", ctx.date),
+                         "window_hours": cfg.module("email").get("window_hours", 24)},
+        "weight": {"due": module_due(cfg, "weight", ctx.date), "source": cfg.module("weight").get("source"),
+                   "sheet": cfg.module("weight").get("sheet"),
+                   "csv": cfg.module("weight").get("csv")},
+        "votes": {"enabled": cfg.module("votes").get("enabled", False)},
         "delivery": cfg.delivery.model_dump(),
         "printing": cfg.printing.model_dump(),
     })
@@ -64,6 +78,40 @@ def cmd_quote(cfg, ctx, args) -> int:
     return 0
 
 
+def cmd_email(cfg, ctx, args) -> int:
+    from .modules import inbox
+    out = inbox.run(ctx, cfg.module("email"), ctx.inputs / "email_raw.json")
+    out.write(ctx.inputs / "email.json")
+    print(f"email: {out.status} {out.error or ''}".strip())
+    return 0
+
+
+def cmd_weight(cfg, ctx, args) -> int:
+    from .editor import module_due
+    from .modules import weight
+    if not module_due(cfg, "weight", ctx.date):
+        print("weight: not due today")
+        return 0
+    wcfg = cfg.module("weight")
+    raw = ctx.inputs / "weight_raw.json"
+    if wcfg.get("source") == "google_health" and not raw.exists():
+        from .sources import google_health
+        try:
+            since = ctx.date - dt.timedelta(weeks=int(wcfg.get("window_weeks", 8)) + 1)
+            rows = google_health.fetch(since, cfg.schedule.tz)
+            raw.parent.mkdir(parents=True, exist_ok=True)
+            raw.write_text(json.dumps({"measurements": rows}, indent=1), encoding="utf-8")
+        except google_health.NotConfigured as exc:
+            print(f"weight: skipped ({exc})")
+            return 0
+        except Exception as exc:
+            print(f"weight: Google Health failed ({type(exc).__name__}: {exc})")
+    out = weight.run(ctx, wcfg, raw)
+    out.write(ctx.inputs / "weight.json")
+    print(f"weight: {out.status} {out.error or ''}".strip())
+    return 0
+
+
 def cmd_agenda(cfg, ctx, args) -> int:
     from .modules import agenda
     raw = ctx.inputs / "agenda_raw.json"
@@ -73,10 +121,35 @@ def cmd_agenda(cfg, ctx, args) -> int:
     return 0
 
 
+def cmd_travel(cfg, ctx, args) -> int:
+    from . import travel
+    if not cfg.location.travel_detection:
+        print("travel: detection is off (location.travel_detection)")
+        return 0
+    res = travel.run(cfg, ctx.date, ctx.inputs / "agenda_raw.json", ctx.inputs / "travel.json",
+                     lat=args.lat, lon=args.lon)
+    _print(res)
+    return 0
+
+
+RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "votes_raw.json", "email_raw.json"}
+
+
+def cmd_feedback(cfg, ctx, args) -> int:
+    from .context import EDITIONS_DIR
+    from .feedback import apply
+    raw = ctx.inputs / "votes_raw.json"
+    if not raw.exists():
+        print("feedback: no votes_raw.json today (nothing to do)")
+        return 0
+    _print(apply(json.loads(raw.read_text(encoding="utf-8")), EDITIONS_DIR, ctx.date))
+    return 0
+
+
 def cmd_validate(cfg, ctx, args) -> int:
     ok = True
     for path in sorted(ctx.inputs.glob("*.json")):
-        if path.name == "agenda_raw.json":
+        if path.name in RAW_FILES:
             continue
         try:
             if path.name == "editorial.json":
@@ -106,13 +179,14 @@ def cmd_commit(cfg, ctx, args) -> int:
     if rec.get("quote"):
         state.record_quote(ctx.date, rec["quote"]["book"], rec["quote"]["number"])
     state.record_edition({"date": rec["date"], "number": rec["number"], "pages": rec["pages"],
-                          "template": rec["template"], "errors": rec["errors"], "sent": args.sent})
+                          "template": rec["template"], "errors": rec["errors"], "sent": args.sent,
+                          "modules": rec.get("modules", [])})
     print(f"state saved for {ctx.date} ({len(rec['stories'])} stories)")
     return 0
 
 
 COMMANDS = {
-    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda,
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "feedback": cmd_feedback, "email": cmd_email,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 
@@ -125,6 +199,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--raw-file", type=lambda s: __import__("pathlib").Path(s), help="weather: use a saved Open-Meteo response")
     p.add_argument("--style", help="build: font set (classic, victorian, telegraph)")
     p.add_argument("--template", help="build: force a front template (lead, trio)")
+    p.add_argument("--lat", type=float, help="travel: latitude of the detected city (if geocoding is blocked)")
+    p.add_argument("--lon", type=float, help="travel: longitude of the detected city")
     p.add_argument("--sent", action="store_true", help="commit: the e-mail was sent")
     args = p.parse_args(argv)
     cfg = load_config(args.config)

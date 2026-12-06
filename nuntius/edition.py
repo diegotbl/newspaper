@@ -14,7 +14,9 @@ from .editor import Planner, make_edition, module_due, select_stories, story_key
 from .layout import Geometry
 from .modules.weather import summary_line
 
-MODULE_LABELS = {"news": "News", "weather": "Weather", "agenda": "Agenda", "quote": "Quote"}
+MODULE_LABELS = {"news": "News", "weather": "Weather", "agenda": "Agenda", "email": "E-mail",
+                 "weight": "Weight", "quote": "Quote"}
+EXTRAS = ("email", "weight")   # full-width blocks after the agenda, in this order
 
 
 def roman(n: int) -> str:
@@ -45,7 +47,7 @@ def plan_item_ids(plan: dict) -> set[str]:
 def load_inputs(ctx: EditionContext) -> tuple[dict[str, ModuleOutput], list[str]]:
     outputs: dict[str, ModuleOutput] = {}
     errors: list[str] = []
-    for name in ("weather", "agenda", "news", "quote"):
+    for name in MODULE_LABELS:
         path = ctx.inputs / f"{name}.json"
         if not path.exists():
             continue
@@ -63,6 +65,29 @@ def load_editorial(ctx: EditionContext) -> Editorial:
     return Editorial()
 
 
+VOTE_TITLE_CHARS = 44   # one line in half the page width
+
+
+def clip(text: str, n: int) -> str:
+    return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def votes_candidate(cfg: Config, ctx: EditionContext, stories: list[Candidate]) -> Candidate | None:
+    """The vote sheet at the end of the paper: one line per printed story (see feedback.py)."""
+    vcfg = cfg.module("votes")
+    if not stories or not vcfg.get("enabled", False):
+        return None
+    from .feedback import receipt_line
+    from .state import feedback_log
+    today = [r for r in feedback_log() if r.get("applied_on") == ctx.date.isoformat() and r.get("votes") is not None]
+    receipt = " ".join(receipt_line(r) for r in today) or None
+    rows = [{"id": c.id, "code": "00", "title": clip(c.title, VOTE_TITLE_CHARS), "topic": c.topic or ""}
+            for c in stories]
+    return Candidate(id="votes", module="votes", kind="votes", title="Your votes",
+                     data={"stories": rows, "edition": ctx.number, "receipt": receipt},
+                     relevance=1.0, reason="reader feedback")
+
+
 def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: str | None = None) -> dict:
     log: list[str] = []
     outputs, errors = load_inputs(ctx)
@@ -71,11 +96,16 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
 
     def first(module: str) -> Candidate | None:
         out = outputs.get(module)
-        if not out or out.status != "ok" or not out.candidates or not module_due(cfg, module, ctx.date):
+        if not out or out.status != "ok" or not out.candidates:
+            return None
+        if not module_due(cfg, module, ctx.date, out.candidates[0]):
+            log.append(f"{module}: not due today (frequency)")
             return None
         return out.candidates[0]
 
-    for name in ("weather", "agenda", "news"):
+    for name in MODULE_LABELS:
+        if not module_due(cfg, name, ctx.date):
+            continue
         out = outputs.get(name)
         if cfg.module(name).get("required") and (out is None or out.status != "ok"):
             why = out.error if out and out.error else "no data"
@@ -84,6 +114,8 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
 
     stories = select_stories(cfg, ctx, outputs.get("news"), editorial, log)
     weather, agenda, quote = first("weather"), first("agenda"), first("quote")
+    extras = [c for c in (first(n) for n in EXTRAS) if c]
+    votes = votes_candidate(cfg, ctx, stories)
 
     md = EditionMetadata()
     for out in outputs.values():
@@ -91,7 +123,8 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
             if v:
                 setattr(md, k, v)
 
-    present = [n for n, c in (("news", stories), ("weather", weather), ("agenda", agenda), ("quote", quote)) if c]
+    present = [n for n, c in (("news", stories), ("weather", weather), ("agenda", agenda),
+                              *[(c.module, c) for c in extras], ("quote", quote)) if c]
     years = ctx.date.year - cfg.newspaper.first_edition_date.year + 1
     meta = {
         "name": cfg.newspaper.name,
@@ -107,18 +140,24 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "right_ear_top": "Today's weather",
         "right_ear": summary_line(weather.data) if weather else "—",
     }
-    if md.travel_notice:
-        meta["summary"] = (md.travel_notice + " " + (meta["summary"] or "")).strip()
-    cands = {c.id: c.model_dump(exclude_none=True) for c in [*stories, weather, agenda, quote] if c}
+    notice = md.travel_notice or ctx.travel_notice
+    if notice:
+        meta["summary"] = (notice + " " + (meta["summary"] or "")).strip()
+    cands = {c.id: c.model_dump(exclude_none=True) for c in [*stories, weather, agenda, *extras, votes, quote] if c}
+    for c in stories:
+        cands[c.id]["code"] = "00"   # placeholder while measuring; numbered after planning
 
     geo = Geometry()
     style = style or cfg.layout.style
-    planner = Planner(geo, style, meta, cands, stories, weather, agenda, quote, cfg.layout.max_pages)
-    pdf, plan = make_edition(planner, template or editorial.template, cfg.layout.front_templates)
+    planner = Planner(geo, style, meta, cands, stories, weather, agenda, quote, cfg.layout.max_pages,
+                      extras=[*extras, votes] if votes else extras)
+    pdf, plan, codes = make_edition(planner, template or editorial.template, cfg.layout.front_templates)
     log.extend(planner.log)
 
     printed_ids = plan_item_ids(plan)
     printed_stories = [c for c in stories if c.id in printed_ids]
+    printed_modules = sorted({c.module for c in [weather, agenda, *extras, quote] if c and c.id in printed_ids}
+                             | ({"news"} if printed_stories else set()))
 
     ctx.dir.mkdir(parents=True, exist_ok=True)
     pdf_path = ctx.dir / f"nuntius-aurorae-{ctx.date.isoformat()}.pdf"
@@ -132,8 +171,10 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "pages": len(plan["pages"]),
         "pdf": str(pdf_path),
         "sha256": hashlib.sha256(pdf).hexdigest(),
-        "stories": [{"id": c.id, "key": story_key(c), "title": c.title,
+        "stories": [{"id": c.id, "key": story_key(c), "title": c.title, "code": codes.get(c.id),
+                     "topic": c.topic, "tags": c.tags,
                      "url": c.sources[0].url if c.sources else None} for c in printed_stories],
+        "modules": printed_modules,
         "quote": quote.data if quote and quote.id in printed_ids else None,
         "errors": errors,
         "log": log,
