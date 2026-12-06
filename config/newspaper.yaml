@@ -65,6 +65,14 @@ modules:
       - {name: "Intenções de oração", role: intentions, enabled: true}
       - {name: "Aniversários", role: birthdays, enabled: true}   # primary calendar BIRTHDAY events
       - {name: "Feriados no Brasil", role: holidays, enabled: true}
+  email:
+    enabled: true
+    required: false
+    frequency: daily
+    window_hours: 24
+    # Never printed (regular expressions, case-insensitive). The vote-sheet photos are not tasks.
+    ignore_senders: []
+    ignore_subjects: ["^nuntius votes"]
   weight:
     enabled: true
     required: false

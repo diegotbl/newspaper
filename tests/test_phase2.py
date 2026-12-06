@@ -83,3 +83,28 @@ def test_votes_update_profile_and_ranking(cfg, ctx):
     assert "1 weak" in feedback.receipt_line(r)
     assert feedback.adjusted_relevance(0.8, "church", church["tags"], p) < 0.8
     assert by_code  # codes exist
+
+
+def test_email_rules(ctx, cfg):
+    from nuntius.modules import inbox
+    raw = {"checked": 20, "items": [
+        {"from": "Newsletter", "subject": "Weekly digest", "action": "Nothing"},
+        {"from": "Ana", "subject": "Contrato 📄", "action": "Review and reply", "received": "2026-12-05T18:20:00-03:00"},
+        {"from": "Banco", "subject": "Fatura vence amanhã", "action": "Pay the bill", "priority": "high",
+         "received": "2026-12-05T08:00:00-03:00", "due": "Mon 7"},
+        {"from": "Diego", "subject": "Nuntius votes", "action": "Read votes"},
+    ]}
+    d = inbox.build(raw, ctx, {"ignore_senders": ["^newsletter$"], "ignore_subjects": ["^nuntius votes"]})
+    assert [i["from"] for i in d["items"]] == ["Banco", "Ana"]
+    assert d["items"][1]["subject"] == "Contrato" and d["items"][1]["received"] == "Sat 18:20"
+    assert d["others"] == 18
+
+
+def test_edition_with_email(ctx, cfg):
+    from nuntius.modules import inbox
+    prepare(ctx, cfg)
+    (ctx.inputs / "email_raw.json").write_text(json.dumps({"checked": 5, "items": [
+        {"from": f"Sender {k}", "subject": f"Subject {k}", "action": "Reply"} for k in range(4)]}))
+    inbox.run(ctx, cfg.module("email"), ctx.inputs / "email_raw.json").write(ctx.inputs / "email.json")
+    rec = build(cfg, ctx)
+    assert "email" in rec["modules"] and rec["pages"] <= 3

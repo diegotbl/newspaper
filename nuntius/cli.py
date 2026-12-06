@@ -3,6 +3,7 @@
     python -m nuntius context  [--date D]          # what to do today (JSON)
     python -m nuntius weather  [--date D] [--raw-file F]
     python -m nuntius quote    [--date D]
+    python -m nuntius email    [--date D]          # email_raw.json -> email.json
     python -m nuntius weight   [--date D]          # weight_raw.json -> weight.json (weekly)
     python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
@@ -70,6 +71,14 @@ def cmd_quote(cfg, ctx, args) -> int:
     return 0
 
 
+def cmd_email(cfg, ctx, args) -> int:
+    from .modules import inbox
+    out = inbox.run(ctx, cfg.module("email"), ctx.inputs / "email_raw.json")
+    out.write(ctx.inputs / "email.json")
+    print(f"email: {out.status} {out.error or ''}".strip())
+    return 0
+
+
 def cmd_weight(cfg, ctx, args) -> int:
     from .editor import module_due
     from .modules import weight
@@ -102,7 +111,7 @@ def cmd_travel(cfg, ctx, args) -> int:
     return 0
 
 
-RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "votes_raw.json"}
+RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "votes_raw.json", "email_raw.json"}
 
 
 def cmd_feedback(cfg, ctx, args) -> int:
@@ -156,7 +165,7 @@ def cmd_commit(cfg, ctx, args) -> int:
 
 
 COMMANDS = {
-    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "feedback": cmd_feedback,
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "feedback": cmd_feedback, "email": cmd_email,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 
