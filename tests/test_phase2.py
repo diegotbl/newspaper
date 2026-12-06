@@ -108,3 +108,21 @@ def test_edition_with_email(ctx, cfg):
     inbox.run(ctx, cfg.module("email"), ctx.inputs / "email_raw.json").write(ctx.inputs / "email.json")
     rec = build(cfg, ctx)
     assert "email" in rec["modules"] and rec["pages"] <= 3
+
+
+def test_google_health_parsing(cfg):
+    from nuntius.sources import google_health as gh
+    pts = [{"weight": {"weightGrams": "71234"}, "sampleTime": {"physicalTime": "2026-12-05T09:10:00Z",
+                                                               "utcOffset": "-10800s"}},
+           {"weight": {"weightGrams": 70900}, "sampleTime": {"civilTime": {"date": "2026-12-04"}}},
+           {"nothing": 1}]
+    rows = gh.parse_points(pts, cfg.schedule.tz)
+    assert rows == [{"date": "2026-12-05", "kg": 71.23}, {"date": "2026-12-04", "kg": 70.9}]
+
+
+def test_weight_without_google_health_is_skipped(cfg, ctx, monkeypatch, capsys):
+    from nuntius import cli
+    for k in ("GOOGLE_HEALTH_CLIENT_ID", "GOOGLE_HEALTH_CLIENT_SECRET", "GOOGLE_HEALTH_REFRESH_TOKEN"):
+        monkeypatch.delenv(k, raising=False)
+    cli.main(["weight", "--date", "2026-12-09"])
+    assert "skipped" in capsys.readouterr().out

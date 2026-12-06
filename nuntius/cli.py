@@ -30,6 +30,7 @@ def _print(obj) -> None:
 
 
 def cmd_context(cfg, ctx, args) -> int:
+    from .editor import module_due
     from .feedback import load_profile, profile_summary
     from .state import published_news
     ncfg = cfg.module("news")
@@ -49,6 +50,12 @@ def cmd_context(cfg, ctx, args) -> int:
                                    for i in published_news(since)
                                    if i["date"] != ctx.date.isoformat()],
         },
+        "email_module": {"enabled": module_due(cfg, "email", ctx.date),
+                         "window_hours": cfg.module("email").get("window_hours", 24)},
+        "weight": {"due": module_due(cfg, "weight", ctx.date), "source": cfg.module("weight").get("source"),
+                   "sheet": cfg.module("weight").get("sheet"),
+                   "csv": cfg.module("weight").get("csv")},
+        "votes": {"enabled": cfg.module("votes").get("enabled", False)},
         "delivery": cfg.delivery.model_dump(),
         "printing": cfg.printing.model_dump(),
     })
@@ -85,7 +92,21 @@ def cmd_weight(cfg, ctx, args) -> int:
     if not module_due(cfg, "weight", ctx.date):
         print("weight: not due today")
         return 0
-    out = weight.run(ctx, cfg.module("weight"), ctx.inputs / "weight_raw.json")
+    wcfg = cfg.module("weight")
+    raw = ctx.inputs / "weight_raw.json"
+    if wcfg.get("source") == "google_health" and not raw.exists():
+        from .sources import google_health
+        try:
+            since = ctx.date - dt.timedelta(weeks=int(wcfg.get("window_weeks", 8)) + 1)
+            rows = google_health.fetch(since, cfg.schedule.tz)
+            raw.parent.mkdir(parents=True, exist_ok=True)
+            raw.write_text(json.dumps({"measurements": rows}, indent=1), encoding="utf-8")
+        except google_health.NotConfigured as exc:
+            print(f"weight: skipped ({exc})")
+            return 0
+        except Exception as exc:
+            print(f"weight: Google Health failed ({type(exc).__name__}: {exc})")
+    out = weight.run(ctx, wcfg, raw)
     out.write(ctx.inputs / "weight.json")
     print(f"weight: {out.status} {out.error or ''}".strip())
     return 0

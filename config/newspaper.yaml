@@ -72,15 +72,17 @@ modules:
     window_hours: 24
     # Never printed (regular expressions, case-insensitive). The vote-sheet photos are not tasks.
     ignore_senders: []
-    ignore_subjects: ["^nuntius votes"]
+    ignore_subjects: ["^nuntius votes", "^nuntius aurorae"]
   weight:
     enabled: true
     required: false
     frequency: {weekdays: [wed]}   # weekly, on Wednesdays
     window_weeks: 8
-    # Source: the session copies the weighings into inputs/weight_raw.json
-    # (see prompts/daily-edition.md). `sheet` is the Google Sheet to read;
-    # `csv` (date,kg) is an alternative inside the repository.
+    # Source: google_health reads the Google Health app through its API
+    # (one-time setup: scripts/google_health_auth.py; without credentials the
+    # module is skipped quietly). Alternatives: `sheet` (Google Sheet read by
+    # the session) or `csv` (date,kg) inside the repository.
+    source: google_health
     sheet: null                    # e.g. {id: "<spreadsheet id>", range: "Peso!A:B"}
     csv: null
     goal:                          # lean bulk: the alert fires when the trend is flat or down
