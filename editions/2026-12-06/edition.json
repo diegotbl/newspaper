@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-06",
+  "number": 1,
+  "built_at": "2026-12-06T06:48:31.466376+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-06/nuntius-aurorae-2026-12-06.pdf",
+  "sha256": "67bce208561e996ae2c9359249d794b83fc783bdaaf937667149d9f0288529bd",
+  "stories": [
+    {
+      "id": "iran-araghchi-doha-us-goals-failed",
+      "key": "https-www-aljazeera-com-news-2026-12-5-irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution",
+      "title": "Araghchi Says US War Goals Failed, Calls for Negotiated Solution",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "usa",
+        "hormuz",
+        "diplomacy"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution"
+    },
+    {
+      "id": "israel-eisenkot-coalition-deadline",
+      "key": "https-www-aljazeera-com-news-2026-12-5-december-6-deadline-looms-for-israels-government-where-do-things-stand",
+      "title": "Eisenkot's Mandate to Form Israel's Government Expires Tonight",
+      "code": "4",
+      "topic": "geopolitics",
+      "tags": [
+        "israel",
+        "netanyahu",
+        "elections"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+    },
+    {
+      "id": "russia-strikes-ukraine-dec-5",
+      "key": "https-www-aljazeera-com-news-2026-12-5-two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+      "title": "Russian Strikes Kill at Least 12 Across Ukraine",
+      "code": "5",
+      "topic": "world",
+      "tags": [
+        "ukraine",
+        "russia",
+        "kyiv"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    },
+    {
+      "id": "brazil-stf-sentencing-law-bolsonaro",
+      "key": "https-www-aljazeera-com-news-2026-12-5-brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence",
+      "title": "Supreme Court Weighs Law That Could Cut Bolsonaro's Sentence",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "brazil",
+        "bolsonaro",
+        "supreme-court"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence"
+    },
+    {
+      "id": "eastern-patriarchs-removed-syriac-armenian",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians-html",
+      "title": "Synods Remove Syriac and Armenian Catholic Patriarchs; Pope Assents",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "vatican",
+        "pope-leo",
+        "eastern-churches"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html"
+    },
+    {
+      "id": "oil-prices-slide-surplus-forecasts",
+      "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-slide-despite-escalating-attacks-on-gulf-energy-infrastructure-html",
+      "title": "Oil Slides Despite Gulf Attacks as Banks Forecast 2027 Glut",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "brent",
+        "hormuz"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
+    },
+    {
+      "id": "synod-ecclesial-assembly-2029",
+      "key": "https-www-vaticannews-va-en-vatican-city-news-2026-12-synod-synodality-ecclesial-assembly-january-february-2029-html",
+      "title": "Synod's Ecclesial Assembly Moved to Early 2029",
+      "code": "7",
+      "topic": "church",
+      "tags": [
+        "vatican",
+        "synod"
+      ],
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "weather"
+  ],
+  "quote": null,
+  "errors": [],
+  "log": [
+    "Iran lead combines Araghchi's Doha remarks with the F-16 crash; IRGC tanker claim flagged as unverified.",
+    "Church: two Vatican News items from Dec 4 (no newer Church news found).",
+    "Left out: Gambia election (results pending), Mangione sentencing, Waltz appointment.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: shrank to {'news': 'short', 'weather': 'short', 'agenda': 'short'} to save a page",
+    "layout: shrank to {'news': 'short', 'weather': 'short', 'agenda': 'short'} to save a page",
+    "layout: template 'lead', sizes {'news': 'short', 'weather': 'short', 'agenda': 'short'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 1 — Sunday, December 6, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "brief",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "iran-araghchi-doha-us-goals-failed",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "brazil-stf-sentencing-law-bolsonaro",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "eastern-patriarchs-removed-syriac-armenian",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "israel-eisenkot-coalition-deadline",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "russia-strikes-ukraine-dec-5",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "oil-prices-slide-surplus-forecasts",
+                    "size": "short",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "news-header",
+              "title": "More News",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "synod-ecclesial-assembly-2029",
+                    "size": "short",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              },
+              {
+                "items": []
+              },
+              {
+                "items": []
+              }
+            ],
+            "widths": [
+              "col",
+              "col",
+              "col"
+            ],
+            "_nogap": true
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "short",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "short",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "short",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "votes",
+              "id": "votes",
+              "size": "short",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.159742559350057,
+    "dropped": [],
+    "sizes": {
+      "news": "short",
+      "weather": "short",
+      "agenda": "short"
+    }
+  }
+}

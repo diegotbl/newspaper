@@ -1,0 +1,82 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-06T06:46:31.747540Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "4 out of the routine today, starting 09:00 with [TIF] Cocada."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "09:00",
+            "end": "10:15",
+            "title": "[TIF] Cocada",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:15",
+            "end": "12:35",
+            "title": "[TIF] Caldinho (sem o camarão)",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:00",
+            "end": "16:15",
+            "title": "[TIF] Escondidinho: purê, recheio e montagem",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:15",
+            "end": "16:30",
+            "title": "[TIF] Teste do maçarico na cocada",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "12:00",
+            "end": "12:30",
+            "title": "[TIF] Descongelar camarão e separar o que levar",
+            "note": null,
+            "prep": "Keep ice or ice packs in the freezer tonight for tomorrow's cool box",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Cooperadores",
+          "Parte financeira da Obra"
+        ],
+        "birthdays": [],
+        "holidays": [],
+        "tomorrow_all_day": [],
+        "hidden_routine": 14
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": []
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Second Sunday of Advent",
+    "liturgical_notes": [
+      "St Nicholas (optional memorial, omitted)",
+      "Novena to the Immaculate Conception (day 7)"
+    ]
+  }
+}

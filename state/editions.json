@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-12-06",
+    "number": 1,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "weather"
+    ]
+  }
+]

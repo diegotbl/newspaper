@@ -1,0 +1,198 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-06T07:10:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "iran-araghchi-doha-us-goals-failed",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Iran",
+   "title": "Araghchi Says US War Goals Failed, Calls for Negotiated Solution",
+   "deck": "Iran's foreign minister spoke at the Doha Forum as a US F-16 went down near the Strait of Hormuz.",
+   "body": {
+    "short": "Iranian Foreign Minister Abbas Araghchi told the Doha Forum on Saturday that Washington had failed to achieve its war goals and that \"there is only a negotiated solution.\"",
+    "medium": "Iranian Foreign Minister Abbas Araghchi told the Doha Forum in Qatar on Saturday that the United States had failed to achieve the goals it set when it and Israel attacked Iran in February: regime change, unconditional surrender and Iran's disintegration. \"There is only a negotiated solution,\" he said, naming distrust of Washington as the main obstacle.\n\nOn Friday a US F-16 went down near the Strait of Hormuz. Central Command said the pilot was rescued after ejecting near the coast of Oman and the cause is under investigation.",
+    "long": "Iranian Foreign Minister Abbas Araghchi told the Doha Forum in Qatar on Saturday that the United States had failed to achieve the goals President Donald Trump set when the US and Israel attacked Iran in February: regime change, unconditional surrender and the country's disintegration. Neither force nor sanctions could end the conflict, he said. \"There is only a negotiated solution.\"\n\nAraghchi named Tehran's lack of trust in Washington as the biggest obstacle, accused the administration of violating the Islamabad memorandum of understanding and the 2015 nuclear deal, and said Iran was not considering leaving the Non-Proliferation Treaty. Asked about strikes on Gulf states, he said Iran had targeted US military installations there. He called for a new regional security arrangement, saying the US-centred one had failed.\n\nOn Friday a US F-16 went down near the Strait of Hormuz. Central Command said the pilot was rescued after an emergency ejection near the coast of Oman and the cause is under investigation; Trump said the pilot was \"in good shape\". Iran's military claimed, without verification, that the jet was downed by friendly fire. Al Jazeera also reported a Revolutionary Guards claim that five tankers were ablaze in Hormuz; it could not be independently verified."
+   },
+   "relevance": 0.92,
+   "reason": "The Iran war drives the Gulf, shipping and oil; first-hand statement from Iran's foreign minister.",
+   "tags": [
+    "iran",
+    "usa",
+    "hormuz",
+    "diplomacy"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+    }
+   ]
+  },
+  {
+   "id": "israel-eisenkot-coalition-deadline",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Israel",
+   "title": "Eisenkot's Mandate to Form Israel's Government Expires Tonight",
+   "body": {
+    "short": "Gadi Eisenkot's mandate to form a government expires at midnight on Sunday. His bloc holds 48 of 120 seats; Israeli media reported he will tell President Herzog he has formed one.",
+    "medium": "Gadi Eisenkot's mandate from President Isaac Herzog to form a government expires at midnight on Sunday. Israeli media reported he plans to tell Herzog he has formed one, without seeking an extension, and put it to a Knesset vote next week even without a majority.\n\nHis bloc holds 48 of the 120 seats, against 53 for Benjamin Netanyahu, who remains caretaker prime minister. Eisenkot is courting the ultra-Orthodox UTJ and the Arab-led Ra'am; conscription of ultra-Orthodox men is the main sticking point.",
+    "long": "Gadi Eisenkot's mandate from President Isaac Herzog to form a government expires at midnight on Sunday. Israeli media reported he plans to tell Herzog he has formed one, without seeking a two-week extension, and to put it to a Knesset vote the following week even without a majority.\n\nEisenkot's bloc holds 48 of the 120 seats, against 53 for Benjamin Netanyahu, who remains caretaker prime minister; Arab-led parties hold a record 19. Eisenkot has deals with Yisrael Beiteinu, the Democrats and the Bennett-Lapid alliance but remains 13 seats short. He rejected Netanyahu's offer of a rotating premiership. He is courting the ultra-Orthodox UTJ (7 seats) and the Arab-led Ra'am (8); conscription of ultra-Orthodox men is the main sticking point.\n\nA \"national emergency government\" would need only more votes for than against, so abstentions could carry it. If he fails, Herzog can hand the task to another lawmaker, most likely Netanyahu, for 28 days; failing that, elections would follow within about 90 days."
+   },
+   "relevance": 0.78,
+   "reason": "Deadline falls today; decides who governs Israel during the Iran war.",
+   "tags": [
+    "israel",
+    "netanyahu",
+    "elections"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+    }
+   ]
+  },
+  {
+   "id": "russia-strikes-ukraine-dec-5",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Ukraine",
+   "title": "Russian Strikes Kill at Least 12 Across Ukraine",
+   "body": {
+    "short": "Russian missiles, drones and a glide bomb killed at least 12 people across Ukraine from Friday evening to Saturday, including four in Kyiv and Kaniv and four in Zaporizhzhia.",
+    "medium": "Russian attacks killed at least 12 people across Ukraine from Friday evening to Saturday. Ballistic missiles hit Kyiv and Kaniv, killing at least four; a strike on Zaporizhzhia killed four more, the regional governor said.\n\nPresident Volodymyr Zelenskyy said Russia fired 25 cruise missiles, all shot down, and 123 long-range drones, and asked for more Patriot missiles. A dam carrying Kaniv's only road across the Dnipro was damaged and traffic was suspended.",
+    "long": "Russian attacks killed at least 12 people across Ukraine from Friday evening to Saturday. Ballistic missiles struck Kyiv and Kaniv, killing at least four. A Saturday afternoon strike on Zaporizhzhia killed four, and a glide bomb killed two in the front-line village of Balabyne, governor Mykhailo Semikin said. One person died in Rivne and one in Izium.\n\nPresident Volodymyr Zelenskyy said Moscow fired 25 cruise missiles, all shot down, and 123 long-range drones, most of them neutralised. \"We need Patriot missiles so that we have the opportunity to protect lives,\" he said. In Cherkasy region, a dam carrying Kaniv's only road across the Dnipro was damaged and traffic was suspended.\n\nRussia's defence ministry said it carried out \"a massive strike\" on military-industrial, transport and energy targets, and that it downed 92 Ukrainian drones. US-led peace efforts remain deadlocked."
+   },
+   "relevance": 0.72,
+   "reason": "Largest attack wave of the week; winter campaign on energy.",
+   "tags": [
+    "ukraine",
+    "russia",
+    "kyiv"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    }
+   ]
+  },
+  {
+   "id": "brazil-stf-sentencing-law-bolsonaro",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Brazil",
+   "title": "Supreme Court Weighs Law That Could Cut Bolsonaro's Sentence",
+   "body": {
+    "short": "Five of ten Supreme Court justices backed a law changing sentencing for coup-related crimes, one short of a majority. The online session runs until December 15.",
+    "medium": "Brazil's Supreme Court is reviewing a law, passed by Congress in May over President Lula's veto, under which people convicted of coup-related crimes would serve only the sentence for the most serious offence instead of the sum of all terms. On Friday five of the ten justices voted to uphold it; six are needed.\n\nThe online session runs until December 15. Jair Bolsonaro, sentenced to 27 years and three months, would not benefit automatically: judges would have to rule on each request.",
+    "long": "Brazil's Supreme Court is reviewing a law, passed by Congress in May over President Luiz Inácio Lula da Silva's veto, that changes how sentences are calculated for attempting a coup and other crimes against democratic rule. Judges would impose only the sentence for the most serious offence instead of adding the terms together. The law is suspended pending the review.\n\nOn Friday five of the ten justices voted to uphold it; six votes are needed for a majority. The case is being heard in an online session running until December 15, and any justice can request an in-person hearing, which could delay the decision.\n\nThe ruling affects hundreds of people convicted over the January 2023 attacks on government buildings. Former president Jair Bolsonaro, 71, sentenced in September 2025 to 27 years and three months and now under house arrest for health reasons, would not benefit automatically: judges would have to assess each request."
+   },
+   "relevance": 0.7,
+   "reason": "Home-country politics; a majority is one vote away.",
+   "tags": [
+    "brazil",
+    "bolsonaro",
+    "supreme-court"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence"
+    }
+   ]
+  },
+  {
+   "id": "eastern-patriarchs-removed-syriac-armenian",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Eastern Churches",
+   "title": "Synods Remove Syriac and Armenian Catholic Patriarchs; Pope Assents",
+   "body": {
+    "short": "The synods of the Syriac and Armenian Catholic Churches voted to remove their patriarchs, and Pope Leo XIV gave his assent. Both sees are now vacant.",
+    "medium": "The Synods of Bishops of the Syriac Catholic and Armenian Catholic Churches voted to remove their patriarchs, Ignace Youssif III Younan and Raphaël Bedros XXI Minassian, by well over the required two-thirds. Pope Leo XIV gave his assent after confirming the votes were free and the procedure correct.\n\nThe Dicastery for the Eastern Churches said a serious breakdown between patriarchs and synods had made governance \"objectively unworkable\". Both had declined to resign. Administrators will govern until new patriarchs are elected.",
+    "long": "The Synods of Bishops of the Syriac Catholic and Armenian Catholic Churches voted to remove their patriarchs, Vatican News reported on Friday. Ignace Youssif III Younan had led the Patriarchate of Antioch of the Syrians since 2009; Raphaël Bedros XXI Minassian had led the Patriarchate of Cilicia of the Armenians since 2021. Both votes passed by well over the two-thirds required by canon law.\n\nThe Dicastery for the Eastern Churches said years of difficulty and a serious breakdown in relations between each patriarch and his synod had made governance \"objectively unworkable\". Both patriarchs declined requests to resign and were given the chance to defend themselves. The synods acted under the motu proprio Mutua concordia of August 29, which gave synods more responsibility when communion is gravely compromised.\n\nPope Leo XIV gave his assent after confirming that the votes were free and the procedures correct. Administrators will govern both sees until new patriarchs are elected."
+   },
+   "relevance": 0.66,
+   "reason": "Unprecedented use of the new Eastern canon law; two patriarchates vacant.",
+   "tags": [
+    "vatican",
+    "pope-leo",
+    "eastern-churches"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html"
+    }
+   ]
+  },
+  {
+   "id": "synod-ecclesial-assembly-2029",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Synod",
+   "title": "Synod's Ecclesial Assembly Moved to Early 2029",
+   "body": {
+    "short": "The Synod's General Secretariat moved the Ecclesial Assembly from October 2028 to January 24–February 4, 2029, to give local Churches more time to prepare.",
+    "medium": "The General Secretariat of the Synod of Bishops announced on Friday that the Ecclesial Assembly, planned for October 2028, will take place from January 24 to February 4, 2029, to give local Churches more time to prepare.\n\nThe assembly will evaluate how the Synod's Final Document has been received. Diocesan assemblies remain set for the first half of 2027 and continental ones for the first half of 2028.",
+    "long": "The General Secretariat of the Synod of Bishops announced on Friday that the Ecclesial Assembly, planned for October 2028, will take place from Wednesday January 24 to Sunday February 4, 2029. The delay gives local Churches, eparchies and national and continental bodies more time to prepare.\n\nThe assembly will evaluate how the Final Document of the Synod, \"For a Synodal Church: Communion, Participation, Mission\", has been received and put into practice. Its conclusions will be presented to the Pope.\n\nThe rest of the timetable is unchanged: diocesan and eparchial assemblies in the first half of 2027, episcopal conferences and other bodies in the second half, and continental assemblies in the first half of 2028."
+   },
+   "relevance": 0.45,
+   "reason": "Calendar change for the synodal process.",
+   "tags": [
+    "vatican",
+    "synod"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html"
+    }
+   ]
+  },
+  {
+   "id": "oil-prices-slide-surplus-forecasts",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Slides Despite Gulf Attacks as Banks Forecast 2027 Glut",
+   "body": {
+    "short": "Brent fell to about $92 a barrel on Friday despite Hormuz tanker incidents, as Macquarie forecast a 3 million barrel-a-day surplus in 2027.",
+    "medium": "Brent fell to about $92 a barrel in early Asian trade on Friday, down from a mid-week peak of $96.55, and WTI to $83.52, despite reports of tankers hitting mines in Hormuz and Houthi attacks on Saudi energy sites. US crude stocks rose 3.3 million barrels in the week to November 27.\n\nMacquarie forecast a 3 million barrel-a-day surplus in 2027 and cut its Brent forecast to $78. Rystad said the surplus could reach 5 million.",
+    "long": "Brent crude fell to $91.99 a barrel in early Asian trade on Friday, down from a mid-week peak of $96.55, and WTI to $83.52 from over $88 on Wednesday, OilPrice.com reported, despite reports of tankers hitting mines in the Strait of Hormuz and Houthi attacks on Saudi energy infrastructure. US crude inventories rose 3.3 million barrels in the week to November 27, the fourth weekly increase in a row, and ANZ said investors were trimming positions before the weekend.\n\nMacquarie said global supply could exceed demand by about 3 million barrels a day in 2027 and cut its 2027 Brent forecast to $78 from $82. Rystad Energy said the surplus could reach 5 million barrels a day; Goldman Sachs has warned of 2 million. All these forecasts assume no major escalation in the Middle East."
+   },
+   "relevance": 0.62,
+   "reason": "Oil price moves against the war headlines; key for commodity markets.",
+   "tags": [
+    "oil",
+    "brent",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html"
+    }
+   ]
+  }
+ ]
+}
