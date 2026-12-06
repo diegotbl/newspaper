@@ -115,3 +115,23 @@ def test_multi_day_all_day_event_counts_today(ctx):
                        "start": "2026-11-30", "end": "2026-12-09", "all_day": True}]}
     _, md = agenda.build(raw, ctx, routine=[])
     assert md.liturgical_day == "Novena à Imaculada"
+
+
+def test_frequency_rules(cfg):
+    from nuntius.editor import module_due
+    from nuntius.contract import Candidate, Body
+    wed, thu = dt.date(2026, 12, 9), dt.date(2026, 12, 10)
+    cfg.modules["weight"] = {"enabled": True, "frequency": {"weekdays": ["wed"]}, "exception_relevance": 0.9}
+    assert module_due(cfg, "weight", wed, history=[])
+    assert not module_due(cfg, "weight", thu, history=[])
+    hot = Candidate(id="weight", module="weight", kind="weight", title="W", data={}, relevance=0.95)
+    assert module_due(cfg, "weight", thu, hot, history=[])
+    hist = [{"date": "2026-12-07", "modules": ["dollar"]}, {"date": "2026-12-08", "modules": ["dollar"]}]
+    cfg.modules["dollar"] = {"frequency": {"times_per_week": 2}}
+    assert not module_due(cfg, "dollar", wed, history=hist)
+    assert module_due(cfg, "dollar", dt.date(2026, 12, 14), history=hist)  # new week
+    cfg.modules["dollar"] = {"frequency": {"every_days": 3}}
+    assert not module_due(cfg, "dollar", dt.date(2026, 12, 10), history=hist)
+    assert module_due(cfg, "dollar", dt.date(2026, 12, 11), history=hist)
+    cfg.modules["dollar"]["enabled"] = False
+    assert not module_due(cfg, "dollar", dt.date(2026, 12, 11), history=hist)

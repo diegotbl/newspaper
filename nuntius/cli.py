@@ -121,7 +121,8 @@ def cmd_commit(cfg, ctx, args) -> int:
     if rec.get("quote"):
         state.record_quote(ctx.date, rec["quote"]["book"], rec["quote"]["number"])
     state.record_edition({"date": rec["date"], "number": rec["number"], "pages": rec["pages"],
-                          "template": rec["template"], "errors": rec["errors"], "sent": args.sent})
+                          "template": rec["template"], "errors": rec["errors"], "sent": args.sent,
+                          "modules": rec.get("modules", [])})
     print(f"state saved for {ctx.date} ({len(rec['stories'])} stories)")
     return 0
 

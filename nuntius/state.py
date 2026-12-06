@@ -63,6 +63,10 @@ def record_quote(date: dt.date, book: str, number: int) -> None:
 
 # --- editions -------------------------------------------------------------
 
+def editions() -> list[dict]:
+    return _load("editions.json")
+
+
 def record_edition(entry: dict) -> None:
     items = [i for i in _load("editions.json") if i["date"] != entry["date"]]
     items.append(entry)
