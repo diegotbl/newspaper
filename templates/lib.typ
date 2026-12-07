@@ -446,30 +446,45 @@
         linebreak()
         text(font: st.body, size: 9pt, value)
       }
-      let adj = d.kcal_adjustment
-      let cells = (
+      grid(columns: (1fr, 1fr), column-gutter: 2mm,
         cell("Trend", signed(d.slope_kg_week) + " ± " + str(calc.round(d.slope_std_kg_week, digits: 2)) + " kg/wk"),
-        cell("Target", signed(d.target_kg_week) + " ± " + str(d.target_range) + " kg/wk"),
         cell("Latest", fmt1(d.latest.kg) + " kg"),
-        cell("Status", d.status),
       )
-      grid(columns: (1fr, 1fr), row-gutter: 1.6mm, column-gutter: 2mm, ..cells)
-      v(1.4mm)
-      block(stroke: 0.6pt + st.ink, inset: 1.2mm, spacing: 0pt, width: 100%, {
-        text(font: st.sans, size: 6pt, weight: "semibold", tracking: 0.06em, "CALORIES  ")
-        text(font: st.sans, size: 8pt, weight: "bold",
-          if adj == 0 { "keep as they are" } else { (if adj > 0 { "+" } else { "−" }) + str(calc.abs(adj)) + " kcal/day" })
-      })
-      let gs = d.at("gaps", default: ())
-      if gs.len() > 0 {
-        v(1mm)
-        text(font: st.sans, size: 6pt, fill: st.ink-soft,
-          str(gs.map(g => g.missing).sum()) + " day(s) without a weighing.")
+      v(1.2mm)
+      // phase legend: kg/week for the current body weight; the current band is marked
+      let rng(b) = {
+        let f(v) = signed(v)
+        if b.lo_kg == none { "below " + f(b.hi_kg) }
+        else if b.hi_kg == none { f(b.lo_kg) + " or more" }
+        else { f(b.lo_kg) + " to " + f(b.hi_kg) }
       }
+      let pct(b) = {
+        if b.lo_pct == none { "< " + str(b.hi_pct) + "%" }
+        else if b.hi_pct == none { "≥ " + str(b.lo_pct) + "%" }
+        else { str(b.lo_pct) + " to " + str(b.hi_pct) + "%" }
+      }
+      table(
+        columns: (3mm, 1fr, auto, auto),
+        stroke: none,
+        inset: (x: 0.5mm, y: 0.55mm),
+        align: (center + horizon, left + horizon, right + horizon, right + horizon),
+        ..d.bands.enumerate().map(((i, b)) => {
+          let here = i == d.band
+          let near = not here and i >= d.band_low and i <= d.band_high
+          let w = if here { "bold" } else { "regular" }
+          (
+            text(font: st.sans, size: 6.6pt, weight: "bold", if here { "▶" } else if near { "·" } else { "" }),
+            text(font: st.sans, size: 6.6pt, weight: w, b.label),
+            text(font: st.sans, size: 6.2pt, weight: w, rng(b) + " kg/wk"),
+            text(font: st.sans, size: 5.6pt, fill: st.ink-soft, pct(b)),
+          )
+        }).flatten(),
+      )
     },
   )
   v(0.6mm)
-  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the last " + str(d.trend_points) + " averages (recent days weigh more).")
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the last " + str(d.trend_points) + " averages (recent days weigh more). "
+    + "Phases in % of body weight per week, shown in kg for " + fmt1(d.body_kg) + " kg; · marks a phase within the trend's uncertainty.")
 })
 
 // ---------------------------------------------------------------------------

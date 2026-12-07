@@ -23,27 +23,40 @@ def test_exact_line_gives_exact_slope():
     d = weight.analyse(rows, rows[-1][0], 8)
     assert abs(d["slope_kg_week"] - 0.28) < 0.005
     assert d["slope_std_kg_week"] < 0.01
-    # error 0.13: -1200 x 0.13 = -156 -> rounded to -150
-    assert d["kcal_adjustment"] == -150 and d["status"] == "above target"
+    assert "kcal_adjustment" not in d          # no recommendation, only the phase legend
 
 
-def test_on_target_needs_no_change():
-    rows = series(0.15 / 7, noise=0)
-    d = weight.analyse(rows, rows[-1][0], 8)
-    assert d["status"] == "on target" and d["kcal_adjustment"] == 0
+def phase(rate_per_day, body=70):
+    rows = [(D0 + dt.timedelta(days=i), body + rate_per_day * i) for i in range(40)]
+    d = weight.analyse(rows, rows[-1][0], 3)
+    return d["bands"][d["band"]]["label"], d
 
 
-def test_losing_weight_asks_for_more_calories_capped():
-    rows = series(-0.05, noise=0)          # -0.35 kg/week: error -0.5 -> +600, capped at +300
-    d = weight.analyse(rows, rows[-1][0], 8)
-    assert d["status"] == "below target" and d["kcal_adjustment"] == 300
+def test_phase_bands_in_percent_of_body_weight():
+    # body ~71 kg: 1 % = 0.71 kg/week
+    assert phase(-0.9 / 7)[0] == "Aggressive cut"      # -0.9 kg/wk ~ -1.3 %
+    assert phase(-0.5 / 7)[0] == "Cut"                 # ~ -0.7 %
+    assert phase(-0.2 / 7)[0] == "Slow cut"            # ~ -0.3 %
+    assert phase(0.0)[0] == "Maintenance"
+    assert phase(0.15 / 7)[0] == "Lean gain"           # ~ +0.2 %
+    assert phase(0.3 / 7)[0] == "Moderate bulk"        # ~ +0.4 %
+    assert phase(0.6 / 7)[0] == "Aggressive bulk"      # ~ +0.8 %
 
 
-def test_noisy_flat_series_is_uncertain():
+def test_legend_ranges_follow_body_weight():
+    _, light = phase(0.0, body=60)
+    _, heavy = phase(0.0, body=90)
+    lean = [b for b in light["bands"] if b["label"] == "Lean gain"][0]
+    assert lean["lo_pct"] == 0.1 and lean["hi_pct"] == 0.35
+    assert lean["lo_kg"] == 0.06 and lean["hi_kg"] == 0.21
+    assert [b for b in heavy["bands"] if b["label"] == "Lean gain"][0]["hi_kg"] in (0.31, 0.32)   # 0.35 % of 90 kg = 0.315
+    assert light["bands"][0]["lo_kg"] is None and light["bands"][-1]["hi_kg"] is None
+
+
+def test_uncertainty_marks_neighbouring_bands():
     rows = series(0.0, noise=0.8, seed=4)
     d = weight.analyse(rows, rows[-1][0], 8)
-    if d["slope_std_kg_week"] > abs(d["slope_kg_week"]):
-        assert d["status"] == "uncertain" and d["kcal_adjustment"] == 0
+    assert d["band_low"] <= d["band"] <= d["band_high"]
 
 
 def test_outlier_barely_moves_the_trend():

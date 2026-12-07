@@ -10,10 +10,15 @@ Same logic as Diego's own `analyze.py` (and the cleaning of `export.py`):
    last point) and Huber re-weighting (delta 1.0 kg, 20 iterations).
 4. Slope uncertainty from the weighted residuals; both slope and uncertainty
    are reported in kg per week.
-5. Calorie adjustment, proportional control: no change if the uncertainty is
-   larger than the slope itself or if the slope is within target ± range;
-   otherwise -KP x (slope - target), limited to ±300 kcal/day and rounded to
-   the nearest 50.
+5. Phase legend: the slope is placed in one of a few bands (aggressive cut ...
+   aggressive bulk) defined in % of body weight per week and converted to
+   kg/week with the current 7-day average. No calorie recommendation: the
+   reader decides.
+
+Bands (``BANDS``), % of body weight per week. Sources: Helms, Aragon &
+Fitschen 2014 (losses of ~0.5-1 %/week keep muscle when cutting) and the
+MacroFactor bulking guide (lean bulk ~0.1-0.2 %/week, moderate ~0.3-0.5,
+aggressive ~0.6+ for intermediate lifters).
 
 Input: `inputs/weight_raw.json` (`{"measurements": [{"date": ..., "kg": ...}]}`,
 in time order; written by the Google Health reader) or a CSV with `date` and
@@ -34,12 +39,18 @@ from .. import ROOT
 from ..context import EditionContext
 from ..contract import Body, Candidate, ModuleOutput
 
+# (label, lower bound in % body weight per week); each band runs up to the next bound.
+BANDS: list[tuple[str, float]] = [
+    ("Aggressive cut", float("-inf")),
+    ("Cut", -1.0),
+    ("Slow cut", -0.5),
+    ("Maintenance", -0.1),
+    ("Lean gain", 0.1),
+    ("Moderate bulk", 0.35),
+    ("Aggressive bulk", 0.6),
+]
+
 DEFAULTS = {
-    "target_kg_per_week": 0.15,   # maingaining
-    "target_range": 0.05,         # ± around the target counts as on target
-    "kp": 1200,                   # kcal/day per kg/week of error
-    "max_kcal": 300,
-    "round_kcal": 50,
     "huber_delta": 1.0,
     "huber_iters": 20,
     "half_life_days": 14,
@@ -143,21 +154,23 @@ def robust_trend(dates: list[dt.date], values: list[float | None], p: dict):
     return slope, std, [(d, slope * xi + intercept) for d, xi in zip(ds, x)]
 
 
-def kcal_adjustment(weekly: float | None, weekly_std: float | None, p: dict) -> int:
-    if weekly is None or weekly_std is None or weekly_std > abs(weekly):
-        return 0
-    error = weekly - p["target_kg_per_week"]
-    if abs(error) < p["target_range"]:
-        error = 0
-    adj = max(min(-p["kp"] * error, p["max_kcal"]), -p["max_kcal"])
-    return int(round(adj / p["round_kcal"]) * p["round_kcal"])
+def bands(body_kg: float, defs: list[tuple[str, float]] = BANDS) -> list[dict]:
+    """The legend: each band with its range in %/week and in kg/week for this body weight."""
+    out = []
+    for i, (label, lo) in enumerate(defs):
+        hi = defs[i + 1][1] if i + 1 < len(defs) else float("inf")
+        out.append({"label": label,
+                    "lo_pct": None if lo == float("-inf") else lo, "hi_pct": None if hi == float("inf") else hi,
+                    "lo_kg": None if lo == float("-inf") else round(lo / 100 * body_kg, 2),
+                    "hi_kg": None if hi == float("inf") else round(hi / 100 * body_kg, 2)})
+    return out
 
 
-def status(weekly: float, std: float, p: dict) -> str:
-    if std > abs(weekly):
-        return "uncertain"
-    lo, hi = p["target_kg_per_week"] - p["target_range"], p["target_kg_per_week"] + p["target_range"]
-    return "on target" if lo < weekly < hi else "below target" if weekly <= lo else "above target"
+def band_of(weekly: float, legend: list[dict]) -> int:
+    for i, b in enumerate(legend):
+        if (b["lo_kg"] is None or weekly >= b["lo_kg"]) and (b["hi_kg"] is None or weekly < b["hi_kg"]):
+            return i
+    return len(legend) - 1
 
 
 def analyse(rows: list[tuple[dt.date, float]], today: dt.date, window_weeks: int, params: dict | None = None) -> dict:
@@ -172,6 +185,8 @@ def analyse(rows: list[tuple[dt.date, float]], today: dt.date, window_weeks: int
         raise ValueError(f"too few points for a trend ({len(series)} weighings, need {p['min_points'] + p['ma_window'] - 1})")
     slope, std, trend = fit
     weekly, weekly_std = slope * 7, std * 7
+    body = next(m for m in reversed(ma) if m is not None)   # current 7-day average
+    legend = bands(body)
     start = today - dt.timedelta(weeks=window_weeks)
     shown = [(d, kg) for d, kg in series if d > start]
     return {
@@ -183,10 +198,13 @@ def analyse(rows: list[tuple[dt.date, float]], today: dt.date, window_weeks: int
         "trend": [{"date": d.isoformat(), "kg": round(v, 2)} for d, v in trend if d > start],
         "slope_kg_week": round(weekly, 3),
         "slope_std_kg_week": round(weekly_std, 3),
-        "target_kg_week": p["target_kg_per_week"],
-        "target_range": p["target_range"],
-        "status": status(weekly, weekly_std, p),
-        "kcal_adjustment": kcal_adjustment(weekly, weekly_std, p),
+        "slope_pct_week": round(weekly / body * 100, 2),
+        "body_kg": round(body, 1),
+        "bands": legend,
+        "band": band_of(weekly, legend),
+        # the uncertainty interval reaches into a neighbouring band
+        "band_low": band_of(weekly - weekly_std, legend),
+        "band_high": band_of(weekly + weekly_std, legend),
         "latest": {"date": series[-1][0].isoformat(), "kg": series[-1][1]},
         "trend_points": len(trend),
         "count": len(shown),
@@ -195,10 +213,8 @@ def analyse(rows: list[tuple[dt.date, float]], today: dt.date, window_weeks: int
 
 
 def summary(d: dict) -> str:
-    adj = d["kcal_adjustment"]
     return (f"Trend {d['slope_kg_week']:+.2f} ± {d['slope_std_kg_week']:.2f} kg/week "
-            f"(target {d['target_kg_week']:+.2f} ± {d['target_range']:.2f}, {d['status']}); "
-            + ("keep calories as they are." if adj == 0 else f"adjust {adj:+d} kcal/day."))
+            f"({d['slope_pct_week']:+.2f}% of body weight): {d['bands'][d['band']]['label'].lower()}.")
 
 
 def run(ctx: EditionContext, module_cfg: dict, raw_file: Path | None = None) -> ModuleOutput:
