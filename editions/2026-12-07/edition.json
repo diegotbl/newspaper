@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-07",
+  "number": 2,
+  "built_at": "2026-12-07T06:50:54.775716+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-07/nuntius-aurorae-2026-12-07.pdf",
+  "sha256": "caf8201f83433ffbbf832c2196eff266e2f4cce88803d2c24b358434d1d98b79",
+  "stories": [
+    {
+      "id": "houthi-drone-riyadh-tower-gulf-tanker-attacks",
+      "key": "https-www-aljazeera-com-news-2026-12-6-houthi-drone-strikes-iconic-riyadh-tower",
+      "title": "Houthi Drone Hits Riyadh Tower as Tanker Attacks Spread Off UAE",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "saudi-arabia",
+        "houthis",
+        "hormuz"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+      "id": "eisenkot-forms-minority-government",
+      "key": "https-time-com-article-2026-12-06-gadi-eisenkot-israel-minority-government-netanyahu",
+      "title": "Eisenkot Forms Minority Government Hours Before Deadline",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "israel",
+        "netanyahu",
+        "eisenkot"
+      ],
+      "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+    },
+    {
+      "id": "oil-rises-tanker-attacks-dec-7",
+      "key": "https-www-arabnews-com-energy-oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509",
+      "title": "Oil Rises Over $1 on Tanker Attacks After Three Days of Losses",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "brent",
+        "hormuz"
+      ],
+      "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509"
+    },
+    {
+      "id": "brazil-stf-majority-dosimetry-law",
+      "key": "https-www-aljazeera-com-news-2026-12-6-brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+      "title": "Supreme Court Majority Backs Law That Could Cut Bolsonaro's Sentence",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "brazil",
+        "bolsonaro",
+        "supreme-court"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
+    },
+    {
+      "id": "pope-angelus-new-beginning",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story-html",
+      "title": "Pope at Angelus: Christ Is \"the Beginning of a New Story\"",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "pope-leo",
+        "advent",
+        "vatican"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story.html"
+    },
+    {
+      "id": "drc-fighting-nears-uvira",
+      "key": "https-www-aljazeera-com-news-2026-12-6-fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+      "title": "Fears of Rebel Takeover Grow as Fighting Nears Uvira",
+      "code": "7",
+      "topic": "world",
+      "tags": [
+        "congo",
+        "africa",
+        "conflict"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+    },
+    {
+      "id": "pope-immaculate-conception-rome-2026",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-to-honour-the-immaculate-conception-in-rome-html",
+      "title": "Pope to Lay Wreath at Piazza Mignanelli for the Immaculate Conception",
+      "code": "8",
+      "topic": "church",
+      "tags": [
+        "pope-leo",
+        "immaculate-conception",
+        "rome"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-to-honour-the-immaculate-conception-in-rome.html"
+    },
+    {
+      "id": "gambia-barrow-third-term",
+      "key": "https-www-aljazeera-com-news-2026-12-6-the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+      "title": "Barrow Wins Third Term in The Gambia",
+      "code": "4",
+      "topic": "world",
+      "tags": [
+        "africa",
+        "elections",
+        "gambia"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "weather"
+  ],
+  "quote": null,
+  "errors": [],
+  "log": [
+    "Lead combines the Riyadh tower strike with the weekend's tanker attacks; Iran's five-tanker claim flagged as unconfirmed.",
+    "Eisenkot and Brazil STF printed as developments of stories published yesterday.",
+    "Church: Sunday Angelus and the Pope's plans for tomorrow's solemnity.",
+    "Left out: Schumer retirement, Ecuador landslide, Le Pen–Meloni meeting.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: shrank to {'news': 'short', 'weather': 'long', 'agenda': 'long'} to save a page",
+    "layout: shrank to {'news': 'short', 'weather': 'long', 'agenda': 'long'} to save a page",
+    "layout: template 'lead', sizes {'news': 'short', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 2 — Monday, December 7, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "brief",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "houthi-drone-riyadh-tower-gulf-tanker-attacks",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "brazil-stf-majority-dosimetry-law",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pope-angelus-new-beginning",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "gambia-barrow-third-term",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "eisenkot-forms-minority-government",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "oil-rises-tanker-attacks-dec-7",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "drc-fighting-nears-uvira",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "news-header",
+              "title": "More News",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "pope-immaculate-conception-rome-2026",
+                    "size": "short",
+                    "style": "normal",
+                    "width": "full",
+                    "spread": true
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "full"
+            ],
+            "_nogap": true
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "votes",
+              "id": "votes",
+              "size": "long",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.381847165825906,
+    "dropped": [],
+    "sizes": {
+      "news": "short",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

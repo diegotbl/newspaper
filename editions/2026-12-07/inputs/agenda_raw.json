@@ -1,0 +1,402 @@
+{
+ "metadata": {
+  "liturgical_day": "Memorial of St Ambrose, Bishop and Doctor of the Church",
+  "liturgical_notes": [
+   "Novena to the Immaculate Conception (day 8)",
+   "Tomorrow: Solemnity of the Immaculate Conception (holy day of obligation)"
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[M] S. Ambrósio",
+   "start": "2026-12-07",
+   "all_day": true
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[S] [prec.] Imaculada Conceição da Virgem Maria",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "Novena à Imaculada",
+   "start": "2026-11-30",
+   "end": "2026-12-09",
+   "all_day": true
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "A - Imaculada Conceição",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Vocação",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Pedido de Admissão: Eu",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Pedido de Admissão: Pedro Barreto",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-07T06:00:00-03:00",
+   "end": "2026-12-07T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-07T06:40:00-03:00",
+   "end": "2026-12-07T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-07T06:45:00-03:00",
+   "end": "2026-12-07T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-07T08:30:00-03:00",
+   "end": "2026-12-07T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-07T09:00:00-03:00",
+   "end": "2026-12-07T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-07T09:15:00-03:00",
+   "end": "2026-12-07T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-07T09:45:00-03:00",
+   "end": "2026-12-07T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-07T10:30:00-03:00",
+   "end": "2026-12-07T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-07T11:45:00-03:00",
+   "end": "2026-12-07T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Descongelar camarão e separar o que levar",
+   "start": "2026-12-07T12:00:00-03:00",
+   "end": "2026-12-07T12:30:00-03:00",
+   "note": "- Carne do camarão do congelador para a geladeira, num prato fundo.\n- Gelo ou bolsas de gelo no congelador.\n- Separar o que levar: uniforme, travessa (com o escondidinho), 7 ramekins de cocada, potes (caldinho, arroz, queijos, biquinho, camarão, potinho para o coentro fresco), caixa térmica + gelo, panela média (caldinho), panela pequena (arroz), frigideira, fouet, concha, espátula, faca, tábua pequena, colher para quenelle, colheres de prova, copo para água quente, 2 cumbucas de barro pequenas (caldinho e arroz), pratos para servir, azeite, sal, pimenta-do-reino, 1 limão, maçarico (decidir se vai usar), luvas de forno, pano de prato, sacos para levar a louça suja."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia + almoço",
+   "start": "2026-12-07T12:15:00-03:00",
+   "end": "2026-12-07T14:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-07T14:15:00-03:00",
+   "end": "2026-12-07T17:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-07T16:00:00-03:00",
+   "end": "2026-12-07T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-07T17:15:00-03:00",
+   "end": "2026-12-07T17:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa -> centro",
+   "start": "2026-12-07T17:40:00-03:00",
+   "end": "2026-12-07T18:15:00-03:00",
+   "note": "Terço no trajeto. De Uber, sair ~18h."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Confissão + Oração + Visita",
+   "start": "2026-12-07T18:15:00-03:00",
+   "end": "2026-12-07T19:00:00-03:00",
+   "note": "Confissão no centro + visita ao Santíssimo + oração da tarde (30 min)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Círculo",
+   "start": "2026-12-07T19:00:00-03:00",
+   "end": "2026-12-07T19:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Centro -> casa",
+   "start": "2026-12-07T19:45:00-03:00",
+   "end": "2026-12-07T20:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-07T20:15:00-03:00",
+   "end": "2026-12-07T20:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-07T20:40:00-03:00",
+   "end": "2026-12-07T20:55:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-07T20:55:00-03:00",
+   "end": "2026-12-07T21:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-07T21:05:00-03:00",
+   "end": "2026-12-07T22:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-08T06:00:00-03:00",
+   "end": "2026-12-08T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trocar toalhas + lavar roupa",
+   "start": "2026-12-08T06:40:00-03:00",
+   "end": "2026-12-08T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-08T06:45:00-03:00",
+   "end": "2026-12-08T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-08T08:30:00-03:00",
+   "end": "2026-12-08T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender toalhas + lavar panos",
+   "start": "2026-12-08T09:00:00-03:00",
+   "end": "2026-12-08T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-08T09:15:00-03:00",
+   "end": "2026-12-08T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-08T09:45:00-03:00",
+   "end": "2026-12-08T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-08T10:30:00-03:00",
+   "end": "2026-12-08T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-08T11:45:00-03:00",
+   "end": "2026-12-08T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Fazer o arroz",
+   "start": "2026-12-08T12:00:00-03:00",
+   "end": "2026-12-08T12:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender panos",
+   "start": "2026-12-08T12:15:00-03:00",
+   "end": "2026-12-08T12:20:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-08T12:15:00-03:00",
+   "end": "2026-12-08T12:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Geladeira + pedido do mercado",
+   "start": "2026-12-08T12:45:00-03:00",
+   "end": "2026-12-08T13:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-08T13:15:00-03:00",
+   "end": "2026-12-08T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-08T14:00:00-03:00",
+   "end": "2026-12-08T17:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preceptoria: Pietro ~ Diego",
+   "start": "2026-12-08T16:00:00-03:00",
+   "end": "2026-12-08T16:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-08T16:00:00-03:00",
+   "end": "2026-12-08T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Montar a caixa térmica e sair",
+   "start": "2026-12-08T17:00:00-03:00",
+   "end": "2026-12-08T17:30:00-03:00",
+   "prep": "Ready to leave at 18:00: a friend picks you up; ice packs must be frozen for the cool box"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-08T17:15:00-03:00",
+   "end": "2026-12-08T17:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração",
+   "start": "2026-12-08T17:35:00-03:00",
+   "end": "2026-12-08T18:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça + se arrumar",
+   "start": "2026-12-08T18:05:00-03:00",
+   "end": "2026-12-08T18:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa->IGA + Visita",
+   "start": "2026-12-08T18:30:00-03:00",
+   "end": "2026-12-08T19:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "IGA",
+   "start": "2026-12-08T19:00:00-03:00",
+   "end": "2026-12-08T23:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Apresentação na escola",
+   "start": "2026-12-08T19:00:00-03:00",
+   "end": "2026-12-08T23:00:00-03:00",
+   "prep": "Arrive 19:00, service from about 21:00; pack the list from today's [TIF] task"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "IGA -> casa",
+   "start": "2026-12-08T23:00:00-03:00",
+   "end": "2026-12-08T23:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-08T23:15:00-03:00",
+   "end": "2026-12-08T23:30:00-03:00"
+  }
+ ]
+}

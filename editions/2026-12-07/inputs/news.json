@@ -1,0 +1,233 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-07T06:50:54.087460+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "houthi-drone-riyadh-tower-gulf-tanker-attacks",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Gulf",
+   "title": "Houthi Drone Hits Riyadh Tower as Tanker Attacks Spread Off UAE",
+   "body": {
+    "short": "A Houthi drone hit Riyadh's Faisaliah Tower on Sunday, causing minor damage and no reported injuries, while a maritime service counted six tanker attacks off the eastern UAE coast in about 48 hours.",
+    "medium": "A Houthi drone struck the east-facing facade of Riyadh's Faisaliah Tower on Sunday. Saudi civil defence reported minor damage, and coalition spokesman Turki al-Maliki said preliminary assessments showed no injuries. The Houthis called it a response to Saudi \"aggression\" against Sanaa.\n\nAt sea, maritime intelligence service Marisks reported six tanker attacks off the eastern UAE coast within about 48 hours. Iran's Revolutionary Guard said five tankers caught fire in the Strait of Hormuz; that claim has not been confirmed by any maritime authority.",
+    "long": "A Houthi drone flew low over Riyadh on Sunday and exploded against the east-facing facade of the Faisaliah Tower, a Reuters reporter saw. Saudi civil defence reported minor damage, and Turki al-Maliki, spokesman for the Saudi-led coalition, said preliminary assessments showed no injuries. Gulf Cooperation Council chief Jasem Mohamed AlBudaiwi called it \"an act of terrorism\". Houthi spokesman Yahya Saree said it answered \"aggression\" against Sanaa, where the coalition had warned civilians to evacuate a site on Saturday. The Houthis also attacked a power plant on Farasan Island, the coalition said.\n\nAt sea, Marisks reported six tanker attacks off the eastern UAE coast in about 48 hours. The UK's UKMTO reported several incidents near Fujairah and Dibba, with injured crew in one case and three crew taken to hospital in another; it did not attribute them. India said its tanker Desh Viraat was targeted at the Fujairah anchorage on December 5.\n\nIran's Revolutionary Guard said five tankers carrying oil \"illicitly\" caught fire in the eastern Strait of Hormuz. No maritime authority has confirmed that account, and Iran's figure does not match UKMTO's count of incidents."
+   },
+   "relevance": 0.9,
+   "reason": "The Gulf war widened to Saudi landmarks and UAE anchorages in one weekend.",
+   "tags": [
+    "iran",
+    "saudi-arabia",
+    "houthis",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+    },
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509"
+    },
+    {
+     "name": "NewsLantern",
+     "url": "https://newslantern.com/news/26921/2026-12-07/strait-of-hormuz-remains-shut-as-u-s-forces-disable-iran-linked-tanker"
+    }
+   ],
+   "deck": "Saudi Arabia reports minor damage and no injuries; Iran's claim of five burning tankers in Hormuz is unconfirmed."
+  },
+  {
+   "id": "oil-rises-tanker-attacks-dec-7",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Rises Over $1 on Tanker Attacks After Three Days of Losses",
+   "body": {
+    "short": "Brent rose $1.42 to $93.05 a barrel early on Monday and WTI gained $1.27 to $84.42, as tanker attacks off the UAE ended a three-session slide.",
+    "medium": "Brent crude rose $1.42, about 1.55%, to $93.05 a barrel early on Monday, and US WTI gained $1.27 to $84.42, Reuters reported. Prices had fallen for three straight sessions.\n\nTraders weighed attacks on tankers off the UAE against signs of better supply. Saudi Aramco cut January prices for Asian buyers to their lowest in decades, and the IEA expects a return to surplus.",
+    "long": "Brent crude rose $1.42, about 1.55%, to $93.05 a barrel at 08:13 Saudi time on Monday, after a 1.4% drop on Friday. US West Texas Intermediate gained $1.27 to $84.42. Prices had slipped for three straight sessions, Reuters reported.\n\nThe rise followed a weekend of attacks on tankers off the eastern UAE coast. Even so, analysts pointed to supply catching up with demand. \"Traders are increasingly focused on the supply side catching up with demand,\" said Tim Waterer of KCM Trade. Mukesh Sahdev of XAnalysts said the market faced \"volatility in supply availability, not just lower average supply\".\n\nMiddle East loadings stayed above 80% of prewar levels in November. Saudi Aramco cut January crude prices for Asian buyers to their lowest levels in decades, and the International Energy Agency forecasts a return to surplus. Worries about US growth after an unexpected rise in November job losses also weighed on demand."
+   },
+   "relevance": 0.7,
+   "reason": "Daily price move for the reader's commodities beat.",
+   "tags": [
+    "oil",
+    "brent",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "name": "Arab News (Reuters)",
+     "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509"
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-forms-minority-government",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Israel",
+   "title": "Eisenkot Forms Minority Government Hours Before Deadline",
+   "body": {
+    "short": "Gadi Eisenkot told President Herzog on Sunday that he had formed a government, with under three hours left. His 47-seat bloc will need Arab parties' outside support to win a Knesset confidence vote.",
+    "medium": "Gadi Eisenkot told President Isaac Herzog on Sunday that he had formed Israel's 38th government, less than three hours before his mandate expired. Talks with United Torah Judaism failed over military service for ultra-Orthodox men.\n\nHis bloc holds 47 of 120 seats and is expected to rely on outside support from Ra'am and possibly the Joint List. Netanyahu posted: \"We don't resign, we fight.\"",
+    "long": "Gadi Eisenkot, leader of the Yashar party, told President Isaac Herzog on Sunday evening that he had formed Israel's 38th government, less than three hours before his mandate expired. \"I have succeeded,\" he wrote on X. Herzog wished him success and urged him to broaden its ranks.\n\nTalks to bring United Torah Judaism into the coalition failed over the terms of military service for ultra-Orthodox men. Eisenkot's bloc holds 47 of the Knesset's 120 seats, 14 short of a majority, so he is expected to rely on outside support from the Arab party Ra'am and, if needed, the Joint List, which together hold 19 seats. He needs more votes for than against in a confidence vote, due within seven days of notice from the Speaker.\n\nLikud vowed to try to bring down a government backed by Arab parties. Finance Minister Bezalel Smotrich accused Eisenkot of relying on \"Israel's enemies\"; Yair Lapid congratulated him. Netanyahu posted: \"We don't resign, we fight.\""
+   },
+   "relevance": 0.8,
+   "reason": "Development: the mandate reported yesterday ended in a minority government that could end Netanyahu's tenure.",
+   "tags": [
+    "israel",
+    "netanyahu",
+    "eisenkot"
+   ],
+   "sources": [
+    {
+     "name": "TIME",
+     "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+    },
+    {
+     "name": "JNS",
+     "url": "https://www.jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline"
+    }
+   ]
+  },
+  {
+   "id": "brazil-stf-majority-dosimetry-law",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Brazil",
+   "title": "Supreme Court Majority Backs Law That Could Cut Bolsonaro's Sentence",
+   "body": {
+    "short": "Six of Brazil's 10 Supreme Court justices voted on Sunday to uphold the Dosimetry Law, which could reduce sentences for the January 8 attacks, including Jair Bolsonaro's 27 years.",
+    "medium": "Six of the 10 Supreme Court justices voted on Sunday to uphold the Dosimetry Law, with Flavio Dino casting the decisive vote while calling the law riddled with \"flaws\".\n\nThe law lets courts reduce penalties for lesser offences attached to a main conviction for crimes against democracy. It is unclear whether it will shorten Bolsonaro's 27-year sentence; Alexandre de Moraes said reductions would be decided case by case.",
+    "long": "Six of the 10 Supreme Court justices voted on Sunday to uphold the constitutionality of the Dosimetry Law. Justice Flavio Dino, appointed by Lula, cast the decisive sixth vote, though he called the law riddled with \"flaws\". Alexandre de Moraes, who presided over Jair Bolsonaro's coup trial, also voted in favour.\n\nThe law changes how sentences are calculated for crimes against democracy: instead of stacking sentences, courts may reduce penalties for less serious offences attached to a main conviction. Congress passed it after the January 8, 2023 attack in Brasília and overrode parts of Lula's veto in April.\n\nIt is unclear whether it will shorten Bolsonaro's 27-year sentence, which he is serving under house arrest; de Moraes said reductions would be decided case by case. Four justices have yet to vote, the deadline is December 15, and any justice may change their vote. The law stays suspended until then."
+   },
+   "relevance": 0.7,
+   "reason": "Development: the court reached a majority on the law reported yesterday.",
+   "tags": [
+    "brazil",
+    "bolsonaro",
+    "supreme-court"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
+    }
+   ]
+  },
+  {
+   "id": "drc-fighting-nears-uvira",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "DR Congo",
+   "title": "Fears of Rebel Takeover Grow as Fighting Nears Uvira",
+   "body": {
+    "short": "Fighting between Congo's army and Joseph Kabila's FRN rebels spread toward Uvira in South Kivu; at least 1,725 people have crossed into Burundi since Monday, the IRC said.",
+    "medium": "Fighting between the Congolese army and the Front for the Refoundation of the Nation (FRN), led by former President Joseph Kabila, spread across the Ruzizi Plain toward Uvira.\n\nThe FRN reportedly took Luvungi, about 65 km north of the town. The IRC said at least 1,725 Congolese had crossed into Burundi since Monday, most of them children.",
+    "long": "Fighting between the Congolese army and the Front for the Refoundation of the Nation (FRN), led by former President Joseph Kabila, spread across South Kivu's Ruzizi Plain toward Uvira, a strategic town on Lake Tanganyika near Burundi. The government told the UN Security Council the FRN continues the M23-linked coalition, which held Uvira briefly a year ago.\n\nFRN fighters reportedly captured Luvungi, about 65 km north of Uvira; control of nearby areas is disputed. Reuters reported on Tuesday that the advance had paused. The army said an FRN drone attack killed at least 12 civilians; the FRN denies it and accuses Kinshasa of targeting civilians. Neither claim could be verified.\n\nThe International Rescue Committee said at least 1,725 Congolese had crossed into Burundi since Monday, most of them children, and that Burundi needs more international help."
+   },
+   "relevance": 0.55,
+   "reason": "Risk of a second fall of Uvira and a new refugee flow.",
+   "tags": [
+    "congo",
+    "africa",
+    "conflict"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+    }
+   ]
+  },
+  {
+   "id": "pope-angelus-new-beginning",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope at Angelus: Christ Is \"the Beginning of a New Story\"",
+   "body": {
+    "short": "At the Angelus on the Second Sunday of Advent, Pope Leo XIV said Jesus Christ \"is the beginning of a new story\" and prayed that \"peace begin where there is none.\"",
+    "medium": "At the Angelus on the Second Sunday of Advent, Pope Leo XIV reflected on the word \"beginning\" in the day's Gospel, saying Christ \"is the beginning of a new story.\"\n\n\"May peace begin where there is none,\" he said, and \"may justice begin where it has been suppressed.\" The first condition, he said, is to recognise our need, calling himself \"the sick one\" and Christ \"the physician.\"",
+    "long": "At the Angelus on the Second Sunday of Advent, Pope Leo XIV built his reflection on the word \"beginning\" in the day's Gospel. Jesus Christ, he said, \"is the beginning of a new story,\" and preparing for his birth means recognising that the world is transformed by welcoming him.\n\n\"How many new beginnings we are awaiting!\" he said. \"May peace begin where there is none\" and \"may justice begin where it has been suppressed.\" Recalling John the Baptist, he said \"every beginning requires preparation,\" like a family awaiting a newborn.\n\nThe first condition for the Lord to dwell in one's life, he said, is to recognise that need, naming himself \"the sick one\" and Christ \"the physician.\" He closed praying that Mary \"teach us to await Him, to welcome Him, and to allow ourselves to be renewed by His love.\""
+   },
+   "relevance": 0.6,
+   "reason": "The Pope's Sunday Angelus.",
+   "tags": [
+    "pope-leo",
+    "advent",
+    "vatican"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story.html"
+    }
+   ]
+  },
+  {
+   "id": "pope-immaculate-conception-rome-2026",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Rome",
+   "title": "Pope to Lay Wreath at Piazza Mignanelli for the Immaculate Conception",
+   "body": {
+    "short": "On Tuesday's Solemnity of the Immaculate Conception, Pope Leo XIV is expected at Piazza Mignanelli at 4 p.m. to lay a wreath at the Marian column, after a day of tributes beginning with Rome's firefighters at 7 a.m.",
+    "medium": "On Tuesday's Solemnity of the Immaculate Conception, Pope Leo XIV is expected at Piazza Mignanelli, near the Spanish Steps, at 4 p.m. Cardinal Baldo Reina and Mayor Roberto Gualtieri will welcome him.\n\nAfter silent prayer he will lay a wreath at the foot of the 12-metre column. Rome's firefighters open the day at 7 a.m. by placing a wreath at the top, a tradition dating to 1857.",
+    "long": "On Tuesday's Solemnity of the Immaculate Conception, Pope Leo XIV is expected at 4 p.m. at Piazza Mignanelli, near Piazza di Spagna, for Rome's annual floral tribute to the Virgin. Cardinal Baldo Reina, the Pope's Vicar for Rome, and Mayor Roberto Gualtieri will welcome him. After a moment of silent prayer he will lay a wreath at the foot of the 12-metre column topped by Giuseppe Obici's bronze statue of Mary.\n\nThe day opens at 7 a.m., when Rome's firefighters climb the column to place a wreath at the top, a tradition from its 1857 inauguration. The Order of Malta, the Legion of Mary, parishes, workers of Roman companies, the Equestrian Order of the Holy Sepulchre and Spain's ambassador to the Holy See follow through the morning. Separately, Vatican News reported that a \"100 Nativity Scenes\" exhibit will open on the feast."
+   },
+   "relevance": 0.5,
+   "reason": "Tomorrow is the solemnity; the reader is ending the novena.",
+   "tags": [
+    "pope-leo",
+    "immaculate-conception",
+    "rome"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-to-honour-the-immaculate-conception-in-rome.html"
+    }
+   ]
+  },
+  {
+   "id": "gambia-barrow-third-term",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "The Gambia",
+   "title": "Barrow Wins Third Term in The Gambia",
+   "body": {
+    "short": "Incumbent Adama Barrow won The Gambia's presidential election with about 39% of the vote against about 34% for Ousainou Darboe, the electoral commission said.",
+    "medium": "Adama Barrow won a third term with about 39% of the vote, against about 34% for Ousainou Darboe of the United Democratic Party, the electoral commission said on Sunday.\n\nBarrow had been criticised for running again after pledging a two-term limit; his constitutional reforms failed in parliament in 2020 and 2025.",
+    "long": "Adama Barrow won a third term as president of The Gambia with about 39% of the vote, the Independent Electoral Commission said on Sunday. Ousainou Darboe of the United Democratic Party received about 34%. About 1.15 million people were registered to vote.\n\nBarrow, who took office in 2017 after defeating Yahya Jammeh, was criticised for seeking a third term after pledging a two-term limit. His attempts to reform the 1997 constitution failed in parliament in 2020 and 2025; he blames the opposition.\n\nVoters face rising food prices, power blackouts and youth unemployment. More than 29,000 people, mostly from The Gambia and Senegal, have reached Spain's Canary Islands this year, Spanish authorities say."
+   },
+   "relevance": 0.4,
+   "reason": "Election result; filler if space allows.",
+   "tags": [
+    "africa",
+    "elections",
+    "gambia"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+    }
+   ]
+  }
+ ]
+}

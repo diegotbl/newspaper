@@ -12,5 +12,19 @@
       "news",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "number": 2,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "weather"
+    ]
   }
 ]

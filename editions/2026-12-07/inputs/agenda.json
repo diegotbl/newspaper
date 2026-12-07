@@ -1,0 +1,114 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-07T06:48:10.971096Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "7 out of the routine today, starting 10:30 with Daily."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Daily",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:00",
+            "end": "12:30",
+            "title": "[TIF] Descongelar camarão e separar o que levar",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:15",
+            "end": "14:15",
+            "title": "Academia + almoço",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:40",
+            "end": "18:15",
+            "title": "Casa -> centro",
+            "note": "Terço no trajeto. De Uber, sair ~18h.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:15",
+            "end": "19:00",
+            "title": "Confissão + Oração + Visita",
+            "note": "Confissão no centro + visita ao Santíssimo + oração da tarde (30 min).",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:00",
+            "end": "19:45",
+            "title": "Círculo",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:45",
+            "end": "20:15",
+            "title": "Centro -> casa",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "17:00",
+            "end": "17:30",
+            "title": "[TIF] Montar a caixa térmica e sair",
+            "note": null,
+            "prep": "Ready to leave at 18:00: a friend picks you up; ice packs must be frozen for the cool box",
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:00",
+            "end": "23:00",
+            "title": "[TIF] Apresentação na escola",
+            "note": null,
+            "prep": "Arrive 19:00, service from about 21:00; pack the list from today's [TIF] task",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Pedido de Admissão: Eu",
+          "Pedido de Admissão: Pedro Barreto"
+        ],
+        "hidden_routine": 15
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": []
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Memorial of St Ambrose, Bishop and Doctor of the Church",
+    "liturgical_notes": [
+      "Novena to the Immaculate Conception (day 8)",
+      "Tomorrow: Solemnity of the Immaculate Conception (holy day of obligation)"
+    ]
+  }
+}
