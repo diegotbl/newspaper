@@ -95,8 +95,9 @@ edição, sem erro.
 - **E-mail:** só remetente, assunto e uma linha do que fazer, dos e-mails das
   últimas 24 h que pedem ação.
 - **Peso:** duas vezes por semana (quartas e domingos), lido do app Google Health pela Google Health API, com a mesma
-  análise do `analyze.py` do Diego (média móvel de 7 dias, regressão robusta Huber com meia-vida
-  de 14 dias nos últimos 21 pontos, incerteza da inclinação). Sem recomendação de calorias: uma
+  análise do `analyze.py` do Diego com um ajuste: a regressão robusta Huber (corte 1,345 × MAD, meia-vida
+  de 14 dias) roda nas pesagens diárias dos últimos 21 dias corridos, e a média móvel de 7 dias
+  fica só no gráfico e no peso corporal; assim a incerteza da inclinação é honesta. Sem recomendação de calorias: uma
   legenda de fases em % do peso por semana (cutting agressivo, cutting, cutting lento, manutenção,
   ganho enxuto, bulking moderado, bulking agressivo) marca em qual a tendência atual cai.
 - **Folha de votos:** no fim do jornal, uma linha por notícia (MORE / LESS /

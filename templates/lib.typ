@@ -484,7 +484,7 @@
     },
   )
   v(0.6mm)
-  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the last " + str(d.trend_points) + " averages (recent days weigh more). "
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the weighings of the last " + str(d.trend_days) + " days (recent days weigh more). "
     + "Phase ranges scale with body weight.")
 })
 

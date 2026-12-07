@@ -78,7 +78,7 @@ modules:
     required: false
     frequency: {weekdays: [wed, sun]}   # twice a week: Wednesdays and Sundays
     window_weeks: 3                # the chart shows the last 3 weeks
-    fetch_days: 60                 # data read for the analysis (moving average + 21-point trend need ~27 days)
+    fetch_days: 60                 # data read for the analysis (21-day trend; 7-day average for the chart)
     # Source: google_health reads the Google Health app through its API
     # (one-time setup: scripts/google_health_auth.py; without credentials the
     # module is skipped quietly). Alternatives: `sheet` (Google Sheet read by
@@ -86,13 +86,13 @@ modules:
     source: google_health
     sheet: null                    # e.g. {id: "<spreadsheet id>", range: "Peso!A:B"}
     csv: null
-    control:                       # same analysis as Diego's analyze.py; phase bands in nuntius/modules/weight.py
-      huber_delta: 1.0             # kg; residuals above this weigh less
+    control:                       # analysis as in Diego's analyze.py, but the regression runs on the daily weighings
+      huber_k: 1.345               # residuals beyond 1.345 robust std devs (1.4826 x MAD) weigh less
       huber_iters: 20
       half_life_days: 14           # time decay of the regression weights
-      trend_points: 21             # last 21 moving-average points (at least min_points)
+      trend_days: 21               # weighings of the last 21 calendar days (at least min_points)
       min_points: 10
-      ma_window: 7
+      ma_days: 7                   # 7-day average: chart and body weight only
   votes:
     enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)
   quote:

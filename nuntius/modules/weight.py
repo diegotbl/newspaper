@@ -33,6 +33,7 @@ import csv
 import datetime as dt
 import json
 import math
+import statistics
 from pathlib import Path
 
 from .. import ROOT
@@ -51,12 +52,14 @@ BANDS: list[tuple[str, float]] = [
 ]
 
 DEFAULTS = {
-    "huber_delta": 1.0,
+    "huber_k": 1.345,          # Huber cutoff in robust standard deviations (1.4826 x MAD of the residuals)
+    "min_scale_kg": 0.1,       # floor for that scale, so a near-perfect series does not flag every point
     "huber_iters": 20,
-    "half_life_days": 14,
-    "trend_points": 21,
-    "min_points": 10,
-    "ma_window": 7,
+    "half_life_days": 14,      # time decay of the regression weights
+    "trend_days": 21,          # the trend uses the daily weighings of the last 21 calendar days
+    "min_points": 10,          # ... and needs at least this many of them
+    "ma_days": 7,              # 7-day average, for the chart and the body weight only
+    "ma_min_points": 4,        # an average needs at least 4 weighings in its 7 days
 }
 
 
@@ -97,10 +100,32 @@ def gaps(series: list[tuple[dt.date, float]]) -> list[dict]:
     return out
 
 
-# --- analysis (as in analyze.py) --------------------------------------------------
+# --- analysis ------------------------------------------------------------------------
+# Based on Diego's analyze.py, with one change: the robust regression runs on the daily
+# weighings, not on the 7-day average. Overlapping averages are strongly correlated, which
+# made the reported slope uncertainty about 3x too small and smeared outliers over 7 days
+# before Huber could see them. The 7-day average is still drawn and gives the body weight.
 
-def moving_average(values: list[float], window: int = 7) -> list[float | None]:
-    return [None if i < window - 1 else sum(values[i - window + 1:i + 1]) / window for i in range(len(values))]
+def moving_average(series: list[tuple[dt.date, float]], days: int = 7, min_points: int = 4) -> list[float | None]:
+    """Mean of the weighings in the `days` calendar days ending on each date (None while the window
+    reaches before the first weighing or holds fewer than `min_points` of them)."""
+    if not series:
+        return []
+    first = series[0][0]
+    out: list[float | None] = []
+    for d, _ in series:
+        if (d - first).days < days - 1:
+            out.append(None)
+            continue
+        vals = [kg for e, kg in series if d - dt.timedelta(days=days) < e <= d]
+        out.append(sum(vals) / len(vals) if len(vals) >= min_points else None)
+    return out
+
+
+def robust_scale(res: list[float], floor: float) -> float:
+    """1.4826 x median absolute deviation: a standard deviation that ignores outliers."""
+    med = statistics.median(res)
+    return max(1.4826 * statistics.median(abs(r - med) for r in res), floor)
 
 
 def weighted_linear_regression(x, y, w):
@@ -130,16 +155,17 @@ def slope_uncertainty(x, y, w, slope, intercept) -> float | None:
     return math.sqrt(sigma2 / sxx)
 
 
-def robust_trend(dates: list[dt.date], values: list[float | None], p: dict):
-    """Returns (slope/day, std/day, [(date, trend kg)]) or None when there are too few points."""
-    pts = [(d, v) for d, v in zip(dates, values) if v is not None]
+def robust_trend(series: list[tuple[dt.date, float]], p: dict):
+    """Huber regression on the daily weighings of the last `trend_days` calendar days, recent days
+    weighing more. Returns (slope/day, std/day, [(date, trend kg)]) or None with too few points."""
+    end = series[-1][0]
+    pts = [(d, kg) for d, kg in series if (end - d).days < p["trend_days"]]
     if len(pts) < p["min_points"]:
         return None
-    pts = pts[-p["trend_points"]:]
     ds = [d for d, _ in pts]
     x = [(d - ds[0]).days for d in ds]
-    y = [v for _, v in pts]
-    w_time = [0.5 ** ((ds[-1] - d).days / p["half_life_days"]) for d in ds]
+    y = [kg for _, kg in pts]
+    w_time = [0.5 ** ((end - d).days / p["half_life_days"]) for d in ds]
     w = list(w_time)
     slope = intercept = None
     for _ in range(p["huber_iters"]):
@@ -147,7 +173,8 @@ def robust_trend(dates: list[dt.date], values: list[float | None], p: dict):
         if slope is None:
             return None
         res = [yi - (slope * xi + intercept) for xi, yi in zip(x, y)]
-        w = [wt * (1.0 if abs(r) <= p["huber_delta"] else p["huber_delta"] / abs(r)) for wt, r in zip(w_time, res)]
+        c = p["huber_k"] * robust_scale(res, p["min_scale_kg"])
+        w = [wt * (1.0 if abs(r) <= c else c / abs(r)) for wt, r in zip(w_time, res)]
     std = slope_uncertainty(x, y, w, slope, intercept)
     if std is None:
         return None
@@ -179,13 +206,15 @@ def analyse(rows: list[tuple[dt.date, float]], today: dt.date, window_weeks: int
     if not series:
         raise ValueError("no weighings")
     dates = [d for d, _ in series]
-    ma = moving_average([kg for _, kg in series], int(p["ma_window"]))
-    fit = robust_trend(dates, ma, p)
+    ma = moving_average(series, int(p["ma_days"]), int(p["ma_min_points"]))
+    fit = robust_trend(series, p)
     if fit is None:
-        raise ValueError(f"too few points for a trend ({len(series)} weighings, need {p['min_points'] + p['ma_window'] - 1})")
+        raise ValueError(f"too few points for a trend (need {p['min_points']} weighings "
+                         f"in the last {p['trend_days']} days)")
     slope, std, trend = fit
     weekly, weekly_std = slope * 7, std * 7
-    body = next(m for m in reversed(ma) if m is not None)   # current 7-day average
+    # body weight: the current 7-day average, or the trend's last value while there is none yet
+    body = next((m for m in reversed(ma) if m is not None), trend[-1][1])
     legend = bands(body)
     start = today - dt.timedelta(weeks=window_weeks)
     shown = [(d, kg) for d, kg in series if d > start]
@@ -206,6 +235,7 @@ def analyse(rows: list[tuple[dt.date, float]], today: dt.date, window_weeks: int
         "band_low": band_of(weekly - weekly_std, legend),
         "band_high": band_of(weekly + weekly_std, legend),
         "latest": {"date": series[-1][0].isoformat(), "kg": series[-1][1]},
+        "trend_days": int(p["trend_days"]),
         "trend_points": len(trend),
         "count": len(shown),
         "gaps": [g for g in gaps(series) if g["to"] > start.isoformat()],
