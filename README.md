@@ -15,7 +15,7 @@ tarefa agendada do Claude Code (≈ 04:00)
   ├─ python -m nuntius weather          Tempo: Open-Meteo, hora a hora até 10h de amanhã + 7 dias
   ├─ python -m nuntius quote            Citação: ponto de Caminho que não saiu recentemente
   ├─ python -m nuntius weight           Peso (quartas e domingos): Google Health API, tendência ± incerteza e fase (legenda)
-  ├─ python -m nuntius fx               Câmbio (segundas): dólar e euro PTAX do Banco Central, semana anterior
+  ├─ python -m nuntius fx               Câmbio (segundas): dólar PTAX do Banco Central, semana anterior
   ├─ Claude lê o Gmail            ──►   inputs/email_raw.json ──► python -m nuntius email
   ├─ Claude lê a foto da folha    ──►   inputs/votes_raw.json ──► python -m nuntius feedback
   ├─ Claude pesquisa notícias     ──►   inputs/news.json + inputs/editorial.json

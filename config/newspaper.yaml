@@ -101,7 +101,7 @@ modules:
     frequency: {weekdays: [mon]}   # Mondays: the week that just ended
     # Source: PTAX of the Central Bank of Brazil (olinda.bcb.gov.br, free, no key);
     # closing bulletin of each business day, selling rate.
-    currencies: [USD, EUR]
+    currencies: [USD]              # the dollar only (the module accepts more codes, e.g. EUR)
     weeks: 2                       # the small chart shows the last 2 weeks (the week shown is shaded)
   votes:
     enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)

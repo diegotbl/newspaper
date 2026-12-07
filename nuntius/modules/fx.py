@@ -1,4 +1,5 @@
-"""Exchange-rate module (script level, no AI): the US dollar and the euro in reais, once a week.
+"""Exchange-rate module (script level, no AI): the US dollar in reais, once a week
+(other currencies, such as EUR, can be added in ``modules.fx.currencies``).
 
 Source: PTAX of the Central Bank of Brazil (Banco Central do Brasil), open data
 API on olinda.bcb.gov.br, free and without a key. PTAX is the official reference
@@ -30,6 +31,7 @@ from ..contract import Body, Candidate, ModuleOutput
 API = ("https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/"
        "CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)")
 SOURCE = "PTAX, Central Bank of Brazil"
+TITLES = {"USD": "Dollar", "EUR": "Euro"}   # section title
 NAMES = {"USD": "US dollar", "EUR": "Euro", "GBP": "Pound sterling", "CHF": "Swiss franc", "JPY": "Japanese yen"}
 
 
@@ -124,7 +126,7 @@ def run(ctx: EditionContext, module_cfg: dict, raw_file: Path | None = None) -> 
     """`raw_file`: saved closings (fx_raw.json). When it does not exist yet, the API is read
     and the closings are written there, so every printed number stays on record."""
     now = dt.datetime.now(dt.timezone.utc)
-    currencies = [c.upper() for c in module_cfg.get("currencies", ["USD", "EUR"])]
+    currencies = [c.upper() for c in module_cfg.get("currencies", ["USD"])]
     weeks = int(module_cfg.get("weeks", 2))
     try:
         if raw_file and raw_file.exists():
@@ -137,6 +139,6 @@ def run(ctx: EditionContext, module_cfg: dict, raw_file: Path | None = None) -> 
         data = analyse(raw, ctx.date, currencies, weeks)
     except Exception as exc:  # a failing module never stops the edition
         return ModuleOutput(module="fx", generated_at=now, status="error", error=f"{type(exc).__name__}: {exc}")
-    cand = Candidate(id="fx", module="fx", kind="fx", title="Dollar and Euro", body=Body(short=summary(data)),
+    cand = Candidate(id="fx", module="fx", kind="fx", title=" & ".join(TITLES.get(c["code"], c["code"]) for c in data["currencies"]), body=Body(short=summary(data)),
                      data=data, relevance=0.6, reason="weekly exchange rates")
     return ModuleOutput(module="fx", generated_at=now, candidates=[cand])
