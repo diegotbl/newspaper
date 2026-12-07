@@ -374,8 +374,15 @@
 #let weight-chart(st, d, w, h) = {
   let pts = d.points
   let avg = d.average
-  let x0 = day-num(d.start)
-  let x1 = day-num(d.end)
+  // the axis runs from the first to the last weighing shown
+  let first = pts.first().date
+  let last = pts.last().date
+  let x0 = day-num(first)
+  let x1 = day-num(last)
+  let short-date(s) = {
+    let p = s.split("-").map(int)
+    datetime(year: p.at(0), month: p.at(1), day: p.at(2)).display("[month repr:short] [day padding:none]")
+  }
   let ys = pts.map(p => p.kg) + d.trend.map(p => p.kg)
   let target = d.at("goal_target", default: none)
   let lo = calc.min(..ys)
@@ -407,8 +414,8 @@
       place(dx: dx, dy: ph, line(length: 1mm, angle: 90deg, stroke: 0.4pt + st.ink))
       k += 1
     }
-    place(dx: lw, dy: ph + 1mm, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, d.start.slice(5).replace("-", "/")))
-    place(dx: w - 7mm, dy: ph + 1mm, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, d.end.slice(5).replace("-", "/")))
+    place(dx: lw, dy: ph + 1mm, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, short-date(first)))
+    place(dx: w - 9mm, dy: ph + 1mm, box(width: 9mm, align(right, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, short-date(last)))))
     if show-target {
       place(dx: lw, dy: Y(target), line(length: pw, stroke: (paint: st.ink, thickness: 0.5pt, dash: "dotted")))
       place(dx: lw + 1mm, dy: Y(target) - 2.6mm, text(font: st.sans, size: 5.6pt, "goal " + fmt1(target)))
