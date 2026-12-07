@@ -489,6 +489,96 @@
 })
 
 // ---------------------------------------------------------------------------
+// Exchange rates: US dollar and euro in reais (PTAX), once a week
+// ---------------------------------------------------------------------------
+
+// fixed number of decimals, e.g. fixed(5.3, 4) = "5.3000"
+#let fixed(v, n) = {
+  let s = str(calc.round(v, digits: n))
+  if not s.contains(".") { s += "." }
+  let dec = s.split(".").at(1).len()
+  s + "0" * (n - dec)
+}
+
+#let fx-chart(st, cur, week-start, w, h) = {
+  let hs = cur.history
+  let vals = hs.map(p => p.sell)
+  let lo = calc.min(..vals)
+  let hi = calc.max(..vals)
+  let pad = calc.max((hi - lo) * 0.1, 0.005)
+  lo -= pad
+  hi += pad
+  let n = calc.max(hs.len() - 1, 1)
+  let X(i) = w * i / n
+  let Y(v) = h * (1 - (v - lo) / (hi - lo))
+  box(width: w, height: h, {
+    // the reported week is shaded
+    let first = hs.position(p => p.date >= week-start)
+    if first != none {
+      let x0 = if first > 0 { (X(first - 1) + X(first)) / 2 } else { 0pt }
+      place(dx: x0, rect(width: w - x0, height: h, fill: luma(92%), stroke: none))
+    }
+    place(dy: h, line(length: w, stroke: 0.3pt + st.ink))
+    for i in range(1, hs.len()) {
+      place(line(start: (X(i - 1), Y(vals.at(i - 1))), end: (X(i), Y(vals.at(i))), stroke: 0.8pt + st.ink))
+    }
+    place(dx: X(hs.len() - 1) - 0.6mm, dy: Y(vals.last()) - 0.6mm, circle(radius: 0.6mm, fill: st.ink, stroke: none))
+  })
+}
+
+#let fx-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
+  let d = c.data
+  let short-date(s) = {
+    let p = s.split("-").map(int)
+    datetime(year: p.at(0), month: p.at(1), day: p.at(2)).display("[month repr:short] [day padding:none]")
+  }
+  section-header(st, "Dollar & Euro", aside: "week of " + short-date(d.week_start) + " – " + short-date(d.week_end)
+    + " · PTAX closing, selling rate")
+  set par(justify: false, first-line-indent: 0pt, leading: 0.4em)
+  let gut = 5mm
+  let half = (width - gut * (d.currencies.len() - 1)) / d.currencies.len()
+  let panel(cur) = {
+    let chart-w = half * 0.38
+    grid(columns: (1fr, 2mm, chart-w),
+      {
+        let lines = (
+          text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, upper(cur.name) + " · " + cur.code + "/BRL"),
+          text(font: st.head, size: 17pt, weight: "bold", "R$ " + fixed(cur.close, 4)),
+        )
+        if cur.change != none {
+          lines.push(text(font: st.sans, size: 7pt, weight: "semibold",
+            signed(cur.change, digits: 4) + " (" + signed(cur.change_pct) + "%) on the week"))
+        }
+        lines.push(text(font: st.sans, size: 6.4pt, fill: st.ink-soft,
+          "Week high " + fixed(cur.high, 4) + " · low " + fixed(cur.low, 4)))
+        stack(dir: ttb, spacing: 2.2mm, ..lines)
+      },
+      [],
+      {
+        stack(dir: ttb, spacing: 1mm, v(1mm), fx-chart(st, cur, d.week_start, chart-w, 13mm),
+          text(font: st.sans, size: 5.4pt, fill: st.ink-soft, "last " + str(d.weeks) + " weeks"))
+      },
+    )
+    v(0.8mm)
+    table(
+      columns: (1fr,) * cur.days.len(),
+      stroke: (x, y) => (top: if y == 0 { 0.3pt + st.ink } else { none },
+                         left: if x > 0 { 0.3pt + st.ink-soft } else { none }),
+      inset: (x: 0.6mm, y: 0.7mm),
+      align: center + horizon,
+      ..cur.days.map(x => text(font: st.sans, size: 6pt, weight: "semibold", x.weekday + " " + str(int(x.date.slice(8))))),
+      ..cur.days.map(x => text(font: st.sans, size: 6.8pt, fixed(x.sell, 4))),
+    )
+  }
+  grid(columns: (half,) * d.currencies.len(), column-gutter: gut, ..d.currencies.map(panel))
+  v(0.6mm)
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft,
+    "Reais per unit. Change: last closing of the week against the closing before it"
+    + (if d.currencies.at(0).prev_close_date != none { " (" + short-date(d.currencies.at(0).prev_close_date) + ")" } else { "" })
+    + ". Shaded: the week shown. Data: " + d.source + ".")
+})
+
+// ---------------------------------------------------------------------------
 // E-mail: messages that ask for an action
 // ---------------------------------------------------------------------------
 

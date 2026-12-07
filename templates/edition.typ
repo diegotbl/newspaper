@@ -62,6 +62,8 @@
     agenda-block(st, cands.at(it.id), it.size, width-of(it.width), date-label: meta.date_long)
   } else if kind == "weight" {
     weight-block(st, cands.at(it.id), it.size, width-of(it.width))
+  } else if kind == "fx" {
+    fx-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "email" {
     email-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "votes" {

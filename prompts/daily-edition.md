@@ -18,7 +18,7 @@ python -m nuntius context
 
 Read the JSON. If `"paused": true`, stop here and do nothing else.
 Note `date`, `tomorrow`, `window_start`, `inputs_dir`, `calendars`, `news`,
-`email_module`, `weight`, `votes` and `delivery`. All files below go in `inputs_dir` (e.g. `editions/2026-12-06/inputs/`).
+`email_module`, `weight`, `fx`, `votes` and `delivery`. All files below go in `inputs_dir` (e.g. `editions/2026-12-06/inputs/`).
 
 ## 1. Agenda and travel (Google Calendar connector)
 
@@ -116,6 +116,13 @@ kg; read only, never write to the sheet). Write
 
 Copy the numbers exactly; skip empty or unreadable rows, then run
 `python -m nuntius weight` again.
+
+### Exchange rates (only when `fx.due` is true; Mondays)
+
+Run `python -m nuntius fx`. It reads the PTAX closings of the US dollar and the
+euro from the Central Bank of Brazil (`olinda.bcb.gov.br`, no key) and saves
+them in `<inputs_dir>/fx_raw.json`. If it reports an error (network blocked),
+move on: the footer notes the missing module. Never type rates by hand.
 
 ## 2b. E-mail (Gmail connector; only when `email_module.enabled` is true)
 
