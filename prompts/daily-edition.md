@@ -100,7 +100,7 @@ fetch the forecast URL with your web tool, save the raw JSON to
 `python -m nuntius weather --raw-file <inputs_dir>/open_meteo_raw.json`.
 If that also fails, move on: the paper notes the missing module.
 
-### Weight (only when `weight.due` is true; Wednesdays)
+### Weight (only when `weight.due` is true; Wednesdays and Sundays)
 
 Run `python -m nuntius weight`. With `weight.source: google_health` it reads
 the Google Health API by itself (it prints "skipped" when not connected yet;

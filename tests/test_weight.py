@@ -1,4 +1,4 @@
-"""Weight: Diego's maingaining control (same numbers as his analyze.py)."""
+"""Weight: Diego's analyze.py logic, with the robust regression on the daily weighings."""
 
 import datetime as dt
 import random
@@ -62,10 +62,33 @@ def test_uncertainty_marks_neighbouring_bands():
 def test_outlier_barely_moves_the_trend():
     rows = series(0.02, noise=0.1, seed=2)
     clean = weight.analyse(rows, rows[-1][0], 8)["slope_kg_week"]
-    rows[-3] = (rows[-3][0], rows[-3][1] + 25)   # a wrong weighing (someone else on the scale)
+    rows[-3] = (rows[-3][0], rows[-3][1] + 6)    # a wrong weighing (heavy clothes, someone else on the scale)
     dirty = weight.analyse(rows, rows[-1][0], 8)["slope_kg_week"]
-    plain = weight.analyse(rows, rows[-1][0], 8, {"huber_delta": 1e9})["slope_kg_week"]
-    assert abs(dirty - clean) < abs(plain - clean)
+    plain = weight.analyse(rows, rows[-1][0], 8, {"huber_k": 1e9})["slope_kg_week"]
+    assert abs(dirty - clean) < 0.05 < abs(plain - clean)
+
+
+def test_reported_uncertainty_matches_the_real_spread():
+    """With daily noise, the ± printed must be about the real spread of the slope (the old
+    regression on overlapping 7-day averages reported about a third of it)."""
+    import statistics
+    slopes, stds = [], []
+    for seed in range(300):
+        rows = series(0.25 / 7, days=40, noise=0.5, seed=seed)
+        d = weight.analyse(rows, rows[-1][0], 3)
+        slopes.append(d["slope_kg_week"])
+        stds.append(d["slope_std_kg_week"])
+    ratio = statistics.stdev(slopes) / statistics.mean(stds)
+    assert 0.75 < ratio < 1.35
+    assert abs(statistics.mean(slopes) - 0.25) < 0.03
+
+
+def test_windows_count_calendar_days_not_points():
+    rows = series(0.03, days=60, noise=0.0, seed=3, skip=0.4)   # ~40 % of days without weighing
+    d = weight.analyse(rows, rows[-1][0], 3)
+    first_trend = dt.date.fromisoformat(d["trend"][0]["date"])
+    assert (rows[-1][0] - first_trend).days < 21
+    assert d["trend_points"] < 21
 
 
 def test_last_weighing_of_the_day_wins_and_invalid_values_drop():
@@ -95,7 +118,7 @@ def test_chart_shows_three_weeks_but_analysis_uses_all():
     assert d["start"] == (today - dt.timedelta(weeks=3)).isoformat()
     assert len(d["points"]) == 21 and d["points"][0]["date"] > d["start"]
     assert len(d["average"]) == 21          # the 7-day average exists from the first day shown
-    assert d["trend_points"] == 21 and abs(d["slope_kg_week"] - 0.21) < 0.01   # daily values are rounded to 0.1 kg
+    assert d["trend_points"] == 21 and d["trend_days"] == 21 and abs(d["slope_kg_week"] - 0.21) < 0.01   # daily values are rounded to 0.1 kg
 
 
 def test_google_health_real_response_shape(cfg):

@@ -35,11 +35,16 @@ def test_wednesday_edition_has_weight_and_votes(cfg, tmp_repo):
     assert rec["pages"] <= 3
 
 
-def test_weight_waits_for_wednesday(ctx, cfg):
-    prepare(ctx, cfg)   # Sunday
-    shutil.copy(FIX / "weight_raw_sample.json", ctx.inputs / "weight_raw.json")
-    weight.run(ctx, cfg.module("weight"), ctx.inputs / "weight_raw.json").write(ctx.inputs / "weight.json")
-    rec = build(cfg, ctx)
+def test_weight_prints_on_wednesdays_and_sundays_only(cfg, tmp_repo):
+    from nuntius.editor import module_due
+    days = {dt.date(2026, 12, 6) + dt.timedelta(days=i): None for i in range(7)}   # Sun 6 .. Sat 12
+    due = [d.strftime("%a") for d in days if module_due(cfg, "weight", d, history=[])]
+    assert due == ["Sun", "Wed"]
+    mon = build_context(cfg, dt.date(2026, 12, 7))
+    prepare(mon, cfg)
+    shutil.copy(FIX / "weight_raw_sample.json", mon.inputs / "weight_raw.json")
+    weight.run(mon, cfg.module("weight"), mon.inputs / "weight_raw.json").write(mon.inputs / "weight.json")
+    rec = build(cfg, mon)
     assert "weight" not in rec["modules"]
 
 
