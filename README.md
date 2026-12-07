@@ -39,10 +39,13 @@ O Python nunca chuta a altura de um texto. O fluxo é:
 2. O editor (`nuntius/editor.py`) escolhe um modelo de capa do catálogo e
    preenche os blocos com notícias inteiras:
    - `lead`: manchete grande em 2 colunas + coluna lateral + 2 colunas abaixo.
-     Se a manchete for longa, continua na página 2 ("Continued on page 2").
+     Se a manchete for longa, ela encurta (sem "Continued on page 2").
    - `trio`: três notícias equivalentes abrindo as três colunas.
-3. Páginas internas: mais notícias (3 colunas equilibradas) → Tempo → Agenda →
-   Citação, só se sobrar espaço na última página.
+   As notícias ficam só na capa (`news.front_page_only: true`): as que não
+   cabem, as menos relevantes, ficam de fora.
+3. Páginas internas: Tempo → Agenda → E-mail → Peso → folha de votos →
+   Citação, só se sobrar espaço na última página. (Com `front_page_only: false`,
+   as notícias que sobram da capa continuam em 3 colunas antes do Tempo.)
 4. Se passar de 3 páginas, encurta (long → medium → short), depois corta as
    notícias menos relevantes. Nunca acrescenta página.
 5. Renderiza e confere o número de páginas do PDF.

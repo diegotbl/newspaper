@@ -147,7 +147,8 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
     geo = Geometry()
     style = style or cfg.layout.style
     planner = Planner(geo, style, meta, cands, stories, weather, agenda, quote, cfg.layout.max_pages,
-                      extras=[*extras, votes] if votes else extras)
+                      extras=[*extras, votes] if votes else extras,
+                      news_front_only=bool(cfg.module("news").get("front_page_only", False)))
     pdf, plan, codes = make_edition(planner, template or editorial.template, cfg.layout.front_templates)
     log.extend(planner.log)
 

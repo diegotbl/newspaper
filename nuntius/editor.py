@@ -7,7 +7,7 @@ Layer 2 (judgment, the Claude session): lead story, order, front template,
 
 Planning picks one front template from the catalog (`lead`, `trio`), fills its
 blocks with whole stories and fixed sizes, then stacks the inside pages:
-news continued -> weather -> agenda -> extras (e-mail, weight, ...) -> vote
+news continued (unless the news is front-page only) -> weather -> agenda -> extras (e-mail, weight, ...) -> vote
 sheet -> quote (only if there is room left).
 If the result is longer than `max_pages`, it shrinks or drops content, never
 adds a page. Only the news may be shrunk or lose stories. Every other module
@@ -139,8 +139,10 @@ class Col:
 class Planner:
     def __init__(self, geo: Geometry, style: str, meta: dict, cands: dict[str, dict],
                  stories: list[Candidate], weather: Candidate | None, agenda: Candidate | None,
-                 quote: Candidate | None, max_pages: int, extras: list[Candidate] | None = None):
+                 quote: Candidate | None, max_pages: int, extras: list[Candidate] | None = None,
+                 news_front_only: bool = False):
         self.geo, self.style, self.meta, self.cands = geo, style, meta, cands
+        self.news_front_only = news_front_only   # the news never leaves the front page
         self.stories, self.weather, self.agenda, self.quote = stories, weather, agenda, quote
         self.max_pages = max_pages
         self.extras = list(extras or [])   # full-width blocks after the agenda, in order
@@ -389,7 +391,10 @@ class Planner:
         if preferred in FRONT_TEMPLATES:
             order = [preferred] + [t for t in order if t != preferred]
         if "lead" in order:  # the lead template also comes without a "continued on page 2" jump
-            order.insert(order.index("lead") + 1, "lead-nojump")
+            if self.news_front_only:
+                order[order.index("lead")] = "lead-nojump"   # nothing continues on page 2
+            else:
+                order.insert(order.index("lead") + 1, "lead-nojump")
         if not self.stories:
             order = ["empty"]
         # degrade ladder: (news size, weather size, agenda size)
@@ -410,6 +415,8 @@ class Planner:
         if best is None:
             raise RuntimeError("could not fit the edition in the page limit")
         _, plan, kept = best
+        for title in plan.get("off_front", []):
+            self.log.append(f"layout: dropped '{title}' (the news fits on the front page only)")
         for title in plan["dropped"]:
             self.log.append(f"layout: dropped '{title}' to respect the {self.max_pages}-page limit")
         self.log.append(f"layout: template '{plan['template']}', sizes {plan['sizes']}, {len(plan['pages'])} pages")
@@ -464,9 +471,12 @@ class Planner:
             block, leftovers, jump, used, cap = self.front_trio()
         else:
             block, used, cap = None, 0.0, 1.0
+        off_front: list[str] = []
+        if block and self.news_front_only:
+            off_front, leftovers, jump = [c.title for c in leftovers], [], None
         if block:
             first.append(block)
-            on_front = [s for s in self.stories if s not in leftovers]
+            on_front = [s for s in self.stories if s not in leftovers and s.title not in off_front]
             score = sum(s.relevance for s in on_front) + used / cap
             inside = self.inside(leftovers, jump, news_size, w_size, a_size)
             pages = [first] + inside
@@ -484,7 +494,7 @@ class Planner:
                 pages[-1].append({"type": "item", "item": {"kind": "quote", "id": self.quote.id, "width": "full"}})
         score -= 0.5 * len(pages)  # a shorter paper is a better paper
         return {"template": "lead" if tpl == "lead-nojump" else tpl,
-                "pages": [{"blocks": p} for p in pages], "score": score}
+                "pages": [{"blocks": p} for p in pages], "score": score, "off_front": off_front}
 
 
 def headers_into_columns(plan: dict) -> dict:
