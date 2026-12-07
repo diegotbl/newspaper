@@ -1,4 +1,4 @@
-"""Exchange rates: PTAX dollar and euro, printed on Mondays."""
+"""Exchange rates: PTAX dollar (the module also takes other currencies), printed on Mondays."""
 
 import datetime as dt
 import json
@@ -85,3 +85,10 @@ def test_monday_edition_has_fx(cfg, tmp_repo):
     prepare(tue, cfg)
     shutil.copy(mon.inputs / "fx.json", tue.inputs / "fx.json")
     assert "fx" not in build(cfg, tue)["modules"]
+
+
+def test_dollar_only_by_default(cfg, tmp_repo):
+    mon = build_context(cfg, MON)
+    out = fx.run(mon, cfg.module("fx"), FIX / "fx_raw_sample.json")
+    c = out.candidates[0]
+    assert [x["code"] for x in c.data["currencies"]] == ["USD"] and c.title == "Dollar"

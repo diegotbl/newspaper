@@ -489,7 +489,7 @@
 })
 
 // ---------------------------------------------------------------------------
-// Exchange rates: US dollar and euro in reais (PTAX), once a week
+// Exchange rates: US dollar (and any other currency configured) in reais (PTAX), once a week
 // ---------------------------------------------------------------------------
 
 // fixed number of decimals, e.g. fixed(5.3, 4) = "5.3000"
@@ -532,7 +532,7 @@
     let p = s.split("-").map(int)
     datetime(year: p.at(0), month: p.at(1), day: p.at(2)).display("[month repr:short] [day padding:none]")
   }
-  section-header(st, "Dollar & Euro", aside: "week of " + short-date(d.week_start) + " – " + short-date(d.week_end)
+  section-header(st, c.title, aside: "week of " + short-date(d.week_start) + " – " + short-date(d.week_end)
     + " · PTAX closing, selling rate")
   set par(justify: false, first-line-indent: 0pt, leading: 0.4em)
   let gut = 5mm
