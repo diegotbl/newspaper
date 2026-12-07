@@ -7,13 +7,13 @@ Layer 2 (judgment, the Claude session): lead story, order, front template,
 
 Planning picks one front template from the catalog (`lead`, `trio`), fills its
 blocks with whole stories and fixed sizes, then stacks the inside pages:
-news continued -> weather -> agenda -> extras (e-mail, weight, ...) -> vote
+news continued -> weather -> agenda -> extras (e-mail, exchange rates, weight, ...) -> vote
 sheet -> quote (only if there is room left).
 If the result is longer than `max_pages`, it shrinks or drops content, never
 adds a page. Only the news may be shrunk or lose stories. Every other module
 is never cut: it prints whole or, if optional, not at all. Optional modules
 (today only the quote) appear only when there is room; the rest (weather,
-agenda, e-mail, weight, votes) always print, at full size.
+agenda, e-mail, exchange rates, weight, votes) always print, at full size.
 """
 
 from __future__ import annotations

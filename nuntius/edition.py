@@ -15,8 +15,8 @@ from .layout import Geometry
 from .modules.weather import summary_line
 
 MODULE_LABELS = {"news": "News", "weather": "Weather", "agenda": "Agenda", "email": "E-mail",
-                 "weight": "Weight", "quote": "Quote"}
-EXTRAS = ("email", "weight")   # full-width blocks after the agenda, in this order
+                 "weight": "Weight", "fx": "Exchange rates", "quote": "Quote"}
+EXTRAS = ("email", "fx", "weight")   # full-width blocks after the agenda, in this order
 
 
 def roman(n: int) -> str:

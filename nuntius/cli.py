@@ -5,6 +5,7 @@
     python -m nuntius quote    [--date D]
     python -m nuntius email    [--date D]          # email_raw.json -> email.json
     python -m nuntius weight   [--date D]          # weight_raw.json -> weight.json (weekly)
+    python -m nuntius fx       [--date D] [--raw-file F]  # PTAX dollar and euro -> fx.json (Mondays)
     python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
     python -m nuntius uploads  [--seen ID]         # photos sent in the project chat (vote sheets)
@@ -56,6 +57,7 @@ def cmd_context(cfg, ctx, args) -> int:
         "weight": {"due": module_due(cfg, "weight", ctx.date), "source": cfg.module("weight").get("source"),
                    "sheet": cfg.module("weight").get("sheet"),
                    "csv": cfg.module("weight").get("csv")},
+        "fx": {"due": module_due(cfg, "fx", ctx.date)},
         "votes": {"enabled": cfg.module("votes").get("enabled", False)},
         "delivery": cfg.delivery.model_dump(),
         "printing": cfg.printing.model_dump(),
@@ -114,6 +116,18 @@ def cmd_weight(cfg, ctx, args) -> int:
     return 0
 
 
+def cmd_fx(cfg, ctx, args) -> int:
+    from .editor import module_due
+    from .modules import fx
+    if not module_due(cfg, "fx", ctx.date):
+        print("fx: not due today")
+        return 0
+    out = fx.run(ctx, cfg.module("fx"), args.raw_file or ctx.inputs / "fx_raw.json")
+    out.write(ctx.inputs / "fx.json")
+    print(f"fx: {out.status} {out.error or ''}".strip())
+    return 0
+
+
 def cmd_agenda(cfg, ctx, args) -> int:
     from .modules import agenda
     raw = ctx.inputs / "agenda_raw.json"
@@ -134,7 +148,7 @@ def cmd_travel(cfg, ctx, args) -> int:
     return 0
 
 
-RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "votes_raw.json", "email_raw.json"}
+RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "fx_raw.json", "votes_raw.json", "email_raw.json"}
 
 
 def cmd_uploads(cfg, ctx, args) -> int:
@@ -201,7 +215,7 @@ def cmd_commit(cfg, ctx, args) -> int:
 
 
 COMMANDS = {
-    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "feedback": cmd_feedback, "uploads": cmd_uploads, "email": cmd_email,
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "fx": cmd_fx, "feedback": cmd_feedback, "uploads": cmd_uploads, "email": cmd_email,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 
@@ -211,7 +225,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("command", choices=COMMANDS)
     p.add_argument("--date", type=dt.date.fromisoformat, help="edition date (default: today, local time)")
     p.add_argument("--config", help="path to newspaper.yaml")
-    p.add_argument("--raw-file", type=lambda s: __import__("pathlib").Path(s), help="weather: use a saved Open-Meteo response")
+    p.add_argument("--raw-file", type=lambda s: __import__("pathlib").Path(s), help="weather: saved Open-Meteo response; fx: saved PTAX closings")
     p.add_argument("--style", help="build: font set (classic, victorian, telegraph)")
     p.add_argument("--template", help="build: force a front template (lead, trio)")
     p.add_argument("--lat", type=float, help="travel: latitude of the detected city (if geocoding is blocked)")
