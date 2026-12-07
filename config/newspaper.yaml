@@ -76,7 +76,7 @@ modules:
   weight:
     enabled: true
     required: false
-    frequency: {weekdays: [wed]}   # weekly, on Wednesdays
+    frequency: {weekdays: [wed, sun]}   # twice a week: Wednesdays and Sundays
     window_weeks: 3                # the chart shows the last 3 weeks
     fetch_days: 60                 # data read for the analysis (moving average + 21-point trend need ~27 days)
     # Source: google_health reads the Google Health app through its API

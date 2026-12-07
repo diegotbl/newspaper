@@ -14,7 +14,7 @@ tarefa agendada do Claude Code (≈ 04:00)
   │     └─ python -m nuntius agenda
   ├─ python -m nuntius weather          Tempo: Open-Meteo, hora a hora até 10h de amanhã + 7 dias
   ├─ python -m nuntius quote            Citação: ponto de Caminho que não saiu recentemente
-  ├─ python -m nuntius weight           Peso (quartas): Google Health API, tendência ± incerteza e fase (legenda)
+  ├─ python -m nuntius weight           Peso (quartas e domingos): Google Health API, tendência ± incerteza e fase (legenda)
   ├─ Claude lê o Gmail            ──►   inputs/email_raw.json ──► python -m nuntius email
   ├─ Claude lê a foto da folha    ──►   inputs/votes_raw.json ──► python -m nuntius feedback
   ├─ Claude pesquisa notícias     ──►   inputs/news.json + inputs/editorial.json
@@ -94,7 +94,7 @@ edição, sem erro.
   escolhe a cidade do dia (> 50 km da padrão) e o Tempo e o cabeçalho seguem.
 - **E-mail:** só remetente, assunto e uma linha do que fazer, dos e-mails das
   últimas 24 h que pedem ação.
-- **Peso:** semanal (quartas), lido do app Google Health pela Google Health API, com a mesma
+- **Peso:** duas vezes por semana (quartas e domingos), lido do app Google Health pela Google Health API, com a mesma
   análise do `analyze.py` do Diego (média móvel de 7 dias, regressão robusta Huber com meia-vida
   de 14 dias nos últimos 21 pontos, incerteza da inclinação). Sem recomendação de calorias: uma
   legenda de fases em % do peso por semana (cutting agressivo, cutting, cutting lento, manutenção,
