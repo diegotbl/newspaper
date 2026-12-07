@@ -103,6 +103,14 @@ modules:
     # closing bulletin of each business day, selling rate.
     currencies: [USD]              # the dollar only (the module accepts more codes, e.g. EUR)
     weeks: 2                       # the small chart shows the last 2 weeks (the week shown is shaded)
+  study:                           # The Study Desk (nuntius/modules/study.py)
+    enabled: true
+    required: true                 # on Tuesdays and Thursdays a missing lesson is noted in the footer
+    frequency: {weekdays: [tue, thu]}
+    tracks: {tue: commodities, thu: data}   # syllabus: config/study_syllabus.yaml
+    max_height_fraction: 0.5       # never more than half a page
+    # Weekly focus: state/study_focus.yaml, written on Monday evenings by a step on the reader's
+    # computer (prompts/study-focus-weekly.md). Syllabus ids only; `python -m nuntius study-focus` checks it.
   votes:
     enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)
   quote:

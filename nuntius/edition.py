@@ -15,8 +15,9 @@ from .layout import Geometry
 from .modules.weather import summary_line
 
 MODULE_LABELS = {"news": "News", "weather": "Weather", "agenda": "Agenda", "email": "E-mail",
-                 "weight": "Weight", "fx": "Exchange rates", "quote": "Quote"}
-EXTRAS = ("email", "fx", "weight")   # full-width blocks after the agenda, in this order
+                 "weight": "Weight", "fx": "Exchange rates", "study": "Study Desk",
+                 "quote": "Quote"}
+EXTRAS = ("email", "fx", "weight", "study")   # full-width blocks after the agenda, in this order
 
 
 def roman(n: int) -> str:
@@ -177,6 +178,7 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
                      "url": c.sources[0].url if c.sources else None} for c in printed_stories],
         "modules": printed_modules,
         "quote": quote.data if quote and quote.id in printed_ids else None,
+        "study": next((c.data for c in extras if c.module == "study" and c.id in printed_ids), None),
         "errors": errors,
         "log": log,
         "email": {

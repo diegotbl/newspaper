@@ -14,7 +14,7 @@ If the result is longer than `max_pages`, it shrinks or drops content, never
 adds a page. Only the news may be shrunk or lose stories. Every other module
 is never cut: it prints whole or, if optional, not at all. Optional modules
 (today only the quote) appear only when there is room; the rest (weather,
-agenda, e-mail, exchange rates, weight, votes) always print, at full size.
+agenda, e-mail, exchange rates, weight, Study Desk, votes) always print, at full size.
 """
 
 from __future__ import annotations
