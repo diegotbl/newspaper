@@ -84,17 +84,17 @@ def _first_time(obj) -> str | None:
 
 
 def parse_points(points: list[dict], tz) -> list[dict]:
-    out = []
+    out: list = []
     for p in points:
         grams = _find(p, "weightGrams")
         when = _first_time(p.get("sampleTime", p))
         if grams is None or not when:
             continue
         t = dt.datetime.fromisoformat(when.replace("Z", "+00:00")) if "T" in when else dt.datetime.fromisoformat(when + "T12:00:00")
-        if t.tzinfo:
-            t = t.astimezone(tz)
-        out.append({"date": t.date().isoformat(), "kg": round(float(grams) / 1000, 2)})
-    return out
+        t = t.astimezone(tz) if t.tzinfo else t.replace(tzinfo=tz)
+        out.append((t, {"date": t.date().isoformat(), "kg": round(float(grams) / 1000, 2)}))
+    out.sort(key=lambda x: x[0])   # time order: the module keeps the last weighing of each day
+    return [row for _, row in out]
 
 
 def fetch(since: dt.date, tz, timeout: float = 30, max_pages: int = 20) -> list[dict]:
