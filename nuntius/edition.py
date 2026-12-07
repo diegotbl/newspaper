@@ -101,6 +101,9 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         if not module_due(cfg, module, ctx.date, out.candidates[0]):
             log.append(f"{module}: not due today (frequency)")
             return None
+        if out.candidates[0].empty and cfg.module(module).get("omit_when_empty", False):
+            log.append(f"{module}: nothing for the reader today, omitted (omit_when_empty)")
+            return None
         return out.candidates[0]
 
     for name in MODULE_LABELS:

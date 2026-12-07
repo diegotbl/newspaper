@@ -57,6 +57,7 @@ class Candidate(BaseModel):
     tags: list[str] = []
     sources: list[Source] = []
     dedupe_key: str | None = None      # stable key used to avoid repeating news
+    empty: bool = False                # nothing that needs the reader today (see `omit_when_empty`)
 
     @model_validator(mode="after")
     def _payload(self) -> "Candidate":

@@ -99,6 +99,22 @@ def test_edition_with_email(ctx, cfg):
     assert "email" in rec["modules"] and rec["pages"] <= 3
 
 
+def test_email_with_nothing_to_do_is_omitted(ctx, cfg):
+    from nuntius.modules import inbox
+    prepare(ctx, cfg)
+    (ctx.inputs / "email_raw.json").write_text(json.dumps({"checked": 12, "items": []}))
+    out = inbox.run(ctx, cfg.module("email"), ctx.inputs / "email_raw.json")
+    assert out.candidates[0].empty
+    out.write(ctx.inputs / "email.json")
+    rec = build(cfg, ctx)
+    assert "email" not in rec["modules"] and "email" not in plan_item_ids(rec["plan"])
+    assert not any("E-mail" in e for e in rec["errors"])          # no "missing today" notice either
+    assert any("omit_when_empty" in line for line in rec["log"])
+    # without the option the empty block still prints
+    cfg.modules["email"]["omit_when_empty"] = False
+    assert "email" in build(cfg, ctx)["modules"]
+
+
 def test_google_health_parsing(cfg):
     from nuntius.sources import google_health as gh
     pts = [{"weight": {"weightGrams": "71234"}, "sampleTime": {"physicalTime": "2026-12-05T09:10:00Z",
