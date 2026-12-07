@@ -9,4 +9,6 @@
 - Never print facts that are not in a fetched source.
 - Hard limit: 3 pages. Shrink or drop content, never add pages. Only the news may be shrunk or lose stories.
   Every other module is never cut: it prints whole or, if it is optional, not at all. Optional modules (today only
-  the quote) appear only when there is room; required ones (weather, agenda, e-mail, weight, votes) always print.
+  the quote) appear only when there is room; required ones (weather, agenda, e-mail, weight, votes) always print,
+  except that a module with `omit_when_empty: true` (today only the e-mail) is left out when its candidate is
+  `empty` (nothing that needs the reader).

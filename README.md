@@ -93,7 +93,8 @@ edição, sem erro.
 - **Viagem:** a sessão marca `city` nos eventos em outra cidade; `nuntius travel`
   escolhe a cidade do dia (> 50 km da padrão) e o Tempo e o cabeçalho seguem.
 - **E-mail:** só remetente, assunto e uma linha do que fazer, dos e-mails das
-  últimas 24 h que pedem ação.
+  últimas 24 h que pedem ação. Se nenhum pede, o módulo não sai (`omit_when_empty: true`,
+  opção que serve para qualquer módulo cuja saída marque o candidato como `empty`).
 - **Peso:** duas vezes por semana (quartas e domingos), lido do app Google Health pela Google Health API, com a mesma
   análise do `analyze.py` do Diego com um ajuste: a regressão robusta Huber (corte 1,345 × MAD, meia-vida
   de 14 dias) roda nas pesagens diárias dos últimos 21 dias corridos, e a média móvel de 7 dias

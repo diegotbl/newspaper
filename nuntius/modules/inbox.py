@@ -94,5 +94,6 @@ def run(ctx: EditionContext, module_cfg: dict, raw_file: Path) -> ModuleOutput:
         return ModuleOutput(module="email", generated_at=now, status="error", error=f"{type(exc).__name__}: {exc}")
     urgent = any(i["priority"] == "high" for i in data["items"])
     cand = Candidate(id="email", module="email", kind="email", title="E-mail", body=Body(short=summary(data)),
-                     data=data, relevance=0.9 if urgent else 0.7, reason="messages that ask for an action")
+                     data=data, relevance=0.9 if urgent else 0.7, reason="messages that ask for an action",
+                     empty=not data["items"])
     return ModuleOutput(module="email", generated_at=now, candidates=[cand])
