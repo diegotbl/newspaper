@@ -83,3 +83,25 @@ def test_chart_shows_three_weeks_but_analysis_uses_all():
     assert len(d["points"]) == 21 and d["points"][0]["date"] > d["start"]
     assert len(d["average"]) == 21          # the 7-day average exists from the first day shown
     assert d["trend_points"] == 21 and abs(d["slope_kg_week"] - 0.21) < 0.01   # daily values are rounded to 0.1 kg
+
+
+def test_google_health_real_response_shape(cfg):
+    """Shape of a real list response (identifiers removed)."""
+    from nuntius.sources import google_health as gh
+    points = [
+        {"name": "users/x/dataTypes/weight/dataPoints/1",
+         "dataSource": {"recordingMethod": "MANUAL", "platform": "FITBIT"},
+         "weight": {"sampleTime": {"physicalTime": "2026-12-07T08:39:40.077Z", "utcOffset": "-10800s",
+                                   "civilTime": {"date": {"year": 2026, "month": 12, "day": 7},
+                                                 "time": {"hours": 5, "minutes": 39}}},
+                    "weightGrams": 66000}},
+        {"name": "users/x/dataTypes/weight/dataPoints/2",
+         "dataSource": {"recordingMethod": "MANUAL", "platform": "HEALTH_CONNECT",
+                        "application": {"packageName": "com.google.android.apps.fitness"}},
+         "weight": {"sampleTime": {"physicalTime": "2026-12-06T09:23:00Z", "utcOffset": "-10800s"},
+                    "weightGrams": 65900}},
+        {"name": "users/x/dataTypes/weight/dataPoints/3",   # late-night weighing, UTC is already tomorrow
+         "weight": {"sampleTime": {"physicalTime": "2026-12-07T01:30:00Z"}, "weightGrams": 65500}},
+    ]
+    assert gh.parse_points(points, cfg.schedule.tz) == [
+        {"date": "2026-12-06", "kg": 65.9}, {"date": "2026-12-06", "kg": 65.5}, {"date": "2026-12-07", "kg": 66.0}]
