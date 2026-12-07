@@ -100,7 +100,7 @@ modules:
     # Source: PTAX of the Central Bank of Brazil (olinda.bcb.gov.br, free, no key);
     # closing bulletin of each business day, selling rate.
     currencies: [USD, EUR]
-    weeks: 4                       # the small chart shows the last 4 weeks
+    weeks: 2                       # the small chart shows the last 2 weeks (the week shown is shaded)
   votes:
     enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)
   quote:

@@ -46,6 +46,12 @@ def test_weekly_change_against_previous_closing():
     assert usd["history"][-1]["date"] == "2026-12-04"
 
 
+def test_chart_shows_two_weeks_by_default():
+    d = fx.analyse(raw(), MON, ["USD"])
+    assert d["weeks"] == 2
+    assert [h["date"] for h in d["currencies"][0]["history"]][0] == "2026-11-23"
+
+
 def test_missing_currency_does_not_drop_the_other():
     r = raw()
     r["EUR"] = []

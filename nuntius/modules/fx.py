@@ -98,7 +98,7 @@ def analyse_currency(code: str, closings: list[dict], date: dt.date, weeks: int)
     }
 
 
-def analyse(raw: dict[str, list[dict]], date: dt.date, currencies: list[str], weeks: int = 4) -> dict:
+def analyse(raw: dict[str, list[dict]], date: dt.date, currencies: list[str], weeks: int = 2) -> dict:
     start, end = report_week(date)
     out, missing = [], []
     for code in currencies:
@@ -125,7 +125,7 @@ def run(ctx: EditionContext, module_cfg: dict, raw_file: Path | None = None) -> 
     and the closings are written there, so every printed number stays on record."""
     now = dt.datetime.now(dt.timezone.utc)
     currencies = [c.upper() for c in module_cfg.get("currencies", ["USD", "EUR"])]
-    weeks = int(module_cfg.get("weeks", 4))
+    weeks = int(module_cfg.get("weeks", 2))
     try:
         if raw_file and raw_file.exists():
             raw = json.loads(raw_file.read_text(encoding="utf-8"))
