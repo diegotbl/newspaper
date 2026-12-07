@@ -72,6 +72,7 @@ def test_no_news_and_failed_weather(ctx, cfg, tmp_path):
 @pytest.mark.parametrize("n_stories", [3, 4, 5, 6, 7, 8])
 def test_inside_news_never_leaves_empty_columns(ctx, cfg, n_stories):
     cfg.modules["news"]["max_stories"] = n_stories
+    cfg.modules["news"]["front_page_only"] = False   # the old layout, with news continuing inside
     prepare(ctx, cfg)
     rec = build(cfg, ctx, template="trio")
     for page in rec["plan"]["pages"][1:]:
@@ -80,3 +81,32 @@ def test_inside_news_never_leaves_empty_columns(ctx, cfg, n_stories):
                 assert all(col.get("items") or col.get("sub") for col in b["cols"]), b["widths"]
                 if len(b["cols"]) < 3:  # fewer stories than columns: they share the full width
                     assert b["widths"] in (["full"], ["half", "half"])
+
+
+def story_items(blocks):
+    for b in blocks:
+        if b.get("type") == "item":
+            yield b["item"]
+        for col in b.get("cols", []):
+            yield from col.get("top", [])
+            yield from col.get("items", [])
+            for sub in col.get("sub", []):
+                yield from sub
+
+
+@pytest.mark.parametrize("template", ["lead", "trio"])
+def test_news_stays_on_the_front_page(ctx, cfg, template):
+    cfg.modules["news"]["front_page_only"] = True
+    cfg.modules["news"]["max_stories"] = 16
+    prepare(ctx, cfg, n_copies=2)
+    rec = build(cfg, ctx, template=template)
+    pages = rec["plan"]["pages"]
+    front = [i for i in story_items(pages[0]["blocks"]) if i.get("kind") == "story"]
+    assert len(front) >= 3
+    assert all(not i.get("jump") for i in front)            # nothing "continued on page 2"
+    for page in pages[1:]:
+        assert not [i for i in story_items(page["blocks"]) if i.get("kind") in ("story", "news-header")]
+        assert not any(b.get("header") for b in page["blocks"])
+    assert any("front page only" in line for line in rec["log"])
+    # every other module still prints whole
+    assert {"weather", "agenda"} <= plan_item_ids(rec["plan"])

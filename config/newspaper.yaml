@@ -115,6 +115,7 @@ modules:
     required: true
     frequency: daily
     max_stories: 8
+    front_page_only: true          # the news fits on the front page; stories that do not fit are dropped
     recommendation: true           # nudge relevance with state/interests.yaml (vote sheets)
     min_stories: 3
     avoid_repeat_days: 14
