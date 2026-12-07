@@ -374,8 +374,15 @@
 #let weight-chart(st, d, w, h) = {
   let pts = d.points
   let avg = d.average
-  let x0 = day-num(d.start)
-  let x1 = day-num(d.end)
+  // the axis runs from the first to the last weighing shown
+  let first = pts.first().date
+  let last = pts.last().date
+  let x0 = day-num(first)
+  let x1 = day-num(last)
+  let short-date(s) = {
+    let p = s.split("-").map(int)
+    datetime(year: p.at(0), month: p.at(1), day: p.at(2)).display("[month repr:short] [day padding:none]")
+  }
   let ys = pts.map(p => p.kg) + d.trend.map(p => p.kg)
   let target = d.at("goal_target", default: none)
   let lo = calc.min(..ys)
@@ -407,8 +414,8 @@
       place(dx: dx, dy: ph, line(length: 1mm, angle: 90deg, stroke: 0.4pt + st.ink))
       k += 1
     }
-    place(dx: lw, dy: ph + 1mm, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, d.start.slice(5).replace("-", "/")))
-    place(dx: w - 7mm, dy: ph + 1mm, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, d.end.slice(5).replace("-", "/")))
+    place(dx: lw, dy: ph + 1mm, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, short-date(first)))
+    place(dx: w - 9mm, dy: ph + 1mm, box(width: 9mm, align(right, text(font: st.sans, size: 5.6pt, fill: st.ink-soft, short-date(last)))))
     if show-target {
       place(dx: lw, dy: Y(target), line(length: pw, stroke: (paint: st.ink, thickness: 0.5pt, dash: "dotted")))
       place(dx: lw + 1mm, dy: Y(target) - 2.6mm, text(font: st.sans, size: 5.6pt, "goal " + fmt1(target)))
@@ -446,30 +453,39 @@
         linebreak()
         text(font: st.body, size: 9pt, value)
       }
-      let adj = d.kcal_adjustment
-      let cells = (
+      grid(columns: (1fr, 1fr), column-gutter: 2mm,
         cell("Trend", signed(d.slope_kg_week) + " ± " + str(calc.round(d.slope_std_kg_week, digits: 2)) + " kg/wk"),
-        cell("Target", signed(d.target_kg_week) + " ± " + str(d.target_range) + " kg/wk"),
         cell("Latest", fmt1(d.latest.kg) + " kg"),
-        cell("Status", d.status),
       )
-      grid(columns: (1fr, 1fr), row-gutter: 1.6mm, column-gutter: 2mm, ..cells)
-      v(1.4mm)
-      block(stroke: 0.6pt + st.ink, inset: 1.2mm, spacing: 0pt, width: 100%, {
-        text(font: st.sans, size: 6pt, weight: "semibold", tracking: 0.06em, "CALORIES  ")
-        text(font: st.sans, size: 8pt, weight: "bold",
-          if adj == 0 { "keep as they are" } else { (if adj > 0 { "+" } else { "−" }) + str(calc.abs(adj)) + " kcal/day" })
-      })
-      let gs = d.at("gaps", default: ())
-      if gs.len() > 0 {
-        v(1mm)
-        text(font: st.sans, size: 6pt, fill: st.ink-soft,
-          str(gs.map(g => g.missing).sum()) + " day(s) without a weighing.")
+      v(1.2mm)
+      // phase legend: kg/week for the current body weight; the current phase is marked
+      let rng(b) = {
+        if b.lo_kg == none { "< " + signed(b.hi_kg) }
+        else if b.hi_kg == none { "≥ " + signed(b.lo_kg) }
+        else { signed(b.lo_kg) + " to " + signed(b.hi_kg) }
       }
+      table(
+        columns: (3mm, 1fr, auto),
+        stroke: (x, y) => if y == 0 { (bottom: 0.3pt + st.ink) } else { none },
+        inset: (x: 0.6mm, y: 0.7mm),
+        align: (center + horizon, left + horizon, right + horizon),
+        [], text(font: st.sans, size: 5.8pt, weight: "semibold", tracking: 0.06em, "PHASE"),
+        text(font: st.sans, size: 5.8pt, weight: "semibold", tracking: 0.06em, "KG / WEEK"),
+        ..d.bands.enumerate().map(((i, b)) => {
+          let here = i == d.band
+          let w = if here { "bold" } else { "regular" }
+          (
+            text(font: st.sans, size: 6.6pt, weight: "bold", if here { "▶" } else { "" }),
+            text(font: st.sans, size: 6.8pt, weight: w, b.label),
+            text(font: st.sans, size: 6.8pt, weight: w, rng(b)),
+          )
+        }).flatten(),
+      )
     },
   )
   v(0.6mm)
-  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the last " + str(d.trend_points) + " averages (recent days weigh more).")
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the last " + str(d.trend_points) + " averages (recent days weigh more). "
+    + "Phase ranges scale with body weight.")
 })
 
 // ---------------------------------------------------------------------------
