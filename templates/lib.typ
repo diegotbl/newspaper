@@ -311,9 +311,12 @@
       if d.all_day.len() > 0 {
         text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
       }
-      if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
+      if d.at("summary", default: none) != none {
+        set par(justify: true, leading: 0.45em)
+        text(font: st.body, size: 8.6pt, d.summary)
+      } else if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
       else { ev-table(d.today, true) }
-      if d.at("hidden_routine", default: 0) > 0 {
+      if d.at("summary", default: none) == none and d.at("hidden_routine", default: 0) > 0 {
         v(0.4mm)
         text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
       }

@@ -35,6 +35,7 @@ Write `<inputs_dir>/agenda_raw.json`:
 
 ```json
 {
+  "today_summary": "<2-4 sentences on today's non-routine events, see the rules>",
   "metadata": {
     "liturgical_day": "Second Sunday of Advent",
     "liturgical_notes": ["St Nicholas (optional memorial)"]
@@ -65,6 +66,13 @@ Rules:
   second feast, a novena, an Opus Dei date), in English and short, in
   `liturgical_notes`: they print in today's column of the Agenda. Never put
   tomorrow's celebrations there.
+- `today_summary` (top level, next to `metadata`): a short English paragraph,
+  2 to 4 sentences, that sums up **today's** non-routine events for the reader,
+  in place of an event-by-event list. Read the titles and descriptions to
+  understand what the day is about (e.g. a presentation at the school tonight:
+  what to finish and pack, when to leave, when it starts and ends) and give the
+  key times. Leave the routine out. Use only what the events say; never invent
+  details. Leave `today_summary` out when nothing differs from the routine.
 - Tomorrow: the paper lists **only** tomorrow's non-routine events that need
   preparation today. Mark them with `"prep"`: one short English line saying
   what to prepare (a trip, an early departure, something to bring, something

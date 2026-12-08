@@ -154,6 +154,9 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
             md.liturgical_notes = liturgical_raw[1:]
     # The masthead shows only the main celebration; the other observances of today
     # (memorials, a second feast, a novena) go in today's column of the Agenda.
+    # A short prose summary of today's non-routine events, written by the daily run
+    # from the events and their descriptions; it replaces the event-by-event list.
+    data["summary"] = (raw.get("today_summary") or "").strip() or None
     data["observances"] = [n for n in md.liturgical_notes
                            if n.strip() and not n.strip().lower().startswith("tomorrow")]
     return data, md

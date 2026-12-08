@@ -151,6 +151,13 @@ def test_secondary_observances_go_to_the_agenda(ctx):
     assert md.liturgical_day == "Imaculada Conceição" and data["observances"] == ["Novena à Imaculada"]
 
 
+def test_today_summary_replaces_the_event_list(ctx):
+    raw = {"today_summary": "  Presentation at the school tonight; leave at 17:00 with the cooler.  ", "events": []}
+    data, _ = agenda.build(raw, ctx, routine=[])
+    assert data["summary"] == "Presentation at the school tonight; leave at 17:00 with the cooler."
+    assert agenda.build({"events": []}, ctx, routine=[])[0]["summary"] is None
+
+
 def test_frequency_rules(cfg):
     from nuntius.editor import module_due
     from nuntius.contract import Candidate, Body
