@@ -1,5 +1,6 @@
 // Font sets for print tests. Pick one with `layout.style` in config/newspaper.yaml.
 // All fonts are free (SIL Open Font License) and live in fonts/.
+// Emoji in calendar or e-mail text fall back to Noto Color Emoji (fonts/NotoColorEmoji.ttf).
 
 #let base = (
   ink: black,
