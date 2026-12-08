@@ -131,3 +131,27 @@ def test_weight_without_google_health_is_skipped(cfg, ctx, monkeypatch, capsys):
         monkeypatch.delenv(k, raising=False)
     cli.main(["weight", "--date", "2026-12-09"])
     assert "skipped" in capsys.readouterr().out
+
+
+def test_fund_consultation_emails_are_ignored(ctx, cfg):
+    from nuntius.modules import inbox
+    raw = {"checked": 3, "items": [
+        {"from": "BTG Pactual", "subject": "A Consulta Formal do BTLG11 está aberta", "action": "Cast your vote"},
+        {"from": "Ana", "subject": "Contrato", "action": "Review the contract"}]}
+    d = inbox.build(raw, ctx, cfg.module("email"))
+    assert [i["from"] for i in d["items"]] == ["Ana"]
+
+
+def test_emoji_render_with_the_repository_fonts(tmp_path):
+    """Emoji (e.g. a calendar event titled ☀️) fall back to Noto Color Emoji, drawn as a picture,
+    instead of a missing-glyph box."""
+    import typst
+    from nuntius.layout import FONTS
+
+    def pdf(text):
+        src = tmp_path / "t.typ"
+        src.write_text('#set page(width: 6cm, height: 2cm)\n#text(font: "Libre Caslon Text")[' + text + "]")
+        return typst.compile(str(src), font_paths=[str(FONTS)], ignore_system_fonts=True)
+
+    assert b"/Subtype/Image" not in pdf("Coffee")
+    assert b"/Subtype/Image" in pdf("Coffee ☀️ ☕")

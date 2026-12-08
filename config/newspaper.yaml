@@ -72,9 +72,10 @@ modules:
     omit_when_empty: true          # no block at all when no e-mail asks for an action (works for any module
                                    # whose output can mark its candidate `empty: true`)
     window_hours: 24
-    # Never printed (regular expressions, case-insensitive). The vote-sheet photos are not tasks.
+    # Never printed (regular expressions, case-insensitive). The vote-sheet photos are not tasks;
+    # the reader does not act on real-estate fund consultations.
     ignore_senders: []
-    ignore_subjects: ["nuntius votes", "nuntius aurorae"]
+    ignore_subjects: ["nuntius votes", "nuntius aurorae", "consulta formal"]   # fund consultations (BTG etc.)
   weight:
     enabled: true
     required: false

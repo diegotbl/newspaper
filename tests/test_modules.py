@@ -11,7 +11,7 @@ def test_context_numbers_and_window(ctx):
     assert ctx.number == 1
     assert ctx.window_start.isoformat() == "2026-12-06T05:30:00-03:00"
     assert ctx.hourly_until.isoformat() == "2026-12-07T10:00:00-03:00"
-    assert ctx.date_long == "Sunday, December 6, 2026"
+    assert ctx.date_long == "Sunday, Dec 6, 2026"   # the month is always abbreviated
 
 
 def test_pause(cfg):

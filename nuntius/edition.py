@@ -133,7 +133,7 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "date_long": ctx.date_long,
         "liturgical_day": md.liturgical_day or "",
         "city": md.city_of_day or ctx.city,
-        "summary": editorial.summary,
+        "summary": None,   # no "in brief" line (Diego reads the news itself); only a travel notice
         "errors": errors,
         "left_ear_top": f"Vol. {volume_number(cfg.newspaper.first_edition_date, ctx.date)}",
         "left_ear": str(ctx.date.year),
@@ -142,7 +142,7 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
     }
     notice = md.travel_notice or ctx.travel_notice
     if notice:
-        meta["summary"] = (notice + " " + (meta["summary"] or "")).strip()
+        meta["summary"] = notice
     cands = {c.id: c.model_dump(exclude_none=True) for c in [*stories, weather, agenda, *extras, votes, quote] if c}
     for c in stories:
         cands[c.id]["code"] = "00"   # placeholder while measuring; numbered after planning

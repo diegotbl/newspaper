@@ -134,7 +134,10 @@ which ones **ask the reader to do something**: a question addressed to him,
 a request, a document to review or sign, a bill or a deadline, a meeting to
 confirm. Leave out newsletters, promotions, notifications, receipts and
 automated messages that need nothing, and the paper itself and the vote
-photos (subjects starting with "Nuntius").
+photos (subjects starting with "Nuntius"). Also leave out investment notices
+from banks and brokers, such as formal consultations or unitholder votes of
+real-estate funds (e.g. BTG "Consulta Formal do BTLG11"): the reader does not
+act on them.
 
 Write `<inputs_dir>/email_raw.json`:
 
@@ -255,7 +258,6 @@ Write `<inputs_dir>/editorial.json`:
 {
   "lead_id": "<id of the day's most important story>",
   "template": null,
-  "summary": "One or two sentences: the day in brief, covering the top 3–4 stories.",
   "notes": ["short notes on why stories were included or left out"]
 }
 ```
@@ -285,8 +287,8 @@ If `email.enabled` is true, send the PDF with the Gmail connector
 
 - to: `email.to`
 - subject: `email.subject`
-- body (plain text): one line with the day in brief, and, if `errors` is not
-  empty, a line "Missing today: ...".
+- body: none. The e-mail carries only the subject and the PDF (leave the body
+  empty; if the connector refuses an empty body, send a single space).
 - attachment: filename `nuntius-aurorae-<date>.pdf`, mimeType
   `application/pdf`, content as a file reference
   `sha256:<sha256>:<pdf>` using the values printed by `build`.

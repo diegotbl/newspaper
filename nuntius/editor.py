@@ -2,8 +2,8 @@
 
 Layer 1 (rules, here): eligibility by frequency, required modules, news limits,
 no repeated news, hard limit of pages.
-Layer 2 (judgment, the Claude session): lead story, order, front template,
-"in brief" summary. It arrives as inputs/editorial.json and is optional.
+Layer 2 (judgment, the Claude session): lead story, order, front template.
+It arrives as inputs/editorial.json and is optional.
 
 Planning picks one front template from the catalog (`lead`, `trio`), fills its
 blocks with whole stories and fixed sizes, then stacks the inside pages:
