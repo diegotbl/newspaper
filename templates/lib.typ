@@ -122,7 +122,7 @@
 
 #let brief(st, summary) = block(width: 100%, spacing: 0pt, inset: (y: 1.2mm), {
   set par(justify: true, leading: 0.45em)
-  text(font: st.sans, size: 6.6pt, weight: "semibold", tracking: 0.06em, "IN BRIEF  ")
+  text(font: st.sans, size: 6.6pt, weight: "semibold", tracking: 0.06em, "NOTICE  ")
   text(font: st.body, size: 8.6pt, style: "italic", ligatures: false, summary)
   v(1mm)
   rule(st, weight: 0.4pt)

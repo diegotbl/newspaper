@@ -110,3 +110,11 @@ def test_news_stays_on_the_front_page(ctx, cfg, template):
     assert any("front page only" in line for line in rec["log"])
     # every other module still prints whole
     assert {"weather", "agenda"} <= plan_item_ids(rec["plan"])
+
+
+def test_no_in_brief_line_on_the_front(ctx, cfg):
+    prepare(ctx, cfg)
+    (ctx.inputs / "editorial.json").write_text(json.dumps({"summary": "The day in brief."}))
+    rec = build(cfg, ctx)
+    kinds = [b["item"]["kind"] for b in rec["plan"]["pages"][0]["blocks"] if b["type"] == "item"]
+    assert "brief" not in kinds

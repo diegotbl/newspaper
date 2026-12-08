@@ -258,7 +258,6 @@ Write `<inputs_dir>/editorial.json`:
 {
   "lead_id": "<id of the day's most important story>",
   "template": null,
-  "summary": "One or two sentences: the day in brief, covering the top 3–4 stories.",
   "notes": ["short notes on why stories were included or left out"]
 }
 ```
