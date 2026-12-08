@@ -306,12 +306,28 @@
     if d.all_day.len() > 0 {
       text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
     }
-    if d.at("summary", default: none) != none {
+    if d.at("plan", default: none) != none {
+      let p = d.plan
+      if p.headline != none {
+        block(above: 1.8mm, below: 1.4mm,
+          text(font: st.head, size: 10.5pt, weight: "bold", p.headline))
+      }
+      if p.steps.len() > 0 {
+        table(
+          columns: (auto, 1fr), stroke: none, inset: (x: 0.8mm, y: 0.7mm),
+          align: (right + top, left + top),
+          ..p.steps.map(s => (
+            text(font: st.sans, size: 7pt, weight: "semibold", if s.time == none { "" } else { s.time }),
+            text(font: st.body, size: 8.4pt, s.text),
+          )).flatten()
+        )
+      }
+    } else if d.at("summary", default: none) != none {
       set par(justify: true, leading: 0.45em)
       text(font: st.body, size: 8.6pt, d.summary)
     } else if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
     else { ev-table(d.today, true) }
-    if d.at("summary", default: none) == none and d.at("hidden_routine", default: 0) > 0 {
+    if d.at("summary", default: none) == none and d.at("plan", default: none) == none and d.at("hidden_routine", default: 0) > 0 {
       v(0.4mm)
       text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
     }

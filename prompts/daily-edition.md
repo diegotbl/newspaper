@@ -35,7 +35,8 @@ Write `<inputs_dir>/agenda_raw.json`:
 
 ```json
 {
-  "today_summary": "<2-4 sentences on today's non-routine events, see the rules>",
+  "today_summary": {"headline": "Presentation at the school tonight",
+                    "steps": [{"time": "17:00", "text": "Pack the cooler and leave"}]},
   "metadata": {
     "liturgical_day": "Second Sunday of Advent",
     "liturgical_notes": ["St Nicholas (optional memorial)"]
@@ -66,15 +67,20 @@ Rules:
   second feast, a novena, an Opus Dei date), in English and short, in
   `liturgical_notes`: they print in today's column of the Agenda. Never put
   tomorrow's celebrations there.
-- `today_summary` (top level, next to `metadata`): a short English paragraph,
-  2 to 4 sentences, that sums up **today's** non-routine events for the reader,
-  in place of an event-by-event list. Read the titles and descriptions to
-  understand what the day is about (e.g. a presentation at the school tonight:
-  what to finish and pack, when to leave, when it starts and ends) and give the
-  key times. Cover **every** event of today that is not routine (the list in
-  `config/routine.yaml` decides; e.g. the Daily stays visible on purpose), even
-  short ones in a few words. Leave the routine out. Use only what the events
-  say; never invent details. Leave `today_summary` out when nothing differs from the routine.
+- `today_summary` (top level, next to `metadata`): how **today** will go, in
+  place of an event-by-event list, so the reader understands the day at a
+  glance:
+  - `headline`: what the day is about, in at most ~8 English words (e.g.
+    "Presentation at the school tonight"). Leave it out on an ordinary day.
+  - `steps`: 3 to 6 short lines in time order, each `{"time": "HH:MM", "text":
+    "..."}` with at most ~10 words of text: what to do or where to be, read from
+    the titles and descriptions. Merge related events into one step (e.g.
+    "Pack the cooler and leave" instead of listing every item); details stay in
+    the calendar. `time` may be left out for a step with no fixed time.
+  Cover **every** event of today that is not routine (the list in
+  `config/routine.yaml` decides; e.g. the Daily stays visible on purpose). Leave
+  the routine out. Use only what the events say; never invent details. Leave
+  `today_summary` out when nothing differs from the routine.
 - Tomorrow: the paper lists **only** tomorrow's non-routine events that need
   preparation today. Mark them with `"prep"`: one short English line saying
   what to prepare (a trip, an early departure, something to bring, something

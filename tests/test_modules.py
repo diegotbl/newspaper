@@ -156,6 +156,13 @@ def test_today_summary_replaces_the_event_list(ctx):
     data, _ = agenda.build(raw, ctx, routine=[])
     assert data["summary"] == "Presentation at the school tonight; leave at 17:00 with the cooler."
     assert agenda.build({"events": []}, ctx, routine=[])[0]["summary"] is None
+    raw = {"today_summary": {"headline": "Presentation at the school tonight",
+                             "steps": [{"time": "17:00", "text": " Pack the cooler and leave "},
+                                       {"text": "Buy ice"}, {"time": "19:00", "text": ""}]}, "events": []}
+    data, _ = agenda.build(raw, ctx, routine=[])
+    assert data["plan"] == {"headline": "Presentation at the school tonight",
+                            "steps": [{"time": "17:00", "text": "Pack the cooler and leave"},
+                                      {"time": None, "text": "Buy ice"}]}
 
 
 def test_frequency_rules(cfg):

@@ -156,7 +156,19 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
     # (memorials, a second feast, a novena) go in today's column of the Agenda.
     # A short prose summary of today's non-routine events, written by the daily run
     # from the events and their descriptions; it replaces the event-by-event list.
-    data["summary"] = (raw.get("today_summary") or "").strip() or None
+    data["summary"] = None
+    data["plan"] = None
+    ts = raw.get("today_summary")
+    if isinstance(ts, dict):
+        # {"headline": "...", "steps": [{"time": "17:00", "text": "..."}]}: a headline of the day
+        # and a few short time-anchored lines
+        steps = [{"time": (st.get("time") or "").strip() or None, "text": st["text"].strip()}
+                 for st in ts.get("steps", []) if (st.get("text") or "").strip()]
+        headline = (ts.get("headline") or "").strip() or None
+        if headline or steps:
+            data["plan"] = {"headline": headline, "steps": steps}
+    elif isinstance(ts, str) and ts.strip():
+        data["summary"] = ts.strip()
     data["observances"] = [n for n in md.liturgical_notes
                            if n.strip() and not n.strip().lower().startswith("tomorrow")]
     return data, md
