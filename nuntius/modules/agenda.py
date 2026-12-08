@@ -150,6 +150,12 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
     md = EditionMetadata.model_validate(raw.get("metadata") or {})
     if not md.liturgical_day and liturgical_raw:
         md.liturgical_day = liturgical_raw[0]
+        if not md.liturgical_notes:
+            md.liturgical_notes = liturgical_raw[1:]
+    # The masthead shows only the main celebration; the other observances of today
+    # (memorials, a second feast, a novena) go in today's column of the Agenda.
+    data["observances"] = [n for n in md.liturgical_notes
+                           if n.strip() and not n.strip().lower().startswith("tomorrow")]
     return data, md
 
 

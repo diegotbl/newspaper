@@ -270,9 +270,9 @@
 // Agenda
 // ---------------------------------------------------------------------------
 
-#let agenda-block(st, c, size, width, date-label: "") = block(width: width, breakable: false, spacing: 0pt, {
+#let agenda-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
   let d = c.data
-  section-header(st, "Agenda", aside: date-label)
+  section-header(st, "Agenda")   // no date: the masthead already has it
   set par(justify: false, first-line-indent: 0pt, leading: 0.38em)
   let ev-table(items, notes) = table(
     columns: (auto, 1fr),
@@ -304,6 +304,10 @@
   ruled-columns(st, (inner * 0.6, inner * 0.4), (
     {
       label("Today")
+      if d.at("observances", default: ()).len() > 0 {
+        text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Also today: " + d.observances.join(" · "))
+        linebreak()
+      }
       if d.all_day.len() > 0 {
         text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
       }

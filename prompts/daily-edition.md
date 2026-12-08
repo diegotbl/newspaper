@@ -37,7 +37,7 @@ Write `<inputs_dir>/agenda_raw.json`:
 {
   "metadata": {
     "liturgical_day": "Second Sunday of Advent",
-    "liturgical_notes": ["St Nicholas (optional memorial, omitted)"]
+    "liturgical_notes": ["St Nicholas (optional memorial)"]
   },
   "events": [
     {"calendar": "Calendário Litúrgico", "role": "liturgical", "title": "Segundo Domingo do Advento",
@@ -60,7 +60,11 @@ Rules:
   (e.g. a different place or person in the description), add `"routine": false`.
 - `liturgical_day`: the day's celebration from the liturgical calendars,
   **translated into English** with its usual English name (e.g. "Solemnity of
-  the Immaculate Conception"). Put minor memorials in `liturgical_notes`.
+  the Immaculate Conception"). Only the main celebration goes there: it is the
+  only one in the masthead. Put **today's** other observances (memorials, a
+  second feast, a novena, an Opus Dei date), in English and short, in
+  `liturgical_notes`: they print in today's column of the Agenda. Never put
+  tomorrow's celebrations there.
 - Tomorrow: the paper lists **only** tomorrow's non-routine events that need
   preparation today. Mark them with `"prep"`: one short English line saying
   what to prepare (a trip, an early departure, something to bring, something

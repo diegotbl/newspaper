@@ -136,6 +136,21 @@ def test_multi_day_all_day_event_counts_today(ctx):
     assert md.liturgical_day == "Novena à Imaculada"
 
 
+def test_secondary_observances_go_to_the_agenda(ctx):
+    raw = {"metadata": {"liturgical_day": "Solemnity of the Immaculate Conception",
+                        "liturgical_notes": ["Novena to the Immaculate Conception (day 9)",
+                                             "Tomorrow: St Juan Diego (optional memorial)"]},
+           "events": []}
+    data, md = agenda.build(raw, ctx, routine=[])
+    assert md.liturgical_day == "Solemnity of the Immaculate Conception"     # masthead: the main feast only
+    assert data["observances"] == ["Novena to the Immaculate Conception (day 9)"]
+    # without metadata from the session: the first liturgical event leads, the rest are notes
+    raw = {"events": [{"calendar": "l", "role": "liturgical", "title": f, "start": ctx.date.isoformat()}
+                      for f in ("Imaculada Conceição", "Novena à Imaculada")]}
+    data, md = agenda.build(raw, ctx, routine=[])
+    assert md.liturgical_day == "Imaculada Conceição" and data["observances"] == ["Novena à Imaculada"]
+
+
 def test_frequency_rules(cfg):
     from nuntius.editor import module_due
     from nuntius.contract import Candidate, Body
