@@ -71,8 +71,10 @@ Rules:
   in place of an event-by-event list. Read the titles and descriptions to
   understand what the day is about (e.g. a presentation at the school tonight:
   what to finish and pack, when to leave, when it starts and ends) and give the
-  key times. Leave the routine out. Use only what the events say; never invent
-  details. Leave `today_summary` out when nothing differs from the routine.
+  key times. Cover **every** event of today that is not routine (the list in
+  `config/routine.yaml` decides; e.g. the Daily stays visible on purpose), even
+  short ones in a few words. Leave the routine out. Use only what the events
+  say; never invent details. Leave `today_summary` out when nothing differs from the routine.
 - Tomorrow: the paper lists **only** tomorrow's non-routine events that need
   preparation today. Mark them with `"prep"`: one short English line saying
   what to prepare (a trip, an early departure, something to bring, something
