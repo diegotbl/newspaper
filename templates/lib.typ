@@ -320,15 +320,26 @@
                    ("birthdays", "Birthdays"), ("holidays", "Holidays"))
     .filter(((key, _)) => d.at(key, default: ()).len() > 0)
   if side-keys.len() > 0 {
-    ruled-columns(st, (inner * 0.64, inner * 0.36), (
-      today,
-      {
-        for (key, title) in side-keys {
-          label(title)
-          text(font: st.body, size: 8pt, d.at(key).join(" · "))
-        }
-      },
-    ))
+    let side = {
+      for (key, title) in side-keys {
+        label(title)
+        text(font: st.body, size: 8pt, d.at(key).join(" · "))
+      }
+    }
+    // Variable divider: pick the split (left share 45-80 %) that makes the two
+    // columns closest in height, i.e. the lowest taller column.
+    context {
+      let best = none
+      for i in range(0, 8) {
+        let f = 0.45 + i * 0.05
+        let hl = measure(block(width: inner * f, today)).height
+        let hr = measure(block(width: inner * (1 - f), side)).height
+        let tall = calc.max(hl, hr)
+        if best == none or tall < best.at(1) - 0.1pt { best = (f, tall) }
+      }
+      let f = best.at(0)
+      ruled-columns(st, (inner * f, inner * (1 - f)), (today, side))
+    }
   } else {
     today
   }
