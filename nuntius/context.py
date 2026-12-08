@@ -39,7 +39,7 @@ class EditionContext:
 
     @property
     def date_long(self) -> str:
-        return self.date.strftime("%A, %B ") + str(self.date.day) + self.date.strftime(", %Y")
+        return self.date.strftime("%A, %b ") + str(self.date.day) + self.date.strftime(", %Y")   # month always short
 
     def as_dict(self) -> dict:
         return {
