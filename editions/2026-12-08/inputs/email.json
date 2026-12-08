@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-08T06:47:17.106004Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from BTG Pactual."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "BTG Pactual",
+            "subject": "A Consulta Formal do BTLG11 está aberta",
+            "action": "Cast your vote as a BTLG11 unitholder in the fund's formal consultation",
+            "due": "Mon 28",
+            "priority": "normal",
+            "received": "Mon 14:28"
+          }
+        ],
+        "others": 29
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

@@ -1,0 +1,201 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-08T09:30:00Z",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "hormuz-tankers-mines-f16",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Hormuz",
+   "title": "Iran Says Four Tankers Ablaze After Hitting Mines in Hormuz",
+   "body": {
+    "short": "Iran's army and Revolutionary Guards said on Monday that four oil tankers hit mines in the Strait of Hormuz and caught fire. The claims could not be independently verified.",
+    "medium": "Iran's army and the Revolutionary Guards said in separate statements on Monday that four oil tankers struck mines in the Strait of Hormuz and caught fire. Reuters could not immediately verify an earlier report of one such fire.\n\nUS Vice President JD Vance said an F-16 downed near the strait on Friday showed an acceleration of activity, but that the US was \"not in a stage of major combat operations.\" The US military has said another American aircraft brought the jet down.",
+    "long": "Iran's army and the Revolutionary Guards said in separate statements on Monday that four oil tankers struck mines in the Strait of Hormuz and caught fire. Reuters could not immediately verify an earlier report, carried by Iran's navy and the Fars news agency, of one tanker on fire in the eastern strait. Britain's UKMTO separately reported a tanker hit by an unknown projectile in the strait.\n\nUS Vice President JD Vance said a US Air Force F-16 downed near the strait on Friday reflected an acceleration of activity, but that the US was \"not in a stage of major combat operations.\" The US military said an American aircraft brought the jet down; the Revolutionary Guards called that account false.\n\nOn Sunday US forces disabled the Angola-flagged LPG tanker Fogas in the Gulf of Oman. Central Command said its crew ignored directions while trying to breach the blockade of Iran, and that no one was hurt.\n\nIn Yemen, the Houthis said Saudi airstrikes killed nine people on Monday, after a Houthi strike on a Riyadh skyscraper."
+   },
+   "relevance": 0.9,
+   "reason": "The war around Hormuz drives oil and the region's security",
+   "tags": [
+    "iran",
+    "hormuz",
+    "united-states",
+    "oil"
+   ],
+   "sources": [
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/tankers-fire-hormuz-saudi-coalition-strikes-yemen"
+    },
+    {
+     "name": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026"
+    },
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html"
+    }
+   ],
+   "deck": "Vance says a downed F-16 shows rising activity but no major combat; US forces disable a tanker running the blockade."
+  },
+  {
+   "id": "reko-diq-mine-attack-india",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Pakistan",
+   "title": "Pakistan Blames India for Car Bomb Attack on Reko Diq Mine",
+   "body": {
+    "short": "Pakistan said a 2,000kg car bomb opened Saturday's attack on the Reko Diq mine in Balochistan and blamed Indian intelligence. India called the allegation \"baseless\".",
+    "medium": "Pakistan's interior minister, Mohsin Naqvi, said a vehicle carrying 2,000kg of explosives blew up near the Reko Diq copper-gold mine camp in Balochistan on Saturday before fighters drove in. Pakistan said seven civilians, three of them foreigners, and one soldier were killed; Barrick put its own dead at eight.\n\nThe separatist Balochistan Liberation Front claimed the attack. Naqvi said India's RAW agency was behind it but presented no evidence. India called the claim \"baseless\".",
+    "long": "Pakistan's interior minister, Mohsin Naqvi, said a vehicle packed with 2,000kg of explosives detonated near the camp of the Reko Diq copper-gold mine in Chagai, Balochistan, early on Saturday, and fighters then drove into the compound. Pakistan said seven civilians, including one Australian and two South Africans, and one soldier were killed, and that all seven attackers died. Barrick, which runs the project, said eight of its employees and contractors were killed.\n\nNaqvi said 23 workers were taken hostage; 19 were rescued and four were killed. The separatist Balochistan Liberation Front claimed responsibility.\n\nOn Sunday Naqvi said India's RAW intelligence agency was behind the attack and that Pakistan had evidence, which he did not present. India's foreign ministry called the allegations \"baseless\". Afghanistan rejected claims that the attackers trained on its soil.\n\nBarrick suspended all work at the site, one of the world's largest undeveloped copper and gold deposits, with no date to resume."
+   },
+   "relevance": 0.72,
+   "reason": "India–Pakistan tension and a major copper-gold project halted",
+   "tags": [
+    "pakistan",
+    "india",
+    "mining",
+    "copper"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+    }
+   ]
+  },
+  {
+   "id": "plateau-nigeria-attacks-98",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Nigeria",
+   "title": "Death Toll in Plateau Village Attacks Rises to 98",
+   "body": {
+    "short": "At least 98 people were killed in attacks on villages in Nigeria's Plateau State late last week, a community leader said; 11 remain missing. Who carried them out is unclear.",
+    "medium": "At least 98 people were killed in coordinated attacks on villages in Barkin Ladi, in Nigeria's central Plateau State, from Thursday to Friday, a community leader said on Sunday. Local authorities had earlier given at least 80. Eleven people are still missing.\n\nIt was not clear who carried out the attacks. The governor banned motorcycle movement after 5pm and the sale of petrol in jerrycans.",
+    "long": "At least 98 people were killed in coordinated attacks on villages in Barkin Ladi, in Nigeria's central Plateau State, from Thursday to Friday, according to Dalyop Solomon Mwantiri, a Berom community leader. Local authorities had earlier put the toll at at least 80. Eleven people are missing and the dead were given a mass burial.\n\nEarlier reports said more than 1,000 houses, churches and food barns were destroyed; Mwantiri later put the number of homes at more than 2,000, a figure that could not be verified. Nine members of one family were killed in Gindiri Akwati.\n\nIt was not immediately clear who carried out the attacks or why. Governor Caleb Mutfwang restricted motorcycle movement after 5pm and banned the sale of petrol in jerrycans. Plateau has long seen deadly clashes over land between farming and herding communities. Nigeria votes on January 16."
+   },
+   "relevance": 0.66,
+   "reason": "Mass killing in a region with frequent attacks on Christian villages",
+   "tags": [
+    "nigeria",
+    "violence",
+    "africa"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+    }
+   ]
+  },
+  {
+   "id": "pope-croatia-slovenia-2027",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Holy See",
+   "title": "Pope Leo to Visit Croatia and Slovenia in May 2027",
+   "body": {
+    "short": "The Holy See announced that Pope Leo XIV will visit Croatia on 15–16 May 2027 and Slovenia on 16–17 May. The itinerary will be published later.",
+    "medium": "The Holy See Press Office announced on Monday that Pope Leo XIV will make an apostolic journey to Croatia on 15–16 May 2027 and to Slovenia on 16–17 May, accepting invitations from both countries' heads of state and bishops. The full itinerary will come later.\n\nSlovenia's bishops called the visit \"a great gift\" and said they hope to pray with him for peace, especially in Ukraine.",
+    "long": "The Holy See Press Office announced on Monday that Pope Leo XIV will make an apostolic journey to Croatia on 15–16 May 2027 and to Slovenia on 16–17 May. He accepted invitations from the heads of state and Church authorities of both countries. The full itinerary will be announced in due course.\n\nSlovenia's bishops called the visit \"a great gift for the Church in Slovenia and an important event for our whole country.\" They had invited him during their ad limina visit in January, and noted it comes 35 years after the Holy See was among the first to recognise Slovenia's independence. They hope to pray with him for peace, especially in Ukraine.\n\nIn 2026 the Pope has travelled to Monaco, four African countries, Spain, San Marino, France, and Uruguay, Argentina and Peru."
+   },
+   "relevance": 0.62,
+   "reason": "The Pope's travel plans for 2027",
+   "tags": [
+    "pope",
+    "vatican",
+    "europe"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html"
+    }
+   ]
+  },
+  {
+   "id": "pope-angelus-ukraine-gaza-appeal",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope: No Reason Can Justify Violence Against Civilians in Ukraine",
+   "body": {
+    "short": "After Sunday's Angelus, Pope Leo XIV said \"no reason can justify\" violence against civilians in Ukraine, and asked for urgent aid for flooded Gaza.",
+    "medium": "After the Angelus on Sunday, Pope Leo XIV renewed his appeal for an end to the war in Ukraine, where recent attacks killed many civilians. \"No reason can justify any violence and aggression against the civilian population,\" he said, and called for respect for humanitarian law.\n\nHe also expressed closeness to the displaced in Gaza, hit by floods and heavy rain, and asked for an urgent humanitarian response.",
+    "long": "After the Angelus in St Peter's Square on Sunday, Pope Leo XIV renewed his appeal for an end to the war in Ukraine, noting that attacks in recent days had killed many civilians going about their daily lives. \"No reason can justify any violence and aggression against the civilian population,\" he said, stressing that international humanitarian law must be respected.\n\nThe UN monitoring mission estimated 38 people killed and 217 injured in Kyiv, Kharkiv and Zaporizhzhia in the days up to December 3.\n\nThe Pope also turned to Gaza, where floods have hit a population \"already reduced to conditions of extreme hardship,\" and asked for an adequate and urgent humanitarian response. The UN says about 1.4 million people there live in tents and temporary shelters."
+   },
+   "relevance": 0.5,
+   "reason": "The Pope's appeal for civilians",
+   "tags": [
+    "pope",
+    "ukraine",
+    "gaza"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
+    }
+   ]
+  },
+  {
+   "id": "european-gas-below-80",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Gas",
+   "title": "European Gas Falls Below €80 for First Time Since October",
+   "body": {
+    "short": "The Dutch TTF benchmark fell about 1% to €79.33 per MWh on Monday, its first drop below €80 since early October, as US LNG kept flowing to Europe.",
+    "medium": "The Dutch TTF front-month contract fell about 1% to €79.33 per MWh early on Monday, below €80 for the first time since early October. Prices neared €100 at the end of October and are still nearly triple a year ago.\n\nUS LNG cargoes keep going to Europe rather than to weak Asian markets. But EU storage was 61% full on December 6, against 74% a year earlier, and is draining at the fastest pace in a decade.",
+    "long": "The Dutch TTF front-month contract, Europe's gas benchmark, fell about 1% to €79.33 per MWh early on Monday, extending Friday's losses and dropping below €80 for the first time since early October. Prices hit a four-year high near €100 at the end of October and remain nearly triple the roughly €30 of a year earlier.\n\nUS LNG cargoes continue to flow to Europe rather than to Asia, where demand is weak, helped by higher spot premiums in Europe.\n\nStorage is the worry: EU sites were 61% full on December 6, according to Gas Infrastructure Europe, against 74% in early December 2025, and are draining at the fastest pace in a decade, which Oilprice.com said risks higher prices next year."
+   },
+   "relevance": 0.6,
+   "reason": "Energy prices in Europe this winter",
+   "tags": [
+    "gas",
+    "lng",
+    "europe"
+   ],
+   "sources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html"
+    }
+   ]
+  },
+  {
+   "id": "tatneft-fuel-caps-russia",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Russia",
+   "title": "Tatneft Caps Petrol Sales as Drone Strikes Hit Russian Refining",
+   "body": {
+    "short": "Russia's Tatneft limited petrol sales to 50 litres per visit nationwide on Monday, joining Rosneft and Gazprom Neft, as Ukrainian drones cut refining capacity.",
+    "medium": "Russian oil company Tatneft said on Monday it would limit petrol sales to 50 litres per visit at its stations nationwide. Rosneft and Gazprom Neft have also capped sales.\n\nUkrainian drone attacks have cut Russia's refining capacity by 20% to 30% in any given month since spring, Oilprice.com reported. Deputy Prime Minister Alexander Novak said refiners were making repairs and the market would be supplied.",
+    "long": "Russian oil company Tatneft said on Monday it would limit petrol sales to 50 litres per visit at its stations across the country. Rosneft brought back sale limits in November, and Gazprom Neft capped volumes at all its stations from December 1.\n\nUkraine stepped up attacks on Russian refineries in November, and drones have cut Russia's refining capacity by 20% to 30% in any given month since spring, according to Oilprice.com. Low refining runs pushed crude exports to a four-month high in mid-November while deepening the domestic shortage; Russia, until last year a major diesel exporter, now imports fuel.\n\nDeputy Prime Minister Alexander Novak said on Sunday, according to TASS, that the situation was \"complicated\" but that refiners were repairing damage and the authorities would keep the market supplied."
+   },
+   "relevance": 0.55,
+   "reason": "Russian fuel supply and export flows",
+   "tags": [
+    "russia",
+    "ukraine",
+    "oil",
+    "refining"
+   ],
+   "sources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html"
+    }
+   ]
+  }
+ ]
+}

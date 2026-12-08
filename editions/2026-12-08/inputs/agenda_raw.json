@@ -1,0 +1,411 @@
+{
+ "metadata": {
+  "liturgical_day": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary",
+  "liturgical_notes": [
+   "Novena to the Immaculate Conception (day 9, last day)",
+   "Tomorrow: St Juan Diego (optional memorial)"
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[S] [prec.] Imaculada Conceição da Virgem Maria",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] S. Juan Diego",
+   "start": "2026-12-09",
+   "all_day": true
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "Novena à Imaculada",
+   "start": "2026-11-30",
+   "all_day": true,
+   "end": "2026-12-09"
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "A - Imaculada Conceição",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Vocação",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "México",
+   "start": "2026-12-09",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Dia de Guarda",
+   "start": "2026-12-09",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Pedido de Admissão: Eu",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Pedido de Admissão: Pedro Barreto",
+   "start": "2026-12-08",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-08T06:00:00-03:00",
+   "end": "2026-12-08T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trocar toalhas + lavar roupa",
+   "start": "2026-12-08T06:40:00-03:00",
+   "end": "2026-12-08T06:45:00-03:00",
+   "note": "Hoje: toalhas (1º ciclo); panos de prato depois do Hiro (2º ciclo)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-08T06:45:00-03:00",
+   "end": "2026-12-08T08:30:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-08T08:30:00-03:00",
+   "end": "2026-12-08T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender toalhas + lavar panos",
+   "start": "2026-12-08T09:00:00-03:00",
+   "end": "2026-12-08T09:15:00-03:00",
+   "note": "Recolher a roupa seca do varal → estender as toalhas → ligar a máquina com os panos de prato."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-08T09:15:00-03:00",
+   "end": "2026-12-08T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-08T09:45:00-03:00",
+   "end": "2026-12-08T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-08T10:30:00-03:00",
+   "end": "2026-12-08T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-08T11:45:00-03:00",
+   "end": "2026-12-08T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Fazer o arroz",
+   "start": "2026-12-08T12:00:00-03:00",
+   "end": "2026-12-08T12:40:00-03:00",
+   "note": "1. Picar ~16 g de cebola e amassar ~2 g de alho.\n2. Aquecer ~14 g de azeite em fogo médio. Refogar a cebola e o alho com sal até começarem a dourar.\n3. Juntar 100 g de arroz. Refogar ~1 min, mexendo.\n4. Juntar 240 g de água. Fogo alto, sem tampa, ~7 min (até a água chegar ao nível do arroz).\n5. Fogo baixo, tampa parcial, ~7 min, sem mexer.\n6. Desligar, mexer de leve, tampar e descansar ~7 min. Soltar com garfo.\n7. Esfriar rápido, pote com tampa, geladeira.\n8. Louça (10 min)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender panos",
+   "start": "2026-12-08T12:15:00-03:00",
+   "end": "2026-12-08T12:20:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-08T12:15:00-03:00",
+   "end": "2026-12-08T12:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-08T13:15:00-03:00",
+   "end": "2026-12-08T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-08T14:00:00-03:00",
+   "end": "2026-12-08T17:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-08T16:00:00-03:00",
+   "end": "2026-12-08T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Montar a caixa térmica e sair",
+   "start": "2026-12-08T17:00:00-03:00",
+   "end": "2026-12-08T17:30:00-03:00",
+   "note": "- Caixa térmica com gelo: escondidinho, caldinho, queijos, biquinho, arroz, cocadas, carne do camarão, limão.\n- Coentro: lavar o raminho com cuidado, secar com batidinhas, soltar as folhinhas num potinho com papel-toalha levemente úmido. Na caixa térmica, sem encostar direto no gelo.\n- Sorvete encostado no gelo (ou numa bolsa térmica separada, com mais gelo).\n- Conferir a lista do que levar (evento de segunda).\n- Estar pronto às 18h: carona confirmada (o amigo busca às 18h)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-08T17:15:00-03:00",
+   "end": "2026-12-08T17:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração",
+   "start": "2026-12-08T17:35:00-03:00",
+   "end": "2026-12-08T18:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça + se arrumar",
+   "start": "2026-12-08T18:05:00-03:00",
+   "end": "2026-12-08T18:30:00-03:00",
+   "note": "Em aula de confeitaria: lanche reforçado antes de sair (não janta lá)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa->IGA + Visita",
+   "start": "2026-12-08T18:30:00-03:00",
+   "end": "2026-12-08T19:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "IGA",
+   "start": "2026-12-08T19:00:00-03:00",
+   "end": "2026-12-08T23:00:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "[TIF] Apresentação na escola",
+   "start": "2026-12-08T19:00:00-03:00",
+   "end": "2026-12-08T23:00:00-03:00",
+   "note": "19h — Chegar. Sorvete no ultracongelador; o resto na geladeira.\nServiço a partir de ~21h (ordem definida na hora).\n\nQuando souber o horário de servir (H):\n- H − 45 min: forno a 210 °C. Travessa fora da geladeira enquanto preaquece.\n- H − 35 min: espalhar os queijos. Grade de cima, ~30 min; olhar a partir de 20–25 min.\n- H − 25 min: caldinho em fogo baixo, mexendo (se engrossou, um pouco de água). Arroz: reaquecer com um pouco de água.\n- H − 10 min: camarões (já porcionados) com sal e pimenta-do-reino. Frigideira bem quente, fio de azeite, ~2 min. Separar os que vão por cima; o resto picado no caldinho, 5 min.\n- H: caldinho na cumbuca de barro, camarões por cima, gotas de limão e, por último, as folhinhas de coentro fresco.\n- Depois: escondidinho com o arroz (na outra cumbuca de barro) e a biquinho.\n- Sobremesa: sorvete fora do ultracongelador ~10 min antes. Cocada: maçarico só se decidir usar (ver teste de domingo). Quenelle com colher aquecida em água quente."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "IGA -> casa",
+   "start": "2026-12-08T23:00:00-03:00",
+   "end": "2026-12-08T23:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-08T23:15:00-03:00",
+   "end": "2026-12-08T23:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-09T06:00:00-03:00",
+   "end": "2026-12-09T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-09T06:40:00-03:00",
+   "end": "2026-12-09T06:45:00-03:00",
+   "note": "Hoje: escuras."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-09T06:45:00-03:00",
+   "end": "2026-12-09T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-09T08:30:00-03:00",
+   "end": "2026-12-09T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-09T09:00:00-03:00",
+   "end": "2026-12-09T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-09T09:15:00-03:00",
+   "end": "2026-12-09T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-09T09:45:00-03:00",
+   "end": "2026-12-09T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-09T10:30:00-03:00",
+   "end": "2026-12-09T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-09T11:45:00-03:00",
+   "end": "2026-12-09T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia + almoço",
+   "start": "2026-12-09T12:15:00-03:00",
+   "end": "2026-12-09T14:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Geladeira + pedido do mercado",
+   "start": "2026-12-09T12:30:00-03:00",
+   "end": "2026-12-09T13:00:00-03:00",
+   "note": "Limpar a geladeira → conferir a despensa → fazer o pedido online com entrega na quarta (janela padrão 14h–16h; se escolher 10h–12h, ajustar o \"Guardar mercado\" daquela quarta)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preceptoria: Pietro ~ Diego",
+   "start": "2026-12-09T14:00:00-03:00",
+   "end": "2026-12-09T14:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "📚",
+   "start": "2026-12-09T14:30:00-03:00",
+   "end": "2026-12-09T18:00:00-03:00",
+   "location": "Centro Cultural Esplanada",
+   "prep": "Afternoon at Centro Cultural Esplanada, 14:30–18:00, right after the 14:00 Preceptoria with Pietro"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-09T14:30:00-03:00",
+   "end": "2026-12-09T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-09T16:30:00-03:00",
+   "end": "2026-12-09T16:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-09T18:00:00-03:00",
+   "end": "2026-12-09T19:05:00-03:00",
+   "note": "Visita ao Santíssimo + oração da tarde (30 min); terço no trajeto. Paróquia: levar o Hiro (passeio do fim da tarde)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-09T19:05:00-03:00",
+   "end": "2026-12-09T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-09T19:30:00-03:00",
+   "end": "2026-12-09T19:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-09T19:45:00-03:00",
+   "end": "2026-12-09T20:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-09T20:15:00-03:00",
+   "end": "2026-12-09T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Reclamação Galeria do Celular",
+   "start": "2026-12-09T20:15:00-03:00",
+   "end": "2026-12-09T21:00:00-03:00",
+   "note": "Escrever a avaliação/reclamação da loja Galeria do Celular no Google Maps."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-09T21:00:00-03:00",
+   "end": "2026-12-09T21:30:00-03:00"
+  }
+ ]
+}

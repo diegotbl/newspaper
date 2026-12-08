@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-08",
+  "number": 3,
+  "built_at": "2026-12-08T06:49:46.533636+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-08/nuntius-aurorae-2026-12-08.pdf",
+  "sha256": "660f2d0788b892a4009062f66989d2befa84cce997c248929d1f06b881b614a9",
+  "stories": [
+    {
+      "id": "hormuz-tankers-mines-f16",
+      "key": "https-www-newarab-com-news-tankers-fire-hormuz-saudi-coalition-strikes-yemen",
+      "title": "Iran Says Four Tankers Ablaze After Hitting Mines in Hormuz",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "hormuz",
+        "united-states",
+        "oil"
+      ],
+      "url": "https://www.newarab.com/news/tankers-fire-hormuz-saudi-coalition-strikes-yemen"
+    },
+    {
+      "id": "reko-diq-mine-attack-india",
+      "key": "https-www-aljazeera-com-news-2026-12-7-pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+      "title": "Pakistan Blames India for Car Bomb Attack on Reko Diq Mine",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "pakistan",
+        "india",
+        "mining",
+        "copper"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+    },
+    {
+      "id": "plateau-nigeria-attacks-98",
+      "key": "https-www-aljazeera-com-news-2026-12-7-death-toll-in-central-nigeria-village-attacks-rises-to-98",
+      "title": "Death Toll in Plateau Village Attacks Rises to 98",
+      "code": "6",
+      "topic": "world",
+      "tags": [
+        "nigeria",
+        "violence",
+        "africa"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+    },
+    {
+      "id": "pope-croatia-slovenia-2027",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-to-visit-croatia-and-slovenia-in-may-2027-html",
+      "title": "Pope Leo to Visit Croatia and Slovenia in May 2027",
+      "code": "2",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "vatican",
+        "europe"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html"
+    },
+    {
+      "id": "european-gas-below-80",
+      "key": "https-oilprice-com-latest-energy-news-world-news-european-gas-falls-below-80-for-first-time-since-october-html",
+      "title": "European Gas Falls Below €80 for First Time Since October",
+      "code": "4",
+      "topic": "commodities",
+      "tags": [
+        "gas",
+        "lng",
+        "europe"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html"
+    },
+    {
+      "id": "tatneft-fuel-caps-russia",
+      "key": "https-oilprice-com-latest-energy-news-world-news-tatneft-caps-fuel-sales-as-ukrainian-drones-cripple-russian-supply-html",
+      "title": "Tatneft Caps Petrol Sales as Drone Strikes Hit Russian Refining",
+      "code": "7",
+      "topic": "commodities",
+      "tags": [
+        "russia",
+        "ukraine",
+        "oil",
+        "refining"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html"
+    },
+    {
+      "id": "pope-angelus-ukraine-gaza-appeal",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding-html",
+      "title": "Pope: No Reason Can Justify Violence Against Civilians in Ukraine",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "ukraine",
+        "gaza"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "weather"
+  ],
+  "quote": null,
+  "errors": [],
+  "log": [
+    "Oil price move of Monday left out: same as yesterday's tanker-attack story",
+    "Immaculate Conception wreath preview already printed; ceremony is this afternoon",
+    "Al Jazeera front page was a stored copy from Dec 7; Hormuz details from The New Arab and Khaleej Times",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 3 — Tuesday, December 8, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "brief",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "hormuz-tankers-mines-f16",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pope-croatia-slovenia-2027",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "pope-angelus-ukraine-gaza-appeal",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "european-gas-below-80",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "reko-diq-mine-attack-india",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "plateau-nigeria-attacks-98",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "tatneft-fuel-caps-russia",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "votes",
+              "id": "votes",
+              "size": "long",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.337115937693977,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

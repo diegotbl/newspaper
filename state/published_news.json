@@ -209,5 +209,106 @@
       "gambia"
     ],
     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "hormuz-tankers-mines-f16",
+    "key": "https-www-newarab-com-news-tankers-fire-hormuz-saudi-coalition-strikes-yemen",
+    "title": "Iran Says Four Tankers Ablaze After Hitting Mines in Hormuz",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "hormuz",
+      "united-states",
+      "oil"
+    ],
+    "url": "https://www.newarab.com/news/tankers-fire-hormuz-saudi-coalition-strikes-yemen"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "reko-diq-mine-attack-india",
+    "key": "https-www-aljazeera-com-news-2026-12-7-pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+    "title": "Pakistan Blames India for Car Bomb Attack on Reko Diq Mine",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "pakistan",
+      "india",
+      "mining",
+      "copper"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "plateau-nigeria-attacks-98",
+    "key": "https-www-aljazeera-com-news-2026-12-7-death-toll-in-central-nigeria-village-attacks-rises-to-98",
+    "title": "Death Toll in Plateau Village Attacks Rises to 98",
+    "code": "6",
+    "topic": "world",
+    "tags": [
+      "nigeria",
+      "violence",
+      "africa"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "pope-croatia-slovenia-2027",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-to-visit-croatia-and-slovenia-in-may-2027-html",
+    "title": "Pope Leo to Visit Croatia and Slovenia in May 2027",
+    "code": "2",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "vatican",
+      "europe"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "european-gas-below-80",
+    "key": "https-oilprice-com-latest-energy-news-world-news-european-gas-falls-below-80-for-first-time-since-october-html",
+    "title": "European Gas Falls Below €80 for First Time Since October",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "gas",
+      "lng",
+      "europe"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "tatneft-fuel-caps-russia",
+    "key": "https-oilprice-com-latest-energy-news-world-news-tatneft-caps-fuel-sales-as-ukrainian-drones-cripple-russian-supply-html",
+    "title": "Tatneft Caps Petrol Sales as Drone Strikes Hit Russian Refining",
+    "code": "7",
+    "topic": "commodities",
+    "tags": [
+      "russia",
+      "ukraine",
+      "oil",
+      "refining"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "pope-angelus-ukraine-gaza-appeal",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding-html",
+    "title": "Pope: No Reason Can Justify Violence Against Civilians in Ukraine",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "ukraine",
+      "gaza"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
   }
 ]
