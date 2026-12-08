@@ -303,10 +303,6 @@
   // Bottom, full width: tomorrow.
   let today = {
     label("Today")
-    if d.at("observances", default: ()).len() > 0 {
-      text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Also today: " + d.observances.join(" · "))
-      linebreak()
-    }
     if d.all_day.len() > 0 {
       text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
     }
@@ -320,8 +316,9 @@
       text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
     }
   }
-  let side-keys = (("intentions", "Prayer intentions"), ("birthdays", "Birthdays"), ("holidays", "Holidays"))
-    .filter(((key, _)) => d.at(key).len() > 0)
+  let side-keys = (("observances", "Also today"), ("intentions", "Prayer intentions"),
+                   ("birthdays", "Birthdays"), ("holidays", "Holidays"))
+    .filter(((key, _)) => d.at(key, default: ()).len() > 0)
   if side-keys.len() > 0 {
     ruled-columns(st, (inner * 0.64, inner * 0.36), (
       today,
