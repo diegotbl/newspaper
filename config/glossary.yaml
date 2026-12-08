@@ -1,0 +1,39 @@
+# What the reader's calendar means. The daily run reads this (through
+# `python -m nuntius context`, key `glossary`) to understand events when it
+# writes the Agenda: the day's summary, the `prep` lines and what is routine.
+# Written from Diego's own explanation on 2026-12-08. Event titles still print
+# as he wrote them; the paper explains them in English, respectfully.
+
+reader: >
+  Diego is an associate (adscrito) of Opus Dei: celibate, takes part in the
+  São Miguel activities, follows the Work's daily plan of life, and does not
+  live at the centre (unlike numeraries).
+
+terms:
+  ctr: "Centro: the Opus Dei centre."
+  sr: "São Rafael: Opus Dei's apostolate with students."
+  sg: "São Gabriel: Opus Dei's apostolate with professionals and married people."
+  sm: "São Miguel: Opus Dei activities for celibate members."
+  cfi: >
+    Confidência (also called conversa fraterna): spiritual direction between
+    members of Opus Dei. With a person's name, Diego attends that person's
+    conversation; without a name, it is his own spiritual direction. Both need
+    an agenda (pauta) prepared beforehand.
+  reco-sr: >
+    Recolhimento de São Rafael: a recollection (retreat morning) for students
+    that Diego helps to organise. No preparation needed.
+  reco-sm: >
+    Recolhimento de São Miguel: monthly recollection for numeraries and
+    associates, usually on a Sunday morning. A time of silence, prayer and
+    recollection for Diego himself.
+  visita: "Visita ao Santíssimo: a short prayer before the tabernacle in a church or at the centre."
+  Hiro: >
+    Diego's dog. Hiro events are routine dog care (walk, food) unless something
+    specific is named, e.g. "veterinário Hiro".
+  preceptoria: >
+    Mentoring (preceptoria) of young students who attend Opus Dei activities,
+    following Víctor García Hoz's personalised education: Diego covers many
+    areas of the young man's growth (physical, academic and intellectual, social
+    and affective, will, moral and spiritual). Each session needs an agenda
+    prepared beforehand and a review afterwards to record what was discussed,
+    which keeps a history for the next sessions.

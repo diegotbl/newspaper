@@ -169,10 +169,18 @@ def test_prep_rules_flag_tomorrow_events(ctx, cfg):
     tomorrow = (ctx.date + dt.timedelta(days=1)).isoformat()
     raw = {"events": [{"calendar": "c", "role": "events", "title": "Preceptoria: Pietro ~ Diego",
                        "start": tomorrow + "T14:00:00-03:00"},
+                      {"calendar": "c", "role": "events", "title": "cfi João", "start": tomorrow + "T16:00:00-03:00"},
                       {"calendar": "c", "role": "events", "title": "Reunião", "start": tomorrow + "T15:00:00-03:00"}]}
     data, _ = agenda.build(raw, ctx, routine=[], prep_rules=cfg.module("agenda")["prep_rules"])
     assert [(i["title"], i["prep"]) for i in data["tomorrow"]] == [
-        ("Preceptoria: Pietro ~ Diego", "Prepare the preceptoria agenda")]
+        ("Preceptoria: Pietro ~ Diego", "Prepare the preceptoria agenda"),
+        ("cfi João", "Prepare the agenda for the confidência")]
+
+
+def test_glossary_reaches_the_daily_run():
+    from nuntius.cli import _glossary
+    g = _glossary()
+    assert {"cfi", "preceptoria", "reco-sm", "Hiro"} <= set(g["terms"])
 
 
 def test_frequency_rules(cfg):

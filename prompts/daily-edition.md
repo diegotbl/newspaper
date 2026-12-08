@@ -52,6 +52,11 @@ Write `<inputs_dir>/agenda_raw.json`:
 ```
 
 Rules:
+- Read `glossary` in the context first (from `config/glossary.yaml`): it says
+  who the reader is and what his abbreviations and events mean (ctr, sr, sg,
+  sm, cfi, reco-sr, reco-sm, visita, Hiro, preceptoria). Use it to understand
+  the day, the summary and the `prep` lines; explain terms in plain English,
+  respectfully, and never print private details the events do not show.
 - `role` comes from the `calendars` list in the context.
 - Copy event titles exactly as they are (they are the reader's own words, in Portuguese).
 - Include every event; the module hides the reader's routine using
@@ -77,6 +82,8 @@ Rules:
     the titles and descriptions. Merge related events into one step (e.g.
     "Pack the cooler and leave" instead of listing every item); details stay in
     the calendar. `time` may be left out for a step with no fixed time.
+  After a preceptoria today, add a step to review it and record the notes
+  (see the glossary).
   Cover **every** event of today that is not routine (the list in
   `config/routine.yaml` decides; e.g. the Daily stays visible on purpose). Leave
   the routine out. Use only what the events say; never invent details. Leave
