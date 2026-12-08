@@ -106,7 +106,8 @@ def _item(ev: dict, start: dt.datetime | None, tz) -> dict:
     }
 
 
-def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = None) -> tuple[dict, EditionMetadata]:
+def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = None,
+          prep_rules: list[dict] | None = None) -> tuple[dict, EditionMetadata]:
     """Today: only what differs from the routine. Tomorrow: only what needs preparation today."""
     tz = ctx.window_start.tzinfo
     routine = load_routine() if routine is None else routine
@@ -142,9 +143,16 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
         else:
             if role in ("birthdays", "holidays"):
                 data["tomorrow_all_day"].append(item["title"])
-            elif role == "events" and item["prep"]:
-                # tomorrow only shows what needs preparation today
-                data["tomorrow"].append(item)
+            elif role == "events":
+                if not item["prep"]:
+                    # fixed rules from the config (e.g. a preceptoria always needs its agenda prepared)
+                    for r in prep_rules or []:
+                        if re.search(r["match"], ev.get("title", ""), re.IGNORECASE):
+                            item["prep"] = r["prep"]
+                            break
+                if item["prep"]:
+                    # tomorrow only shows what needs preparation today
+                    data["tomorrow"].append(item)
     data["today"].sort(key=lambda i: i["time"] or "")
     data["tomorrow"].sort(key=lambda i: i["time"] or "")
     md = EditionMetadata.model_validate(raw.get("metadata") or {})
@@ -185,7 +193,7 @@ def run(ctx: EditionContext, module_cfg: dict, raw_file: Path) -> ModuleOutput:
     now = dt.datetime.now(dt.timezone.utc)
     try:
         raw = json.loads(raw_file.read_text(encoding="utf-8"))
-        data, md = build(raw, ctx)
+        data, md = build(raw, ctx, prep_rules=module_cfg.get("prep_rules") or [])
         if not module_cfg.get("tomorrow_preview", True):
             data["tomorrow"] = []
     except Exception as exc:

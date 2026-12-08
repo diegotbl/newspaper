@@ -85,7 +85,9 @@ Rules:
   preparation today. Mark them with `"prep"`: one short English line saying
   what to prepare (a trip, an early departure, something to bring, something
   to defrost), taken from the event and its description. Never invent details.
-  Events without `prep` are not printed for tomorrow.
+  Events without `prep` are not printed for tomorrow. Events that match `agenda.prep_rules` in the
+  config (e.g. a preceptoria: "Prepare the preceptoria agenda") always get that
+  `prep`; you may write a more specific one.
 - Travel: copy each event's `location` as is. When an event of the `events`
   calendar shows the reader will be in **another city** during it, add
   `"city": "<City, State or Country>"`. Signals: a city named in the title,

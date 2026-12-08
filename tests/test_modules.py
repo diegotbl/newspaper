@@ -165,6 +165,16 @@ def test_today_summary_replaces_the_event_list(ctx):
                                       {"time": None, "text": "Buy ice"}]}
 
 
+def test_prep_rules_flag_tomorrow_events(ctx, cfg):
+    tomorrow = (ctx.date + dt.timedelta(days=1)).isoformat()
+    raw = {"events": [{"calendar": "c", "role": "events", "title": "Preceptoria: Pietro ~ Diego",
+                       "start": tomorrow + "T14:00:00-03:00"},
+                      {"calendar": "c", "role": "events", "title": "Reunião", "start": tomorrow + "T15:00:00-03:00"}]}
+    data, _ = agenda.build(raw, ctx, routine=[], prep_rules=cfg.module("agenda")["prep_rules"])
+    assert [(i["title"], i["prep"]) for i in data["tomorrow"]] == [
+        ("Preceptoria: Pietro ~ Diego", "Prepare the preceptoria agenda")]
+
+
 def test_frequency_rules(cfg):
     from nuntius.editor import module_due
     from nuntius.contract import Candidate, Body
