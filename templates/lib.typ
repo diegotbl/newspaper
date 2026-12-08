@@ -280,12 +280,13 @@
     inset: (x: 0.8mm, y: 0.6mm),
     align: (right + top, left + top),
     ..items.map(e => (
-      text(font: st.sans, size: 7pt, weight: "semibold", if e.time == none { "All day" } else { e.time }),
+      // the whole window first ("14:00–14:30"), then the title
+      text(font: st.sans, size: 7pt, weight: "semibold",
+        if e.time == none { "All day" }
+        else if e.at("end", default: none) != none { e.time + "–" + e.end }
+        else { e.time }),
       {
         text(font: st.body, size: 8.2pt, e.title)
-        if e.at("end", default: none) != none {
-          text(font: st.sans, size: 6pt, fill: st.ink-soft, " –" + e.end)
-        }
         if e.at("prep", default: none) != none {
           linebreak()
           text(font: st.sans, size: 6.4pt, weight: "semibold", "▸ " + e.prep)
