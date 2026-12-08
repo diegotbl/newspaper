@@ -298,45 +298,51 @@
     )).flatten()
   )
   let label(t) = { v(0.8mm); text(font: st.sans, size: 6.4pt, weight: "semibold", tracking: 0.07em, upper(t)); v(0.2mm) }
-  let tomorrow = d.tomorrow  // modules other than news are never cut
-  let more = d.tomorrow.len() - tomorrow.len()
   let inner = width - 5mm
-  ruled-columns(st, (inner * 0.6, inner * 0.4), (
-    {
-      label("Today")
-      if d.at("observances", default: ()).len() > 0 {
-        text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Also today: " + d.observances.join(" · "))
-        linebreak()
-      }
-      if d.all_day.len() > 0 {
-        text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
-      }
-      if d.at("summary", default: none) != none {
-        set par(justify: true, leading: 0.45em)
-        text(font: st.body, size: 8.6pt, d.summary)
-      } else if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
-      else { ev-table(d.today, true) }
-      if d.at("summary", default: none) == none and d.at("hidden_routine", default: 0) > 0 {
-        v(0.4mm)
-        text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
-      }
-    },
-    {
-      label("Tomorrow: prepare today")
-      if d.tomorrow_all_day.len() > 0 {
-        text(font: st.body, size: 7.6pt, style: "italic", ligatures: false, d.tomorrow_all_day.join(" · "))
-      }
-      if tomorrow.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing that needs preparing.") }
-      else { ev-table(tomorrow, false) }
-      if more > 0 { text(font: st.sans, size: 6.2pt, style: "italic", ligatures: false, "and " + str(more) + " more") }
-      for (key, title) in (("intentions", "Prayer intentions"), ("birthdays", "Birthdays"), ("holidays", "Holidays")) {
-        if d.at(key).len() > 0 {
+  // Left: today (summary or events). Right: today's intentions, birthdays and holidays.
+  // Bottom, full width: tomorrow.
+  let today = {
+    label("Today")
+    if d.at("observances", default: ()).len() > 0 {
+      text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Also today: " + d.observances.join(" · "))
+      linebreak()
+    }
+    if d.all_day.len() > 0 {
+      text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
+    }
+    if d.at("summary", default: none) != none {
+      set par(justify: true, leading: 0.45em)
+      text(font: st.body, size: 8.6pt, d.summary)
+    } else if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
+    else { ev-table(d.today, true) }
+    if d.at("summary", default: none) == none and d.at("hidden_routine", default: 0) > 0 {
+      v(0.4mm)
+      text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
+    }
+  }
+  let side-keys = (("intentions", "Prayer intentions"), ("birthdays", "Birthdays"), ("holidays", "Holidays"))
+    .filter(((key, _)) => d.at(key).len() > 0)
+  if side-keys.len() > 0 {
+    ruled-columns(st, (inner * 0.64, inner * 0.36), (
+      today,
+      {
+        for (key, title) in side-keys {
           label(title)
           text(font: st.body, size: 8pt, d.at(key).join(" · "))
         }
-      }
-    },
-  ))
+      },
+    ))
+  } else {
+    today
+  }
+  v(1.2mm)
+  rule(st, weight: 0.35pt)
+  label("Tomorrow: prepare today")
+  if d.tomorrow_all_day.len() > 0 {
+    text(font: st.body, size: 7.6pt, style: "italic", ligatures: false, d.tomorrow_all_day.join(" · "))
+  }
+  if d.tomorrow.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing that needs preparing.") }
+  else { ev-table(d.tomorrow, false) }
 })
 
 // ---------------------------------------------------------------------------
