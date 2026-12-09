@@ -32,6 +32,12 @@ def test_weather_window(ctx, weather_raw):
     assert len(data["daily"]) == 7 and data["daily"][0]["date"] == "2026-12-06"
 
 
+def test_weather_ear_two_lines():
+    data = {"daily": [{"condition": "Thunderstorm", "tmin": 18, "tmax": 28}]}
+    assert weather.ear_lines(data) == ["Thunderstorm", "18°–28°"]
+    assert weather.ear_lines({"daily": []}) == ["—"]
+
+
 def test_weather_failure_does_not_raise(ctx, tmp_path):
     bad = tmp_path / "bad.json"
     bad.write_text("{}")
