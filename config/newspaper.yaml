@@ -54,6 +54,11 @@ modules:
     required: true
     frequency: daily
     tomorrow_preview: true
+    # Tomorrow's events that always need preparation today, whatever the daily run decides
+    # (`match`: regular expression on the title, case-insensitive).
+    prep_rules:
+      - {match: "preceptoria", prep: "Prepare the preceptoria agenda"}
+      - {match: "\\bcfi\\b", prep: "Prepare the agenda for the confidência"}   # see config/glossary.yaml
     # Calendars read through the Google Calendar connector. Toggle with `enabled`.
     # `role` tells the module what the calendar is for. `id` is needed for calendars
     # shared with you that the connector does not list (use it as calendarId).

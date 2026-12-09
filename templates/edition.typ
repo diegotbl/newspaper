@@ -59,7 +59,7 @@
   } else if kind == "weather" {
     weather-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "agenda" {
-    agenda-block(st, cands.at(it.id), it.size, width-of(it.width), date-label: meta.date_long)
+    agenda-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "weight" {
     weight-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "fx" {

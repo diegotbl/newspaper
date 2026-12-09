@@ -136,6 +136,53 @@ def test_multi_day_all_day_event_counts_today(ctx):
     assert md.liturgical_day == "Novena à Imaculada"
 
 
+def test_secondary_observances_go_to_the_agenda(ctx):
+    raw = {"metadata": {"liturgical_day": "Solemnity of the Immaculate Conception",
+                        "liturgical_notes": ["Novena to the Immaculate Conception (day 9)",
+                                             "Tomorrow: St Juan Diego (optional memorial)"]},
+           "events": []}
+    data, md = agenda.build(raw, ctx, routine=[])
+    assert md.liturgical_day == "Solemnity of the Immaculate Conception"     # masthead: the main feast only
+    assert data["observances"] == ["Novena to the Immaculate Conception (day 9)"]
+    # without metadata from the session: the first liturgical event leads, the rest are notes
+    raw = {"events": [{"calendar": "l", "role": "liturgical", "title": f, "start": ctx.date.isoformat()}
+                      for f in ("Imaculada Conceição", "Novena à Imaculada")]}
+    data, md = agenda.build(raw, ctx, routine=[])
+    assert md.liturgical_day == "Imaculada Conceição" and data["observances"] == ["Novena à Imaculada"]
+
+
+def test_today_summary_replaces_the_event_list(ctx):
+    raw = {"today_summary": "  Presentation at the school tonight; leave at 17:00 with the cooler.  ", "events": []}
+    data, _ = agenda.build(raw, ctx, routine=[])
+    assert data["summary"] == "Presentation at the school tonight; leave at 17:00 with the cooler."
+    assert agenda.build({"events": []}, ctx, routine=[])[0]["summary"] is None
+    raw = {"today_summary": {"headline": "Presentation at the school tonight",
+                             "steps": [{"time": "17:00", "text": " Pack the cooler and leave "},
+                                       {"text": "Buy ice"}, {"time": "19:00", "text": ""}]}, "events": []}
+    data, _ = agenda.build(raw, ctx, routine=[])
+    assert data["plan"] == {"headline": "Presentation at the school tonight",
+                            "steps": [{"time": "17:00", "text": "Pack the cooler and leave"},
+                                      {"time": None, "text": "Buy ice"}]}
+
+
+def test_prep_rules_flag_tomorrow_events(ctx, cfg):
+    tomorrow = (ctx.date + dt.timedelta(days=1)).isoformat()
+    raw = {"events": [{"calendar": "c", "role": "events", "title": "Preceptoria: Pietro ~ Diego",
+                       "start": tomorrow + "T14:00:00-03:00"},
+                      {"calendar": "c", "role": "events", "title": "cfi João", "start": tomorrow + "T16:00:00-03:00"},
+                      {"calendar": "c", "role": "events", "title": "Reunião", "start": tomorrow + "T15:00:00-03:00"}]}
+    data, _ = agenda.build(raw, ctx, routine=[], prep_rules=cfg.module("agenda")["prep_rules"])
+    assert [(i["title"], i["prep"]) for i in data["tomorrow"]] == [
+        ("Preceptoria: Pietro ~ Diego", "Prepare the preceptoria agenda"),
+        ("cfi João", "Prepare the agenda for the confidência")]
+
+
+def test_glossary_reaches_the_daily_run():
+    from nuntius.cli import _glossary
+    g = _glossary()
+    assert {"cfi", "preceptoria", "reco-sm", "Hiro"} <= set(g["terms"])
+
+
 def test_frequency_rules(cfg):
     from nuntius.editor import module_due
     from nuntius.contract import Candidate, Body
