@@ -8,8 +8,8 @@ It arrives as inputs/editorial.json and is optional.
 Planning picks one front template from the catalog (`lead`, `trio`), fills its
 blocks with whole stories and fixed sizes, then stacks the inside pages:
 news continued (unless the news is front-page only) -> weather -> agenda ->
-extras (e-mail, exchange rates, weight, ...) -> vote
-sheet -> quote (only if there is room left).
+extras (e-mail, exchange rates, weight, ...) -> quote (only if there is room
+left) -> vote sheet, always the last block of the paper.
 If the result is longer than `max_pages`, it shrinks or drops content, never
 adds a page. Only the news may be shrunk or lose stories. Every other module
 is never cut: it prints whole or, if optional, not at all. Optional modules
@@ -492,7 +492,11 @@ class Planner:
         if self.quote:
             qh = self.h[self.key("quote", self.quote.id)]
             if inside and qh + g.block_gap <= free_last - g.safety:
-                pages[-1].append({"type": "item", "item": {"kind": "quote", "id": self.quote.id, "width": "full"}})
+                q = {"type": "item", "item": {"kind": "quote", "id": self.quote.id, "width": "full"}}
+                last = pages[-1]
+                # the vote sheet always closes the paper: the quote goes right above it
+                at = len(last) - 1 if last and last[-1].get("item", {}).get("kind") == "votes" else len(last)
+                last.insert(at, q)
         score -= 0.5 * len(pages)  # a shorter paper is a better paper
         return {"template": "lead" if tpl == "lead-nojump" else tpl,
                 "pages": [{"blocks": p} for p in pages], "score": score, "off_front": off_front}
