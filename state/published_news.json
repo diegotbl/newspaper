@@ -310,5 +310,103 @@
       "gaza"
     ],
     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "qatari-lng-tanker-ablaze-hormuz",
+    "key": "https-oilprice-com-latest-energy-news-world-news-qatari-lng-tanker-ablaze-after-strike-in-strait-of-hormuz-html",
+    "title": "Qatari LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "hormuz",
+      "qatar",
+      "lng"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "pakistan-afghanistan-nimroz-strikes",
+    "key": "https-www-aljazeera-com-news-2026-12-8-pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+    "title": "Pakistan and Afghanistan Trade Cross-Border Strikes After Mine Attack",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "pakistan",
+      "afghanistan",
+      "india"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "pope-immaculate-conception-spanish-steps",
+    "key": "https-www-americamagazine-org-news-2026-12-08-pope-leo-immaculate-conception-rome",
+    "title": "Pope Prays for Peace at Immaculate Conception Column in Rome",
+    "code": "6",
+    "topic": "church",
+    "tags": [
+      "pope-leo",
+      "vatican",
+      "advent"
+    ],
+    "url": "https://www.americamagazine.org/news/2026/12/08/pope-leo-immaculate-conception-rome/"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "brazil-big-tech-tax",
+    "key": "https-www-aljazeera-com-news-2026-12-8-brazil-proposes-tax-on-big-tech-companies",
+    "title": "Lula Government Proposes Tax on Big Tech in Fiscal Package",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "brazil",
+      "lula",
+      "taxes"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "brent-below-90",
+    "key": "https-oilprice-com-latest-energy-news-world-news-brent-crude-slips-below-90-as-traders-shrug-off-tanker-attacks-html",
+    "title": "Brent Slips Below $90 as Traders Shrug Off Tanker Attacks",
+    "code": "3",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "prices",
+      "hormuz"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "china-venezuelan-oil-first-since-maduro",
+    "key": "https-oilprice-com-latest-energy-news-world-news-china-set-to-receive-first-venezuelan-oil-since-maduros-capture-html",
+    "title": "China to Receive First Venezuelan Crude Since Maduro's Capture",
+    "code": "7",
+    "topic": "commodities",
+    "tags": [
+      "venezuela",
+      "china",
+      "oil"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "indonesia-papua-wamena-evacuation",
+    "key": "https-www-aljazeera-com-news-2026-12-8-indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua",
+    "title": "Indonesia Airlifts More Than 3,600 From Riot-Hit Papuan City",
+    "code": "4",
+    "topic": "world",
+    "tags": [
+      "indonesia",
+      "papua"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
   }
 ]

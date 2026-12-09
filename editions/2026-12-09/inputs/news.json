@@ -1,0 +1,194 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-09T07:10:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "qatari-lng-tanker-ablaze-hormuz",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Hormuz",
+   "title": "Qatari LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+   "body": {
+    "short": "An unknown projectile struck an LNG carrier in the Strait of Hormuz late on Monday and set it on fire, according to the UK Maritime Trade Operations agency. The fire had not been contained by Tuesday morning.",
+    "medium": "An unknown projectile struck an LNG carrier in the Strait of Hormuz late on Monday and set it on fire, according to an incident report from the UK Maritime Trade Operations agency (UKMTO). The fire had not been contained when OilPrice.com reported the attack on Tuesday.\n\nThe outlet described it as the latest in a string of Iranian attacks on shipping in retaliation for the US blockade of Iranian ports. Last week another LNG carrier was reportedly hit by a missile in the Gulf.",
+    "long": "An unknown projectile struck an LNG carrier in the Strait of Hormuz late on Monday and set it on fire, according to an incident report from the UK Maritime Trade Operations agency (UKMTO). The fire had not been contained when OilPrice.com reported the attack on Tuesday. The outlet described it as the latest in a string of increasingly intense Iranian attacks on vessels in and near the strait, in retaliation for the US blockade of Iranian ports. Last week another LNG carrier was reportedly hit by a missile in the Persian Gulf.\n\nThe attack came as Qatar was rebuilding its exports. According to Bloomberg, QatarEnergy has loaded two cargoes a day since the start of December, the highest rate since the US-Israeli war against Iran began but, by Kpler data, only about 66% of pre-war loadings. LNG traffic through the strait was around half of pre-war levels in November.\n\nEnergy Minister Saad al-Kaabi said last week at the Doha Forum that repairing damaged LNG trains at Ras Laffan would take three years, with about 17% of capacity still offline. The North Field expansion, planned to lift capacity from 77 to 142 million tons a year by 2030, has been delayed."
+   },
+   "relevance": 0.9,
+   "reason": "Escalation of the shipping war in Hormuz now hitting Qatari LNG",
+   "tags": [
+    "iran",
+    "hormuz",
+    "qatar",
+    "lng"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html"
+    }
+   ],
+   "deck": "The attack hit a carrier as Qatar was loading LNG at its fastest pace since the war began."
+  },
+  {
+   "id": "pakistan-afghanistan-nimroz-strikes",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Pakistan",
+   "title": "Pakistan and Afghanistan Trade Cross-Border Strikes After Mine Attack",
+   "body": {
+    "short": "Pakistan struck what it called a militant complex in Afghanistan's Nimroz province; Kabul said three of its soldiers were killed and claimed retaliatory raids in Balochistan. Neither side's claims could be verified.",
+    "medium": "Pakistan said overnight strikes in Zaranj, in Afghanistan's Nimroz province, hit a \"terrorist planning and facilitation complex\" and killed more than three dozen militants, including a man it linked to last week's attack on the Reko Diq mine. An Afghan official said three Afghan soldiers were killed and four wounded.\n\nAfghanistan's defence ministry said it struck an ISI-linked facility in Balochistan, killing or injuring 24 Pakistani officers. Al Jazeera could not verify either side's claims.",
+    "long": "Pakistan said overnight strikes on Tuesday in Zaranj, in Afghanistan's Nimroz province, \"precisely targeted a terrorist planning and facilitation complex,\" according to Information Minister Attaullah Tarar. He said more than three dozen militants were killed, including Sudais Baloch, whom he described as a link between India's intelligence agency and the Taliban and tied to last week's attack on the Reko Diq mine, which killed eight people. An Afghan government official said three Afghan soldiers were killed and four wounded in strikes on an intelligence building.\n\nAfghanistan's defence ministry said its forces struck a facility linked to Pakistan's ISI in Nushki district, Balochistan, on Monday night, and that 24 Pakistani intelligence and military officers were killed or injured. Pakistan's military did not respond to Reuters. Al Jazeera could not independently verify the claims from either side.\n\nIndia has rejected claims it was involved in the mine attack, which the Balochistan Liberation Front claimed. Former Afghan foreign minister Haneef Atmar called the Pakistani strike an act of aggression."
+   },
+   "relevance": 0.8,
+   "reason": "New escalation between two nuclear-adjacent neighbours after the Reko Diq attack",
+   "tags": [
+    "pakistan",
+    "afghanistan",
+    "india"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+    }
+   ]
+  },
+  {
+   "id": "brazil-big-tech-tax",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Brazil",
+   "title": "Lula Government Proposes Tax on Big Tech in Fiscal Package",
+   "body": {
+    "short": "Brazil's government proposed a levy on large technology companies operating in the country, part of a package expected to raise 18 billion reais along with higher bank taxes. The US has said such taxes discriminate against American firms.",
+    "medium": "Brazil's government proposed on Monday a levy on large technology companies operating in Brazil, even if headquartered abroad. It is part of a fiscal package expected to raise 18 billion reais ($3.17bn) together with higher bank taxes and changes to the taxation of agricultural income. The rate was not disclosed.\n\nThe United States has said such taxes discriminate against US companies. The package also caps federal spending growth at 1.8% a year while debt is rising relative to GDP.",
+    "long": "Brazil's government proposed on Monday a levy on large technology companies operating in Brazil, even if they are headquartered elsewhere, saying it would \"secure Brazil's right to collect revenue from economic activities conducted within its market\". The tax is part of a wider fiscal package expected to raise 18 billion reais ($3.17bn) together with higher bank taxes and changes to how agricultural income is taxed. Al Jazeera did not report the rate.\n\nPlanning Minister Bruno Moretti said the issue was under discussion worldwide, citing a digital tax proposed by the European Union in November. The United States has said such taxes discriminate against US companies.\n\nThe package also includes spending cuts and caps federal spending growth at 1.8% a year whenever debt is rising relative to GDP, while leaving health, education and the minimum wage untouched. Public debt exceeds 80% of GDP, and the government targets a budget surplus of 1.3% of GDP by 2030."
+   },
+   "relevance": 0.65,
+   "reason": "Domestic Brazilian policy with trade implications with the US",
+   "tags": [
+    "brazil",
+    "lula",
+    "taxes"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies"
+    }
+   ]
+  },
+  {
+   "id": "pope-immaculate-conception-spanish-steps",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Rome",
+   "title": "Pope Prays for Peace at Immaculate Conception Column in Rome",
+   "body": {
+    "short": "Pope Leo XIV prayed for peace, justice and peoples suffering from war, hunger and poverty at the Column of the Immaculate Conception near the Spanish Steps on Tuesday, keeping a custom begun in 1958.",
+    "medium": "Pope Leo XIV went to the Column of the Immaculate Conception in Piazza Mignanelli, near the Spanish Steps, on Tuesday afternoon. He led a sung Litany of Loreto and prayed for peace and justice, for \"peoples suffering from war, hunger, and poverty,\" and for those in government.\n\nAt the noon Angelus he called Mary an example of \"magnificent humanity\", echoing his encyclical Magnifica Humanitas. In the evening he opened the \"100 Nativity scenes\" display in St Peter's Square.",
+    "long": "Pope Leo XIV went to the Column of the Immaculate Conception in Piazza Mignanelli, next to the Spanish Steps, on Tuesday afternoon, keeping a custom begun by St John XXIII in 1958. Riding the popemobile down Via Condotti, he led the crowd in a sung Litany of Loreto and prayed for the Church and the world, for peace and justice, for \"peoples suffering from war, hunger, and poverty,\" and for those in government. Earlier, firefighters had placed a wreath of white flowers on the statue's arms.\n\nAt the noon Angelus from the Apostolic Palace, the Pope called Mary an example of \"magnificent humanity\", citing his encyclical Magnifica Humanitas. \"Today's solemnity calls us to trust and hope,\" he said, asking: \"Are we truly free from all that disfigures and degrades it?\"\n\nReturning to the Vatican, he inaugurated the \"100 Nativity scenes\" display under the colonnade of St Peter's Square, with 126 scenes from 26 countries."
+   },
+   "relevance": 0.7,
+   "reason": "The Pope's main acts on the Immaculate Conception; follows up the preview already printed",
+   "tags": [
+    "pope-leo",
+    "vatican",
+    "advent"
+   ],
+   "sources": [
+    {
+     "name": "America Magazine",
+     "url": "https://www.americamagazine.org/news/2026/12/08/pope-leo-immaculate-conception-rome/"
+    },
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html"
+    }
+   ]
+  },
+  {
+   "id": "brent-below-90",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Brent Slips Below $90 as Traders Shrug Off Tanker Attacks",
+   "body": {
+    "short": "Brent fell to $89.81 a barrel on Tuesday and WTI to $81.42, as optimism about supply outweighed concern over attacks on tankers in Hormuz, OilPrice.com reported.",
+    "medium": "Brent crude fell below $90 on Tuesday, trading at $89.81 a barrel, with WTI at $81.42, as optimism about supply outweighed continued tanker attacks in the Strait of Hormuz, OilPrice.com reported.\n\nChina's oil imports topped 50 million tons in November, above pre-war levels, according to Bloomberg. \"The market has found ways to keep oil moving despite the disruptions,\" said Haris Khurshid of Karobaar Capital.",
+    "long": "Brent crude fell below $90 on Tuesday, trading at $89.81 a barrel, with West Texas Intermediate at $81.42, as optimism about supply security outweighed concern over continued tanker attacks in the Strait of Hormuz, OilPrice.com reported.\n\nKpler data show November oil flows out of the Persian Gulf fell from September highs, but not enough to worry most traders. China's oil imports topped 50 million tons in November, above pre-war levels, according to Bloomberg.\n\n\"The market has found ways to keep oil moving despite the disruptions,\" said Haris Khurshid of Karobaar Capital, adding that a real loss of supply would be needed to lift prices sustainably. Tim Waterer of KCM Trade told Reuters that supply was meeting demand and in some regions exceeding it. OilPrice.com's author called it \"highly questionable\" whether flows will hold."
+   },
+   "relevance": 0.6,
+   "reason": "Benchmark crosses a round number despite escalating attacks",
+   "tags": [
+    "oil",
+    "prices",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+    }
+   ]
+  },
+  {
+   "id": "china-venezuelan-oil-first-since-maduro",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Venezuela",
+   "title": "China to Receive First Venezuelan Crude Since Maduro's Capture",
+   "body": {
+    "short": "Two tankers are expected to deliver 1.3 million barrels of Venezuelan Merey crude to China next week, the first such imports since the US captured Maduro and took control of Venezuela's oil exports, Bloomberg reported.",
+    "medium": "Two tankers are expected to deliver 1.3 million barrels of Venezuelan Merey 16 crude to China next week, Bloomberg reported, citing Kpler tracking. It would be the first Venezuelan crude to reach China since the US captured Nicolás Maduro in January and took control of the country's oil exports.\n\nThe cargo was loaded from a supertanker off Malaysia last week. Bloomberg estimates China imported about 400,000 barrels a day of Venezuelan crude last year.",
+    "long": "Two tankers are expected to deliver 1.3 million barrels of Venezuelan Merey 16 crude to China next week, Bloomberg reported, citing its own data and Kpler vessel tracking. It would be the first Venezuelan crude to reach China since the US captured Nicolás Maduro in early January and took control of the country's oil exports. The tankers loaded from a supertanker offshore Malaysia last week.\n\nBloomberg estimates China imported about 400,000 barrels a day of Venezuelan crude last year; PDVSA documents seen by Reuters put combined crude and fuel oil imports at about 642,000 b/d. Before Maduro's capture, Merey sold to China at discounts of up to $15 a barrel to Brent.\n\nChina has been pushed out of Venezuelan oilfields since the US moved to control the country's oil assets. US Energy Secretary Chris Wright said in September that Beijing would have no debt claims on revenue from new production."
+   },
+   "relevance": 0.5,
+   "reason": "Shift in Venezuelan oil flows under US control",
+   "tags": [
+    "venezuela",
+    "china",
+    "oil"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-papua-wamena-evacuation",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Indonesia",
+   "title": "Indonesia Airlifts More Than 3,600 From Riot-Hit Papuan City",
+   "body": {
+    "short": "Indonesian military planes evacuated 3,664 civilians from Wamena, in Papua, after riots last week that killed more than 60 people, the worst unrest in the region in decades.",
+    "medium": "Indonesian military planes airlifted 3,664 civilians from Wamena, in Papua province, to other parts of Papua, Java and Sulawesi, an air force spokesperson said late on Monday. Riots last week killed more than 60 people, the worst unrest in decades.\n\nThe violence began after rumours that Papuan students on Sulawesi had been killed. Police named eight suspects for allegedly spreading misinformation; rights groups called for an independent inquiry.",
+    "long": "Indonesian military planes airlifted 3,664 civilians from Wamena, in Papua province, to other parts of Papua, Java and Sulawesi, air force spokesperson Feri Yunaldi said late on Monday. Riots in the city last week killed more than 60 people, the worst unrest there in decades, Al Jazeera reported.\n\nThe violence began after rumours that Papuan students on Sulawesi island, who were marking the anniversary of Papua's 1961 declaration of independence, had been killed. Police said rioters torched buildings and vehicles and attacked other residents. \"There was smoke everywhere,\" said one evacuee.\n\nOn Monday police named eight people as suspects for allegedly spreading misinformation, including about the students' deaths. Rights groups called for an independent and impartial investigation."
+   },
+   "relevance": 0.45,
+   "reason": "Major humanitarian displacement",
+   "tags": [
+    "indonesia",
+    "papua"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+    }
+   ]
+  }
+ ]
+}

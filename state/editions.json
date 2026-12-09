@@ -40,5 +40,21 @@
       "news",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "number": 4,
+    "pages": 3,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "quote",
+      "weather",
+      "weight"
+    ]
   }
 ]

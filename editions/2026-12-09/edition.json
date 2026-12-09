@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-09",
+  "number": 4,
+  "built_at": "2026-12-09T06:49:00.489114+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 3,
+  "pdf": "/home/user/newspaper/editions/2026-12-09/nuntius-aurorae-2026-12-09.pdf",
+  "sha256": "05132e3bc38edf975cfb5ef5104b28ab333ebc3581f3ddda49c4bd25f50b79d8",
+  "stories": [
+    {
+      "id": "qatari-lng-tanker-ablaze-hormuz",
+      "key": "https-oilprice-com-latest-energy-news-world-news-qatari-lng-tanker-ablaze-after-strike-in-strait-of-hormuz-html",
+      "title": "Qatari LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "hormuz",
+        "qatar",
+        "lng"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html"
+    },
+    {
+      "id": "pakistan-afghanistan-nimroz-strikes",
+      "key": "https-www-aljazeera-com-news-2026-12-8-pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+      "title": "Pakistan and Afghanistan Trade Cross-Border Strikes After Mine Attack",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "pakistan",
+        "afghanistan",
+        "india"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+    },
+    {
+      "id": "pope-immaculate-conception-spanish-steps",
+      "key": "https-www-americamagazine-org-news-2026-12-08-pope-leo-immaculate-conception-rome",
+      "title": "Pope Prays for Peace at Immaculate Conception Column in Rome",
+      "code": "6",
+      "topic": "church",
+      "tags": [
+        "pope-leo",
+        "vatican",
+        "advent"
+      ],
+      "url": "https://www.americamagazine.org/news/2026/12/08/pope-leo-immaculate-conception-rome/"
+    },
+    {
+      "id": "brazil-big-tech-tax",
+      "key": "https-www-aljazeera-com-news-2026-12-8-brazil-proposes-tax-on-big-tech-companies",
+      "title": "Lula Government Proposes Tax on Big Tech in Fiscal Package",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "brazil",
+        "lula",
+        "taxes"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies"
+    },
+    {
+      "id": "brent-below-90",
+      "key": "https-oilprice-com-latest-energy-news-world-news-brent-crude-slips-below-90-as-traders-shrug-off-tanker-attacks-html",
+      "title": "Brent Slips Below $90 as Traders Shrug Off Tanker Attacks",
+      "code": "3",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "prices",
+        "hormuz"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+    },
+    {
+      "id": "china-venezuelan-oil-first-since-maduro",
+      "key": "https-oilprice-com-latest-energy-news-world-news-china-set-to-receive-first-venezuelan-oil-since-maduros-capture-html",
+      "title": "China to Receive First Venezuelan Crude Since Maduro's Capture",
+      "code": "7",
+      "topic": "commodities",
+      "tags": [
+        "venezuela",
+        "china",
+        "oil"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html"
+    },
+    {
+      "id": "indonesia-papua-wamena-evacuation",
+      "key": "https-www-aljazeera-com-news-2026-12-8-indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua",
+      "title": "Indonesia Airlifts More Than 3,600 From Riot-Hit Papuan City",
+      "code": "4",
+      "topic": "world",
+      "tags": [
+        "indonesia",
+        "papua"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather",
+    "weight"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 1,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Qatari LNG tanker leads: escalation of Hormuz shipping attacks into Qatar's exports",
+    "Pope story is the Piazza Mignanelli act itself, a development on the preview printed earlier",
+    "Riyadh tower strike and Houthi claims left out: already printed on Dec 6/7",
+    "No fresh Opus Dei or EWTN items found; EWTN headlines page served a stale copy",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 3 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 4 — Wednesday, Dec 9, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "qatari-lng-tanker-ablaze-hormuz",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "brazil-big-tech-tax",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "brent-below-90",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "indonesia-papua-wamena-evacuation",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "pakistan-afghanistan-nimroz-strikes",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "pope-immaculate-conception-spanish-steps",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "china-venezuelan-oil-first-since-maduro",
+                    "size": "short",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "weight",
+              "id": "weight",
+              "size": "long",
+              "width": "full"
+            }
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "votes",
+              "id": "votes",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-1",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 3.8230075966859793,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}
