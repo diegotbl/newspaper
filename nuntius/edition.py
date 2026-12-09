@@ -12,7 +12,7 @@ from .context import EditionContext, volume_number
 from .contract import Candidate, Editorial, EditionMetadata, ModuleOutput
 from .editor import Planner, make_edition, module_due, select_stories, story_key
 from .layout import Geometry
-from .modules.weather import summary_line
+from .modules.weather import ear_lines
 
 MODULE_LABELS = {"news": "News", "weather": "Weather", "agenda": "Agenda", "email": "E-mail",
                  "weight": "Weight", "fx": "Exchange rates", "quote": "Quote"}
@@ -138,7 +138,7 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "left_ear_top": f"Vol. {volume_number(cfg.newspaper.first_edition_date, ctx.date)}",
         "left_ear": str(ctx.date.year),
         "right_ear_top": "Today's weather",
-        "right_ear": summary_line(weather.data) if weather else "—",
+        "right_ear": ear_lines(weather.data) if weather else "—",
     }
     notice = md.travel_notice or ctx.travel_notice
     if notice:

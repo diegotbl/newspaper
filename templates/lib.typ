@@ -89,7 +89,11 @@
   align(center, {
     text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, upper(top))
     linebreak()
-    text(font: st.body, size: 7.2pt, style: "italic", ligatures: false, bottom)
+    // bottom is a string, or a list of lines: each line after the first never
+    // breaks inside (the weather's "18°–27°" stays whole on its own line)
+    let lines = if type(bottom) == array { bottom } else { (bottom,) }
+    text(font: st.body, size: 7.2pt, style: "italic", ligatures: false,
+      lines.enumerate().map(((i, l)) => if i == 0 { [#l] } else { box[#l] }).join(linebreak()))
   }),
 )
 
@@ -262,8 +266,6 @@
     ..d.daily.map(x => text(size: 7.6pt, weight: "semibold", str(x.tmin) + "° / " + str(x.tmax) + "°")),
     ..d.daily.map(x => if x.precip != none { text(size: 6.4pt, fill: st.ink-soft, "Rain " + str(x.precip) + "%") } else { [] }),
   )
-  v(0.6mm)
-  text(size: 5.8pt, fill: st.ink-soft, "Hours in local time. Rain: chance of rain. Data: Open-Meteo.")
 })
 
 // ---------------------------------------------------------------------------
@@ -522,8 +524,7 @@
     },
   )
   v(0.6mm)
-  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the weighings of the last " + str(d.trend_days) + " days (recent days weigh more). "
-    + "Phase ranges scale with body weight.")
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Solid: 7-day average. Dashed: robust trend of the weighings of the last " + str(d.trend_days) + " days (recent days weigh more).")
 })
 
 // ---------------------------------------------------------------------------
@@ -695,12 +696,8 @@
     text(weight: "semibold", "MORE ABOUT"), align(bottom, line(length: 100%, stroke: 0.4pt + st.ink-soft)),
     text(weight: "semibold", "LESS ABOUT"), align(bottom, line(length: 100%, stroke: 0.4pt + st.ink-soft)),
   )
-  v(1mm)
-  text(font: st.sans, size: 5.8pt, fill: st.ink-soft,
-    "MORE: more of this subject. LESS: not interested. WEAK: good subject, poor story. "
-    + "Send a photo of this page in the Claude project chat. No photo, no change.")
   if d.at("receipt", default: none) != none {
-    linebreak()
+    v(1mm)
     text(font: st.sans, size: 5.8pt, style: "italic", ligatures: false, d.receipt)
   }
 })
