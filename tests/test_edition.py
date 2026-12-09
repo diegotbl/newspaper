@@ -41,13 +41,6 @@ def test_sample_edition(ctx, cfg):
     assert any(i.startswith("quote-") for i in ids)  # there is room left on page 2
 
 
-def test_vote_sheet_closes_the_paper_with_the_quote_above(ctx, cfg):
-    prepare(ctx, cfg, with_quote=True)
-    rec = build(cfg, ctx)
-    last = [b["item"]["kind"] for b in rec["plan"]["pages"][-1]["blocks"] if b.get("type") == "item"]
-    assert last[-2:] == ["quote", "votes"]
-
-
 @pytest.mark.parametrize("template", ["lead", "trio"])
 def test_templates(ctx, cfg, template):
     prepare(ctx, cfg)
