@@ -125,6 +125,14 @@ def summary_line(data: dict) -> str:
     return f"{today['condition']}, {today['tmin']}°–{today['tmax']}°"
 
 
+def ear_lines(data: dict) -> list[str]:
+    """The masthead ear in two lines: the condition, then 'min°–max°' (never split)."""
+    if not data["daily"]:
+        return ["—"]
+    today = data["daily"][0]
+    return [today["condition"], f"{today['tmin']}°–{today['tmax']}°"]
+
+
 def run(ctx: EditionContext, module_cfg: dict, raw_file: Path | None = None) -> ModuleOutput:
     now = dt.datetime.now(dt.timezone.utc)
     try:

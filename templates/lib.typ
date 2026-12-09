@@ -89,7 +89,11 @@
   align(center, {
     text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, upper(top))
     linebreak()
-    text(font: st.body, size: 7.2pt, style: "italic", ligatures: false, bottom)
+    // bottom is a string, or a list of lines: each line after the first never
+    // breaks inside (the weather's "18°–27°" stays whole on its own line)
+    let lines = if type(bottom) == array { bottom } else { (bottom,) }
+    text(font: st.body, size: 7.2pt, style: "italic", ligatures: false,
+      lines.enumerate().map(((i, l)) => if i == 0 { [#l] } else { box[#l] }).join(linebreak()))
   }),
 )
 
