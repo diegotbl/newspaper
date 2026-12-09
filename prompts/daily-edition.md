@@ -137,7 +137,10 @@ automated messages that need nothing, and the paper itself and the vote
 photos (subjects starting with "Nuntius"). Also leave out investment notices
 from banks and brokers, such as formal consultations or unitholder votes of
 real-estate funds (e.g. BTG "Consulta Formal do BTLG11"): the reader does not
-act on them.
+act on them. Leave out condominium bills and payment reminders too (e.g.
+"CONDOMINIO ... vencerá daqui a 2 dias", boletos, taxa condominial), and rent
+bills: the reader's real-estate broker pays the condominium and the rent for
+him.
 
 Write `<inputs_dir>/email_raw.json`:
 

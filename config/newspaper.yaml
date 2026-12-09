@@ -73,9 +73,14 @@ modules:
                                    # whose output can mark its candidate `empty: true`)
     window_hours: 24
     # Never printed (regular expressions, case-insensitive). The vote-sheet photos are not tasks;
-    # the reader does not act on real-estate fund consultations.
+    # the reader does not act on real-estate fund consultations, and the broker pays the
+    # condominium (and the rent) for him, so condominium bills are not his to pay.
     ignore_senders: []
-    ignore_subjects: ["nuntius votes", "nuntius aurorae", "consulta formal"]   # fund consultations (BTG etc.)
+    ignore_subjects:
+      - "nuntius votes"
+      - "nuntius aurorae"
+      - "consulta formal"          # fund consultations (BTG etc.)
+      - "condom[ií]ni(o|al).*(venc|boleto|pagamento|cobran|fatura|taxa)|(venc|boleto|pagamento|cobran|fatura|taxa).*condom[ií]ni(o|al)"   # condominium bills
   weight:
     enabled: true
     required: false

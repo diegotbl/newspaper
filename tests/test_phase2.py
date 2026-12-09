@@ -142,6 +142,19 @@ def test_fund_consultation_emails_are_ignored(ctx, cfg):
     assert [i["from"] for i in d["items"]] == ["Ana"]
 
 
+def test_condominium_bills_are_ignored(ctx, cfg):
+    """The broker pays the condominium, so its bills are not the reader's to act on."""
+    from nuntius.modules import inbox
+    raw = {"checked": 4, "items": [
+        {"from": "Sabino Condomínios", "subject": "CONDOMINIO EDILICIO VIVENDAS APOLLO vencerá daqui a 2 dias.",
+         "action": "Pay the condominium bill (R$ 948.36)"},
+        {"from": "Administradora", "subject": "Boleto da taxa condominial de dezembro", "action": "Pay"},
+        {"from": "Síndico", "subject": "Assembleia do condomínio: confirme presença", "action": "Confirm"},
+        {"from": "Ana", "subject": "Contrato", "action": "Review the contract"}]}
+    d = inbox.build(raw, ctx, cfg.module("email"))
+    assert [i["from"] for i in d["items"]] == ["Síndico", "Ana"]
+
+
 def test_emoji_render_with_the_repository_fonts(tmp_path):
     """Emoji (e.g. a calendar event titled ☀️) fall back to Noto Color Emoji, drawn as a picture,
     instead of a missing-glyph box."""
