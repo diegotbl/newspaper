@@ -51,21 +51,10 @@ def is_routine(ev: dict, patterns: list[re.Pattern]) -> bool:
     title = ev["title"].strip()
     return any(p.fullmatch(title) for p in patterns)
 
-# The print fonts have no emoji. Common emoji-only titles get words instead;
-# any other emoji is removed.
-EMOJI_WORDS = {"☀️": "Wake up", "☀": "Wake up", "🌙": "Night routine", "☕": "Breakfast",
-               "🏋️": "Gym", "🍽️": "Meal", "🙏": "Prayer"}
-EMOJI_RE = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]")
-
-
 def clean_title(title: str) -> str:
-    t = title.strip()
-    if t in EMOJI_WORDS:
-        return EMOJI_WORDS[t]
-    for emo, word in EMOJI_WORDS.items():
-        if t.startswith(emo):
-            t = t[len(emo):].strip() or word
-    return EMOJI_RE.sub("", t).strip() or title.strip()
+    """Titles print as the reader wrote them, emoji included: Typst falls back to
+    fonts/NotoColorEmoji.ttf for any emoji (see templates/styles.typ)."""
+    return " ".join(title.split())
 
 
 def _parse_start(ev: dict, tz) -> tuple[dt.date, dt.datetime | None]:
@@ -100,13 +89,14 @@ def _item(ev: dict, start: dt.datetime | None, tz) -> dict:
         "time": start.strftime("%H:%M") if start else None,
         "end": end,
         "title": clean_title(ev["title"]),
-        "note": EMOJI_RE.sub("", _short_note(ev.get("note")) or "").strip() or None,
+        "note": _short_note(ev.get("note")),
         "prep": ev.get("prep"),
         "calendar": ev.get("calendar"),
     }
 
 
-def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = None) -> tuple[dict, EditionMetadata]:
+def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = None,
+          prep_rules: list[dict] | None = None) -> tuple[dict, EditionMetadata]:
     """Today: only what differs from the routine. Tomorrow: only what needs preparation today."""
     tz = ctx.window_start.tzinfo
     routine = load_routine() if routine is None else routine
@@ -142,14 +132,42 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
         else:
             if role in ("birthdays", "holidays"):
                 data["tomorrow_all_day"].append(item["title"])
-            elif role == "events" and item["prep"]:
-                # tomorrow only shows what needs preparation today
-                data["tomorrow"].append(item)
+            elif role == "events":
+                if not item["prep"]:
+                    # fixed rules from the config (e.g. a preceptoria always needs its agenda prepared)
+                    for r in prep_rules or []:
+                        if re.search(r["match"], ev.get("title", ""), re.IGNORECASE):
+                            item["prep"] = r["prep"]
+                            break
+                if item["prep"]:
+                    # tomorrow only shows what needs preparation today
+                    data["tomorrow"].append(item)
     data["today"].sort(key=lambda i: i["time"] or "")
     data["tomorrow"].sort(key=lambda i: i["time"] or "")
     md = EditionMetadata.model_validate(raw.get("metadata") or {})
     if not md.liturgical_day and liturgical_raw:
         md.liturgical_day = liturgical_raw[0]
+        if not md.liturgical_notes:
+            md.liturgical_notes = liturgical_raw[1:]
+    # The masthead shows only the main celebration; the other observances of today
+    # (memorials, a second feast, a novena) go in today's column of the Agenda.
+    # A short prose summary of today's non-routine events, written by the daily run
+    # from the events and their descriptions; it replaces the event-by-event list.
+    data["summary"] = None
+    data["plan"] = None
+    ts = raw.get("today_summary")
+    if isinstance(ts, dict):
+        # {"headline": "...", "steps": [{"time": "17:00", "text": "..."}]}: a headline of the day
+        # and a few short time-anchored lines
+        steps = [{"time": (st.get("time") or "").strip() or None, "text": st["text"].strip()}
+                 for st in ts.get("steps", []) if (st.get("text") or "").strip()]
+        headline = (ts.get("headline") or "").strip() or None
+        if headline or steps:
+            data["plan"] = {"headline": headline, "steps": steps}
+    elif isinstance(ts, str) and ts.strip():
+        data["summary"] = ts.strip()
+    data["observances"] = [n for n in md.liturgical_notes
+                           if n.strip() and not n.strip().lower().startswith("tomorrow")]
     return data, md
 
 
@@ -164,7 +182,7 @@ def run(ctx: EditionContext, module_cfg: dict, raw_file: Path) -> ModuleOutput:
     now = dt.datetime.now(dt.timezone.utc)
     try:
         raw = json.loads(raw_file.read_text(encoding="utf-8"))
-        data, md = build(raw, ctx)
+        data, md = build(raw, ctx, prep_rules=module_cfg.get("prep_rules") or [])
         if not module_cfg.get("tomorrow_preview", True):
             data["tomorrow"] = []
     except Exception as exc:

@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-09T06:46:44.885118Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from Sabino Condomínios."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Sabino Condomínios",
+            "subject": "CONDOMINIO EDILICIO VIVENDAS APOLLO vencerá daqui a 2 dias.",
+            "action": "Pay the condominium bill (R$ 948.36)",
+            "due": "Thu 10",
+            "priority": "high",
+            "received": "Tue 16:33"
+          }
+        ],
+        "others": 20
+      },
+      "relevance": 0.9,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

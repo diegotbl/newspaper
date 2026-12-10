@@ -1,0 +1,101 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-08T06:47:05.273087Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "6 out of the routine today, starting 10:30 with Daily."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Daily",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:00",
+            "end": "12:40",
+            "title": "[TIF] Fazer o arroz",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:00",
+            "end": "17:30",
+            "title": "[TIF] Montar a caixa térmica e sair",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:30",
+            "end": "19:00",
+            "title": "Casa->IGA + Visita",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:00",
+            "end": "23:00",
+            "title": "[TIF] Apresentação na escola",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "23:00",
+            "end": "23:15",
+            "title": "IGA -> casa",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "14:30",
+            "end": "18:00",
+            "title": "📚",
+            "note": null,
+            "prep": "Afternoon at Centro Cultural Esplanada, 14:30–18:00, right after the 14:00 Preceptoria with Pietro",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Vocação"
+        ],
+        "birthdays": [
+          "Pedido de Admissão: Eu",
+          "Pedido de Admissão: Pedro Barreto"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [],
+        "hidden_routine": 18
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary",
+    "liturgical_notes": [
+      "Novena to the Immaculate Conception (day 9, last day)",
+      "Tomorrow: St Juan Diego (optional memorial)"
+    ]
+  }
+}

@@ -113,5 +113,5 @@ class Editorial(BaseModel):
     lead_id: str | None = None
     story_order: list[str] = []        # preferred order of stories
     template: str | None = None        # preferred front template
-    summary: str | None = None         # "Today in brief" line(s) for the front page
+    summary: str | None = None         # no longer printed (the "in brief" line was removed); kept for old files
     notes: list[str] = []              # free-form log of why things were included or left out

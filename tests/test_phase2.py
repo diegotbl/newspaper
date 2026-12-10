@@ -23,6 +23,7 @@ def test_weight_csv(ctx, tmp_path, monkeypatch):
 
 
 def test_wednesday_edition_has_weight_and_votes(cfg, tmp_repo):
+    cfg.printing.enabled = True   # the vote sheet only exists in the printed paper
     wed = build_context(cfg, dt.date(2026, 12, 9))
     prepare(wed, cfg)
     shutil.copy(FIX / "weight_raw_sample.json", wed.inputs / "weight_raw.json")
@@ -33,6 +34,18 @@ def test_wednesday_edition_has_weight_and_votes(cfg, tmp_repo):
     codes = sorted(int(s["code"]) for s in rec["stories"])
     assert codes == list(range(1, len(codes) + 1))
     assert rec["pages"] <= 3
+
+
+def test_no_vote_sheet_when_printing_is_off(cfg, tmp_repo):
+    cfg.printing.enabled = False
+    assert cfg.module("votes").get("enabled") and not cfg.votes_enabled()
+    wed = build_context(cfg, dt.date(2026, 12, 9))
+    prepare(wed, cfg)
+    rec = build(cfg, wed)
+    assert rec["stories"] and "votes" not in plan_item_ids(rec["plan"]) and rec["pages"] <= 3
+    import pypdfium2 as pdfium
+    text = "".join(pg.get_textpage().get_text_range() for pg in pdfium.PdfDocument(rec["pdf"]))
+    assert "Your votes" not in text and "No. 1 " not in text   # story numbers exist only for the vote sheet
 
 
 def test_weight_prints_on_wednesdays_and_sundays_only(cfg, tmp_repo):
@@ -85,7 +98,7 @@ def test_email_rules(ctx, cfg):
     ]}
     d = inbox.build(raw, ctx, {"ignore_senders": ["^newsletter$"], "ignore_subjects": ["^nuntius votes"]})
     assert [i["from"] for i in d["items"]] == ["Banco", "Ana"]
-    assert d["items"][1]["subject"] == "Contrato" and d["items"][1]["received"] == "Sat 18:20"
+    assert d["items"][1]["subject"] == "Contrato 📄" and d["items"][1]["received"] == "Sat 18:20"
     assert d["others"] == 18
 
 
@@ -131,3 +144,40 @@ def test_weight_without_google_health_is_skipped(cfg, ctx, monkeypatch, capsys):
         monkeypatch.delenv(k, raising=False)
     cli.main(["weight", "--date", "2026-12-09"])
     assert "skipped" in capsys.readouterr().out
+
+
+def test_fund_consultation_emails_are_ignored(ctx, cfg):
+    from nuntius.modules import inbox
+    raw = {"checked": 3, "items": [
+        {"from": "BTG Pactual", "subject": "A Consulta Formal do BTLG11 está aberta", "action": "Cast your vote"},
+        {"from": "Ana", "subject": "Contrato", "action": "Review the contract"}]}
+    d = inbox.build(raw, ctx, cfg.module("email"))
+    assert [i["from"] for i in d["items"]] == ["Ana"]
+
+
+def test_condominium_bills_are_ignored(ctx, cfg):
+    """The broker pays the condominium, so its bills are not the reader's to act on."""
+    from nuntius.modules import inbox
+    raw = {"checked": 4, "items": [
+        {"from": "Sabino Condomínios", "subject": "CONDOMINIO EDILICIO VIVENDAS APOLLO vencerá daqui a 2 dias.",
+         "action": "Pay the condominium bill (R$ 948.36)"},
+        {"from": "Administradora", "subject": "Boleto da taxa condominial de dezembro", "action": "Pay"},
+        {"from": "Síndico", "subject": "Assembleia do condomínio: confirme presença", "action": "Confirm"},
+        {"from": "Ana", "subject": "Contrato", "action": "Review the contract"}]}
+    d = inbox.build(raw, ctx, cfg.module("email"))
+    assert [i["from"] for i in d["items"]] == ["Síndico", "Ana"]
+
+
+def test_emoji_render_with_the_repository_fonts(tmp_path):
+    """Emoji (e.g. a calendar event titled ☀️) fall back to Noto Color Emoji, drawn as a picture,
+    instead of a missing-glyph box."""
+    import typst
+    from nuntius.layout import FONTS
+
+    def pdf(text):
+        src = tmp_path / "t.typ"
+        src.write_text('#set page(width: 6cm, height: 2cm)\n#text(font: "Libre Caslon Text")[' + text + "]")
+        return typst.compile(str(src), font_paths=[str(FONTS)], ignore_system_fonts=True)
+
+    assert b"/Subtype/Image" not in pdf("Coffee")
+    assert b"/Subtype/Image" in pdf("Coffee ☀️ ☕")

@@ -89,7 +89,11 @@
   align(center, {
     text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.06em, upper(top))
     linebreak()
-    text(font: st.body, size: 7.2pt, style: "italic", ligatures: false, bottom)
+    // bottom is a string, or a list of lines: each line after the first never
+    // breaks inside (the weather's "18°–27°" stays whole on its own line)
+    let lines = if type(bottom) == array { bottom } else { (bottom,) }
+    text(font: st.body, size: 7.2pt, style: "italic", ligatures: false,
+      lines.enumerate().map(((i, l)) => if i == 0 { [#l] } else { box[#l] }).join(linebreak()))
   }),
 )
 
@@ -122,7 +126,7 @@
 
 #let brief(st, summary) = block(width: 100%, spacing: 0pt, inset: (y: 1.2mm), {
   set par(justify: true, leading: 0.45em)
-  text(font: st.sans, size: 6.6pt, weight: "semibold", tracking: 0.06em, "IN BRIEF  ")
+  text(font: st.sans, size: 6.6pt, weight: "semibold", tracking: 0.06em, "NOTICE  ")
   text(font: st.body, size: 8.6pt, style: "italic", ligatures: false, summary)
   v(1mm)
   rule(st, weight: 0.4pt)
@@ -262,17 +266,15 @@
     ..d.daily.map(x => text(size: 7.6pt, weight: "semibold", str(x.tmin) + "° / " + str(x.tmax) + "°")),
     ..d.daily.map(x => if x.precip != none { text(size: 6.4pt, fill: st.ink-soft, "Rain " + str(x.precip) + "%") } else { [] }),
   )
-  v(0.6mm)
-  text(size: 5.8pt, fill: st.ink-soft, "Hours in local time. Rain: chance of rain. Data: Open-Meteo.")
 })
 
 // ---------------------------------------------------------------------------
 // Agenda
 // ---------------------------------------------------------------------------
 
-#let agenda-block(st, c, size, width, date-label: "") = block(width: width, breakable: false, spacing: 0pt, {
+#let agenda-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
   let d = c.data
-  section-header(st, "Agenda", aside: date-label)
+  section-header(st, "Agenda")   // no date: the masthead already has it
   set par(justify: false, first-line-indent: 0pt, leading: 0.38em)
   let ev-table(items, notes) = table(
     columns: (auto, 1fr),
@@ -280,12 +282,13 @@
     inset: (x: 0.8mm, y: 0.6mm),
     align: (right + top, left + top),
     ..items.map(e => (
-      text(font: st.sans, size: 7pt, weight: "semibold", if e.time == none { "All day" } else { e.time }),
+      // the whole window first ("14:00–14:30"), then the title
+      text(font: st.sans, size: 7pt, weight: "semibold",
+        if e.time == none { "All day" }
+        else if e.at("end", default: none) != none { e.time + "–" + e.end }
+        else { e.time }),
       {
         text(font: st.body, size: 8.2pt, e.title)
-        if e.at("end", default: none) != none {
-          text(font: st.sans, size: 6pt, fill: st.ink-soft, " –" + e.end)
-        }
         if e.at("prep", default: none) != none {
           linebreak()
           text(font: st.sans, size: 6.4pt, weight: "semibold", "▸ " + e.prep)
@@ -298,38 +301,75 @@
     )).flatten()
   )
   let label(t) = { v(0.8mm); text(font: st.sans, size: 6.4pt, weight: "semibold", tracking: 0.07em, upper(t)); v(0.2mm) }
-  let tomorrow = d.tomorrow  // modules other than news are never cut
-  let more = d.tomorrow.len() - tomorrow.len()
   let inner = width - 5mm
-  ruled-columns(st, (inner * 0.6, inner * 0.4), (
-    {
-      label("Today")
-      if d.all_day.len() > 0 {
-        text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
+  // Left: today (summary or events). Right: today's intentions, birthdays and holidays.
+  // Bottom, full width: tomorrow.
+  let today = {
+    label("Today")
+    if d.all_day.len() > 0 {
+      text(font: st.body, size: 8pt, style: "italic", ligatures: false, "All day: " + d.all_day.map(e => e.title).join(" · "))
+    }
+    if d.at("plan", default: none) != none {
+      let p = d.plan
+      if p.headline != none {
+        block(above: 1.8mm, below: 1.4mm,
+          text(font: st.head, size: 10.5pt, weight: "bold", p.headline))
       }
-      if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
-      else { ev-table(d.today, true) }
-      if d.at("hidden_routine", default: 0) > 0 {
-        v(0.4mm)
-        text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
+      if p.steps.len() > 0 {
+        table(
+          columns: (auto, 1fr), stroke: none, inset: (x: 0.8mm, y: 0.7mm),
+          align: (right + top, left + top),
+          ..p.steps.map(s => (
+            text(font: st.sans, size: 7pt, weight: "semibold", if s.time == none { "" } else { s.time }),
+            text(font: st.body, size: 8.4pt, s.text),
+          )).flatten()
+        )
       }
-    },
-    {
-      label("Tomorrow: prepare today")
-      if d.tomorrow_all_day.len() > 0 {
-        text(font: st.body, size: 7.6pt, style: "italic", ligatures: false, d.tomorrow_all_day.join(" · "))
+    } else if d.at("summary", default: none) != none {
+      set par(justify: true, leading: 0.45em)
+      text(font: st.body, size: 8.6pt, d.summary)
+    } else if d.today.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing out of the routine.") }
+    else { ev-table(d.today, true) }
+    if d.at("summary", default: none) == none and d.at("plan", default: none) == none and d.at("hidden_routine", default: 0) > 0 {
+      v(0.4mm)
+      text(font: st.sans, size: 6pt, fill: st.ink-soft, str(d.hidden_routine) + " routine items not shown.")
+    }
+  }
+  let side-keys = (("observances", "Also today"), ("intentions", "Prayer intentions"),
+                   ("birthdays", "Birthdays"), ("holidays", "Holidays"))
+    .filter(((key, _)) => d.at(key, default: ()).len() > 0)
+  if side-keys.len() > 0 {
+    let side = {
+      for (key, title) in side-keys {
+        label(title)
+        text(font: st.body, size: 8pt, d.at(key).join(" · "))
       }
-      if tomorrow.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing that needs preparing.") }
-      else { ev-table(tomorrow, false) }
-      if more > 0 { text(font: st.sans, size: 6.2pt, style: "italic", ligatures: false, "and " + str(more) + " more") }
-      for (key, title) in (("intentions", "Prayer intentions"), ("birthdays", "Birthdays"), ("holidays", "Holidays")) {
-        if d.at(key).len() > 0 {
-          label(title)
-          text(font: st.body, size: 8pt, d.at(key).join(" · "))
-        }
+    }
+    // Variable divider: pick the split (left share 45-80 %) that makes the two
+    // columns closest in height, i.e. the lowest taller column.
+    context {
+      let best = none
+      for i in range(0, 8) {
+        let f = 0.45 + i * 0.05
+        let hl = measure(block(width: inner * f, today)).height
+        let hr = measure(block(width: inner * (1 - f), side)).height
+        let tall = calc.max(hl, hr)
+        if best == none or tall < best.at(1) - 0.1pt { best = (f, tall) }
       }
-    },
-  ))
+      let f = best.at(0)
+      ruled-columns(st, (inner * f, inner * (1 - f)), (today, side))
+    }
+  } else {
+    today
+  }
+  v(1.2mm)
+  rule(st, weight: 0.35pt)
+  label("Tomorrow: prepare today")
+  if d.tomorrow_all_day.len() > 0 {
+    text(font: st.body, size: 7.6pt, style: "italic", ligatures: false, d.tomorrow_all_day.join(" · "))
+  }
+  if d.tomorrow.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing that needs preparing.") }
+  else { ev-table(d.tomorrow, false) }
 })
 
 // ---------------------------------------------------------------------------
@@ -484,8 +524,7 @@
     },
   )
   v(0.6mm)
-  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Dots: daily weighings. Solid: 7-day average. Dashed: robust trend of the weighings of the last " + str(d.trend_days) + " days (recent days weigh more). "
-    + "Phase ranges scale with body weight.")
+  text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Solid: 7-day average. Dashed: robust trend of the weighings of the last " + str(d.trend_days) + " days (recent days weigh more).")
 })
 
 // ---------------------------------------------------------------------------
@@ -657,12 +696,8 @@
     text(weight: "semibold", "MORE ABOUT"), align(bottom, line(length: 100%, stroke: 0.4pt + st.ink-soft)),
     text(weight: "semibold", "LESS ABOUT"), align(bottom, line(length: 100%, stroke: 0.4pt + st.ink-soft)),
   )
-  v(1mm)
-  text(font: st.sans, size: 5.8pt, fill: st.ink-soft,
-    "MORE: more of this subject. LESS: not interested. WEAK: good subject, poor story. "
-    + "Send a photo of this page in the Claude project chat. No photo, no change.")
   if d.at("receipt", default: none) != none {
-    linebreak()
+    v(1mm)
     text(font: st.sans, size: 5.8pt, style: "italic", ligatures: false, d.receipt)
   }
 })

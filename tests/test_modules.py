@@ -11,7 +11,7 @@ def test_context_numbers_and_window(ctx):
     assert ctx.number == 1
     assert ctx.window_start.isoformat() == "2026-12-06T05:30:00-03:00"
     assert ctx.hourly_until.isoformat() == "2026-12-07T10:00:00-03:00"
-    assert ctx.date_long == "Sunday, December 6, 2026"
+    assert ctx.date_long == "Sunday, Dec 6, 2026"   # the month is always abbreviated
 
 
 def test_pause(cfg):
@@ -30,6 +30,12 @@ def test_weather_window(ctx, weather_raw):
     assert len(data["hourly"]) == 25  # 05-23 today, 05-10 tomorrow (no small hours)
     assert [h["time"] for h in data["hourly"] if h["date"] == "2026-12-07"][0] == "05:00"
     assert len(data["daily"]) == 7 and data["daily"][0]["date"] == "2026-12-06"
+
+
+def test_weather_ear_two_lines():
+    data = {"daily": [{"condition": "Thunderstorm", "tmin": 18, "tmax": 28}]}
+    assert weather.ear_lines(data) == ["Thunderstorm", "18°–28°"]
+    assert weather.ear_lines({"daily": []}) == ["—"]
 
 
 def test_weather_failure_does_not_raise(ctx, tmp_path):
@@ -55,7 +61,7 @@ def test_agenda_build(ctx):
         ],
     }
     data, md = agenda.build(raw, ctx, routine=[])
-    assert [e["title"] for e in data["today"]] == ["Wake up", "Recipe"]
+    assert [e["title"] for e in data["today"]] == ["☀️", "Recipe"]   # titles print as written, emoji included
     assert data["today"][1]["note"] is None  # multi-line descriptions are not notes
     assert data["tomorrow"] == []  # tomorrow only lists what needs preparation
     assert data["intentions"] == ["Cooperadores"]
@@ -136,6 +142,53 @@ def test_multi_day_all_day_event_counts_today(ctx):
     assert md.liturgical_day == "Novena à Imaculada"
 
 
+def test_secondary_observances_go_to_the_agenda(ctx):
+    raw = {"metadata": {"liturgical_day": "Solemnity of the Immaculate Conception",
+                        "liturgical_notes": ["Novena to the Immaculate Conception (day 9)",
+                                             "Tomorrow: St Juan Diego (optional memorial)"]},
+           "events": []}
+    data, md = agenda.build(raw, ctx, routine=[])
+    assert md.liturgical_day == "Solemnity of the Immaculate Conception"     # masthead: the main feast only
+    assert data["observances"] == ["Novena to the Immaculate Conception (day 9)"]
+    # without metadata from the session: the first liturgical event leads, the rest are notes
+    raw = {"events": [{"calendar": "l", "role": "liturgical", "title": f, "start": ctx.date.isoformat()}
+                      for f in ("Imaculada Conceição", "Novena à Imaculada")]}
+    data, md = agenda.build(raw, ctx, routine=[])
+    assert md.liturgical_day == "Imaculada Conceição" and data["observances"] == ["Novena à Imaculada"]
+
+
+def test_today_summary_replaces_the_event_list(ctx):
+    raw = {"today_summary": "  Presentation at the school tonight; leave at 17:00 with the cooler.  ", "events": []}
+    data, _ = agenda.build(raw, ctx, routine=[])
+    assert data["summary"] == "Presentation at the school tonight; leave at 17:00 with the cooler."
+    assert agenda.build({"events": []}, ctx, routine=[])[0]["summary"] is None
+    raw = {"today_summary": {"headline": "Presentation at the school tonight",
+                             "steps": [{"time": "17:00", "text": " Pack the cooler and leave "},
+                                       {"text": "Buy ice"}, {"time": "19:00", "text": ""}]}, "events": []}
+    data, _ = agenda.build(raw, ctx, routine=[])
+    assert data["plan"] == {"headline": "Presentation at the school tonight",
+                            "steps": [{"time": "17:00", "text": "Pack the cooler and leave"},
+                                      {"time": None, "text": "Buy ice"}]}
+
+
+def test_prep_rules_flag_tomorrow_events(ctx, cfg):
+    tomorrow = (ctx.date + dt.timedelta(days=1)).isoformat()
+    raw = {"events": [{"calendar": "c", "role": "events", "title": "Preceptoria: Pietro ~ Diego",
+                       "start": tomorrow + "T14:00:00-03:00"},
+                      {"calendar": "c", "role": "events", "title": "cfi João", "start": tomorrow + "T16:00:00-03:00"},
+                      {"calendar": "c", "role": "events", "title": "Reunião", "start": tomorrow + "T15:00:00-03:00"}]}
+    data, _ = agenda.build(raw, ctx, routine=[], prep_rules=cfg.module("agenda")["prep_rules"])
+    assert [(i["title"], i["prep"]) for i in data["tomorrow"]] == [
+        ("Preceptoria: Pietro ~ Diego", "Prepare the preceptoria agenda"),
+        ("cfi João", "Prepare the agenda for the confidência")]
+
+
+def test_glossary_reaches_the_daily_run():
+    from nuntius.cli import _glossary
+    g = _glossary()
+    assert {"cfi", "preceptoria", "reco-sm", "Hiro"} <= set(g["terms"])
+
+
 def test_frequency_rules(cfg):
     from nuntius.editor import module_due
     from nuntius.contract import Candidate, Body
@@ -176,3 +229,13 @@ def test_volume_number_counts_days_and_resets_each_year():
     assert volume_number(first, dt.date(2026, 12, 31)) == 26
     assert volume_number(first, dt.date(2027, 1, 1)) == 1
     assert volume_number(first, dt.date(2027, 12, 31)) == 365
+
+
+def test_agenda_keeps_emoji_in_titles_and_notes(ctx):
+    """Emoji print through the Noto Color Emoji fallback, so the Agenda no longer strips them
+    ("Feira + ☕" used to come out as "Feira +")."""
+    raw = {"events": [{"calendar": "x", "role": "events", "title": "Feira + ☕", "note": "Levar sacola 🛍️",
+                       "start": "2026-12-06T09:00:00-03:00"}]}
+    data, _ = agenda.build(raw, ctx, routine=[])
+    assert data["today"][0]["title"] == "Feira + ☕"
+    assert data["today"][0]["note"] == "Levar sacola 🛍️"

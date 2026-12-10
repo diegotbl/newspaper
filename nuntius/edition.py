@@ -12,7 +12,7 @@ from .context import EditionContext, volume_number
 from .contract import Candidate, Editorial, EditionMetadata, ModuleOutput
 from .editor import Planner, make_edition, module_due, select_stories, story_key
 from .layout import Geometry
-from .modules.weather import summary_line
+from .modules.weather import ear_lines
 
 MODULE_LABELS = {"news": "News", "weather": "Weather", "agenda": "Agenda", "email": "E-mail",
                  "weight": "Weight", "fx": "Exchange rates", "study": "Study Desk",
@@ -75,8 +75,7 @@ def clip(text: str, n: int) -> str:
 
 def votes_candidate(cfg: Config, ctx: EditionContext, stories: list[Candidate]) -> Candidate | None:
     """The vote sheet at the end of the paper: one line per printed story (see feedback.py)."""
-    vcfg = cfg.module("votes")
-    if not stories or not vcfg.get("enabled", False):
+    if not stories or not cfg.votes_enabled():   # no vote sheet in the purely digital paper
         return None
     from .feedback import receipt_line
     from .state import feedback_log
@@ -134,19 +133,20 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "date_long": ctx.date_long,
         "liturgical_day": md.liturgical_day or "",
         "city": md.city_of_day or ctx.city,
-        "summary": editorial.summary,
+        "summary": None,   # no "in brief" line (Diego reads the news itself); only a travel notice
         "errors": errors,
         "left_ear_top": f"Vol. {volume_number(cfg.newspaper.first_edition_date, ctx.date)}",
         "left_ear": str(ctx.date.year),
         "right_ear_top": "Today's weather",
-        "right_ear": summary_line(weather.data) if weather else "—",
+        "right_ear": ear_lines(weather.data) if weather else "—",
     }
     notice = md.travel_notice or ctx.travel_notice
     if notice:
-        meta["summary"] = (notice + " " + (meta["summary"] or "")).strip()
+        meta["summary"] = notice
     cands = {c.id: c.model_dump(exclude_none=True) for c in [*stories, weather, agenda, *extras, votes, quote] if c}
-    for c in stories:
-        cands[c.id]["code"] = "00"   # placeholder while measuring; numbered after planning
+    if votes:   # story numbers only matter for the vote sheet
+        for c in stories:
+            cands[c.id]["code"] = "00"   # placeholder while measuring; numbered after planning
 
     geo = Geometry()
     style = style or cfg.layout.style

@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-09T06:46:32.353420Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-1",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Que a tua vida não seja uma vida estéril. — Sê útil. — Deixa rasto. — Ilumina com o resplendor da tua fé e do teu amor.\n\nApaga, com a tua vida de apóstolo, o rasto viscoso e sujo que deixaram os semeadores impuros do ódio. — E incendeia todos os caminhos da terra com o fogo de Cristo que levas no coração."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 1,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

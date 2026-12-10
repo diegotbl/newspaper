@@ -34,6 +34,14 @@ def _print(obj) -> None:
     print(json.dumps(obj, indent=2, ensure_ascii=False, default=str))
 
 
+def _glossary() -> dict:
+    """config/glossary.yaml: what the reader's calendar abbreviations and events mean."""
+    import yaml
+    from . import ROOT
+    path = ROOT / "config" / "glossary.yaml"
+    return yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
 def cmd_context(cfg, ctx, args) -> int:
     from .editor import module_due
     from .feedback import load_profile, profile_summary
@@ -46,6 +54,7 @@ def cmd_context(cfg, ctx, args) -> int:
         "paused": ctx.paused_reason is not None,
         "language": cfg.newspaper.language,
         "calendars": [c for c in cfg.module("agenda").get("calendars", []) if c.get("enabled", True)],
+        "glossary": _glossary(),
         "news": {
             "max_stories": ncfg.get("max_stories", 8),
             "min_stories": ncfg.get("min_stories", 3),
@@ -62,7 +71,7 @@ def cmd_context(cfg, ctx, args) -> int:
                    "csv": cfg.module("weight").get("csv")},
         "fx": {"due": module_due(cfg, "fx", ctx.date)},
         "study": {"due": module_due(cfg, "study", ctx.date)},
-        "votes": {"enabled": cfg.module("votes").get("enabled", False)},
+        "votes": {"enabled": cfg.votes_enabled()},   # needs printing.enabled too
         "delivery": cfg.delivery.model_dump(),
         "printing": cfg.printing.model_dump(),
     })

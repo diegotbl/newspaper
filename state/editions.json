@@ -26,5 +26,49 @@
       "news",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "number": 3,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "weather"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "number": 4,
+    "pages": 3,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "quote",
+      "weather",
+      "weight"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "number": 5,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "weather"
+    ]
   }
 ]

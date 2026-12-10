@@ -1,5 +1,7 @@
 // Font sets for print tests. Pick one with `layout.style` in config/newspaper.yaml.
 // All fonts are free (SIL Open Font License) and live in fonts/.
+// Emoji in any text (Agenda titles and notes, e-mail) fall back to Noto Color Emoji (fonts/NotoColorEmoji.ttf);
+// the Python modules keep them, never strip them.
 
 #let base = (
   ink: black,

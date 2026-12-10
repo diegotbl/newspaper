@@ -1,0 +1,101 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-09T06:46:31.548910Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "6 out of the routine today, starting 10:30 with Daily."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Daily",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:15",
+            "end": "14:15",
+            "title": "Academia + almoço",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:30",
+            "end": "13:00",
+            "title": "Geladeira + pedido do mercado",
+            "note": "Limpar a geladeira → conferir a despensa → fazer o pedido online com entrega na quarta…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:00",
+            "end": "14:30",
+            "title": "Preceptoria: Pietro ~ Diego",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:30",
+            "end": "18:00",
+            "title": "📚",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:15",
+            "end": "21:00",
+            "title": "Reclamação Galeria do Celular",
+            "note": "Escrever a avaliação/reclamação da loja Galeria do Celular no Google Maps.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "18:30",
+            "end": "18:50",
+            "title": "Biga tripla",
+            "note": "Pizzada sáb 12/12 — 3 receitas = 12 panetes. A biga precisa de 24 h: 750 g de farinha…",
+            "prep": "Pizza prep from 18:30 (biga, chicken filling, Friday's dough): check you have Venturelli flour (750 g + 3 × 500 g), dry yeast and 1 kg chicken breast",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "México",
+          "Dia de Guarda"
+        ],
+        "birthdays": [],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Casamento: Nathália Alencar"
+        ],
+        "hidden_routine": 16
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Wednesday of the Second Week of Advent",
+    "liturgical_notes": [
+      "St Juan Diego (optional memorial)",
+      "Tomorrow: Our Lady of Loreto (optional memorial)"
+    ]
+  }
+}

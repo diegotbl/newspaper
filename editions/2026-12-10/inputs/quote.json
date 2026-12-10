@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-10T06:46:30.805626Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-2",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Oxalá fossem tais o teu porte e a tua conversação que todos pudessem dizer, ao ver-te ou ouvir-te falar: “Este lê a vida de Jesus Cristo”."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 2,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

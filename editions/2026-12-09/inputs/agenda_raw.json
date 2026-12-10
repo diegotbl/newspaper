@@ -1,0 +1,382 @@
+{
+ "metadata": {
+  "liturgical_day": "Wednesday of the Second Week of Advent",
+  "liturgical_notes": [
+   "St Juan Diego (optional memorial)",
+   "Tomorrow: Our Lady of Loreto (optional memorial)"
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] S. Juan Diego",
+   "start": "2026-12-09",
+   "all_day": true
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] Nossa Senhora de Loreto",
+   "start": "2026-12-10",
+   "all_day": true
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "D - N. Sra. de Loreto",
+   "start": "2026-12-10",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "México",
+   "start": "2026-12-09",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Dia de Guarda",
+   "start": "2026-12-09",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Casamento: Nathália Alencar",
+   "start": "2026-12-10",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-09T06:00:00-03:00",
+   "end": "2026-12-09T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-09T06:40:00-03:00",
+   "end": "2026-12-09T06:45:00-03:00",
+   "note": "Hoje: escuras."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-09T06:45:00-03:00",
+   "end": "2026-12-09T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-09T08:30:00-03:00",
+   "end": "2026-12-09T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-09T09:00:00-03:00",
+   "end": "2026-12-09T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-09T09:15:00-03:00",
+   "end": "2026-12-09T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-09T09:45:00-03:00",
+   "end": "2026-12-09T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-09T10:30:00-03:00",
+   "end": "2026-12-09T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-09T11:45:00-03:00",
+   "end": "2026-12-09T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia + almoço",
+   "start": "2026-12-09T12:15:00-03:00",
+   "end": "2026-12-09T14:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Geladeira + pedido do mercado",
+   "start": "2026-12-09T12:30:00-03:00",
+   "end": "2026-12-09T13:00:00-03:00",
+   "note": "Limpar a geladeira → conferir a despensa → fazer o pedido online com entrega na quarta (janela padrão 14h–16h; se escolher 10h–12h, ajustar o \"Guardar mercado\" daquela quarta)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preceptoria: Pietro ~ Diego",
+   "start": "2026-12-09T14:00:00-03:00",
+   "end": "2026-12-09T14:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "📚",
+   "start": "2026-12-09T14:30:00-03:00",
+   "end": "2026-12-09T18:00:00-03:00",
+   "location": "Centro Cultural Esplanada"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-09T14:30:00-03:00",
+   "end": "2026-12-09T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-09T16:30:00-03:00",
+   "end": "2026-12-09T16:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-09T18:00:00-03:00",
+   "end": "2026-12-09T19:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-09T19:05:00-03:00",
+   "end": "2026-12-09T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-09T19:30:00-03:00",
+   "end": "2026-12-09T19:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-09T19:45:00-03:00",
+   "end": "2026-12-09T20:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-09T20:15:00-03:00",
+   "end": "2026-12-09T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Reclamação Galeria do Celular",
+   "start": "2026-12-09T20:15:00-03:00",
+   "end": "2026-12-09T21:00:00-03:00",
+   "note": "Escrever a avaliação/reclamação da loja Galeria do Celular no Google Maps."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-09T21:00:00-03:00",
+   "end": "2026-12-09T21:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-10T06:00:00-03:00",
+   "end": "2026-12-10T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-10T06:40:00-03:00",
+   "end": "2026-12-10T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-10T06:45:00-03:00",
+   "end": "2026-12-10T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-10T08:30:00-03:00",
+   "end": "2026-12-10T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-10T09:00:00-03:00",
+   "end": "2026-12-10T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-10T09:15:00-03:00",
+   "end": "2026-12-10T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-10T09:45:00-03:00",
+   "end": "2026-12-10T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-10T10:30:00-03:00",
+   "end": "2026-12-10T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-10T11:45:00-03:00",
+   "end": "2026-12-10T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-10T12:15:00-03:00",
+   "end": "2026-12-10T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Carta ao pároco",
+   "start": "2026-12-10T12:45:00-03:00",
+   "end": "2026-12-10T13:45:00-03:00",
+   "note": "Escrever e enviar a carta ao pároco da Igreja Nossa Senhora da Boa Viagem sobre o abuso litúrgico visto na Missa da festa de Cristo Rei."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-10T14:00:00-03:00",
+   "end": "2026-12-10T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Guardar mercado",
+   "start": "2026-12-10T14:15:00-03:00",
+   "end": "2026-12-10T14:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-10T16:00:00-03:00",
+   "end": "2026-12-10T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-10T17:30:00-03:00",
+   "end": "2026-12-10T18:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Biga tripla",
+   "start": "2026-12-10T18:30:00-03:00",
+   "end": "2026-12-10T18:50:00-03:00",
+   "note": "Pizzada sáb 12/12 — 3 receitas = 12 panetes. A biga precisa de 24 h: 750 g de farinha Venturelli, 3 g de fermento biológico seco, 450 g de água fria.",
+   "prep": "Pizza prep from 18:30 (biga, chicken filling, Friday's dough): check you have Venturelli flour (750 g + 3 × 500 g), dry yeast and 1 kg chicken breast"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Frango: pôr para cozinhar",
+   "start": "2026-12-10T18:50:00-03:00",
+   "end": "2026-12-10T19:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Pesar a massa de sexta + picar cebola",
+   "start": "2026-12-10T19:00:00-03:00",
+   "end": "2026-12-10T19:25:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-10T19:05:00-03:00",
+   "end": "2026-12-10T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Desfiar e refogar o frango",
+   "start": "2026-12-10T19:25:00-03:00",
+   "end": "2026-12-10T20:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Louça (quinta)",
+   "start": "2026-12-10T20:00:00-03:00",
+   "end": "2026-12-10T20:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-10T20:00:00-03:00",
+   "end": "2026-12-10T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-10T20:30:00-03:00",
+   "end": "2026-12-10T20:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-10T21:00:00-03:00",
+   "end": "2026-12-10T21:30:00-03:00"
+  }
+ ]
+}

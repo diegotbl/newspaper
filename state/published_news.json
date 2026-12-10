@@ -209,5 +209,305 @@
       "gambia"
     ],
     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "hormuz-tankers-mines-f16",
+    "key": "https-www-newarab-com-news-tankers-fire-hormuz-saudi-coalition-strikes-yemen",
+    "title": "Iran Says Four Tankers Ablaze After Hitting Mines in Hormuz",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "hormuz",
+      "united-states",
+      "oil"
+    ],
+    "url": "https://www.newarab.com/news/tankers-fire-hormuz-saudi-coalition-strikes-yemen"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "reko-diq-mine-attack-india",
+    "key": "https-www-aljazeera-com-news-2026-12-7-pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+    "title": "Pakistan Blames India for Car Bomb Attack on Reko Diq Mine",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "pakistan",
+      "india",
+      "mining",
+      "copper"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "plateau-nigeria-attacks-98",
+    "key": "https-www-aljazeera-com-news-2026-12-7-death-toll-in-central-nigeria-village-attacks-rises-to-98",
+    "title": "Death Toll in Plateau Village Attacks Rises to 98",
+    "code": "6",
+    "topic": "world",
+    "tags": [
+      "nigeria",
+      "violence",
+      "africa"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "pope-croatia-slovenia-2027",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-to-visit-croatia-and-slovenia-in-may-2027-html",
+    "title": "Pope Leo to Visit Croatia and Slovenia in May 2027",
+    "code": "2",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "vatican",
+      "europe"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "european-gas-below-80",
+    "key": "https-oilprice-com-latest-energy-news-world-news-european-gas-falls-below-80-for-first-time-since-october-html",
+    "title": "European Gas Falls Below €80 for First Time Since October",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "gas",
+      "lng",
+      "europe"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "tatneft-fuel-caps-russia",
+    "key": "https-oilprice-com-latest-energy-news-world-news-tatneft-caps-fuel-sales-as-ukrainian-drones-cripple-russian-supply-html",
+    "title": "Tatneft Caps Petrol Sales as Drone Strikes Hit Russian Refining",
+    "code": "7",
+    "topic": "commodities",
+    "tags": [
+      "russia",
+      "ukraine",
+      "oil",
+      "refining"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "pope-angelus-ukraine-gaza-appeal",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding-html",
+    "title": "Pope: No Reason Can Justify Violence Against Civilians in Ukraine",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "ukraine",
+      "gaza"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "qatari-lng-tanker-ablaze-hormuz",
+    "key": "https-oilprice-com-latest-energy-news-world-news-qatari-lng-tanker-ablaze-after-strike-in-strait-of-hormuz-html",
+    "title": "Qatari LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "hormuz",
+      "qatar",
+      "lng"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "pakistan-afghanistan-nimroz-strikes",
+    "key": "https-www-aljazeera-com-news-2026-12-8-pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+    "title": "Pakistan and Afghanistan Trade Cross-Border Strikes After Mine Attack",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "pakistan",
+      "afghanistan",
+      "india"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "pope-immaculate-conception-spanish-steps",
+    "key": "https-www-americamagazine-org-news-2026-12-08-pope-leo-immaculate-conception-rome",
+    "title": "Pope Prays for Peace at Immaculate Conception Column in Rome",
+    "code": "6",
+    "topic": "church",
+    "tags": [
+      "pope-leo",
+      "vatican",
+      "advent"
+    ],
+    "url": "https://www.americamagazine.org/news/2026/12/08/pope-leo-immaculate-conception-rome/"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "brazil-big-tech-tax",
+    "key": "https-www-aljazeera-com-news-2026-12-8-brazil-proposes-tax-on-big-tech-companies",
+    "title": "Lula Government Proposes Tax on Big Tech in Fiscal Package",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "brazil",
+      "lula",
+      "taxes"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "brent-below-90",
+    "key": "https-oilprice-com-latest-energy-news-world-news-brent-crude-slips-below-90-as-traders-shrug-off-tanker-attacks-html",
+    "title": "Brent Slips Below $90 as Traders Shrug Off Tanker Attacks",
+    "code": "3",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "prices",
+      "hormuz"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "china-venezuelan-oil-first-since-maduro",
+    "key": "https-oilprice-com-latest-energy-news-world-news-china-set-to-receive-first-venezuelan-oil-since-maduros-capture-html",
+    "title": "China to Receive First Venezuelan Crude Since Maduro's Capture",
+    "code": "7",
+    "topic": "commodities",
+    "tags": [
+      "venezuela",
+      "china",
+      "oil"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Set-to-Receive-First-Venezuelan-Oil-Since-Maduros-Capture.html"
+  },
+  {
+    "date": "2026-12-09",
+    "id": "indonesia-papua-wamena-evacuation",
+    "key": "https-www-aljazeera-com-news-2026-12-8-indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua",
+    "title": "Indonesia Airlifts More Than 3,600 From Riot-Hit Papuan City",
+    "code": "4",
+    "topic": "world",
+    "tags": [
+      "indonesia",
+      "papua"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "fed-raises-rates-december",
+    "key": "https-www-aljazeera-com-economy-2026-12-9-us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+    "title": "Fed Raises Rates to 4–4.25% Despite Trump's Calls for Cuts",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "united states",
+      "fed",
+      "interest rates",
+      "economy"
+    ],
+    "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "knesset-confidence-vote-eisenkot-government",
+    "key": "https-www-aljazeera-com-news-2026-12-9-israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+    "title": "Knesset Votes Today on Eisenkot's Minority Government",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "israel",
+      "eisenkot",
+      "netanyahu",
+      "knesset"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "rubio-backs-ukraine-aid-cut-shutdown",
+    "key": "https-www-aljazeera-com-news-2026-12-9-rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the",
+    "title": "Rubio Backs Cutting Ukraine Aid if US Government Shuts Down",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "united states",
+      "rubio",
+      "shutdown"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "oil-slips-glut-fears",
+    "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-slip-as-glut-fears-overshadow-middle-east-tensions-html",
+    "title": "Oil Slips Below $90 as Glut Fears Outweigh Gulf Tensions",
+    "code": "2",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "brent",
+      "opec"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "nipah-outbreak-telangana",
+    "key": "https-www-aljazeera-com-news-2026-12-9-nipah-virus-outbreak-kills-five-people-in-southern-india",
+    "title": "Nipah Virus Outbreak Kills Five in Southern India",
+    "code": "4",
+    "topic": "world",
+    "tags": [
+      "india",
+      "nipah",
+      "health"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "pope-audience-bishops-christus-dominus",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-general-audience-bishops-second-vatican-council-ministry-html",
+    "title": "Pope at Audience: Bishops Serve the Faithful and Those Who Strayed",
+    "code": "7",
+    "topic": "church",
+    "tags": [
+      "pope leo",
+      "vatican",
+      "bishops"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "petrobras-2027-2031-plan",
+    "key": "https-oilprice-com-energy-crude-oil-petrobras-unveils-its-biggest-investment-plan-in-more-than-a-decade-html",
+    "title": "Petrobras Plans $122 Billion in Spending for 2027–2031",
+    "code": "3",
+    "topic": "commodities",
+    "tags": [
+      "brazil",
+      "petrobras",
+      "oil"
+    ],
+    "url": "https://oilprice.com/Energy/Crude-Oil/Petrobras-Unveils-Its-Biggest-Investment-Plan-in-More-Than-a-Decade.html"
   }
 ]

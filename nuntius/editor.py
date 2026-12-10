@@ -2,8 +2,8 @@
 
 Layer 1 (rules, here): eligibility by frequency, required modules, news limits,
 no repeated news, hard limit of pages.
-Layer 2 (judgment, the Claude session): lead story, order, front template,
-"in brief" summary. It arrives as inputs/editorial.json and is optional.
+Layer 2 (judgment, the Claude session): lead story, order, front template.
+It arrives as inputs/editorial.json and is optional.
 
 Planning picks one front template from the catalog (`lead`, `trio`), fills its
 blocks with whole stories and fixed sizes, then stacks the inside pages:
@@ -537,11 +537,14 @@ def story_codes(plan: dict) -> dict[str, str]:
 
 
 def apply_codes(cands: dict[str, dict], codes: dict[str, str]) -> None:
-    """Print each story's code next to it and list only printed stories on the vote sheet."""
-    for sid, code in codes.items():
-        cands[sid]["code"] = code
+    """Print each story's code next to it and list only printed stories on the vote sheet.
+
+    Without a vote sheet (printing off) the codes are not printed at all.
+    """
     votes = cands.get("votes")
     if votes:
+        for sid, code in codes.items():
+            cands[sid]["code"] = code
         rows = [{**r, "code": codes[r["id"]]} for r in votes["data"]["stories"] if r["id"] in codes]
         votes["data"]["stories"] = sorted(rows, key=lambda r: int(r["code"]))
 

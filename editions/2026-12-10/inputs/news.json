@@ -1,0 +1,193 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-10T05:45:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "fed-raises-rates-december",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "United States",
+   "title": "Fed Raises Rates to 4–4.25% Despite Trump's Calls for Cuts",
+   "body": {
+    "short": "The US Federal Reserve raised its benchmark rate by a quarter point to 4–4.25% on Wednesday, its second hike of the year, even as President Trump pressed for a \"giant\" cut.",
+    "medium": "The US Federal Reserve raised its benchmark rate by a quarter point on Wednesday, to a range of 4% to 4.25%, at its last meeting of the year. It was the second hike of 2026 after September's, and all 12 voting members backed it.\n\nThe Fed said economic activity was \"expanding at a strong pace\" but uncertainty was elevated. The economy lost 6,000 jobs in November, and President Trump had called for a \"giant\" rate cut on Sunday.",
+    "long": "The US Federal Reserve raised its benchmark rate by a quarter percentage point on Wednesday, to a range of 4% to 4.25%, at its final meeting of the year. It was the second increase of 2026, after September's move to 3.75–4%, and all 12 voting members backed it. Markets had expected it: CME's FedWatch tool put the odds near 95%.\n\nThe Fed's statement said economic activity was \"expanding at a strong pace\" and called uncertainty elevated, partly because of geopolitical developments. Chair Kevin Warsh, who replaced Jerome Powell in May, said technology was the largest driver of growth and warned that \"bad actors\" were using new technologies to disrupt the financial system.\n\nThe hike came against a weak labour market: the economy lost 6,000 jobs in November, the third month this year with net losses. President Trump said on Sunday that a \"giant\" rate cut was needed. Asked about White House pressure, Warsh said the Fed had been independent in monetary policy, \"and that's exactly what we've been.\"\n\nThe Bank of Canada also raised its rate on Wednesday, by 25 basis points to 2.75%, citing high energy prices. US consumer price data was due on Thursday."
+   },
+   "relevance": 0.9,
+   "reason": "Rate hike against White House pressure moves markets and the dollar",
+   "tags": [
+    "united states",
+    "fed",
+    "interest rates",
+    "economy"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+    }
+   ],
+   "deck": "The second hike of the year came as the US shed 6,000 jobs in November and the White House pushed for lower rates."
+  },
+  {
+   "id": "knesset-confidence-vote-eisenkot-government",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Israel",
+   "title": "Knesset Votes Today on Eisenkot's Minority Government",
+   "body": {
+    "short": "Gadi Eisenkot puts his proposed government to a Knesset confidence vote on Thursday. His coalition appears to have up to 54 of 120 seats, short of a majority but more than Netanyahu's bloc.",
+    "medium": "Gadi Eisenkot will put his proposed government, Israel's 38th, to a confidence vote in the Knesset on Thursday, with the session set for 5:30pm local time. His bloc appears to have up to 54 of the 120 seats: short of the 61 for a majority, but more than caretaker Prime Minister Benjamin Netanyahu's camp. Arab-led parties are expected to back him.\n\nNetanyahu called it a \"government of destruction\" and urged supporters to protest.",
+    "long": "Gadi Eisenkot, leader of the Yashar party, will put his proposed emergency government to a confidence vote in the Knesset on Thursday, ahead of a Monday deadline. The Knesset said the session would begin at 5:30pm local time. It would be Israel's 38th government.\n\nEisenkot appears to have as many as 54 of the 120 seats, short of the 61 needed for a majority but more than caretaker Prime Minister Benjamin Netanyahu's bloc, which could be enough for a minority government. Arab-led parties that want Netanyahu out are expected to back him, and Al Jazeera said the result may come down to a single member.\n\nThe proposed 26-member cabinet names Avigdor Lieberman as defence minister, Yair Lapid as foreign minister and Yair Golan as internal security minister, with three posts for United Torah Judaism. The deal with UTJ pledges to enshrine universal military service in law while formalising the status of Torah students.\n\nNetanyahu called the arrangement a \"government of destruction\" and rallied supporters to protest. Defence Minister Israel Katz accused Eisenkot of rushing to block new US-Israeli attacks on Iran, which Eisenkot's camp denied."
+   },
+   "relevance": 0.82,
+   "reason": "Vote could end Netanyahu's caretaker rule today",
+   "tags": [
+    "israel",
+    "eisenkot",
+    "netanyahu",
+    "knesset"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    }
+   ]
+  },
+  {
+   "id": "rubio-backs-ukraine-aid-cut-shutdown",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Ukraine",
+   "title": "Rubio Backs Cutting Ukraine Aid if US Government Shuts Down",
+   "body": {
+    "short": "Secretary of State Marco Rubio said he supports cutting military aid to allies, including Ukraine, if Congress fails to avert a shutdown before Friday's midnight deadline.",
+    "medium": "Secretary of State Marco Rubio said on Wednesday he supports cutting military aid to US allies, including Ukraine, if Congress fails to reach a deal before government funding runs out just before midnight on Friday. \"Why should we be funding somebody else's military?\" he asked.\n\nPresident Trump had threatened on Monday to pull troops from Asia, Europe and Africa in a shutdown. Rubio also said the war was not near a diplomatic breakthrough.",
+    "long": "Secretary of State Marco Rubio said on Wednesday he supports cutting military assistance to US allies, including Ukraine, if Congress fails to reach a deal to avoid a government shutdown. \"Why should we be funding somebody else's military?\" he said at his end-of-year news conference. \"I think that makes all the sense in the world.\" Funding runs out just before midnight on Friday.\n\nOn Monday President Trump wrote on Truth Social that a shutdown would force the US to move troops from Asia, Europe, Africa and elsewhere and to stop foreign aid, \"including to Ukraine.\"\n\nRubio was also asked about Volodymyr Zelenskyy's remark to Politico that members of the administration \"don't want\" Ukraine to win. He called it, if accurate, \"an ungrateful statement.\" He said the war was not on the verge of a breakthrough despite the efforts of envoys Steve Witkoff and Jared Kushner: \"You have to operate under the assumption that this is not going to be a war that ends in the next two or three weeks.\""
+   },
+   "relevance": 0.75,
+   "reason": "Shutdown deadline Friday puts US aid to Ukraine at stake",
+   "tags": [
+    "ukraine",
+    "united states",
+    "rubio",
+    "shutdown"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the"
+    }
+   ]
+  },
+  {
+   "id": "nipah-outbreak-telangana",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "India",
+   "title": "Nipah Virus Outbreak Kills Five in Southern India",
+   "body": {
+    "short": "A Nipah virus outbreak has killed at least five people in Telangana, southern India, according to a government bulletin; 692 people have been quarantined.",
+    "medium": "A Nipah virus outbreak has killed at least five people in the Jagtial and Karimnagar districts of Telangana, according to a government health bulletin. Two more suspected deaths have not been confirmed as Nipah.\n\nAuthorities quarantined 692 people, 294 of them in hospital. Officials believe the outbreak began at a gathering last month where people drank palm toddy contaminated by fruit bats. The WHO says the virus kills 40 to 75 percent of those infected.",
+    "long": "A Nipah virus outbreak has killed at least five people in the Jagtial and Karimnagar districts of Telangana state, in southern India, according to a government health bulletin issued on Wednesday. It reported two more suspected deaths in Jagtial with similar symptoms, not confirmed as Nipah.\n\nAuthorities have quarantined 692 people, including 294 isolated in hospitals, and said all contacts of the dead had been traced. Federal health authorities sent an outbreak response team and set up a mobile laboratory near Hyderabad for rapid testing. Residents were warned not to eat fruit bitten by bats or other animals.\n\nTelangana's health commissioner, Musharraf Ali Faruqui, said the outbreak appeared to have begun at a gathering in Jagtial last month where people drank palm toddy, believed to have been contaminated by fruit bats, the virus's natural hosts. According to the World Health Organization, Nipah kills 40 to 75 percent of those infected and has no approved vaccine."
+   },
+   "relevance": 0.62,
+   "reason": "Deadly outbreak with high fatality rate",
+   "tags": [
+    "india",
+    "nipah",
+    "health"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+    }
+   ]
+  },
+  {
+   "id": "pope-audience-bishops-christus-dominus",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope at Audience: Bishops Serve the Faithful and Those Who Strayed",
+   "body": {
+    "short": "At Wednesday's General Audience, Pope Leo XIV continued his catechesis on Vatican II with the ministry of bishops, drawing on Christus Dominus and Lumen Gentium.",
+    "medium": "At Wednesday's General Audience in the Paul VI Hall, Pope Leo XIV continued his catechesis on the Second Vatican Council with the ministry of bishops, drawing on the decree Christus Dominus and Lumen Gentium.\n\nHe said bishops teach, sanctify and govern in communion with the Pope, and that their care reaches the faithful who have strayed and those who do not yet know the Gospel. He asked the Lord for \"wise and zealous shepherds for His flock.\"",
+    "long": "At Wednesday's General Audience in the Paul VI Hall, Pope Leo XIV continued his catechesis on the documents of the Second Vatican Council with the role of bishops, drawing on the 1965 decree Christus Dominus and the third chapter of Lumen Gentium.\n\nThe Pope said the decree presents the episcopal ministry \"from a theological, sacramental, collegial, and missionary perspective.\" Bishops teach, sanctify and govern the people of God in communion with the Pope, forming a college that succeeds the Apostles. A bishop's care, he said, extends to the faithful who have strayed and to those who do not yet know the Gospel.\n\nHe called the bishop \"the cornerstone of a network of relationships with priests, religious and laity,\" and said diocesan priests, his co-workers, must be cared for, formed and engaged in regular dialogue. He closed by asking the Lord \"to always grant us wise and zealous shepherds for His flock.\""
+   },
+   "relevance": 0.6,
+   "reason": "Pope's weekly catechesis on Vatican II",
+   "tags": [
+    "pope leo",
+    "vatican",
+    "bishops"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html"
+    }
+   ]
+  },
+  {
+   "id": "oil-slips-glut-fears",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Slips Below $90 as Glut Fears Outweigh Gulf Tensions",
+   "body": {
+    "short": "Brent fell back to about $89.88 a barrel and WTI to about $82 as expectations of a 2027 glut outweighed Houthi attacks on Saudi Arabia, OilPrice.com reported.",
+    "medium": "Brent crude fell back to about $89.88 a barrel and WTI to about $82, reversing an earlier climb, OilPrice.com reported late on Wednesday. Reports of ship-to-ship transfers in the Gulf and expectations of oversupply outweighed the Houthi attacks on Saudi Arabia.\n\nCIBC's Rebecca Babin told Bloomberg that many traders had \"effectively written off\" the year. US-Iran talks have made no progress.",
+    "long": "Brent crude fell back to about $89.88 a barrel and West Texas Intermediate to about $82, reversing an earlier climb, OilPrice.com reported late on Wednesday. The outlet attributed the drop to reports of ship-to-ship transfers in the Persian Gulf and to expectations of a glut, while traders largely looked past recent Houthi attacks on Saudi Arabia. Negotiations between the United States and Iran have made no progress.\n\nRebecca Babin of CIBC Private Wealth told Bloomberg the attacks were not shifting bearish views on 2027 balances. Tim Waterer of KCM Trade told Reuters oil would stay range-bound until clearer signs of demand or a new supply disruption. ING expects Middle East flows to keep recovering but said the way oil leaves the Gulf is \"far from normal\". Gunvor's Chris Roth predicted oversupply before the new year, much of it from the Americas."
+   },
+   "relevance": 0.65,
+   "reason": "Oil price direction for the reader's markets interest",
+   "tags": [
+    "oil",
+    "brent",
+    "opec"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html"
+    }
+   ]
+  },
+  {
+   "id": "petrobras-2027-2031-plan",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Brazil",
+   "title": "Petrobras Plans $122 Billion in Spending for 2027–2031",
+   "body": {
+    "short": "Petrobras set $122 billion for its 2027–2031 plan, its largest in more than a decade, targeting a 2.9 million barrel-a-day oil plateau, Rystad Energy wrote.",
+    "medium": "Petrobras allocated $122 billion to its 2027–2031 business plan, its largest investment package in more than a decade, according to a Rystad Energy analysis published by OilPrice.com. About $87 billion goes to exploration and production.\n\nThe company targets an oil and NGL plateau of 2.9 million barrels a day through 2031. Exploration spending rises 41% to $10 billion, while the ethanol budget falls to $1.5 billion.",
+    "long": "Petrobras allocated $122 billion to its 2027–2031 business plan, its largest investment package in more than a decade, according to a Rystad Energy analysis published by OilPrice.com. About $87 billion is earmarked for exploration and production.\n\nThe plan targets a plateau of 2.9 million barrels a day of oil and NGL from 2027 to 2031, adding about 430 million barrels of output over 2027–2030 compared with the previous plan. Buzios 9, 10 and 11 are due to start up in 2027. Exploration spending rises 41%, from $7.1 billion to $10 billion, with planned wells up from 40 to 50; the Equatorial Margin target stays at 15 wells.\n\nThe energy transition budget is broadly flat at $13.5 billion. The ethanol budget falls from $2.2 billion to $1.5 billion, and the 2030 renewable fuel goal was cut to 50,000 barrels of oil equivalent a day."
+   },
+   "relevance": 0.55,
+   "reason": "Brazil's oil major sets five-year spending",
+   "tags": [
+    "brazil",
+    "petrobras",
+    "oil"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com (Rystad Energy)",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Petrobras-Unveils-Its-Biggest-Investment-Plan-in-More-Than-a-Decade.html"
+    }
+   ]
+  }
+ ]
+}

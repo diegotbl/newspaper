@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-10",
+  "number": 5,
+  "built_at": "2026-12-10T06:48:44.063756+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-10/nuntius-aurorae-2026-12-10.pdf",
+  "sha256": "8373e397cd869bb00012dc7eb7c16e979fca1b31719c24c937190f70bdeaa1cb",
+  "stories": [
+    {
+      "id": "fed-raises-rates-december",
+      "key": "https-www-aljazeera-com-economy-2026-12-9-us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+      "title": "Fed Raises Rates to 4–4.25% Despite Trump's Calls for Cuts",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "united states",
+        "fed",
+        "interest rates",
+        "economy"
+      ],
+      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+    },
+    {
+      "id": "knesset-confidence-vote-eisenkot-government",
+      "key": "https-www-aljazeera-com-news-2026-12-9-israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+      "title": "Knesset Votes Today on Eisenkot's Minority Government",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "israel",
+        "eisenkot",
+        "netanyahu",
+        "knesset"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
+      "id": "rubio-backs-ukraine-aid-cut-shutdown",
+      "key": "https-www-aljazeera-com-news-2026-12-9-rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the",
+      "title": "Rubio Backs Cutting Ukraine Aid if US Government Shuts Down",
+      "code": "6",
+      "topic": "geopolitics",
+      "tags": [
+        "ukraine",
+        "united states",
+        "rubio",
+        "shutdown"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the"
+    },
+    {
+      "id": "oil-slips-glut-fears",
+      "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-slip-as-glut-fears-overshadow-middle-east-tensions-html",
+      "title": "Oil Slips Below $90 as Glut Fears Outweigh Gulf Tensions",
+      "code": "2",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "brent",
+        "opec"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html"
+    },
+    {
+      "id": "nipah-outbreak-telangana",
+      "key": "https-www-aljazeera-com-news-2026-12-9-nipah-virus-outbreak-kills-five-people-in-southern-india",
+      "title": "Nipah Virus Outbreak Kills Five in Southern India",
+      "code": "4",
+      "topic": "world",
+      "tags": [
+        "india",
+        "nipah",
+        "health"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+    },
+    {
+      "id": "pope-audience-bishops-christus-dominus",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-general-audience-bishops-second-vatican-council-ministry-html",
+      "title": "Pope at Audience: Bishops Serve the Faithful and Those Who Strayed",
+      "code": "7",
+      "topic": "church",
+      "tags": [
+        "pope leo",
+        "vatican",
+        "bishops"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html"
+    },
+    {
+      "id": "petrobras-2027-2031-plan",
+      "key": "https-oilprice-com-energy-crude-oil-petrobras-unveils-its-biggest-investment-plan-in-more-than-a-decade-html",
+      "title": "Petrobras Plans $122 Billion in Spending for 2027–2031",
+      "code": "3",
+      "topic": "commodities",
+      "tags": [
+        "brazil",
+        "petrobras",
+        "oil"
+      ],
+      "url": "https://oilprice.com/Energy/Crude-Oil/Petrobras-Unveils-Its-Biggest-Investment-Plan-in-More-Than-a-Decade.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "weather"
+  ],
+  "quote": null,
+  "errors": [],
+  "log": [
+    "Fed hike leads: global market mover against White House pressure",
+    "Knesset vote is a development on the minority-government story printed Dec 7",
+    "Houthi Kingdom Tower strike left out: already printed Dec 6",
+    "Lebanon protests left out: source too thin",
+    "No fresh Dec 10 items on Vatican News; general audience of Dec 9 used",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 5 — Thursday, Dec 10, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "fed-raises-rates-december",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "oil-slips-glut-fears",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "petrobras-2027-2031-plan",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "nipah-outbreak-telangana",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "knesset-confidence-vote-eisenkot-government",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "rubio-backs-ukraine-aid-cut-shutdown",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "pope-audience-bishops-christus-dominus",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "votes",
+              "id": "votes",
+              "size": "long",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.623208792258294,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

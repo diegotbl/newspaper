@@ -35,9 +35,11 @@ Write `<inputs_dir>/agenda_raw.json`:
 
 ```json
 {
+  "today_summary": {"headline": "Presentation at the school tonight",
+                    "steps": [{"time": "17:00", "text": "Pack the cooler and leave"}]},
   "metadata": {
     "liturgical_day": "Second Sunday of Advent",
-    "liturgical_notes": ["St Nicholas (optional memorial, omitted)"]
+    "liturgical_notes": ["St Nicholas (optional memorial)"]
   },
   "events": [
     {"calendar": "Calendário Litúrgico", "role": "liturgical", "title": "Segundo Domingo do Advento",
@@ -50,6 +52,11 @@ Write `<inputs_dir>/agenda_raw.json`:
 ```
 
 Rules:
+- Read `glossary` in the context first (from `config/glossary.yaml`): it says
+  who the reader is and what his abbreviations and events mean (ctr, sr, sg,
+  sm, cfi, reco-sr, reco-sm, visita, Hiro, preceptoria). Use it to understand
+  the day, the summary and the `prep` lines; explain terms in plain English,
+  respectfully, and never print private details the events do not show.
 - `role` comes from the `calendars` list in the context.
 - Copy event titles exactly as they are (they are the reader's own words, in Portuguese).
 - Include every event; the module hides the reader's routine using
@@ -60,12 +67,34 @@ Rules:
   (e.g. a different place or person in the description), add `"routine": false`.
 - `liturgical_day`: the day's celebration from the liturgical calendars,
   **translated into English** with its usual English name (e.g. "Solemnity of
-  the Immaculate Conception"). Put minor memorials in `liturgical_notes`.
+  the Immaculate Conception"). Only the main celebration goes there: it is the
+  only one in the masthead. Put **today's** other observances (memorials, a
+  second feast, a novena, an Opus Dei date), in English and short, in
+  `liturgical_notes`: they print in today's column of the Agenda. Never put
+  tomorrow's celebrations there.
+- `today_summary` (top level, next to `metadata`): how **today** will go, in
+  place of an event-by-event list, so the reader understands the day at a
+  glance:
+  - `headline`: what the day is about, in at most ~8 English words (e.g.
+    "Presentation at the school tonight"). Leave it out on an ordinary day.
+  - `steps`: 3 to 6 short lines in time order, each `{"time": "HH:MM", "text":
+    "..."}` with at most ~10 words of text: what to do or where to be, read from
+    the titles and descriptions. Merge related events into one step (e.g.
+    "Pack the cooler and leave" instead of listing every item); details stay in
+    the calendar. `time` may be left out for a step with no fixed time.
+  After a preceptoria today, add a step to review it and record the notes
+  (see the glossary).
+  Cover **every** event of today that is not routine (the list in
+  `config/routine.yaml` decides; e.g. the Daily stays visible on purpose). Leave
+  the routine out. Use only what the events say; never invent details. Leave
+  `today_summary` out when nothing differs from the routine.
 - Tomorrow: the paper lists **only** tomorrow's non-routine events that need
   preparation today. Mark them with `"prep"`: one short English line saying
   what to prepare (a trip, an early departure, something to bring, something
   to defrost), taken from the event and its description. Never invent details.
-  Events without `prep` are not printed for tomorrow.
+  Events without `prep` are not printed for tomorrow. Events that match `agenda.prep_rules` in the
+  config (e.g. a preceptoria: "Prepare the preceptoria agenda") always get that
+  `prep`; you may write a more specific one.
 - Travel: copy each event's `location` as is. When an event of the `events`
   calendar shows the reader will be in **another city** during it, add
   `"city": "<City, State or Country>"`. Signals: a city named in the title,
@@ -173,7 +202,13 @@ which ones **ask the reader to do something**: a question addressed to him,
 a request, a document to review or sign, a bill or a deadline, a meeting to
 confirm. Leave out newsletters, promotions, notifications, receipts and
 automated messages that need nothing, and the paper itself and the vote
-photos (subjects starting with "Nuntius").
+photos (subjects starting with "Nuntius"). Also leave out investment notices
+from banks and brokers, such as formal consultations or unitholder votes of
+real-estate funds (e.g. BTG "Consulta Formal do BTLG11"): the reader does not
+act on them. Leave out condominium bills and payment reminders too (e.g.
+"CONDOMINIO ... vencerá daqui a 2 dias", boletos, taxa condominial), and rent
+bills: the reader's real-estate broker pays the condominium and the rent for
+him.
 
 Write `<inputs_dir>/email_raw.json`:
 
@@ -195,7 +230,7 @@ Write `<inputs_dir>/email_raw.json`:
 
 Then run `python -m nuntius email`. If the connector fails, move on.
 
-## 2c. Vote sheet (photos sent in the project chat; only when `votes.enabled` is true)
+## 2c. Vote sheet (photos sent in the project chat; only when the context says `votes.enabled` is true, which needs `printing.enabled`)
 
 The paper ends with a vote sheet: each printed story has a number and three
 boxes (MORE, LESS, WEAK), plus two handwritten lines (MORE ABOUT, LESS ABOUT).
@@ -294,7 +329,6 @@ Write `<inputs_dir>/editorial.json`:
 {
   "lead_id": "<id of the day's most important story>",
   "template": null,
-  "summary": "One or two sentences: the day in brief, covering the top 3–4 stories.",
   "notes": ["short notes on why stories were included or left out"]
 }
 ```
@@ -324,8 +358,8 @@ If `email.enabled` is true, send the PDF with the Gmail connector
 
 - to: `email.to`
 - subject: `email.subject`
-- body (plain text): one line with the day in brief, and, if `errors` is not
-  empty, a line "Missing today: ...".
+- body: none. The e-mail carries only the subject and the PDF (leave the body
+  empty; if the connector refuses an empty body, send a single space).
 - attachment: filename `nuntius-aurorae-<date>.pdf`, mimeType
   `application/pdf`, content as a file reference
   `sha256:<sha256>:<pdf>` using the values printed by `build`.

@@ -12,5 +12,6 @@
 - Hard limit: 3 pages. Shrink or drop content, never add pages. Only the news may be shrunk or lose stories.
   Every other module is never cut: it prints whole or, if it is optional, not at all. Optional modules (today only
   the quote) appear only when there is room; required ones (weather, agenda, e-mail, exchange rates, weight, Study Desk, votes) always print.
+  The vote sheet (and the story numbers) exist only when `printing.enabled` is true; the digital-only paper has none.
 - The Study Desk (Tue/Thu) never takes more than half a page; `state/study_focus.yaml` may hold only syllabus ids
   (never anything from the reader's work notes): `python -m nuntius study-focus` checks it.

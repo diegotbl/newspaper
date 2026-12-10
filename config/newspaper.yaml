@@ -22,7 +22,8 @@ delivery:
   subject: "{name} — No. {number} — {date_long}"
 
 printing:
-  enabled: false                   # phase 3; the PDF is always generated
+  enabled: false                   # phase 3; the PDF is always generated. While false there is no
+                                   # vote sheet (and no story numbers): it is marked by hand on paper
 
 location:
   default_city:
@@ -54,6 +55,11 @@ modules:
     required: true
     frequency: daily
     tomorrow_preview: true
+    # Tomorrow's events that always need preparation today, whatever the daily run decides
+    # (`match`: regular expression on the title, case-insensitive).
+    prep_rules:
+      - {match: "preceptoria", prep: "Prepare the preceptoria agenda"}
+      - {match: "\\bcfi\\b", prep: "Prepare the agenda for the confidência"}   # see config/glossary.yaml
     # Calendars read through the Google Calendar connector. Toggle with `enabled`.
     # `role` tells the module what the calendar is for. `id` is needed for calendars
     # shared with you that the connector does not list (use it as calendarId).
@@ -72,9 +78,15 @@ modules:
     omit_when_empty: true          # no block at all when no e-mail asks for an action (works for any module
                                    # whose output can mark its candidate `empty: true`)
     window_hours: 24
-    # Never printed (regular expressions, case-insensitive). The vote-sheet photos are not tasks.
+    # Never printed (regular expressions, case-insensitive). The vote-sheet photos are not tasks;
+    # the reader does not act on real-estate fund consultations, and the broker pays the
+    # condominium (and the rent) for him, so condominium bills are not his to pay.
     ignore_senders: []
-    ignore_subjects: ["nuntius votes", "nuntius aurorae"]
+    ignore_subjects:
+      - "nuntius votes"
+      - "nuntius aurorae"
+      - "consulta formal"          # fund consultations (BTG etc.)
+      - "condom[ií]ni(o|al).*(venc|boleto|pagamento|cobran|fatura|taxa)|(venc|boleto|pagamento|cobran|fatura|taxa).*condom[ií]ni(o|al)"   # condominium bills
   weight:
     enabled: true
     required: false
@@ -112,7 +124,8 @@ modules:
     # Weekly focus: state/study_focus.yaml, written on Monday evenings by a step on the reader's
     # computer (prompts/study-focus-weekly.md). Syllabus ids only; `python -m nuntius study-focus` checks it.
   votes:
-    enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)
+    enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py);
+                                   # printed only when printing.enabled is also true
   quote:
     enabled: true
     required: false
