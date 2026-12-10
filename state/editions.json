@@ -56,5 +56,19 @@
       "weather",
       "weight"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "number": 5,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "weather"
+    ]
   }
 ]

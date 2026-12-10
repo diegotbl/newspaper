@@ -1,0 +1,156 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-10T06:46:29.937207Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "8 out of the routine today, starting 10:30 with Daily."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Daily",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:45",
+            "end": "13:45",
+            "title": "Carta ao pároco",
+            "note": "Escrever e enviar a carta ao pároco da Igreja Nossa Senhora da Boa Viagem sobre o abuso…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:15",
+            "end": "14:30",
+            "title": "Guardar mercado",
+            "note": "Marcador; na prática, pausa de 15 min quando a entrega chegar.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:30",
+            "end": "18:50",
+            "title": "Biga tripla",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:50",
+            "end": "19:00",
+            "title": "Frango: pôr para cozinhar",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:00",
+            "end": "19:25",
+            "title": "Pesar a massa de sexta + picar cebola",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:25",
+            "end": "20:00",
+            "title": "Desfiar e refogar o frango",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:00",
+            "end": "20:15",
+            "title": "Louça (quinta)",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "08:10",
+            "end": "09:15",
+            "title": "Feira +",
+            "note": "Perecíveis (frutas, legumes, verduras); tapioca na feira; volta de Uber.",
+            "prep": "Friday market: buy basil for Saturday's pizzas",
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:20",
+            "end": "18:30",
+            "title": "Misturar massada 1",
+            "note": null,
+            "prep": "Pizza dough night from 18:20: tonight's biga, salted water, flour and oil pots must be ready",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [
+          "Aniversário de Casamento: Nathália Alencar"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Coimbra"
+        ],
+        "hidden_routine": 14,
+        "summary": null,
+        "plan": {
+          "headline": "Pizza prep tonight for Saturday's pizza party",
+          "steps": [
+            {
+              "time": "10:30",
+              "text": "Daily meeting"
+            },
+            {
+              "time": "12:45",
+              "text": "Write and send the letter to the parish priest"
+            },
+            {
+              "time": "14:15",
+              "text": "Put away the grocery delivery when it arrives"
+            },
+            {
+              "time": "18:30",
+              "text": "Make the biga (needs 24 h), then cook 2 kg chicken"
+            },
+            {
+              "time": "19:00",
+              "text": "Weigh Friday's three dough kits and chop the onion"
+            },
+            {
+              "time": "19:25",
+              "text": "Shred and sauté the pizza chicken; dishes by 20:15"
+            }
+          ]
+        },
+        "observances": [
+          "Our Lady of Loreto (optional memorial)"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Thursday of the Second Week of Advent",
+    "liturgical_notes": [
+      "Our Lady of Loreto (optional memorial)"
+    ]
+  }
+}

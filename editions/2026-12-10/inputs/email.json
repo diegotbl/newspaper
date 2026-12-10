@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-10T06:46:48.481399Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from Bibliotecas do CCE."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Bibliotecas do CCE",
+            "subject": "Confirme seu e-mail — Bibliotecas do CCE",
+            "action": "Open the confirmation link to borrow books (valid 48 hours, single use)",
+            "due": null,
+            "priority": "normal",
+            "received": "Wed 17:54"
+          }
+        ],
+        "others": 17
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

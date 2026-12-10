@@ -408,5 +408,106 @@
       "papua"
     ],
     "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "fed-raises-rates-december",
+    "key": "https-www-aljazeera-com-economy-2026-12-9-us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+    "title": "Fed Raises Rates to 4–4.25% Despite Trump's Calls for Cuts",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "united states",
+      "fed",
+      "interest rates",
+      "economy"
+    ],
+    "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "knesset-confidence-vote-eisenkot-government",
+    "key": "https-www-aljazeera-com-news-2026-12-9-israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+    "title": "Knesset Votes Today on Eisenkot's Minority Government",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "israel",
+      "eisenkot",
+      "netanyahu",
+      "knesset"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "rubio-backs-ukraine-aid-cut-shutdown",
+    "key": "https-www-aljazeera-com-news-2026-12-9-rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the",
+    "title": "Rubio Backs Cutting Ukraine Aid if US Government Shuts Down",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "united states",
+      "rubio",
+      "shutdown"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "oil-slips-glut-fears",
+    "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-slip-as-glut-fears-overshadow-middle-east-tensions-html",
+    "title": "Oil Slips Below $90 as Glut Fears Outweigh Gulf Tensions",
+    "code": "2",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "brent",
+      "opec"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "nipah-outbreak-telangana",
+    "key": "https-www-aljazeera-com-news-2026-12-9-nipah-virus-outbreak-kills-five-people-in-southern-india",
+    "title": "Nipah Virus Outbreak Kills Five in Southern India",
+    "code": "4",
+    "topic": "world",
+    "tags": [
+      "india",
+      "nipah",
+      "health"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "pope-audience-bishops-christus-dominus",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-general-audience-bishops-second-vatican-council-ministry-html",
+    "title": "Pope at Audience: Bishops Serve the Faithful and Those Who Strayed",
+    "code": "7",
+    "topic": "church",
+    "tags": [
+      "pope leo",
+      "vatican",
+      "bishops"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html"
+  },
+  {
+    "date": "2026-12-10",
+    "id": "petrobras-2027-2031-plan",
+    "key": "https-oilprice-com-energy-crude-oil-petrobras-unveils-its-biggest-investment-plan-in-more-than-a-decade-html",
+    "title": "Petrobras Plans $122 Billion in Spending for 2027–2031",
+    "code": "3",
+    "topic": "commodities",
+    "tags": [
+      "brazil",
+      "petrobras",
+      "oil"
+    ],
+    "url": "https://oilprice.com/Energy/Crude-Oil/Petrobras-Unveils-Its-Biggest-Investment-Plan-in-More-Than-a-Decade.html"
   }
 ]
