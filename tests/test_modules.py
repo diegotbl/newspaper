@@ -47,7 +47,6 @@ def test_weather_failure_does_not_raise(ctx, tmp_path):
 
 def test_agenda_build(ctx):
     raw = {
-        "metadata": {"liturgical_day": "Second Sunday of Advent"},
         "events": [
             {"calendar": "x", "role": "events", "title": "☀️", "start": "2026-12-06T06:25:00-03:00",
              "end": "2026-12-06T07:00:00-03:00"},
@@ -56,7 +55,7 @@ def test_agenda_build(ctx):
              "note": "1. a\n2. b\n3. c"},
             {"calendar": "x", "role": "events", "title": "Mass", "start": "2026-12-07T07:00:00-03:00"},
             {"calendar": "l", "role": "liturgical", "title": "Segundo Domingo do Advento", "start": "2026-12-06",
-             "all_day": True},
+             "title_en": "Second Sunday of Advent", "all_day": True},
             {"calendar": "i", "role": "intentions", "title": "Cooperadores", "start": "2026-12-06", "all_day": True},
         ],
     }
@@ -138,23 +137,23 @@ def test_routine_file_matches_whole_titles():
 def test_multi_day_all_day_event_counts_today(ctx):
     raw = {"events": [{"calendar": "o", "role": "liturgical", "title": "Novena à Imaculada",
                        "start": "2026-11-30", "end": "2026-12-09", "all_day": True}]}
-    _, md = agenda.build(raw, ctx, routine=[])
-    assert md.liturgical_day == "Novena à Imaculada"
+    data, md = agenda.build(raw, ctx, routine=[])
+    assert md.liturgical_day == "Second Sunday of Advent"     # computed: the calendar has no Sunday entry
+    assert data["observances"] == ["Novena à Imaculada"]
 
 
-def test_secondary_observances_go_to_the_agenda(ctx):
-    raw = {"metadata": {"liturgical_day": "Solemnity of the Immaculate Conception",
-                        "liturgical_notes": ["Novena to the Immaculate Conception (day 9)",
-                                             "Tomorrow: St Juan Diego (optional memorial)"]},
-           "events": []}
+def test_masthead_follows_liturgical_precedence(ctx):
+    def ev(title, en=None):
+        return {"calendar": "l", "role": "liturgical", "title": title, "title_en": en,
+                "start": ctx.date.isoformat(), "all_day": True}
+    # the session's own metadata no longer decides the masthead
+    raw = {"metadata": {"liturgical_day": "Something else"},
+           "events": [ev("Segundo Domingo do Advento", "Second Sunday of Advent"),
+                      ev("[m] S. Nicolau (omitida)", "Saint Nicholas"),
+                      ev("Novena à Imaculada", "Novena to the Immaculate Conception")]}
     data, md = agenda.build(raw, ctx, routine=[])
-    assert md.liturgical_day == "Solemnity of the Immaculate Conception"     # masthead: the main feast only
-    assert data["observances"] == ["Novena to the Immaculate Conception (day 9)"]
-    # without metadata from the session: the first liturgical event leads, the rest are notes
-    raw = {"events": [{"calendar": "l", "role": "liturgical", "title": f, "start": ctx.date.isoformat()}
-                      for f in ("Imaculada Conceição", "Novena à Imaculada")]}
-    data, md = agenda.build(raw, ctx, routine=[])
-    assert md.liturgical_day == "Imaculada Conceição" and data["observances"] == ["Novena à Imaculada"]
+    assert md.liturgical_day == "Second Sunday of Advent"
+    assert data["observances"] == ["Novena to the Immaculate Conception"]   # the omitted memorial is gone
 
 
 def test_today_summary_replaces_the_event_list(ctx):

@@ -72,6 +72,7 @@ class EditionMetadata(BaseModel):
     """Short facts published by modules for fixed places of the paper."""
 
     liturgical_day: str | None = None
+    liturgical_commemoration: str | None = None   # second masthead line on privileged weekdays
     liturgical_notes: list[str] = []   # memorials, feasts of the day
     city_of_day: str | None = None
     travel_notice: str | None = None

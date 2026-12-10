@@ -131,6 +131,7 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
         "weekday": ctx.date.strftime("%A"),
         "date_long": ctx.date_long,
         "liturgical_day": md.liturgical_day or "",
+        "liturgical_commemoration": md.liturgical_commemoration or "",
         "city": md.city_of_day or ctx.city,
         "summary": None,   # no "in brief" line (Diego reads the news itself); only a travel notice
         "errors": errors,

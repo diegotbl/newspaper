@@ -4,11 +4,10 @@ The Claude session reads the calendars through the Google Calendar connector
 (Python has no access to it) and writes `inputs/agenda_raw.json`:
 
     {
-      "metadata": {"liturgical_day": "Second Sunday of Advent",
-                   "liturgical_notes": ["St Nicholas (optional memorial, omitted)"]},
       "events": [
         {"calendar": "Calendário Litúrgico", "role": "liturgical",
-         "title": "Segundo Domingo do Advento", "all_day": true, "start": "2026-12-06"},
+         "title": "[m] Nossa Senhora de Loreto", "title_en": "Our Lady of Loreto",
+         "all_day": true, "start": "2026-12-10"},
         {"calendar": "diegotblima@gmail.com", "role": "events", "title": "Oração + Missa",
          "start": "2026-12-06T07:15:00-03:00", "end": "2026-12-06T09:20:00-03:00",
          "note": "Oração da manhã + Santa Missa na paróquia", "prep": null}
@@ -17,7 +16,8 @@ The Claude session reads the calendars through the Google Calendar connector
 
 This module turns that into a standard candidate: it keeps today's events from
 the delivery time on, a preview of tomorrow, and the all-day lists (prayer
-intentions, birthdays, holidays). Liturgical events become edition metadata.
+intentions, birthdays, holidays). Liturgical events become the masthead line
+(see `nuntius/liturgy.py` for the order of precedence).
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ from pathlib import Path
 
 import yaml
 
-from .. import ROOT
+from .. import ROOT, liturgy
 from ..context import EditionContext
 from ..contract import Body, Candidate, EditionMetadata, ModuleOutput
 
@@ -103,7 +103,7 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
     tomorrow = ctx.date + dt.timedelta(days=1)
     data: dict = {"today": [], "tomorrow": [], "all_day": [], "intentions": [],
                   "birthdays": [], "holidays": [], "tomorrow_all_day": [], "hidden_routine": 0}
-    liturgical_raw: list[str] = []
+    liturgical_raw: list[dict] = []
     for ev in raw.get("events", []):
         day, start = _parse_start(ev, tz)
         if start is None and ev.get("end") and day < ctx.date:
@@ -115,7 +115,7 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
             continue
         if role == "liturgical":
             if day == ctx.date:
-                liturgical_raw.append(ev["title"])
+                liturgical_raw.append(ev)
             continue
         item = _item(ev, start, tz)
         if role == "events" and is_routine(ev, routine):
@@ -145,12 +145,11 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
     data["today"].sort(key=lambda i: i["time"] or "")
     data["tomorrow"].sort(key=lambda i: i["time"] or "")
     md = EditionMetadata.model_validate(raw.get("metadata") or {})
-    if not md.liturgical_day and liturgical_raw:
-        md.liturgical_day = liturgical_raw[0]
-        if not md.liturgical_notes:
-            md.liturgical_notes = liturgical_raw[1:]
-    # The masthead shows only the main celebration; the other observances of today
-    # (memorials, a second feast, a novena) go in today's column of the Agenda.
+    # The masthead shows only the celebration that wins by liturgical precedence; the other
+    # observances of today (a memorial that gives way, a novena) go in today's column of the
+    # Agenda. Both are decided here from the calendars, never by the session.
+    lit = liturgy.masthead(liturgical_raw, ctx.date)
+    md.liturgical_day, md.liturgical_commemoration, md.liturgical_notes = lit.day, lit.commemoration, lit.notes
     # A short prose summary of today's non-routine events, written by the daily run
     # from the events and their descriptions; it replaces the event-by-event list.
     data["summary"] = None

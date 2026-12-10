@@ -115,7 +115,16 @@
     columns: (1fr, auto, 1fr),
     align: (left, center, right),
     text(font: st.sans, size: 7.2pt, weight: "semibold", tracking: 0.04em, upper(m.date_long)),
-    text(font: st.body, size: 8.6pt, style: "italic", ligatures: false, m.at("liturgical_day", default: "") ),
+    {
+      // privileged weekdays: the weekday on top, the commemoration below, in the same block
+      set par(leading: 0.3em)
+      text(font: st.body, size: 8.6pt, style: "italic", ligatures: false, m.at("liturgical_day", default: ""))
+      let comm = m.at("liturgical_commemoration", default: "")
+      if comm != "" {
+        linebreak()
+        text(font: st.body, size: 7.6pt, style: "italic", ligatures: false, "Commemoration of " + comm)
+      }
+    },
     text(font: st.sans, size: 7.2pt, m.city),
   )
   v(-1.0mm)
