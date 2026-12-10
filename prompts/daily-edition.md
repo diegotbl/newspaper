@@ -37,13 +37,11 @@ Write `<inputs_dir>/agenda_raw.json`:
 {
   "today_summary": {"headline": "Presentation at the school tonight",
                     "steps": [{"time": "17:00", "text": "Pack the cooler and leave"}]},
-  "metadata": {
-    "liturgical_day": "Second Sunday of Advent",
-    "liturgical_notes": ["St Nicholas (optional memorial)"]
-  },
   "events": [
     {"calendar": "Calendário Litúrgico", "role": "liturgical", "title": "Segundo Domingo do Advento",
-     "start": "2026-12-06", "all_day": true},
+     "title_en": "Second Sunday of Advent", "start": "2026-12-06", "all_day": true},
+    {"calendar": "Calendário Litúrgico", "role": "liturgical", "title": "[m] S. Nicolau (omitida)",
+     "title_en": "Saint Nicholas", "start": "2026-12-06", "all_day": true},
     {"calendar": "diegotblima@gmail.com", "role": "events", "title": "Oração + Missa",
      "start": "2026-12-06T07:15:00-03:00", "end": "2026-12-06T09:20:00-03:00",
      "note": "<the event description, as is>", "location": "<the event location, as is>"}
@@ -63,16 +61,18 @@ Rules:
   `config/routine.yaml`. The paper only shows what differs from the routine:
   meetings with specific people, classes he gives, trips to the centre,
   one-off tasks. If an event is clearly routine but not covered by the list,
-  add `"routine": true`; if it matches the list but is clearly unusual today
-  (e.g. a different place or person in the description), add `"routine": false`.
-- `liturgical_day`: the day's celebration from the liturgical calendars,
-  **translated into English** with its usual English name (e.g. "Solemnity of
-  the Immaculate Conception"). Only the main celebration goes there: it is the
-  only one in the masthead. Put **today's** other observances (memorials, a
-  second feast, a novena, an Opus Dei date), in English and short, in
-  `liturgical_notes`: they print in today's column of the Agenda. Never put
+  add `"routine": true`; if it matches the list but is clearly unusual to- Liturgical events: copy `title` exactly, rank tags (`[S]`, `[F]`, `[M]`, `[m]`,
+  `[prec.]`) and "(omitida)" included, and add `title_en`: the celebration's
+  usual English name, short, **without** the tags or the rank (e.g. "Our Lady
+  of Loreto", "The Immaculate Conception of the Blessed Virgin Mary",
+  "Novena to the Immaculate Conception"). Do not write `metadata`: the module
+  picks the masthead line by liturgical precedence (`nuntius/liturgy.py`,
+  solemnity > Sunday > feast > memorial > optional memorial > weekday of the
+  season, which it computes itself) and puts today's other observances in the
+  Agenda.
+ey print in today's column of the Agenda. Never put
   tomorrow's celebrations there.
-- `today_summary` (top level, next to `metadata`): how **today** will go, in
+- `today_summary` (top level, next to `events`): how **today** will go, in
   place of an event-by-event list, so the reader understands the day at a
   glance:
   - `headline`: what the day is about, in at most ~8 English words (e.g.
