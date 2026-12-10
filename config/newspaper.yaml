@@ -22,7 +22,8 @@ delivery:
   subject: "{name} — No. {number} — {date_long}"
 
 printing:
-  enabled: false                   # phase 3; the PDF is always generated
+  enabled: false                   # phase 3; the PDF is always generated. While false there is no
+                                   # vote sheet (and no story numbers): it is marked by hand on paper
 
 location:
   default_city:
@@ -115,7 +116,8 @@ modules:
     currencies: [USD]              # the dollar only (the module accepts more codes, e.g. EUR)
     weeks: 2                       # the small chart shows the last 2 weeks (the week shown is shaded)
   votes:
-    enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py)
+    enabled: true                  # vote sheet at the end of the paper (see nuntius/feedback.py);
+                                   # printed only when printing.enabled is also true
   quote:
     enabled: true
     required: false

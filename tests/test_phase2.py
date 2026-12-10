@@ -23,6 +23,7 @@ def test_weight_csv(ctx, tmp_path, monkeypatch):
 
 
 def test_wednesday_edition_has_weight_and_votes(cfg, tmp_repo):
+    cfg.printing.enabled = True   # the vote sheet only exists in the printed paper
     wed = build_context(cfg, dt.date(2026, 12, 9))
     prepare(wed, cfg)
     shutil.copy(FIX / "weight_raw_sample.json", wed.inputs / "weight_raw.json")
@@ -33,6 +34,18 @@ def test_wednesday_edition_has_weight_and_votes(cfg, tmp_repo):
     codes = sorted(int(s["code"]) for s in rec["stories"])
     assert codes == list(range(1, len(codes) + 1))
     assert rec["pages"] <= 3
+
+
+def test_no_vote_sheet_when_printing_is_off(cfg, tmp_repo):
+    cfg.printing.enabled = False
+    assert cfg.module("votes").get("enabled") and not cfg.votes_enabled()
+    wed = build_context(cfg, dt.date(2026, 12, 9))
+    prepare(wed, cfg)
+    rec = build(cfg, wed)
+    assert rec["stories"] and "votes" not in plan_item_ids(rec["plan"]) and rec["pages"] <= 3
+    import pypdfium2 as pdfium
+    text = "".join(pg.get_textpage().get_text_range() for pg in pdfium.PdfDocument(rec["pdf"]))
+    assert "Your votes" not in text and "No. 1 " not in text   # story numbers exist only for the vote sheet
 
 
 def test_weight_prints_on_wednesdays_and_sundays_only(cfg, tmp_repo):

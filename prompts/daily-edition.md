@@ -191,7 +191,7 @@ Write `<inputs_dir>/email_raw.json`:
 
 Then run `python -m nuntius email`. If the connector fails, move on.
 
-## 2c. Vote sheet (photos sent in the project chat; only when `votes.enabled` is true)
+## 2c. Vote sheet (photos sent in the project chat; only when the context says `votes.enabled` is true, which needs `printing.enabled`)
 
 The paper ends with a vote sheet: each printed story has a number and three
 boxes (MORE, LESS, WEAK), plus two handwritten lines (MORE ABOUT, LESS ABOUT).
