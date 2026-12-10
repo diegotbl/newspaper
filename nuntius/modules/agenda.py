@@ -51,21 +51,10 @@ def is_routine(ev: dict, patterns: list[re.Pattern]) -> bool:
     title = ev["title"].strip()
     return any(p.fullmatch(title) for p in patterns)
 
-# The print fonts have no emoji. Common emoji-only titles get words instead;
-# any other emoji is removed.
-EMOJI_WORDS = {"☀️": "Wake up", "☀": "Wake up", "🌙": "Night routine", "☕": "Breakfast",
-               "🏋️": "Gym", "🍽️": "Meal", "🙏": "Prayer"}
-EMOJI_RE = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]")
-
-
 def clean_title(title: str) -> str:
-    t = title.strip()
-    if t in EMOJI_WORDS:
-        return EMOJI_WORDS[t]
-    for emo, word in EMOJI_WORDS.items():
-        if t.startswith(emo):
-            t = t[len(emo):].strip() or word
-    return EMOJI_RE.sub("", t).strip() or title.strip()
+    """Titles print as the reader wrote them, emoji included: Typst falls back to
+    fonts/NotoColorEmoji.ttf for any emoji (see templates/styles.typ)."""
+    return " ".join(title.split())
 
 
 def _parse_start(ev: dict, tz) -> tuple[dt.date, dt.datetime | None]:
@@ -100,7 +89,7 @@ def _item(ev: dict, start: dt.datetime | None, tz) -> dict:
         "time": start.strftime("%H:%M") if start else None,
         "end": end,
         "title": clean_title(ev["title"]),
-        "note": EMOJI_RE.sub("", _short_note(ev.get("note")) or "").strip() or None,
+        "note": _short_note(ev.get("note")),
         "prep": ev.get("prep"),
         "calendar": ev.get("calendar"),
     }

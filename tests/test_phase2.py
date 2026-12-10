@@ -85,7 +85,7 @@ def test_email_rules(ctx, cfg):
     ]}
     d = inbox.build(raw, ctx, {"ignore_senders": ["^newsletter$"], "ignore_subjects": ["^nuntius votes"]})
     assert [i["from"] for i in d["items"]] == ["Banco", "Ana"]
-    assert d["items"][1]["subject"] == "Contrato" and d["items"][1]["received"] == "Sat 18:20"
+    assert d["items"][1]["subject"] == "Contrato 📄" and d["items"][1]["received"] == "Sat 18:20"
     assert d["others"] == 18
 
 

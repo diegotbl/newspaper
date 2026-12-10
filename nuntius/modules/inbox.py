@@ -25,14 +25,13 @@ from pathlib import Path
 from ..context import EditionContext
 from ..contract import Body, Candidate, ModuleOutput
 
-EMOJI_RE = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
 MAX = {"from": 32, "subject": 90, "action": 110, "due": 20}
 
 
 def _clip(text: str | None, n: int) -> str | None:
     if not text:
         return None
-    t = " ".join(EMOJI_RE.sub("", str(text)).split())
+    t = " ".join(str(text).split())   # emoji print (Noto Color Emoji fallback)
     return t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
