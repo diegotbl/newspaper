@@ -61,7 +61,7 @@ def test_agenda_build(ctx):
         ],
     }
     data, md = agenda.build(raw, ctx, routine=[])
-    assert [e["title"] for e in data["today"]] == ["Wake up", "Recipe"]
+    assert [e["title"] for e in data["today"]] == ["☀️", "Recipe"]   # titles print as written, emoji included
     assert data["today"][1]["note"] is None  # multi-line descriptions are not notes
     assert data["tomorrow"] == []  # tomorrow only lists what needs preparation
     assert data["intentions"] == ["Cooperadores"]
@@ -229,3 +229,13 @@ def test_volume_number_counts_days_and_resets_each_year():
     assert volume_number(first, dt.date(2026, 12, 31)) == 26
     assert volume_number(first, dt.date(2027, 1, 1)) == 1
     assert volume_number(first, dt.date(2027, 12, 31)) == 365
+
+
+def test_agenda_keeps_emoji_in_titles_and_notes(ctx):
+    """Emoji print through the Noto Color Emoji fallback, so the Agenda no longer strips them
+    ("Feira + ☕" used to come out as "Feira +")."""
+    raw = {"events": [{"calendar": "x", "role": "events", "title": "Feira + ☕", "note": "Levar sacola 🛍️",
+                       "start": "2026-12-06T09:00:00-03:00"}]}
+    data, _ = agenda.build(raw, ctx, routine=[])
+    assert data["today"][0]["title"] == "Feira + ☕"
+    assert data["today"][0]["note"] == "Levar sacola 🛍️"
