@@ -91,6 +91,10 @@ class Config(BaseModel):
     def module(self, name: str) -> dict[str, Any]:
         return self.modules.get(name, {})
 
+    def votes_enabled(self) -> bool:
+        """The vote sheet is marked by hand on paper, so it only exists when printing is on."""
+        return bool(self.module("votes").get("enabled", False)) and self.printing.enabled
+
     def pause_for(self, day: dt.date) -> str | None:
         """Return why generation is paused on `day`, or None if it runs."""
         if not self.generation.active:

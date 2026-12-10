@@ -537,11 +537,14 @@ def story_codes(plan: dict) -> dict[str, str]:
 
 
 def apply_codes(cands: dict[str, dict], codes: dict[str, str]) -> None:
-    """Print each story's code next to it and list only printed stories on the vote sheet."""
-    for sid, code in codes.items():
-        cands[sid]["code"] = code
+    """Print each story's code next to it and list only printed stories on the vote sheet.
+
+    Without a vote sheet (printing off) the codes are not printed at all.
+    """
     votes = cands.get("votes")
     if votes:
+        for sid, code in codes.items():
+            cands[sid]["code"] = code
         rows = [{**r, "code": codes[r["id"]]} for r in votes["data"]["stories"] if r["id"] in codes]
         votes["data"]["stories"] = sorted(rows, key=lambda r: int(r["code"]))
 

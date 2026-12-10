@@ -67,7 +67,7 @@ def cmd_context(cfg, ctx, args) -> int:
                    "sheet": cfg.module("weight").get("sheet"),
                    "csv": cfg.module("weight").get("csv")},
         "fx": {"due": module_due(cfg, "fx", ctx.date)},
-        "votes": {"enabled": cfg.module("votes").get("enabled", False)},
+        "votes": {"enabled": cfg.votes_enabled()},   # needs printing.enabled too
         "delivery": cfg.delivery.model_dump(),
         "printing": cfg.printing.model_dump(),
     })

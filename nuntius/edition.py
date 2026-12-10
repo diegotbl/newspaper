@@ -74,8 +74,7 @@ def clip(text: str, n: int) -> str:
 
 def votes_candidate(cfg: Config, ctx: EditionContext, stories: list[Candidate]) -> Candidate | None:
     """The vote sheet at the end of the paper: one line per printed story (see feedback.py)."""
-    vcfg = cfg.module("votes")
-    if not stories or not vcfg.get("enabled", False):
+    if not stories or not cfg.votes_enabled():   # no vote sheet in the purely digital paper
         return None
     from .feedback import receipt_line
     from .state import feedback_log
@@ -144,8 +143,9 @@ def build(cfg: Config, ctx: EditionContext, style: str | None = None, template: 
     if notice:
         meta["summary"] = notice
     cands = {c.id: c.model_dump(exclude_none=True) for c in [*stories, weather, agenda, *extras, votes, quote] if c}
-    for c in stories:
-        cands[c.id]["code"] = "00"   # placeholder while measuring; numbered after planning
+    if votes:   # story numbers only matter for the vote sheet
+        for c in stories:
+            cands[c.id]["code"] = "00"   # placeholder while measuring; numbered after planning
 
     geo = Geometry()
     style = style or cfg.layout.style
