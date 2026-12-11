@@ -39,7 +39,7 @@
       grid(columns: (1fr, auto), align: (left, right),
         if p == n and meta.at("errors", default: ()).len() > 0 {
           "Missing today: " + meta.errors.join("; ")
-        } else { meta.name + " · No. " + str(meta.number) + " · printed for one reader" },
+        } else { meta.name + " · No. " + str(meta.number) },
         "Page " + str(p) + " of " + str(n))
     }
   },
