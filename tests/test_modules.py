@@ -186,7 +186,7 @@ def test_prep_rules_flag_tomorrow_events(ctx, cfg):
 def test_prep_rule_skips_the_monday_circulo(cfg, tmp_repo):
     rules = cfg.module("agenda")["prep_rules"]
     for today, tomorrow, expected in [
-        (dt.date(2026, 12, 11), "2026-12-12", ["Prepare the círculo for the sr boys"]),  # Saturday: he gives it
+        (dt.date(2026, 12, 11), "2026-12-12", ["Prepare the circle for the sr boys"]),  # Saturday: he gives it
         (dt.date(2026, 12, 13), "2026-12-14", []),                                       # Monday: he attends it
     ]:
         raw = {"events": [{"calendar": "c", "role": "events", "title": "Círculo", "start": tomorrow + "T15:30:00-03:00"},
