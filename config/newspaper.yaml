@@ -61,8 +61,8 @@ modules:
     prep_rules:
       - {match: "preceptoria", prep: "Prepare the preceptoria agenda"}
       - {match: "\\bcfi\\b", prep: "Prepare the agenda for the confidência"}   # see config/glossary.yaml
-      # the círculo Diego gives to the SR boys (Saturdays); the Monday one he attends needs nothing
-      - {match: "^c[ií]rculo$", except_weekdays: [mon], prep: "Prepare the círculo for the SR boys"}
+      # the círculo Diego gives to the sr boys (Saturdays); the Monday one he attends needs nothing
+      - {match: "^c[ií]rculo$", except_weekdays: [mon], prep: "Prepare the círculo for the sr boys"}
     # Calendars read through the Google Calendar connector. Toggle with `enabled`.
     # `role` tells the module what the calendar is for. `id` is needed for calendars
     # shared with you that the connector does not list (use it as calendarId).

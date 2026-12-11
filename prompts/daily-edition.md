@@ -55,6 +55,8 @@ Rules:
   sm, cfi, reco-sr, reco-sm, visita, Hiro, preceptoria). Use it to understand
   the day, the summary and the `prep` lines; explain terms in plain English,
   respectfully, and never print private details the events do not show.
+  Opus Dei abbreviations always stay lowercase (ctr, sr, sg, sm, cfi, reco),
+  as in `glossary.style`.
 - `role` comes from the `calendars` list in the context.
 - Copy event titles exactly as they are (they are the reader's own words, in Portuguese).
 - Include every event; the module hides the reader's routine using
