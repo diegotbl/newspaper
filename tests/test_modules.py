@@ -1,6 +1,7 @@
 import datetime as dt
 import json
 
+from nuntius.context import build_context
 from nuntius.contract import ModuleOutput
 from nuntius.modules import agenda, quote, weather
 
@@ -180,6 +181,19 @@ def test_prep_rules_flag_tomorrow_events(ctx, cfg):
     assert [(i["title"], i["prep"]) for i in data["tomorrow"]] == [
         ("Preceptoria: Pietro ~ Diego", "Prepare the preceptoria agenda"),
         ("cfi João", "Prepare the agenda for the confidência")]
+
+
+def test_prep_rule_skips_the_monday_circulo(cfg, tmp_repo):
+    rules = cfg.module("agenda")["prep_rules"]
+    for today, tomorrow, expected in [
+        (dt.date(2026, 12, 11), "2026-12-12", ["Prepare the círculo for the SR boys"]),  # Saturday: he gives it
+        (dt.date(2026, 12, 13), "2026-12-14", []),                                       # Monday: he attends it
+    ]:
+        raw = {"events": [{"calendar": "c", "role": "events", "title": "Círculo", "start": tomorrow + "T15:30:00-03:00"},
+                          {"calendar": "c", "role": "events", "title": "Preparar círculo",
+                           "start": tomorrow + "T09:45:00-03:00"}]}
+        data, _ = agenda.build(raw, build_context(cfg, today), routine=[], prep_rules=rules)
+        assert [i["prep"] for i in data["tomorrow"]] == expected
 
 
 def test_glossary_reaches_the_daily_run():
