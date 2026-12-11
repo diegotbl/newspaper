@@ -1,0 +1,29 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-11T06:46:26.755808Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "No e-mail waiting for an answer."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [],
+        "others": 27
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": true
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

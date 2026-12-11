@@ -509,5 +509,103 @@
       "oil"
     ],
     "url": "https://oilprice.com/Energy/Crude-Oil/Petrobras-Unveils-Its-Biggest-Investment-Plan-in-More-Than-a-Decade.html"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "november-first-month-above-2c",
+    "key": "https-www-aljazeera-com-news-2026-12-10-global-temperatures-exceed-2-degrees-for-first-time-on-record",
+    "title": "November Was First Month on Record More Than 2°C Above Pre-Industrial Levels",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "climate",
+      "el-nino",
+      "weather"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "ukraine-us-europe-agree-talks-positions",
+    "key": "https-www-aljazeera-com-news-2026-12-10-ukraine-us-and-europe-weigh-peace-talks-with-russia",
+    "title": "Ukraine, US and Europe Agree Positions for Next Peace Talks",
+    "code": "3",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "russia",
+      "united-states",
+      "diplomacy"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "saudi-houthi-sanaa-strikes-escalate",
+    "key": "https-www-aljazeera-com-news-2026-12-10-air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+    "title": "Government Reports 133 Air Strikes on Sanaa in a Day as Saudi–Houthi War Escalates",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "yemen",
+      "saudi-arabia",
+      "houthis"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "north-korea-second-day-missiles",
+    "key": "https-www-aljazeera-com-news-2026-12-10-north-korea-spends-second-day-launching-ballistic-missiles",
+    "title": "North Korea Fires Ballistic Missiles for a Second Straight Day",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "north-korea",
+      "south-korea",
+      "missiles"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "us-says-iran-lost-35bn-oil-revenue",
+    "key": "https-oilprice-com-latest-energy-news-world-news-us-claims-iran-has-lost-35-billion-in-oil-revenue-html",
+    "title": "US Says Blockade Has Cost Iran $35 Billion in Oil Revenue",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iran",
+      "hormuz"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "rubio-sudan-90-day-ceasefire",
+    "key": "https-www-aljazeera-com-news-2026-12-10-us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+    "title": "Rubio Calls for Immediate 90-Day Ceasefire in Sudan",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "sudan",
+      "united-states",
+      "ceasefire"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+  },
+  {
+    "date": "2026-12-11",
+    "id": "venezuela-petrocarabobo-foreign-operators",
+    "key": "https-oilprice-com-latest-energy-news-world-news-venezuela-nears-deal-to-hand-major-oilfield-to-foreign-operators-html",
+    "title": "Repsol and Indian Firms Near Deal to Run Venezuela's Petrocarabobo",
+    "code": "7",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "venezuela"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html"
   }
 ]

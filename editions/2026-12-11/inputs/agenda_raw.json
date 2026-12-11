@@ -1,0 +1,485 @@
+{
+ "today_summary": {
+  "headline": "Pizza dough night for Saturday's pizza party",
+  "steps": [
+   {
+    "time": "08:10",
+    "text": "Street market for fresh produce"
+   },
+   {
+    "time": "10:30",
+    "text": "Daily meeting"
+   },
+   {
+    "time": "12:15",
+    "text": "Gym, then lunch"
+   },
+   {
+    "time": "18:20",
+    "text": "Mix and knead three pizza doughs; raw sauce at 18:50"
+   },
+   {
+    "time": "19:30",
+    "text": "Ball the doughs into the fridge; grate cheeses at 20:40"
+   },
+   {
+    "time": "21:20",
+    "text": "Pizza dishes, then check the fridge before bed"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] S. Dâmaso I",
+   "title_en": "Saint Damasus I",
+   "start": "2026-12-11",
+   "all_day": true
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[F] Nossa Senhora de Guadalupe",
+   "title_en": "Our Lady of Guadalupe",
+   "start": "2026-12-12",
+   "all_day": true
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "B - N. Sra. de Guadalupe",
+   "title_en": "Our Lady of Guadalupe",
+   "start": "2026-12-12",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "México",
+   "start": "2026-12-12",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Coimbra",
+   "start": "2026-12-11",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Lucas Paiva Ribeiro",
+   "start": "2026-12-12",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Pedido de Admissão: Diego Silva",
+   "start": "2026-12-12",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-11T06:00:00-03:00",
+   "end": "2026-12-11T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-11T06:45:00-03:00",
+   "end": "2026-12-11T08:10:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Feira + ☕",
+   "start": "2026-12-11T08:10:00-03:00",
+   "end": "2026-12-11T09:15:00-03:00",
+   "note": "Perecíveis (frutas, legumes, verduras); tapioca na feira; volta de Uber."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Guardar feira + louça",
+   "start": "2026-12-11T09:15:00-03:00",
+   "end": "2026-12-11T09:30:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-11T09:30:00-03:00",
+   "end": "2026-12-11T09:50:00-03:00",
+   "note": "Lavar tigelas de água e comida → passeio ~15 min → limpar a pata → dar comida → encher a água.\nSe atrasar, entra na daily e termina comida e água logo depois."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-11T09:50:00-03:00",
+   "end": "2026-12-11T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-11T10:30:00-03:00",
+   "end": "2026-12-11T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-11T11:45:00-03:00",
+   "end": "2026-12-11T12:15:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Ângelus + Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia + almoço",
+   "start": "2026-12-11T12:15:00-03:00",
+   "end": "2026-12-11T14:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-11T14:15:00-03:00",
+   "end": "2026-12-11T17:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-11T16:00:00-03:00",
+   "end": "2026-12-11T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-11T17:05:00-03:00",
+   "end": "2026-12-11T17:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-11T17:15:00-03:00",
+   "end": "2026-12-11T18:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-11T17:30:00-03:00",
+   "end": "2026-12-11T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Misturar massada 1",
+   "start": "2026-12-11T18:20:00-03:00",
+   "end": "2026-12-11T18:30:00-03:00",
+   "note": "SEPARAR (para a noite toda)\n- KitchenAid com gancho\n- Balança\n- Espátula / raspador de massa\n- 2 bowls para o descanso em bloco (A e B) + pano ou filme para cobrir\n- Termômetro\n- 3 caixas de fermentação + filme plástico (a tampa não veda)\n- Azeite para untar + papel-toalha\n- Da geladeira: biga e garrafa de água com sal 1\n- Da bancada: pote de farinha 1 e potinho de azeite 1\n\nMISTURA (direto na tigela da KitchenAid, fora da base)\n1. Tigela da KitchenAid na balança. Tare.\n2. Agite a garrafa 1. Despeje tudo, deixando ~30 g na garrafa (reserva para a sova).\n3. Pese 400 g de biga, em pedaços. Desfaça grosseiramente na água com a mão ou a espátula.\n4. Junte metade do pote de farinha 1 (~250 g). Misture.\n5. Junte o resto da farinha. Misture até não sobrar farinha seca. Massa áspera e irregular: normal.\n\nBiga às 18h20–18h30 = 24 h ✓"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Sova massada 1 (KitchenAid)",
+   "start": "2026-12-11T18:30:00-03:00",
+   "end": "2026-12-11T18:50:00-03:00",
+   "note": "1. Encaixe a tigela e o gancho. Velocidade 1 por ~2 min, até juntar.\n2. Velocidade 2 por 6–8 min, até a massa começar a estruturar e desgrudar das laterais.\n3. Se estiver firme demais, junte a água reservada da garrafa 1 em 2 vezes, em velocidade 1.\n4. Azeite (potinho 1, 22,5 g) em 3 partes, em velocidade 1. Espere absorver cada parte. A massa vai se desmanchar: normal.\n5. Velocidade 2 por 3–5 min, até voltar lisa, elástica e não pegajosa. Não precisa de ponto de véu completo.\n6. Meça a temperatura: MÁXIMO 28 °C. Se passar, pare a sova.\nTempo total de sova: 10–15 min.\n7. Faça um bolão. Unte com azeite. Bowl A, coberto. Descanso em bloco na bancada até 19h30.\n8. Desligue a KitchenAid. Ela descansa até 19h10. Se o corpo do motor estiver muito quente ao toque, espere mais 10 min."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Misturar massada 2 + molho (KitchenAid descansa)",
+   "start": "2026-12-11T18:50:00-03:00",
+   "end": "2026-12-11T19:10:00-03:00",
+   "note": "A KitchenAid está descansando. Massada 1 em descanso em bloco no bowl A.\n\nPegue: garrafa de água com sal 2 (geladeira), pote de farinha 2, potinho de azeite 2, biga.\n\nMISTURA (direto na tigela da KitchenAid, fora da base; só raspe, não precisa lavar)\n1. Tigela na balança. Tare.\n2. Agite a garrafa 2. Despeje tudo, deixando ~30 g na garrafa (reserva).\n3. Pese 400 g de biga, em pedaços. Desfaça grosseiramente na água.\n4. Junte metade do pote de farinha 2 (~250 g). Misture.\n5. Junte o resto da farinha. Misture até não sobrar farinha seca.\n6. Biga de volta para a geladeira.\n\nMOLHO (no tempo que sobra; 12 pizzas × 80 g = 960 g + folga)\nSepare: bowl, colher, pote grande com tampa.\n1. Junte toda a passata no bowl: o pote de 640 g + o vidro de 680 g (~1.320 g).\n2. Prove antes: a passata pode já ter sal.\n3. Tempere com até 1¾ colher de chá de sal e 3 pitadas de pimenta-do-reino. Misture e prove.\n4. NÃO cozinhe. Ele cozinha no forno.\n5. Pote tampado. Geladeira."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Sova massada 2 (KitchenAid)",
+   "start": "2026-12-11T19:10:00-03:00",
+   "end": "2026-12-11T19:30:00-03:00",
+   "note": "1. Encaixe a tigela e o gancho. Velocidade 1 por ~2 min, até juntar.\n2. Velocidade 2 por 6–8 min, até estruturar e desgrudar das laterais.\n3. Se estiver firme demais, junte a água reservada da garrafa 2 em 2 vezes, em velocidade 1.\n4. Azeite (potinho 2, 22,5 g) em 3 partes, em velocidade 1. Espere absorver cada parte. A massa vai se desmanchar: normal.\n5. Velocidade 2 por 3–5 min, até voltar lisa, elástica e não pegajosa.\n6. Meça: MÁXIMO 28 °C.\n7. Bolão untado com azeite no bowl B, coberto. Descanso em bloco até 20h20.\n8. Desligue a KitchenAid. Descansa até 20h00 (motor muito quente → espere mais)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Bolear massada 1 → geladeira",
+   "start": "2026-12-11T19:30:00-03:00",
+   "end": "2026-12-11T19:50:00-03:00",
+   "note": "Massada 1 (descansou desde 18h50).\n\n1. Unte de leve a caixa 1.\n2. Vire a massa do bowl A na bancada, sem farinha.\n3. Divida em 4 panetes de ~310 g, na balança.\n4. Boleie cada um: dobre as bordas para o centro, vire com a dobra para baixo e gire contra a bancada até a superfície ficar lisa e esticada. Feche bem o fundo.\n5. 4 panetes na caixa 1, bem espaçados (eles abrem ~1,5×).\n6. Unte de leve por cima com azeite.\n7. Tampe e cubra com filme plástico (a tampa não veda).\n8. Geladeira, longe da saída de ar. Anote a hora (~19h50).\n9. Raspe o bowl A: ele recebe a massada 3 às 20h20."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Misturar massada 3",
+   "start": "2026-12-11T19:50:00-03:00",
+   "end": "2026-12-11T20:00:00-03:00",
+   "note": "Pegue: garrafa de água com sal 3 (geladeira), pote de farinha 3, potinho de azeite 3, TODO o resto da biga (~400 g).\n\nMISTURA (direto na tigela da KitchenAid, fora da base; só raspe)\n1. Tigela na balança. Tare.\n2. Agite a garrafa 3. Despeje tudo, deixando ~30 g na garrafa (reserva).\n3. Junte todo o resto da biga (~400 g), em pedaços. Desfaça grosseiramente na água.\n4. Junte metade do pote de farinha 3 (~250 g). Misture.\n5. Junte o resto da farinha. Misture até não sobrar farinha seca."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Sova massada 3 (KitchenAid)",
+   "start": "2026-12-11T20:00:00-03:00",
+   "end": "2026-12-11T20:20:00-03:00",
+   "note": "1. Encaixe a tigela e o gancho. Velocidade 1 por ~2 min, até juntar.\n2. Velocidade 2 por 6–8 min, até estruturar e desgrudar das laterais.\n3. Se estiver firme demais, junte a água reservada da garrafa 3 em 2 vezes, em velocidade 1.\n4. Azeite (potinho 3, 22,5 g) em 3 partes, em velocidade 1. Espere absorver cada parte. A massa vai se desmanchar: normal.\n5. Velocidade 2 por 3–5 min, até voltar lisa, elástica e não pegajosa.\n6. Meça: MÁXIMO 28 °C. A KitchenAid já trabalhou 2 vezes: fique de olho na temperatura da massa e do motor.\n7. Bolão untado com azeite no bowl A, coberto. Descanso em bloco até 21h00.\n8. Desligue a KitchenAid. Acabou o trabalho dela."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Bolear massada 2 → geladeira",
+   "start": "2026-12-11T20:20:00-03:00",
+   "end": "2026-12-11T20:40:00-03:00",
+   "note": "Massada 2 (descansou desde 19h30).\n\n1. Unte de leve a caixa 2.\n2. Vire a massa do bowl B na bancada, sem farinha.\n3. Divida em 4 panetes de ~310 g, na balança.\n4. Boleie cada um: dobre as bordas para o centro, vire e gire contra a bancada até ficar liso e esticado. Feche bem o fundo.\n5. 4 panetes na caixa 2, bem espaçados.\n6. Unte de leve por cima com azeite.\n7. Tampe e cubra com filme plástico.\n8. Geladeira, longe da saída de ar. Anote a hora (~20h40)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Ralar os queijos (muçarela + parmesão)",
+   "start": "2026-12-11T20:40:00-03:00",
+   "end": "2026-12-11T21:00:00-03:00",
+   "note": "Enquanto a massada 3 descansa. (O molho já foi feito às 18h50.)\n\nSEPARAR\n- Ralador: lado grosso (muçarela) e lado fino (parmesão), ou o acessório de ralar da KitchenAid, se tiver\n- Bowl grande para misturar\n- Tábua\n- 2 potes com tampa, identificados: MARGHERITA e FRANGO\n\nQUEIJOS\n- Muçarela: 900 g (400 g de casa + pedaço de 500 g do Tauste)\n- Parmesão: 160 g\n- Total: 1.060 g → usa 1.020 g (sobra ~40 g)\n\n1. Rale a muçarela no lado GROSSO, direto da geladeira. Gelada, ela rala melhor e não embola.\n2. Rale o parmesão no lado FINO.\n3. Misture os dois no bowl, soltando com as mãos, até o parmesão ficar bem distribuído.\n4. Pese 540 g no pote MARGHERITA (6 × 90 g).\n5. Pese 480 g no pote FRANGO (6 × 80 g).\n6. A sobra (~40 g) vai num potinho, como reserva.\n7. Tampe. Geladeira até sábado.\n\nO parmesão é mais salgado: no sábado, prove o molho antes de pôr mais sal.\n\nSe o tempo apertar: termine de ralar durante a louça das 21h20."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-11T20:45:00-03:00",
+   "end": "2026-12-11T21:00:00-03:00",
+   "note": "Hoje: academia (de quinta), recolhida na hora.\nReset = guardar o que está fora do lugar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Bolear massada 3 → geladeira",
+   "start": "2026-12-11T21:00:00-03:00",
+   "end": "2026-12-11T21:20:00-03:00",
+   "note": "Massada 3 (descansou desde 20h20).\n\n1. Unte de leve a caixa 3.\n2. Vire a massa do bowl A na bancada, sem farinha.\n3. Divida em 4 panetes de ~310 g, na balança.\n4. Boleie cada um: dobre as bordas para o centro, vire e gire contra a bancada até ficar liso e esticado. Feche bem o fundo.\n5. 4 panetes na caixa 3, bem espaçados.\n6. Unte de leve por cima com azeite.\n7. Tampe e cubra com filme plástico.\n8. Geladeira, longe da saída de ar. Anote a hora (~21h20).\n9. Se empilhar as caixas, a mais nova (3) vai por cima."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Louça (sexta)",
+   "start": "2026-12-11T21:20:00-03:00",
+   "end": "2026-12-11T21:50:00-03:00",
+   "note": "1. Tigela e gancho da KitchenAid, bowls A e B, bowl da biga, bowl do molho, ralador, garrafas, potes, potinhos, espátula.\n2. Limpe a bancada (raspe a massa seca antes de molhar).\n3. Fogão e pia.\n\nCONFERIR ANTES DE DORMIR\nNa geladeira:\n- 3 caixas (+ potes extras) = 12 panetes (horários anotados)\n- Molho cru (~1.320 g)\n- Muçarela ralada: pote MARGHERITA (540 g) + pote FRANGO (480 g) + reserva\n- Frango refogado (de quinta)\n- Catupiry (2 bisnagas de 250 g)\n- Manjericão (da feira de sexta)\n\nTemperatura ambiente: semolina, orégano, azeite."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-11T21:45:00-03:00",
+   "end": "2026-12-11T22:15:00-03:00",
+   "note": "Exame de consciência + 3 ave-marias + Santo Anjo + água benta; depois desacelerar (leitura livre). Dormir no fim do bloco."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-11T22:30:00-03:00",
+   "end": "2026-12-11T22:45:00-03:00",
+   "note": "Louça + bancada/fogão — único bloco de louça do dia."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-12T06:00:00-03:00",
+   "end": "2026-12-12T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-12T06:45:00-03:00",
+   "end": "2026-12-12T08:30:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro + ☕",
+   "start": "2026-12-12T08:30:00-03:00",
+   "end": "2026-12-12T09:45:00-03:00",
+   "note": "Cachorro + guardar louça + café. Ou: café com o supernumerário (carona de volta) e depois cachorro + louça."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preparar círculo",
+   "start": "2026-12-12T09:45:00-03:00",
+   "end": "2026-12-12T11:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Organizar a casa",
+   "start": "2026-12-12T11:15:00-03:00",
+   "end": "2026-12-12T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-12T11:45:00-03:00",
+   "end": "2026-12-12T12:15:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Ângelus + Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço + louça",
+   "start": "2026-12-12T12:15:00-03:00",
+   "end": "2026-12-12T13:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Empacotar e levar tudo para o centro",
+   "start": "2026-12-12T13:00:00-03:00",
+   "end": "2026-12-12T13:30:00-03:00",
+   "note": "Saída de casa às 13h30. Ao chegar ao centro, TUDO direto para a geladeira.\n\nBOLSA TÉRMICA (com gelo)\n- Molho cru (~1.320 g)\n- Muçarela ralada: pote MARGHERITA (540 g), pote FRANGO (480 g) e a reserva\n- Frango refogado (~650–700 g)\n- Catupiry: 2 bisnagas de 250 g\n- Manjericão (folhas embrulhadas em papel-toalha úmido, dentro de um pote)\n\nPANETES\n- 3 caixas (+ potes extras, se usou) sempre NIVELADAS. Não inclinar nem sacudir.\n- No carro: no assoalho ou num lugar plano, longe do sol.\n\nTEMPERATURA AMBIENTE\n- Semolina\n- Azeite (~60 g para finalizar + para a pá)\n- Orégano seco\n- Sal e pimenta (para ajustar o molho)\n\nUTENSÍLIOS (confira o que o centro já tem)\n- Pá de pizza + pá menor para girar\n- Termômetro infravermelho\n- Espátula / raspador (soltar os panetes)\n- 6 potes para o mise en place + 2 conchas/colheres\n- Cortador de pizza + tábuas/assadeiras para cortar e servir\n- Papel-toalha\n- Pano de prato\n\nNO CENTRO (~14h)\n1. Caixas na geladeira, longe da saída de ar. Até 2 empilhadas por prateleira.\n2. Bolsa térmica: tudo para a geladeira.\n3. Semolina, azeite e utensílios já na bancada perto do forno.",
+   "prep": "Pizza party: pack the cooler with ice, dough boxes and utensils; leave at 13:30"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-12T13:15:00-03:00",
+   "end": "2026-12-12T13:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa -> centro",
+   "start": "2026-12-12T13:30:00-03:00",
+   "end": "2026-12-12T14:00:00-03:00",
+   "note": "Terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preceptoria: Rafael ~ Diego",
+   "start": "2026-12-12T15:00:00-03:00",
+   "end": "2026-12-12T15:30:00-03:00",
+   "location": "Centro Cultural Esplanada",
+   "prep": "Prepare the preceptoria agenda for Rafael"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Círculo",
+   "start": "2026-12-12T15:30:00-03:00",
+   "end": "2026-12-12T16:15:00-03:00",
+   "location": "Centro Cultural Esplanada"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Cfi",
+   "start": "2026-12-12T16:15:00-03:00",
+   "end": "2026-12-12T16:45:00-03:00",
+   "prep": "Prepare the agenda for the confidência"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Ligar o forno de lastro",
+   "start": "2026-12-12T16:45:00-03:00",
+   "end": "2026-12-12T17:00:00-03:00",
+   "note": "Entre o Cfi e a tertúlia.\n\n1. Confira se o lastro está limpo (sem resto de farinha queimada).\n2. Ligue o forno para ~400 °C.\n3. O lastro precisa de pelo menos 1 h para aquecer por inteiro. Ligando agora, ele tem ~2 h até a pizza teste (19h05): sobra folga.\n\nSe não der para ligar agora: peça para alguém ligar, ou ligue no máximo às 18h00."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tertúlia",
+   "start": "2026-12-12T17:00:00-03:00",
+   "end": "2026-12-12T17:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Meditação",
+   "start": "2026-12-12T17:30:00-03:00",
+   "end": "2026-12-12T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Bênção",
+   "start": "2026-12-12T18:00:00-03:00",
+   "end": "2026-12-12T18:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Mise en place e estação",
+   "start": "2026-12-12T18:15:00-03:00",
+   "end": "2026-12-12T19:05:00-03:00",
+   "note": "QUANTIDADES POR PIZZA (30 cm)\nMargherita (6):\n- Molho: 80 g\n- Muçarela ralada: 90 g\n- Depois do forno: 4 folhas de manjericão + 5 g de azeite\n\nFrango com catupiry (6):\n- Molho: 80 g\n- Muçarela ralada: 80 g\n- Frango: 100 g\n- Catupiry: ~60 g, por cima, em bolinhas ou espiral\n- Depois do forno: 1 pitada de orégano (opcional)\n\nTOTAIS: molho 960 g · muçarela 1.020 g (540 g margherita + 480 g frango) · frango 600 g · catupiry 360 g · 24 folhas de manjericão · 30 g de azeite\n\n18h15 — MISE EN PLACE\n1. Molho: mexa, prove e ajuste o sal. Pote com concha.\n2. Muçarela: deixe nos 2 potes (MARGHERITA e FRANGO). Solte com um garfo se tiver embolado. Pode ficar fora da geladeira a partir de agora.\n3. Frango: solte com um garfo. Pote.\n4. Catupiry: bisnagas prontas.\n5. Manjericão: separe as folhas. Pote.\n6. Azeite num potinho com colher. Orégano num potinho.\n\n18h35 — MONTAR A ESTAÇÃO\n1. Bancada limpa e seca. Semolina num pote.\n2. Potes em ordem: molho → muçarela MARGHERITA | muçarela FRANGO → frango → catupiry.\n3. Manjericão, azeite e orégano perto da saída do forno.\n4. Pá com semolina.\n5. Tábua de corte e cortador perto do forno.\n6. Mesa arrumada (bom momento para pedir ajuda).\n\n18h45 — TIRAR A CAIXA 1\n1. Tire a caixa 1 (4 panetes) da geladeira. Deixe tampada.\n\n18h55 — CONFERIR O FORNO\n1. Lastro a ~400 °C (termômetro infravermelho).\n\nLouça do mise en place: aproveite os intervalos."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Volta + Hiro + jantar",
+   "start": "2026-12-12T19:00:00-03:00",
+   "end": "2026-12-12T20:00:00-03:00",
+   "note": "Volta → passeio do Hiro → jantar + louça → reset (sem roupa para dobrar). Se jantar no centro, ignorar; normas da noite ao chegar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Pizza teste (margherita)",
+   "start": "2026-12-12T19:05:00-03:00",
+   "end": "2026-12-12T19:15:00-03:00",
+   "note": "1. Solte o 1º panete da caixa 1 com a espátula. Pegue por baixo.\n2. Semolina dos dois lados. Abra com as mãos, de dentro para fora. Preserve a borda. Centro mais fino. 30 cm.\n   Se tiver uma casquinha seca por cima, abra com esse lado virado para a semolina.\n3. Pá com semolina. Disco na pá.\n4. 80 g de molho, espalhado com a concha, sem chegar na borda.\n5. 90 g de muçarela ralada (pote MARGHERITA), espalhada sem cobrir tudo: deixe partes de molho aparecendo.\n6. Forno. Aos 30–45 s, gire 180°.\n7. Pronta quando a borda inflar e tiver manchas escuras: 60–120 s.\n8. Depois do forno: 4 folhas de manjericão + 5 g de azeite.\n\nAJUSTES\n- Base queimou antes de derreter o queijo → baixe o lastro ou suba o teto.\n- Topo pronto e base clara → espere o lastro recuperar mais entre as pizzas.\n- Muçarela soltou muita gordura ou ficou pouca → ajuste ±10 g nas próximas.\n- Anote o tempo real de forno.\n\n19h15: primeira pizza sai para a mesa."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Pizzada no Centro",
+   "start": "2026-12-12T19:15:00-03:00",
+   "end": "2026-12-12T21:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Assar e servir",
+   "start": "2026-12-12T19:15:00-03:00",
+   "end": "2026-12-12T20:30:00-03:00",
+   "note": "RITMO\n- Sozinho: ~6 min por pizza → última ~20h25.\n- Com ajudante (você abre, ele recheia e assa): ~4 min → última ~20h00.\n- Alterne: frango → margherita → frango...\n\nCAIXAS\n- ~19h15: tire a caixa 2.\n- ~19h40: tire a caixa 3 (e potes extras, se usou).\n(Panetes ficam 20–30 min fora antes de abrir. Sempre tampados.)\n\nMARGHERITA (6)\n1. Abra o panete com semolina, 30 cm, preservando a borda.\n2. 80 g de molho.\n3. 90 g de muçarela ralada (pote MARGHERITA).\n4. Forno 60–120 s, girando 180° aos 30–45 s.\n5. Depois: 4 folhas de manjericão + 5 g de azeite.\n\nFRANGO COM CATUPIRY (6)\n1. Abra o panete com semolina, 30 cm, preservando a borda.\n2. 80 g de molho.\n3. 80 g de muçarela ralada (pote FRANGO).\n4. 100 g de frango, espalhado.\n5. ~60 g de catupiry por cima, em bolinhas ou espiral.\n6. Forno 60–120 s, girando 180° aos 30–45 s.\n   Se o catupiry escurecer demais, nas próximas coloque-o por baixo do frango.\n7. Depois: 1 pitada de orégano (opcional).\n\nENTRE AS PIZZAS\n- Raspe a semolina queimada da pá.\n- Confira o lastro a cada 3–4 pizzas (~400 °C).\n\nANOTAR PARA AS PRÓXIMAS\n- Panetes de 310 g com 60% de hidratação: abriram melhor?\n- Muçarela comum ralada a 90 g: quantidade boa?\n- Quantas pizzas sobraram/faltaram para ~12 pessoas\n- Qual sabor saiu mais\n- Catupiry por cima funcionou a 400 °C?"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Forno e louça final",
+   "start": "2026-12-12T20:30:00-03:00",
+   "end": "2026-12-12T21:00:00-03:00",
+   "note": "1. Desligue o forno. Escove o lastro só quando esfriar.\n2. Sobras de recheio: potes tampados na geladeira (frango e muçarela duram mais 1–2 dias).\n3. Lave potes, conchas, pás, cortador e tábuas.\n4. Bancada e mesa.\n5. Junte tudo o que é seu (caixas, potes, utensílios) para levar de volta para casa."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-12T21:00:00-03:00",
+   "end": "2026-12-12T21:30:00-03:00",
+   "note": "Exame de consciência + 3 ave-marias + Santo Anjo + água benta; depois desacelerar (leitura livre). Dormir no fim do bloco."
+  }
+ ]
+}

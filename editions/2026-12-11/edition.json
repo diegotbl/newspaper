@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-11",
+  "number": 6,
+  "built_at": "2026-12-11T06:48:13.378007+00:00",
+  "style": "classic",
+  "template": "trio",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-11/nuntius-aurorae-2026-12-11.pdf",
+  "sha256": "b0c25962781c1f32d760301d74612054253a57fda38480c757c22e1deb8252ee",
+  "stories": [
+    {
+      "id": "november-first-month-above-2c",
+      "key": "https-www-aljazeera-com-news-2026-12-10-global-temperatures-exceed-2-degrees-for-first-time-on-record",
+      "title": "November Was First Month on Record More Than 2°C Above Pre-Industrial Levels",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "climate",
+        "el-nino",
+        "weather"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+    },
+    {
+      "id": "ukraine-us-europe-agree-talks-positions",
+      "key": "https-www-aljazeera-com-news-2026-12-10-ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe Agree Positions for Next Peace Talks",
+      "code": "3",
+      "topic": "geopolitics",
+      "tags": [
+        "ukraine",
+        "russia",
+        "united-states",
+        "diplomacy"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+      "id": "saudi-houthi-sanaa-strikes-escalate",
+      "key": "https-www-aljazeera-com-news-2026-12-10-air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+      "title": "Government Reports 133 Air Strikes on Sanaa in a Day as Saudi–Houthi War Escalates",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "yemen",
+        "saudi-arabia",
+        "houthis"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+    },
+    {
+      "id": "north-korea-second-day-missiles",
+      "key": "https-www-aljazeera-com-news-2026-12-10-north-korea-spends-second-day-launching-ballistic-missiles",
+      "title": "North Korea Fires Ballistic Missiles for a Second Straight Day",
+      "code": "6",
+      "topic": "geopolitics",
+      "tags": [
+        "north-korea",
+        "south-korea",
+        "missiles"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+    },
+    {
+      "id": "us-says-iran-lost-35bn-oil-revenue",
+      "key": "https-oilprice-com-latest-energy-news-world-news-us-claims-iran-has-lost-35-billion-in-oil-revenue-html",
+      "title": "US Says Blockade Has Cost Iran $35 Billion in Oil Revenue",
+      "code": "4",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iran",
+        "hormuz"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
+    },
+    {
+      "id": "rubio-sudan-90-day-ceasefire",
+      "key": "https-www-aljazeera-com-news-2026-12-10-us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+      "title": "Rubio Calls for Immediate 90-Day Ceasefire in Sudan",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "sudan",
+        "united-states",
+        "ceasefire"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+    },
+    {
+      "id": "venezuela-petrocarabobo-foreign-operators",
+      "key": "https-oilprice-com-latest-energy-news-world-news-venezuela-nears-deal-to-hand-major-oilfield-to-foreign-operators-html",
+      "title": "Repsol and Indian Firms Near Deal to Run Venezuela's Petrocarabobo",
+      "code": "7",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "venezuela"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 2,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Climate milestone leads: first month ever above 2°C, with crop impacts.",
+    "Iran oil story kept as a US claim; figure not independently verified.",
+    "Skipped Nvidia pay and GTA ban as minor.",
+    "email: nothing for the reader today, omitted (omit_when_empty)",
+    "layout: dropped 'Pope to Lazio and Roma: Be Ambassadors of a Sport That Unites' (the news fits on the front page only)",
+    "layout: template 'trio', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 6 — Friday, Dec 11, 2026"
+  },
+  "plan": {
+    "template": "trio",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "november-first-month-above-2c",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "rubio-sudan-90-day-ceasefire",
+                    "size": "short",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "ukraine-us-europe-agree-talks-positions",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "us-says-iran-lost-35bn-oil-revenue",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "saudi-houthi-sanaa-strikes-escalate",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "north-korea-second-day-missiles",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "venezuela-petrocarabobo-foreign-operators",
+                    "size": "short",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "col",
+              "col",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-2",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.551393305125741,
+    "off_front": [
+      "Pope to Lazio and Roma: Be Ambassadors of a Sport That Unites"
+    ],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

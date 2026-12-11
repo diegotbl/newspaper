@@ -1,0 +1,216 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-11T07:10:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "november-first-month-above-2c",
+   "topic": "world",
+   "kicker": "Climate",
+   "title": "November Was First Month on Record More Than 2°C Above Pre-Industrial Levels",
+   "deck": "Copernicus says the milestone offers a \"stark preview\" as a record El Niño drives the surge.",
+   "body": {
+    "short": "The EU's Copernicus service said November 2026 was the first month on record with global temperatures more than 2°C above pre-industrial levels, driven partly by a record El Niño.",
+    "medium": "The EU's Copernicus Climate Change Service said on Thursday that November 2026 was the first month on record in which global average temperatures were more than 2°C above pre-industrial levels. November 19 to 30 set a record of 12 consecutive days at least 2°C warmer.\n\nCopernicus director Carlo Buontempo called it \"a significant milestone\" and \"a stark preview of where our climate is heading.\" The service put the chance that 2026 matches or beats 2024 as the hottest year at more than 70 percent.",
+    "long": "The EU's Copernicus Climate Change Service said on Thursday that November 2026 was the first month on record in which global average temperatures were more than 2°C (3.6°F) above pre-industrial levels. It was the warmest November on record by a substantial margin, and November 19 to 30 set a record of 12 consecutive days at least 2°C warmer.\n\nCopernicus director Carlo Buontempo called it \"a significant milestone\" and said last month offered \"a stark preview of where our climate is heading,\" though he said the trend did not necessarily put the Paris Agreement's 1.5°C goal out of reach. The service said there was a greater than 70 percent probability that 2026 would be as warm as or warmer than 2024, the hottest year on record.\n\nThe surge is partly driven by a strong El Niño in the tropical Pacific, which the UN has called the strongest on record and expects to peak in December and January. AFP described the worst drought in living memory in Central America's Dry Corridor, while Peru and Ecuador have seen flooding. The El Niño has hurt maize in Central America, cocoa in Ivory Coast, and sugar and rice in Southeast Asia.\n\nThe UK Met Office forecasts that 2027 will set a new annual record, about 1.7°C above pre-industrial levels. The World Food Programme warned that 49 million more people could go hungry by the end of 2027."
+   },
+   "relevance": 0.88,
+   "reason": "First month ever above the 2°C threshold; El Niño also hits crops",
+   "tags": [
+    "climate",
+    "el-nino",
+    "weather"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "ukraine-us-europe-agree-talks-positions",
+   "topic": "geopolitics",
+   "kicker": "Ukraine",
+   "title": "Ukraine, US and Europe Agree Positions for Next Peace Talks",
+   "body": {
+    "short": "Kyiv's negotiator Rustem Umerov said Ukrainian, US, European and NATO officials agreed positions for the next rounds of talks with Russia, as Rubio called Zelenskyy's remarks \"ungrateful.\"",
+    "medium": "Ukraine's chief negotiator Rustem Umerov said on Wednesday that Ukrainian, US, European and NATO officials had agreed positions for the next rounds of talks to end Russia's war, and discussed security guarantees and a post-war \"Ukraine Prosperity Plan.\" US envoy Jared Kushner said \"significant challenges\" remained.\n\nUS Secretary of State Marco Rubio called President Zelenskyy's comment that the US did not want Ukraine to win \"ungrateful,\" and said the war \"is not on the verge of a resolution.\"",
+    "long": "Ukraine's chief negotiator Rustem Umerov said on Wednesday that Ukrainian, US, European and NATO officials had agreed positions for the next rounds of negotiations with Russia during a weekly virtual meeting. \"We have agreed positions on the future of the talks process,\" he wrote on Telegram. The group also discussed security guarantees for Ukraine and a \"Ukraine Prosperity Plan\" for post-war reconstruction. US envoy Jared Kushner said the teams were working closely but that \"significant challenges\" remained.\n\nUS Secretary of State Marco Rubio called President Volodymyr Zelenskyy's comments to Politico, that he did not believe the US wanted Ukraine to win, \"ungrateful,\" and said a war nearly five years old \"is not on the verge of a resolution.\"\n\nA Paris meeting between Zelenskyy and President Emmanuel Macron, set for Thursday, was postponed for scheduling reasons, the Elysée said. In Moscow, Foreign Ministry spokeswoman Maria Zakharova accused NATO of preparing for armed conflict with Russia, while saying Russia had no intention of attacking NATO countries."
+   },
+   "relevance": 0.8,
+   "reason": "Progress and friction in the Ukraine peace process",
+   "tags": [
+    "ukraine",
+    "russia",
+    "united-states",
+    "diplomacy"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "saudi-houthi-sanaa-strikes-escalate",
+   "topic": "geopolitics",
+   "kicker": "Yemen",
+   "title": "Government Reports 133 Air Strikes on Sanaa in a Day as Saudi–Houthi War Escalates",
+   "body": {
+    "short": "Yemen's Saudi-backed government said 133 air strikes hit Houthi targets in Sanaa in 24 hours; Saudi authorities said a Houthi attack on Riyadh's Kingdom Tower wounded 13.",
+    "medium": "Yemen's internationally recognised government said 133 air strikes hit Houthi targets in Sanaa over 24 hours, including command centres, weapons depots and a site it said produced ballistic missile fuel. The Houthis said Saudi forces carried out 68 strikes across nine governorates.\n\nSaudi authorities said a Houthi attack on Riyadh's Kingdom Tower on Wednesday damaged the building and wounded 13 people. The Houthis called it retaliation.",
+    "long": "Yemen's internationally recognised government said on Wednesday that 133 air strikes had hit Houthi targets in Sanaa over 24 hours, citing military sources. It said the targets included command and operations centres, weapons depots and a facility in Beit Baws that it said was used to produce ballistic missile fuel and assemble drones. Houthi military spokesman Yahya Saree said Saudi forces carried out 68 air and missile strikes across nine governorates.\n\nSaudi authorities said a Houthi attack on Riyadh's Kingdom Tower on Wednesday damaged the building and wounded 13 people; the Houthis said it was retaliation for Saudi air attacks.\n\nIn Taiz, a health centre in al-Ahyoq was destroyed, according to the French NGO Première Urgence Internationale; no one was hurt and it was not clear which side was responsible."
+   },
+   "relevance": 0.72,
+   "reason": "Escalation of the Gulf conflict that also threatens energy infrastructure",
+   "tags": [
+    "yemen",
+    "saudi-arabia",
+    "houthis"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "north-korea-second-day-missiles",
+   "topic": "geopolitics",
+   "kicker": "North Korea",
+   "title": "North Korea Fires Ballistic Missiles for a Second Straight Day",
+   "body": {
+    "short": "North Korea fired multiple short-range ballistic missiles toward the Sea of Japan on Thursday, the second day in a row; analysts saw a bid for attention before the G20 in Miami.",
+    "medium": "North Korea fired multiple short-range ballistic missiles from the Pyongyang area toward the Sea of Japan on Thursday, the second straight day of launches, South Korea's Joint Chiefs of Staff said. Seoul held an emergency security meeting and called for an immediate halt.\n\nAnalysts cited by Reuters saw the launches as a diplomatic gesture before the G20 summit in Miami, where President Trump is to host Chinese leader Xi Jinping.",
+    "long": "North Korea fired multiple short-range ballistic missiles from the Pyongyang area toward the Sea of Japan on Thursday, the second straight day of launches, South Korea's Joint Chiefs of Staff said. Japan's coastguard also reported the launches. South Korea's presidential office held an emergency security meeting and called on the North to halt its tests immediately.\n\nAnalysts said the launches were likely a diplomatic gesture to draw attention before the G20 summit in Miami, where President Donald Trump is to host Chinese leader Xi Jinping, rather than an effort to advance missile capabilities. UN Security Council resolutions ban North Korean ballistic missile launches; Pyongyang rejects the ban."
+   },
+   "relevance": 0.6,
+   "reason": "Repeated launches ahead of the G20",
+   "tags": [
+    "north-korea",
+    "south-korea",
+    "missiles"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "rubio-sudan-90-day-ceasefire",
+   "topic": "world",
+   "kicker": "Sudan",
+   "title": "Rubio Calls for Immediate 90-Day Ceasefire in Sudan",
+   "body": {
+    "short": "US Secretary of State Marco Rubio called for an immediate 90-day ceasefire in Sudan's \"proxy war,\" days after the UAE left the four-nation Quad mediation group.",
+    "medium": "US Secretary of State Marco Rubio called for an immediate 90-day ceasefire in Sudan, calling the conflict a \"proxy war\" and saying the parties keep walking away from deals just as progress seems near. He urged that aid reach civilians.\n\nThe UAE left the Quad group with Egypt, Saudi Arabia and the US days earlier. ACLED has tracked more than 58,000 reported deaths since April 2023; the true toll is likely far higher.",
+    "long": "US Secretary of State Marco Rubio called for an immediate 90-day ceasefire in Sudan at the State Department's last news conference of the year, describing the war between the army and the Rapid Support Forces as a \"proxy war.\" He said the parties keep walking away from peace deals just as progress seems near, and called for aid to reach civilians.\n\nThe UAE withdrew days earlier from the Quad group with Egypt, Saudi Arabia and the US, which had made little progress. The fighting, which began in April 2023, has spread to 13 of Sudan's 18 states. ACLED has tracked more than 58,000 reported deaths, though the true toll is likely 150,000 to 400,000. The UN says 1,390 civilians were killed in the first half of 2026, over 80 percent of them by drones."
+   },
+   "relevance": 0.55,
+   "reason": "US push for a truce in the world's largest humanitarian crisis",
+   "tags": [
+    "sudan",
+    "united-states",
+    "ceasefire"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "pope-lazio-roma-sport-unites",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope to Lazio and Roma: Be Ambassadors of a Sport That Unites",
+   "body": {
+    "short": "Pope Leo XIV received Rome's rival clubs Lazio and Roma and urged them to show, in \"an increasingly polarized world,\" that rivalry need not become hostility.",
+    "medium": "Pope Leo XIV received players and staff of Lazio and Roma at the Apostolic Palace on Thursday, days before the two Rome clubs meet on December 13. Welcoming them \"as Bishop and as a sports enthusiast,\" he urged them to be \"ambassadors for a sport that brings people together rather than driving them apart.\"\n\nHe said rivalry should not become hostility and told the players that \"there can be no true victory without mutual respect.\"",
+    "long": "Pope Leo XIV received players and staff of Lazio and Roma at the Apostolic Palace on Thursday, days before the two Rome clubs meet on December 13. Welcoming them \"as Bishop and as a sports enthusiast,\" he said their joint presence sent a message to the city and to Italian sport, and urged them to be \"ambassadors for a sport that brings people together rather than driving them apart\" in \"an increasingly polarized world.\"\n\nRivalry, he said, should not turn into hostility, and fraternity does not mean giving up belonging or identity, which should be put at the \"service of the common good.\" He reminded the players of their responsibility to the young in how they compete, win and lose: \"there can be no true victory without mutual respect.\" He blessed them and wished them a happy Christmas."
+   },
+   "relevance": 0.5,
+   "reason": "The Pope's latest address",
+   "tags": [
+    "pope-leo",
+    "vatican",
+    "sport"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-professional-athletes-be-ambassadors-sport-that-unites.html"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "us-says-iran-lost-35bn-oil-revenue",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "US Says Blockade Has Cost Iran $35 Billion in Oil Revenue",
+   "body": {
+    "short": "CENTCOM chief Adm. Brad Cooper said the US naval blockade has cost Iran more than $35 billion in oil revenue, a US estimate that could not be independently verified.",
+    "medium": "CENTCOM chief Adm. Brad Cooper said on Thursday that the US naval blockade has cost Iran more than $35 billion in oil revenue, up from over $25 billion in October, and that Iran faces a 2027 budget with almost no oil income.\n\nOilPrice noted the figure is a US estimate of prevented sales; the Wall Street Journal reported Iran still exported over 180 cargoes of LPG and products worth about $1 billion. Cooper also said Hormuz's main lanes are clear of mines.",
+    "long": "CENTCOM chief Adm. Brad Cooper said on Thursday that the US naval blockade has cost Iran more than $35 billion in oil revenue, up from over $25 billion in October, and that Iran is entering 2027 with almost no oil income. More than 20 warships enforce the blockade, and large tankers have effectively been shut out of Iranian ports.\n\nThe figure is a US estimate of prevented sales. OilPrice noted that the Wall Street Journal reported last week that Iran exported over 180 cargoes of LPG, petroleum products and petrochemicals, worth about $1 billion. Iran earned $48 billion from crude and condensate exports in 2025.\n\nCooper also said US forces had protected more than 4,500 commercial vessels in Hormuz and that the main shipping lanes were clear of mines, despite Iranian claims that tankers had struck them."
+   },
+   "relevance": 0.6,
+   "reason": "Iranian supply and Hormuz shipping drive oil prices",
+   "tags": [
+    "oil",
+    "iran",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Claims-Iran-Has-Lost-35-Billion-in-Oil-Revenue.html"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "venezuela-petrocarabobo-foreign-operators",
+   "topic": "commodities",
+   "kicker": "Venezuela",
+   "title": "Repsol and Indian Firms Near Deal to Run Venezuela's Petrocarabobo",
+   "body": {
+    "short": "Repsol, Reliance and ONGC Videsh are reportedly close to taking over operations at Venezuela's Petrocarabobo 1 in the Orinoco Belt, Bloomberg sources said.",
+    "medium": "Spain's Repsol and India's Reliance Industries and ONGC Videsh are close to a deal to take over operations at Venezuela's Petrocarabobo 1 project in the Orinoco Belt, according to sources cited by Bloomberg. It could be announced before the end of December.\n\nRepsol's CEO has said the project could eventually produce about 210,000 barrels a day. Venezuelan output rose to 1.2 million bpd in October, while exports fell 10 percent in November.",
+    "long": "Spain's Repsol and India's Reliance Industries and ONGC Videsh are close to a deal to take over operations at Venezuela's Petrocarabobo 1 project in the Orinoco Belt, according to anonymous sources cited by Bloomberg. The deal could be announced before the end of December, though terms are still being worked out. PDVSA holds 71 percent of the project.\n\nRepsol CEO Josu Jon Imaz said in October that Petrocarabobo could eventually produce about 210,000 barrels a day. ONGC has said it is owed more than $500 million in unpaid dividends from Venezuelan projects.\n\nVenezuelan output rose to 1.2 million bpd in October, while exports fell 10 percent in November to 969,000 bpd, amid reports of cargoes with excess water and sediment."
+   },
+   "relevance": 0.45,
+   "reason": "Foreign operators returning to Venezuelan heavy crude",
+   "tags": [
+    "oil",
+    "venezuela"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  }
+ ]
+}

@@ -70,5 +70,19 @@
       "news",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "number": 6,
+    "pages": 2,
+    "template": "trio",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]
