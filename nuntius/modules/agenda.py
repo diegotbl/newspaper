@@ -95,6 +95,21 @@ def _item(ev: dict, start: dt.datetime | None, tz) -> dict:
     }
 
 
+_WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+
+
+def _prep_rule_applies(rule: dict, ev: dict, day: dt.date) -> bool:
+    """A prep rule matches the title (regex, case-insensitive), optionally skipping some weekdays.
+
+    `except_weekdays` tells apart events with the same title, e.g. the Monday círculo
+    Diego attends from the Saturday one he gives.
+    """
+    if not re.search(rule["match"], ev.get("title", ""), re.IGNORECASE):
+        return False
+    skip = {d.lower()[:3] for d in rule.get("except_weekdays") or []}
+    return _WEEKDAYS[day.weekday()] not in skip
+
+
 def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = None,
           prep_rules: list[dict] | None = None) -> tuple[dict, EditionMetadata]:
     """Today: only what differs from the routine. Tomorrow: only what needs preparation today."""
@@ -136,7 +151,7 @@ def build(raw: dict, ctx: EditionContext, routine: list[re.Pattern] | None = Non
                 if not item["prep"]:
                     # fixed rules from the config (e.g. a preceptoria always needs its agenda prepared)
                     for r in prep_rules or []:
-                        if re.search(r["match"], ev.get("title", ""), re.IGNORECASE):
+                        if _prep_rule_applies(r, ev, day):
                             item["prep"] = r["prep"]
                             break
                 if item["prep"]:
