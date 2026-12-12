@@ -6,6 +6,9 @@
     python -m nuntius email    [--date D]          # email_raw.json -> email.json
     python -m nuntius weight   [--date D]          # weight_raw.json -> weight.json (weekly)
     python -m nuntius fx       [--date D] [--raw-file F]  # PTAX dollar and euro -> fx.json (Mondays)
+    python -m nuntius study-plan [--date D]        # Study Desk: today's topic -> study_plan.json (Tue/Thu)
+    python -m nuntius study    [--date D]          # study_raw.json -> study.json (checked and measured)
+    python -m nuntius study-focus [--file F]       # check the weekly focus file (syllabus ids only)
     python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
     python -m nuntius uploads  [--seen ID]         # photos sent in the project chat (vote sheets)
@@ -67,6 +70,7 @@ def cmd_context(cfg, ctx, args) -> int:
                    "sheet": cfg.module("weight").get("sheet"),
                    "csv": cfg.module("weight").get("csv")},
         "fx": {"due": module_due(cfg, "fx", ctx.date)},
+        "study": {"due": module_due(cfg, "study", ctx.date)},
         "votes": {"enabled": cfg.votes_enabled()},   # needs printing.enabled too
         "delivery": cfg.delivery.model_dump(),
         "printing": cfg.printing.model_dump(),
@@ -137,6 +141,45 @@ def cmd_fx(cfg, ctx, args) -> int:
     return 0
 
 
+def cmd_study_plan(cfg, ctx, args) -> int:
+    from .editor import module_due
+    from .modules import study
+    if not module_due(cfg, "study", ctx.date):
+        print("study: not due today")
+        return 0
+    p = study.plan(ctx.date, cfg.module("study"))
+    ctx.inputs.mkdir(parents=True, exist_ok=True)
+    (ctx.inputs / "study_plan.json").write_text(json.dumps(p, indent=2, ensure_ascii=False), encoding="utf-8")
+    _print(p)
+    return 0
+
+
+def cmd_study(cfg, ctx, args) -> int:
+    from .editor import module_due
+    from .modules import study
+    if not module_due(cfg, "study", ctx.date):
+        print("study: not due today")
+        return 0
+    out = study.run(ctx, cfg.module("study"), args.style or cfg.layout.style)
+    out.write(ctx.inputs / "study.json")
+    print(f"study: {out.status} {out.error or ''}".strip())
+    return 0 if out.status == "ok" else 1
+
+
+def cmd_study_focus(cfg, ctx, args) -> int:
+    """Exit 0 only if the focus file holds nothing but week_of and syllabus ids."""
+    from . import state
+    from .modules import study
+    path = args.file or state.STATE_DIR / "study_focus.yaml"
+    try:
+        focus = study.check_focus(path.read_text(encoding="utf-8"), study.load_syllabus())
+    except (OSError, ValueError) as exc:
+        print(f"study-focus: INVALID ({exc})")
+        return 1
+    _print({"ok": True, **{k: str(v) if k == "week_of" else v for k, v in focus.items()}})
+    return 0
+
+
 def cmd_agenda(cfg, ctx, args) -> int:
     from .modules import agenda
     raw = ctx.inputs / "agenda_raw.json"
@@ -157,7 +200,7 @@ def cmd_travel(cfg, ctx, args) -> int:
     return 0
 
 
-RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "fx_raw.json", "votes_raw.json", "email_raw.json"}
+RAW_FILES = {"study_plan.json", "study_raw.json", "agenda_raw.json", "travel.json", "weight_raw.json", "fx_raw.json", "votes_raw.json", "email_raw.json"}
 
 
 def cmd_uploads(cfg, ctx, args) -> int:
@@ -214,6 +257,8 @@ def cmd_commit(cfg, ctx, args) -> int:
     from . import state
     rec = json.loads((ctx.dir / "edition.json").read_text(encoding="utf-8"))
     state.record_news(ctx.date, rec["stories"])
+    if rec.get("study"):
+        state.record_study(ctx.date, rec["study"])
     if rec.get("quote"):
         state.record_quote(ctx.date, rec["quote"]["book"], rec["quote"]["number"])
     state.record_edition({"date": rec["date"], "number": rec["number"], "pages": rec["pages"],
@@ -225,6 +270,7 @@ def cmd_commit(cfg, ctx, args) -> int:
 
 COMMANDS = {
     "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "fx": cmd_fx, "feedback": cmd_feedback, "uploads": cmd_uploads, "email": cmd_email,
+    "study-plan": cmd_study_plan, "study": cmd_study, "study-focus": cmd_study_focus,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 
@@ -241,6 +287,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--lon", type=float, help="travel: longitude of the detected city")
     p.add_argument("--sent", action="store_true", help="commit: the e-mail was sent")
     p.add_argument("--seen", help="uploads: mark this upload id as looked at")
+    p.add_argument("--file", type=lambda s: __import__("pathlib").Path(s), help="study-focus: file to check")
     p.add_argument("--note", help="uploads: what the upload was (with --seen)")
     args = p.parse_args(argv)
     cfg = load_config(args.config)
