@@ -607,5 +607,114 @@
       "venezuela"
     ],
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html"
+  },
+  {
+    "date": "2026-12-12",
+    "id": "eisenkot-ousts-netanyahu",
+    "key": "https-www-aljazeera-com-news-2026-12-11-world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+    "title": "Eisenkot Takes Office as Israel's Prime Minister, Ending Netanyahu's Term",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "israel",
+      "netanyahu",
+      "eisenkot"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+  },
+  {
+    "date": "2026-12-12",
+    "id": "house-votes-end-iran-war",
+    "key": "https-www-aljazeera-com-news-2026-12-11-us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+    "title": "House Votes 213–208 to End US War on Iran",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "united-states",
+      "congress"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+  },
+  {
+    "date": "2026-12-12",
+    "id": "iea-trims-2027-oil-glut",
+    "key": "https-oilprice-com-latest-energy-news-world-news-iea-tempers-forecast-of-2027-oil-glut-as-supply-dips-html",
+    "title": "IEA Cuts 2027 Oil Surplus Forecast to 2.5 Million Barrels a Day",
+    "code": "7",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iea",
+      "opec"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Tempers-Forecast-of-2027-Oil-Glut-as-Supply-Dips.html"
+  },
+  {
+    "date": "2026-12-12",
+    "id": "asia-stocks-plunge-ai-rates",
+    "key": "https-www-aljazeera-com-economy-2026-12-11-asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+    "title": "Asian Stocks Plunge on AI and Interest Rate Fears",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "markets",
+      "ai",
+      "interest-rates"
+    ],
+    "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+  },
+  {
+    "date": "2026-12-12",
+    "id": "pope-abuse-consecrated-life",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life-html",
+    "title": "Pope to Abuse Victims in Consecrated Life: \"You Are Not Alone\"",
+    "code": "4",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "vatican",
+      "safeguarding"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life.html"
+  },
+  {
+    "date": "2026-12-12",
+    "id": "sinopec-china-peak-oil",
+    "key": "https-oilprice-com-latest-energy-news-world-news-china-is-past-peak-oil-demand-top-refiner-sinopec-says-html",
+    "title": "Sinopec Says China's Oil Demand Peaked in 2025",
+    "code": "8",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "china"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html"
+  },
+  {
+    "date": "2026-12-12",
+    "id": "colombia-strike-farc-dissidents",
+    "key": "https-www-aljazeera-com-news-2026-12-11-colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike",
+    "title": "Colombia Says Strike Killed 20 FARC Dissidents in Antioquia",
+    "code": "3",
+    "topic": "world",
+    "tags": [
+      "colombia",
+      "farc"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike"
+  },
+  {
+    "date": "2026-12-12",
+    "id": "vatican-merit-pay-halved",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-rescript-vatican-employees-horizontal-levels-html",
+    "title": "Pope Halves Wait for Vatican Employees' Merit Pay Rises",
+    "code": "5",
+    "topic": "church",
+    "tags": [
+      "vatican",
+      "pope"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-rescript-vatican-employees-horizontal-levels.html"
   }
 ]

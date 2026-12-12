@@ -1,0 +1,213 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-12T06:20:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "eisenkot-ousts-netanyahu",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Israel",
+   "title": "Eisenkot Takes Office as Israel's Prime Minister, Ending Netanyahu's Term",
+   "body": {
+    "short": "Israel's parliament approved a government led by former army chief Gadi Eisenkot, ending Benjamin Netanyahu's term as prime minister. Trump called to congratulate him.",
+    "medium": "Israel's parliament approved a government led by Gadi Eisenkot, the former army chief who heads the Yashar party, ending Benjamin Netanyahu's term as prime minister. Al Jazeera said the fragile government includes right-wing parties Eisenkot courted by restating his opposition to a Palestinian state. Yair Lapid became foreign minister.\n\nDonald Trump congratulated Eisenkot by phone, saying \"I think he'll be excellent\"; the two are expected to meet at Mar-a-Lago by the end of the year.",
+    "long": "Israel's parliament approved a government led by Gadi Eisenkot, the former army chief who heads the Yashar party, ending Benjamin Netanyahu's term as prime minister. Al Jazeera described the government as fragile and said it includes right-wing parties that Eisenkot courted by restating his opposition to a Palestinian state. Yair Lapid became foreign minister.\n\nDonald Trump congratulated Eisenkot by phone, saying \"I think he'll be excellent\"; the two are expected to meet at Mar-a-Lago by the end of the year. The Board of Peace congratulated Eisenkot and thanked Netanyahu for his \"steadfast partnership\".\n\nHamas said the new government must \"fully comply\" with the ceasefire, while the Palestinian Authority's vice-president, Hussein al-Sheikh, hoped Eisenkot would be a \"genuine partner\" for a two-state solution. British Prime Minister Andy Burnham and the EU's Kaja Kallas also welcomed the change. Russia's Vladimir Putin sent a congratulatory telegram, but the Kremlin said no contacts were planned."
+   },
+   "relevance": 0.9,
+   "reason": "Change of government in Israel after the confidence vote",
+   "tags": [
+    "israel",
+    "netanyahu",
+    "eisenkot"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+    }
+   ],
+   "deck": "The former army chief's fragile coalition won parliament's approval; world leaders sent congratulations."
+  },
+  {
+   "id": "house-votes-end-iran-war",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "United States",
+   "title": "House Votes 213–208 to End US War on Iran",
+   "body": {
+    "short": "The US House passed a war powers resolution 213–208 directing US forces out of hostilities with Iran unless Congress authorises them. Its practical effect is likely limited.",
+    "medium": "The US House of Representatives voted 213–208 on Thursday for a resolution under the 1973 War Powers Resolution directing the withdrawal of US forces from hostilities against Iran unless Congress authorises the use of force. Four Republicans joined the Democrats.\n\nThe measure sets no deadline and cuts no funding. The White House said it would create \"immediate, material risks\" to US forces. Democrats take control of Congress on January 3.",
+    "long": "The US House of Representatives voted 213–208 on Thursday for a resolution under the 1973 War Powers Resolution directing the withdrawal of US forces from hostilities against Iran unless Congress authorises the use of force. Republicans Thomas Massie, who introduced it, Warren Davidson, Brian Fitzpatrick and Nancy Mace joined the Democrats.\n\nIt was the fourth time the House had passed such a resolution since the US and Israel launched the war on February 28. The measure sets no deadline for withdrawal, has no enforcement mechanism and does not cut war funding; Al Jazeera said its immediate effect is likely limited. A similar resolution passed both chambers in June, but operations continued.\n\nThe White House said the resolution would create \"immediate, material risks to US forces and missions\". Republicans lost both chambers in the November midterms, and Democrats take over when the new Congress meets on January 3."
+   },
+   "relevance": 0.75,
+   "reason": "Congressional pressure on the Iran war",
+   "tags": [
+    "iran",
+    "united-states",
+    "congress"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+    }
+   ]
+  },
+  {
+   "id": "asia-stocks-plunge-ai-rates",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Markets",
+   "title": "Asian Stocks Plunge on AI and Interest Rate Fears",
+   "body": {
+    "short": "Stock markets in Taiwan and South Korea fell more than 5% on Friday after the Fed's rate rise and doubts about the AI boom, following Wall Street's losses.",
+    "medium": "Asian stock markets fell sharply on Friday. South Korea's Kospi lost 5.4%, Taiwan's Taiex 5.3% and Japan's Nikkei 225 3.8%; SK Hynix dropped 8.1% and TSMC 4.7%.\n\nThe sell-off followed falls of about 3% on Wall Street, after the Federal Reserve raised rates to 4–4.25% and signalled more hikes, and amid doubts over the AI boom.",
+    "long": "Asian stock markets fell sharply on Friday. South Korea's Kospi lost 5.4%, Taiwan's Taiex 5.3%, Japan's Nikkei 225 3.8% and Australia's ASX 200 2.4%. Chipmakers led the falls: SK Hynix dropped 8.1%, Samsung Electronics 5.9% and TSMC 4.7%. The yen, won and peso weakened against the dollar.\n\nOn Thursday the S&P 500 fell 2.9% and the Nasdaq 3%. Al Jazeera cited the Federal Reserve's rise to 4–4.25%, with at least two more hikes projected, doubts about a possible AI stock bubble, and expected tighter regulation.\n\n\"Sentiment remains fragile at present,\" said Khoon Goh of ANZ, adding that bargain hunting could emerge if fundamentals hold."
+   },
+   "relevance": 0.6,
+   "reason": "Broad market sell-off",
+   "tags": [
+    "markets",
+    "ai",
+    "interest-rates"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+    }
+   ]
+  },
+  {
+   "id": "colombia-strike-farc-dissidents",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Colombia",
+   "title": "Colombia Says Strike Killed 20 FARC Dissidents in Antioquia",
+   "body": {
+    "short": "President Abelardo De La Espriella said a strike he authorised killed 20 FARC dissidents at a camp north of Medellín, the twelfth such operation since August.",
+    "medium": "Colombian President Abelardo De La Espriella said a strike he personally authorised on Thursday killed 20 members of a FARC dissident faction at a camp in the mountains of Antioquia, north of Medellín. Two people were captured, two surrendered and 25 rifles were seized.\n\nLocal reports said the camp was run by the Clan del Golfo. It was the twelfth such operation since he took office in August.",
+    "long": "Colombian President Abelardo De La Espriella said a strike he personally authorised on Thursday killed 20 members of a FARC dissident faction at a camp in the mountains of Antioquia, north of Medellín. Two people were captured, two surrendered and 25 rifles were seized, and more than 500 displaced farmers have since returned home.\n\nLocal reports said the camp was run by the Clan del Golfo, Colombia's largest drug-trafficking group; the president said the two groups worked together. It was the twelfth such operation since he took office in August, and he promised the \"full force\" of the state against the FARC, the ELN and drug gangs."
+   },
+   "relevance": 0.45,
+   "reason": "Latin American security",
+   "tags": [
+    "colombia",
+    "farc"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike"
+    }
+   ]
+  },
+  {
+   "id": "pope-abuse-consecrated-life",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope to Abuse Victims in Consecrated Life: \"You Are Not Alone\"",
+   "body": {
+    "short": "Pope Leo XIV told a meeting on preventing abuse in consecrated life that reporting abuse is not betrayal and that grace does not excuse neglecting safeguards.",
+    "medium": "Pope Leo XIV addressed about 350 participants at the second annual meeting on preventing abuse in consecrated life, hosted by the Pontifical Commission for the Protection of Minors. \"Those who love keep watch,\" he said, calling vigilance an act of charity.\n\nTo victims who met a \"closed door\" he said: \"You are not alone.\" Reporting abuse, he said, is not a betrayal.",
+    "long": "Pope Leo XIV addressed about 350 consecrated persons, bishops and experts at the second annual meeting on preventing abuse in consecrated life, hosted by the Pontifical Commission for the Protection of Minors. \"Those who love keep watch,\" he said, describing vigilance as an expression of charity.\n\nHe said grace does not excuse neglecting procedures, oversight and competence, and called sexual abuse, abuse of conscience and abuse of power \"interconnected realities\". To victims who met a \"closed door\" he said: \"You are not alone\", adding that reporting abuse is not a betrayal.\n\nHe asked superiors to repair harm and avoid decisions driven by fear, and said cooperating with civil authorities, including reporting accusations, is a requirement of justice when needed to protect people, especially minors."
+   },
+   "relevance": 0.6,
+   "reason": "Pope's teaching on safeguarding",
+   "tags": [
+    "pope",
+    "vatican",
+    "safeguarding"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life.html"
+    }
+   ]
+  },
+  {
+   "id": "vatican-merit-pay-halved",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope Halves Wait for Vatican Employees' Merit Pay Rises",
+   "body": {
+    "short": "A rescript by Pope Leo XIV lets Vatican employees qualify for a merit pay class every five years instead of ten. Awards remain discretionary.",
+    "medium": "A rescript by Pope Leo XIV, dated November 23 and made public on December 11, halves the waiting time for Vatican employees' merit pay classes, from one every ten years under Benedict XVI's 2007 rule to one every five years of service.\n\nAwards are not automatic: superiors assess dedication, professionalism and conduct each year.",
+    "long": "A rescript by Pope Leo XIV, dated November 23 and made public on December 11, halves the waiting time for Vatican employees' horizontal merit classes, pay rises within the same functional level. Under Benedict XVI's 2007 rescript, one increment came every ten years; now one may come every five years of service.\n\nThe council of the Labour Office of the Apostolic See voted unanimously for the change in July. Awards are not automatic: superiors make a discretionary yearly assessment of dedication, professionalism, performance and conduct."
+   },
+   "relevance": 0.3,
+   "reason": "Vatican governance",
+   "tags": [
+    "vatican",
+    "pope"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-rescript-vatican-employees-horizontal-levels.html"
+    }
+   ]
+  },
+  {
+   "id": "iea-trims-2027-oil-glut",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "IEA Cuts 2027 Oil Surplus Forecast to 2.5 Million Barrels a Day",
+   "body": {
+    "short": "The IEA now expects a 2027 oil surplus of about 2.5 million barrels a day, down from 3.8 million, as Middle East attacks cut supply.",
+    "medium": "The International Energy Agency cut its forecast for the 2027 oil surplus to about 2.5 million barrels a day, from 3.8 million. Global supply fell 2.3 million barrels a day in November to 103.1 million, with Gulf exports 28% below pre-war levels.\n\nThe IEA blamed attacks on energy infrastructure in the Middle East and Russia.",
+    "long": "The International Energy Agency cut its forecast for the 2027 oil surplus to about 2.5 million barrels a day, from the 3.8 million it expected before, adopting a \"more cautious outlook for supply\". It still sees a surplus in the fourth quarter and in 2027, but said refilling stocks and new emergency reserves will absorb much of it.\n\nGlobal supply fell 2.3 million barrels a day in November to 103.1 million, reversing most of October's rise. Gulf exports fell by nearly 1 million barrels a day to 17.8 million, 28% below pre-war levels. The IEA blamed attacks on energy infrastructure in the Middle East and Russia.\n\nOther forecasts differ: Rystad Energy sees a 2027 surplus of up to 5 million barrels a day, Goldman Sachs about 2 million."
+   },
+   "relevance": 0.65,
+   "reason": "Oil supply outlook",
+   "tags": [
+    "oil",
+    "iea",
+    "opec"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Tempers-Forecast-of-2027-Oil-Glut-as-Supply-Dips.html"
+    }
+   ]
+  },
+  {
+   "id": "sinopec-china-peak-oil",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "China",
+   "title": "Sinopec Says China's Oil Demand Peaked in 2025",
+   "body": {
+    "short": "Sinopec's research arm says China's oil demand peaked in 2025 and will fall a record 8% this year, as the Iran war's high prices sped the shift to electric cars.",
+    "medium": "Sinopec's research institute says China's oil demand peaked in 2025. \"This year we are fairly certain that it already peaked,\" said deputy general manager Wang Pei.\n\nConsumption is projected to fall a record 8% in 2026, with gasoline down 9.8% and diesel down 11.9%, before a slight rise to 720 million tons in 2027.",
+    "long": "Sinopec's Economics and Development Research Institute says China's oil demand peaked in 2025. \"This year we are fairly certain that it already peaked in 2025,\" said deputy general manager Wang Pei.\n\nConsumption is projected to fall a record 8% in 2026, with gasoline down 9.8% and diesel down 11.9%; jet fuel is the only transport fuel expected to grow, by 1.3%. Demand should recover slightly to 720 million tons in 2027, from 716 million, without returning to the peak.\n\nHigh prices from the Iran war sped the shift to electric vehicles. \"Every crisis accelerates the decline in oil demand,\" Wang said."
+   },
+   "relevance": 0.55,
+   "reason": "Structural change in the largest oil importer",
+   "tags": [
+    "oil",
+    "china"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "today_summary": {
+  "headline": "Pizza night at the centre",
+  "steps": [
+   {
+    "time": "09:45",
+    "text": "Prepare the circle for the sr boys"
+   },
+   {
+    "time": "13:00",
+    "text": "Pack the pizza gear; leave for the centre at 13:30"
+   },
+   {
+    "time": "15:00",
+    "text": "Preceptoria with Rafael, then the circle and cfi"
+   },
+   {
+    "text": "Review the preceptoria and record the notes"
+   },
+   {
+    "time": "18:00",
+    "text": "Light the stone oven; mise en place at 18:15"
+   },
+   {
+    "time": "19:15",
+    "text": "Test pizza, bake and serve; clean up at 20:30"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[F] Nossa Senhora de Guadalupe",
+   "start": "2026-12-12",
+   "all_day": true,
+   "title_en": "Our Lady of Guadalupe"
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "B - N. Sra. de Guadalupe",
+   "start": "2026-12-12",
+   "all_day": true,
+   "title_en": "Our Lady of Guadalupe"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "Terceiro Domingo do Advento",
+   "start": "2026-12-13",
+   "all_day": true,
+   "title_en": "Third Sunday of Advent"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[M] S. Luzia (omitida)",
+   "start": "2026-12-13",
+   "all_day": true,
+   "title_en": "Saint Lucy"
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "México",
+   "start": "2026-12-12",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Lucas Paiva Ribeiro",
+   "start": "2026-12-12",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Pedido de Admissão: Diego Silva",
+   "start": "2026-12-12",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Danilo Pereira",
+   "start": "2026-12-13",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Ordenação Presbiterial: Papa Francisco",
+   "start": "2026-12-13",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Danilo Marinho",
+   "start": "2026-12-13",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Otávio Lemos",
+   "start": "2026-12-13",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-12T06:00:00-03:00",
+   "end": "2026-12-12T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-12T06:45:00-03:00",
+   "end": "2026-12-12T08:30:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro + ☕",
+   "start": "2026-12-12T08:30:00-03:00",
+   "end": "2026-12-12T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preparar círculo",
+   "start": "2026-12-12T09:45:00-03:00",
+   "end": "2026-12-12T11:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Organizar a casa",
+   "start": "2026-12-12T11:15:00-03:00",
+   "end": "2026-12-12T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-12T11:45:00-03:00",
+   "end": "2026-12-12T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço + louça",
+   "start": "2026-12-12T12:15:00-03:00",
+   "end": "2026-12-12T13:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Empacotar e levar tudo para o centro",
+   "start": "2026-12-12T13:00:00-03:00",
+   "end": "2026-12-12T13:30:00-03:00",
+   "note": "Saída de casa às 13h30. Ao chegar ao centro, TUDO direto para a geladeira."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-12T13:15:00-03:00",
+   "end": "2026-12-12T13:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preceptoria: Rafael ~ Diego",
+   "start": "2026-12-12T15:00:00-03:00",
+   "end": "2026-12-12T15:30:00-03:00",
+   "location": "Centro Cultural Esplanada"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Círculo",
+   "start": "2026-12-12T15:30:00-03:00",
+   "end": "2026-12-12T16:15:00-03:00",
+   "location": "Centro Cultural Esplanada"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Cfi",
+   "start": "2026-12-12T16:15:00-03:00",
+   "end": "2026-12-12T16:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Meditação",
+   "start": "2026-12-12T17:30:00-03:00",
+   "end": "2026-12-12T18:00:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Ligar o forno de lastro",
+   "start": "2026-12-12T18:00:00-03:00",
+   "end": "2026-12-12T18:15:00-03:00",
+   "note": "Ligue o forno para ~400 °C. O lastro precisa de pelo menos 1 h para aquecer."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Mise en place e estação",
+   "start": "2026-12-12T18:15:00-03:00",
+   "end": "2026-12-12T19:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Bênção",
+   "start": "2026-12-12T19:00:00-03:00",
+   "end": "2026-12-12T19:15:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Assar e servir",
+   "start": "2026-12-12T19:15:00-03:00",
+   "end": "2026-12-12T20:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Pizza teste (margherita)",
+   "start": "2026-12-12T19:15:00-03:00",
+   "end": "2026-12-12T19:25:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🍕 Forno e louça final",
+   "start": "2026-12-12T20:30:00-03:00",
+   "end": "2026-12-12T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-12T21:00:00-03:00",
+   "end": "2026-12-12T21:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-13T05:55:00-03:00",
+   "end": "2026-12-13T06:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-13T06:35:00-03:00",
+   "end": "2026-12-13T07:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lixo + Uber para o centro",
+   "start": "2026-12-13T07:15:00-03:00",
+   "end": "2026-12-13T07:30:00-03:00",
+   "prep": "Early start: Uber to the centre at 07:15 for the reco-sm"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Reco-sm",
+   "start": "2026-12-13T07:30:00-03:00",
+   "end": "2026-12-13T15:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras",
+   "start": "2026-12-13T10:00:00-03:00",
+   "end": "2026-12-13T10:15:00-03:00",
+   "routine": true,
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min), durante o recolhimento."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trocar roupa de cama + lavar roupa + louça",
+   "start": "2026-12-13T15:00:00-03:00",
+   "end": "2026-12-13T15:20:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Bouldering",
+   "start": "2026-12-13T15:30:00-03:00",
+   "end": "2026-12-13T17:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-13T18:05:00-03:00",
+   "end": "2026-12-13T18:20:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-13T18:35:00-03:00",
+   "end": "2026-12-13T18:55:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-13T19:05:00-03:00",
+   "end": "2026-12-13T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-13T19:30:00-03:00",
+   "end": "2026-12-13T19:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Reset",
+   "start": "2026-12-13T19:45:00-03:00",
+   "end": "2026-12-13T20:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Revisão semanal",
+   "start": "2026-12-13T20:00:00-03:00",
+   "end": "2026-12-13T20:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-13T20:30:00-03:00",
+   "end": "2026-12-13T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-13T21:00:00-03:00",
+   "end": "2026-12-13T21:30:00-03:00"
+  }
+ ]
+}

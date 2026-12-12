@@ -1,0 +1,170 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-12T06:46:49.776915Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "10 out of the routine today, starting 09:45 with Preparar círculo."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "09:45",
+            "end": "11:15",
+            "title": "Preparar círculo",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "13:00",
+            "end": "13:30",
+            "title": "🍕 Empacotar e levar tudo para o centro",
+            "note": "Saída de casa às 13h30. Ao chegar ao centro, TUDO direto para a geladeira.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:30",
+            "title": "Preceptoria: Rafael ~ Diego",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:30",
+            "end": "16:15",
+            "title": "Círculo",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:15",
+            "end": "16:45",
+            "title": "Cfi",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:00",
+            "end": "18:15",
+            "title": "🍕 Ligar o forno de lastro",
+            "note": "Ligue o forno para ~400 °C. O lastro precisa de pelo menos 1 h para aquecer.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:15",
+            "end": "19:05",
+            "title": "🍕 Mise en place e estação",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:15",
+            "end": "20:30",
+            "title": "🍕 Assar e servir",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:15",
+            "end": "19:25",
+            "title": "🍕 Pizza teste (margherita)",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:30",
+            "end": "21:00",
+            "title": "🍕 Forno e louça final",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "07:15",
+            "end": "07:30",
+            "title": "Lixo + Uber para o centro",
+            "note": null,
+            "prep": "Early start: Uber to the centre at 07:15 for the reco-sm",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "México"
+        ],
+        "birthdays": [
+          "Aniversário de Lucas Paiva Ribeiro",
+          "Pedido de Admissão: Diego Silva"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Danilo Pereira",
+          "Ordenação Presbiterial: Papa Francisco",
+          "Aniversário de Danilo Marinho",
+          "Aniversário de Otávio Lemos"
+        ],
+        "hidden_routine": 10,
+        "summary": null,
+        "plan": {
+          "headline": "Pizza night at the centre",
+          "steps": [
+            {
+              "time": "09:45",
+              "text": "Prepare the circle for the sr boys"
+            },
+            {
+              "time": "13:00",
+              "text": "Pack the pizza gear; leave for the centre at 13:30"
+            },
+            {
+              "time": "15:00",
+              "text": "Preceptoria with Rafael, then the circle and cfi"
+            },
+            {
+              "time": null,
+              "text": "Review the preceptoria and record the notes"
+            },
+            {
+              "time": "18:00",
+              "text": "Light the stone oven; mise en place at 18:15"
+            },
+            {
+              "time": "19:15",
+              "text": "Test pizza, bake and serve; clean up at 20:30"
+            }
+          ]
+        },
+        "observances": [
+          "Our Lady of Guadalupe"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Our Lady of Guadalupe (feast)",
+    "liturgical_notes": [
+      "Our Lady of Guadalupe"
+    ]
+  }
+}

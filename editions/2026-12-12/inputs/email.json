@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-12T06:46:56.875706Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from Comgás."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Comgás",
+            "subject": "Comunicado importante sobre o débito automático da sua conta de gás",
+            "action": "Check how to keep paying the gas bill once automatic debit changes in January 2027",
+            "due": null,
+            "priority": "normal",
+            "received": "Fri 12:13"
+          }
+        ],
+        "others": 28
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

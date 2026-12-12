@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-12T06:46:50.467676Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-3",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Gravidade. — Deixa esses meneios e trejeitos de mulherzinha ou de moleque. — Que o teu porte exterior seja o reflexo da paz e da ordem do teu espírito."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 3,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

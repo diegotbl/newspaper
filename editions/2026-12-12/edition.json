@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-12",
+  "number": 7,
+  "built_at": "2026-12-12T06:48:54.302425+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-12/nuntius-aurorae-2026-12-12.pdf",
+  "sha256": "0628e760f7a8431baab8848167572e903fc4bef709252244221c0da01596786b",
+  "stories": [
+    {
+      "id": "eisenkot-ousts-netanyahu",
+      "key": "https-www-aljazeera-com-news-2026-12-11-world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+      "title": "Eisenkot Takes Office as Israel's Prime Minister, Ending Netanyahu's Term",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "israel",
+        "netanyahu",
+        "eisenkot"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+    },
+    {
+      "id": "house-votes-end-iran-war",
+      "key": "https-www-aljazeera-com-news-2026-12-11-us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+      "title": "House Votes 213–208 to End US War on Iran",
+      "code": "6",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "united-states",
+        "congress"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+    },
+    {
+      "id": "iea-trims-2027-oil-glut",
+      "key": "https-oilprice-com-latest-energy-news-world-news-iea-tempers-forecast-of-2027-oil-glut-as-supply-dips-html",
+      "title": "IEA Cuts 2027 Oil Surplus Forecast to 2.5 Million Barrels a Day",
+      "code": "7",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iea",
+        "opec"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Tempers-Forecast-of-2027-Oil-Glut-as-Supply-Dips.html"
+    },
+    {
+      "id": "asia-stocks-plunge-ai-rates",
+      "key": "https-www-aljazeera-com-economy-2026-12-11-asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+      "title": "Asian Stocks Plunge on AI and Interest Rate Fears",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "markets",
+        "ai",
+        "interest-rates"
+      ],
+      "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+    },
+    {
+      "id": "pope-abuse-consecrated-life",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life-html",
+      "title": "Pope to Abuse Victims in Consecrated Life: \"You Are Not Alone\"",
+      "code": "4",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "vatican",
+        "safeguarding"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life.html"
+    },
+    {
+      "id": "sinopec-china-peak-oil",
+      "key": "https-oilprice-com-latest-energy-news-world-news-china-is-past-peak-oil-demand-top-refiner-sinopec-says-html",
+      "title": "Sinopec Says China's Oil Demand Peaked in 2025",
+      "code": "8",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "china"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html"
+    },
+    {
+      "id": "colombia-strike-farc-dissidents",
+      "key": "https-www-aljazeera-com-news-2026-12-11-colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike",
+      "title": "Colombia Says Strike Killed 20 FARC Dissidents in Antioquia",
+      "code": "3",
+      "topic": "world",
+      "tags": [
+        "colombia",
+        "farc"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike"
+    },
+    {
+      "id": "vatican-merit-pay-halved",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-rescript-vatican-employees-horizontal-levels-html",
+      "title": "Pope Halves Wait for Vatican Employees' Merit Pay Rises",
+      "code": "5",
+      "topic": "church",
+      "tags": [
+        "vatican",
+        "pope"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-rescript-vatican-employees-horizontal-levels.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 3,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Lead: change of government in Israel (the Knesset vote was previewed on Dec 10; this is the outcome).",
+    "Hormuz tanker claims left out: dates and details could not be confirmed from a fetched article.",
+    "Church: two Vatican News items from Dec 11.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 7 — Saturday, Dec 12, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "eisenkot-ousts-netanyahu",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "asia-stocks-plunge-ai-rates",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "colombia-strike-farc-dissidents",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pope-abuse-consecrated-life",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "vatican-merit-pay-halved",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "house-votes-end-iran-war",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "iea-trims-2027-oil-glut",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "sinopec-china-peak-oil",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-3",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.607561086133772,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

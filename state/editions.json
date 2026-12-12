@@ -84,5 +84,20 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "number": 7,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]
