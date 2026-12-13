@@ -1,0 +1,93 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-13T06:46:54.877217Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "3 out of the routine today, starting 07:15 with Lixo + Uber para o centro."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "07:15",
+            "end": "07:30",
+            "title": "Lixo + Uber para o centro",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "07:30",
+            "end": "15:00",
+            "title": "Reco-sm",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:30",
+            "end": "17:15",
+            "title": "Bouldering",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "17:30",
+            "end": "18:00",
+            "title": "Preceptoria: Antonio ~ Diego",
+            "note": null,
+            "prep": "Prepare the preceptoria agenda for Antonio",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [
+          "Aniversário de Danilo Pereira",
+          "Ordenação Presbiterial: Papa Francisco",
+          "Aniversário de Danilo Marinho",
+          "Aniversário de Otávio Lemos"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [],
+        "hidden_routine": 12,
+        "summary": null,
+        "plan": {
+          "headline": "Recollection day at the centre",
+          "steps": [
+            {
+              "time": "07:15",
+              "text": "Take out the trash and Uber to the centre"
+            },
+            {
+              "time": "07:30",
+              "text": "Monthly reco-sm until 15:00"
+            },
+            {
+              "time": "15:30",
+              "text": "Bouldering until 17:15"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Third Sunday of Advent",
+    "liturgical_notes": []
+  }
+}

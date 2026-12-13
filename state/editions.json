@@ -99,5 +99,20 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "number": 8,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote",
+      "weather",
+      "weight"
+    ]
   }
 ]

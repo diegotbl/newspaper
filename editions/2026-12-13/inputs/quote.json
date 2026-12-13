@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-13T06:46:55.587508Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-4",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Não digas: “Eu sou assim..., são coisas do meu caráter”. São coisas da tua falta de caráter. Sê homem — “esto vir”."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 4,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

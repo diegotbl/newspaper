@@ -1,0 +1,308 @@
+{
+  "module": "weather",
+  "generated_at": "2026-12-13T06:46:55.096763Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "weather",
+      "module": "weather",
+      "kind": "weather",
+      "title": "Weather in São José dos Campos",
+      "body": {
+        "short": "Thunderstorm, 21°–30°"
+      },
+      "data": {
+        "city": "São José dos Campos",
+        "hourly": [
+          {
+            "time": "05:00",
+            "date": "2026-12-13",
+            "temp": 21,
+            "precip": 9,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "06:00",
+            "date": "2026-12-13",
+            "temp": 22,
+            "precip": 14,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "07:00",
+            "date": "2026-12-13",
+            "temp": 22,
+            "precip": 20,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "08:00",
+            "date": "2026-12-13",
+            "temp": 23,
+            "precip": 28,
+            "condition": "Light drizzle",
+            "icon": "drizzle"
+          },
+          {
+            "time": "09:00",
+            "date": "2026-12-13",
+            "temp": 23,
+            "precip": 31,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "10:00",
+            "date": "2026-12-13",
+            "temp": 25,
+            "precip": 26,
+            "condition": "Light drizzle",
+            "icon": "drizzle"
+          },
+          {
+            "time": "11:00",
+            "date": "2026-12-13",
+            "temp": 26,
+            "precip": 17,
+            "condition": "Light drizzle",
+            "icon": "drizzle"
+          },
+          {
+            "time": "12:00",
+            "date": "2026-12-13",
+            "temp": 28,
+            "precip": 16,
+            "condition": "Light drizzle",
+            "icon": "drizzle"
+          },
+          {
+            "time": "13:00",
+            "date": "2026-12-13",
+            "temp": 29,
+            "precip": 29,
+            "condition": "Light drizzle",
+            "icon": "drizzle"
+          },
+          {
+            "time": "14:00",
+            "date": "2026-12-13",
+            "temp": 29,
+            "precip": 49,
+            "condition": "Thunderstorm",
+            "icon": "storm"
+          },
+          {
+            "time": "15:00",
+            "date": "2026-12-13",
+            "temp": 24,
+            "precip": 65,
+            "condition": "Thunderstorm",
+            "icon": "storm"
+          },
+          {
+            "time": "16:00",
+            "date": "2026-12-13",
+            "temp": 25,
+            "precip": 77,
+            "condition": "Heavy drizzle",
+            "icon": "drizzle"
+          },
+          {
+            "time": "17:00",
+            "date": "2026-12-13",
+            "temp": 26,
+            "precip": 85,
+            "condition": "Light drizzle",
+            "icon": "drizzle"
+          },
+          {
+            "time": "18:00",
+            "date": "2026-12-13",
+            "temp": 25,
+            "precip": 84,
+            "condition": "Light drizzle",
+            "icon": "drizzle"
+          },
+          {
+            "time": "19:00",
+            "date": "2026-12-13",
+            "temp": 24,
+            "precip": 66,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "20:00",
+            "date": "2026-12-13",
+            "temp": 23,
+            "precip": 38,
+            "condition": "Partly cloudy",
+            "icon": "partly-night"
+          },
+          {
+            "time": "21:00",
+            "date": "2026-12-13",
+            "temp": 23,
+            "precip": 16,
+            "condition": "Clear",
+            "icon": "moon"
+          },
+          {
+            "time": "22:00",
+            "date": "2026-12-13",
+            "temp": 22,
+            "precip": 6,
+            "condition": "Clear",
+            "icon": "moon"
+          },
+          {
+            "time": "23:00",
+            "date": "2026-12-13",
+            "temp": 22,
+            "precip": 2,
+            "condition": "Clear",
+            "icon": "moon"
+          },
+          {
+            "time": "05:00",
+            "date": "2026-12-14",
+            "temp": 20,
+            "precip": 0,
+            "condition": "Fog",
+            "icon": "fog"
+          },
+          {
+            "time": "06:00",
+            "date": "2026-12-14",
+            "temp": 21,
+            "precip": 0,
+            "condition": "Fog",
+            "icon": "fog"
+          },
+          {
+            "time": "07:00",
+            "date": "2026-12-14",
+            "temp": 21,
+            "precip": 0,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "08:00",
+            "date": "2026-12-14",
+            "temp": 22,
+            "precip": 0,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "09:00",
+            "date": "2026-12-14",
+            "temp": 24,
+            "precip": 0,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "10:00",
+            "date": "2026-12-14",
+            "temp": 25,
+            "precip": 0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-12-13",
+            "weekday": "Sun",
+            "tmin": 21,
+            "tmax": 30,
+            "precip": 85,
+            "condition": "Thunderstorm",
+            "icon": "storm",
+            "sunrise": "2026-12-13T05:11",
+            "sunset": "2026-12-13T18:44"
+          },
+          {
+            "date": "2026-12-14",
+            "weekday": "Mon",
+            "tmin": 20,
+            "tmax": 32,
+            "precip": 23,
+            "condition": "Light drizzle",
+            "icon": "drizzle",
+            "sunrise": "2026-12-14T05:11",
+            "sunset": "2026-12-14T18:44"
+          },
+          {
+            "date": "2026-12-15",
+            "weekday": "Tue",
+            "tmin": 21,
+            "tmax": 31,
+            "precip": 67,
+            "condition": "Thunderstorm",
+            "icon": "storm",
+            "sunrise": "2026-12-15T05:12",
+            "sunset": "2026-12-15T18:45"
+          },
+          {
+            "date": "2026-12-16",
+            "weekday": "Wed",
+            "tmin": 21,
+            "tmax": 30,
+            "precip": 96,
+            "condition": "Thunderstorm, hail",
+            "icon": "storm",
+            "sunrise": "2026-12-16T05:12",
+            "sunset": "2026-12-16T18:45"
+          },
+          {
+            "date": "2026-12-17",
+            "weekday": "Thu",
+            "tmin": 20,
+            "tmax": 25,
+            "precip": 80,
+            "condition": "Drizzle",
+            "icon": "drizzle",
+            "sunrise": "2026-12-17T05:13",
+            "sunset": "2026-12-17T18:46"
+          },
+          {
+            "date": "2026-12-18",
+            "weekday": "Fri",
+            "tmin": 20,
+            "tmax": 29,
+            "precip": 67,
+            "condition": "Light drizzle",
+            "icon": "drizzle",
+            "sunrise": "2026-12-18T05:13",
+            "sunset": "2026-12-18T18:47"
+          },
+          {
+            "date": "2026-12-19",
+            "weekday": "Sat",
+            "tmin": 19,
+            "tmax": 31,
+            "precip": 55,
+            "condition": "Light drizzle",
+            "icon": "drizzle",
+            "sunrise": "2026-12-19T05:13",
+            "sunset": "2026-12-19T18:47"
+          }
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

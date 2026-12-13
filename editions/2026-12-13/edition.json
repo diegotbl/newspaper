@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-13",
+  "number": 8,
+  "built_at": "2026-12-13T06:49:27.111244+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-13/nuntius-aurorae-2026-12-13.pdf",
+  "sha256": "3feedcc85e3dbd34e6e3e9a733c697b676a7f4512f6aaba0271f84498b593535",
+  "stories": [
+    {
+      "id": "zaporizhzhia-bus-strikes-putin-holiday-truce",
+      "key": "https-www-malaymail-com-news-world-2026-12-12-russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce-246892",
+      "title": "Russian Strikes on Buses Kill 25 as Putin Proposes Holiday Truces",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "ukraine",
+        "russia",
+        "ceasefire"
+      ],
+      "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    },
+    {
+      "id": "aden-coastguard-drone-attack-taiz-fighting",
+      "key": "https-www-aljazeera-com-news-2026-12-12-four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+      "title": "Drone Attack Kills Four at Aden Coastguard HQ as Houthis Press on Taiz",
+      "code": "4",
+      "topic": "geopolitics",
+      "tags": [
+        "yemen",
+        "houthis",
+        "saudi-arabia"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities"
+    },
+    {
+      "id": "brent-falls-seven-percent-lowest-since-august",
+      "key": "https-oilprice-com-energy-energy-general-oil-prices-slide-7-as-peace-hopes-outrun-gulf-risks-html",
+      "title": "Brent Falls Nearly 7% to Lowest Since August",
+      "code": "5",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "brent",
+        "iran"
+      ],
+      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+    },
+    {
+      "id": "pope-italian-clergy-good-news-generation",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-italian-clergy-how-communicate-good-news-this-generation-html",
+      "title": "Pope Tells Italian Clergy to Bring the Gospel to a Hard Age for Faith",
+      "code": "2",
+      "topic": "church",
+      "tags": [
+        "pope-leo",
+        "vatican",
+        "vocations"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-italian-clergy-how-communicate-good-news-this-generation.html"
+    },
+    {
+      "id": "somalia-military-helicopter-crash-baidoa",
+      "key": "https-www-aljazeera-com-news-2026-12-12-somali-military-helicopter-crash-kills-13",
+      "title": "Military Helicopter Crash Near Baidoa Kills All 13 on Board",
+      "code": "3",
+      "topic": "world",
+      "tags": [
+        "somalia",
+        "uganda",
+        "al-shabaab"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+    },
+    {
+      "id": "us-sanctions-iran-oil-network-baranskyi",
+      "key": "https-oilprice-com-energy-crude-oil-irans-oil-trade-faces-a-fresh-wave-of-us-sanctions-html",
+      "title": "US Sanctions 32 People and Firms Over Iranian Oil Shipments",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "iran",
+        "oil",
+        "sanctions"
+      ],
+      "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "news",
+    "quote",
+    "weather",
+    "weight"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 4,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Lead: Zaporizhzhia bus strikes and Putin's holiday ceasefire offer.",
+    "Oil: Friday's 7% fall is new; IEA cut and Sinopec peak already printed.",
+    "Source front pages were stored copies from Dec 12; nothing dated Dec 13 was available.",
+    "email: nothing for the reader today, omitted (omit_when_empty)",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 8 — Sunday, Dec 13, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "zaporizhzhia-bus-strikes-putin-holiday-truce",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pope-italian-clergy-good-news-generation",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "somalia-military-helicopter-crash-baidoa",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "aden-coastguard-drone-attack-taiz-fighting",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "brent-falls-seven-percent-lowest-since-august",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "us-sanctions-iran-oil-network-baranskyi",
+                    "size": "long",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "weight",
+              "id": "weight",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-4",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 3.7885980004605226,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

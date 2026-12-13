@@ -716,5 +716,89 @@
       "pope"
     ],
     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-rescript-vatican-employees-horizontal-levels.html"
+  },
+  {
+    "date": "2026-12-13",
+    "id": "zaporizhzhia-bus-strikes-putin-holiday-truce",
+    "key": "https-www-malaymail-com-news-world-2026-12-12-russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce-246892",
+    "title": "Russian Strikes on Buses Kill 25 as Putin Proposes Holiday Truces",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "russia",
+      "ceasefire"
+    ],
+    "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+  },
+  {
+    "date": "2026-12-13",
+    "id": "aden-coastguard-drone-attack-taiz-fighting",
+    "key": "https-www-aljazeera-com-news-2026-12-12-four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities",
+    "title": "Drone Attack Kills Four at Aden Coastguard HQ as Houthis Press on Taiz",
+    "code": "4",
+    "topic": "geopolitics",
+    "tags": [
+      "yemen",
+      "houthis",
+      "saudi-arabia"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities"
+  },
+  {
+    "date": "2026-12-13",
+    "id": "brent-falls-seven-percent-lowest-since-august",
+    "key": "https-oilprice-com-energy-energy-general-oil-prices-slide-7-as-peace-hopes-outrun-gulf-risks-html",
+    "title": "Brent Falls Nearly 7% to Lowest Since August",
+    "code": "5",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "brent",
+      "iran"
+    ],
+    "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+  },
+  {
+    "date": "2026-12-13",
+    "id": "pope-italian-clergy-good-news-generation",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-italian-clergy-how-communicate-good-news-this-generation-html",
+    "title": "Pope Tells Italian Clergy to Bring the Gospel to a Hard Age for Faith",
+    "code": "2",
+    "topic": "church",
+    "tags": [
+      "pope-leo",
+      "vatican",
+      "vocations"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-italian-clergy-how-communicate-good-news-this-generation.html"
+  },
+  {
+    "date": "2026-12-13",
+    "id": "somalia-military-helicopter-crash-baidoa",
+    "key": "https-www-aljazeera-com-news-2026-12-12-somali-military-helicopter-crash-kills-13",
+    "title": "Military Helicopter Crash Near Baidoa Kills All 13 on Board",
+    "code": "3",
+    "topic": "world",
+    "tags": [
+      "somalia",
+      "uganda",
+      "al-shabaab"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+  },
+  {
+    "date": "2026-12-13",
+    "id": "us-sanctions-iran-oil-network-baranskyi",
+    "key": "https-oilprice-com-energy-crude-oil-irans-oil-trade-faces-a-fresh-wave-of-us-sanctions-html",
+    "title": "US Sanctions 32 People and Firms Over Iranian Oil Shipments",
+    "code": "6",
+    "topic": "commodities",
+    "tags": [
+      "iran",
+      "oil",
+      "sanctions"
+    ],
+    "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html"
   }
 ]

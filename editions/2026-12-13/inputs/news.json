@@ -1,0 +1,168 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-13T06:49:26.496887+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "module": "news",
+   "kind": "story",
+   "id": "zaporizhzhia-bus-strikes-putin-holiday-truce",
+   "topic": "geopolitics",
+   "kicker": "Ukraine",
+   "title": "Russian Strikes on Buses Kill 25 as Putin Proposes Holiday Truces",
+   "deck": "The Kremlin offered ceasefires over New Year and Orthodox Christmas; Kyiv said it backs a pause and named its own dates.",
+   "body": {
+    "short": "Russian strikes on two buses in Zaporizhzhia killed at least 25 people on Friday, Ukrainian officials said, the same day the Kremlin said Vladimir Putin had proposed ceasefires over New Year and Orthodox Christmas.",
+    "medium": "Russian strikes on two buses in Zaporizhzhia killed at least 25 people on Friday, according to Ukrainian officials. Governor Mykhailo Semikin said five died on a minibus and 20 on a city bus hit hours later. President Volodymyr Zelensky called the second strike \"deliberate.\"\n\nThe Kremlin said Putin had proposed two ceasefires along the whole front: December 31 to January 2, and January 6 to 8. Aide Yuri Ushakov said Donald Trump \"immediately supported\" it. Zelensky said Ukraine backs a holiday ceasefire, with dates still under discussion.",
+    "long": "Russian strikes on two buses in Zaporizhzhia killed at least 25 people on Friday, according to Ukrainian officials. Regional governor Mykhailo Semikin said five people died when a minibus was hit and 20 more when a city bus was struck hours later at a separate location. President Volodymyr Zelensky called the city bus strike \"absolutely insane\" and \"deliberate.\"\n\nEarlier in the day a suspected car bombing in Kyiv killed four people, among them Brigadier General Sergiy Sirchenko. The SBU security service called it a terrorist attack and blamed Russia.\n\nThe Kremlin said Vladimir Putin had proposed two ceasefires \"along the entire line of combat contact\": from December 31 to January 2 for the New Year, and from January 6 to 8 for Orthodox Christmas. Aide Yuri Ushakov said Donald Trump \"immediately supported\" the idea. Zelensky said Ukraine supports a Christmas and New Year ceasefire, with December 24-26, December 31-January 2 and January 6-8 under discussion. The report did not say which dates were agreed.\n\nTrump said the two sides had agreed to swap 3,404 prisoners of war; Ushakov said the exchange was tentatively set for December 15-16. At his year-end news conference, Putin said his troops would press on to take the rest of eastern Ukraine."
+   },
+   "relevance": 0.92,
+   "reason": "Deadliest strike in weeks and the first concrete ceasefire offer of the winter",
+   "tags": [
+    "ukraine",
+    "russia",
+    "ceasefire"
+   ],
+   "sources": [
+    {
+     "name": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    }
+   ]
+  },
+  {
+   "module": "news",
+   "kind": "story",
+   "id": "aden-coastguard-drone-attack-taiz-fighting",
+   "topic": "geopolitics",
+   "kicker": "Yemen",
+   "title": "Drone Attack Kills Four at Aden Coastguard HQ as Houthis Press on Taiz",
+   "body": {
+    "short": "A drone attack on the coastguard headquarters in Aden killed at least four people on Saturday; the army blamed the Houthis, who were also trying to storm the besieged city of Taiz for a third day.",
+    "medium": "A drone attack on the coastguard headquarters in Aden, seat of Yemen's recognised government, killed at least four people on Saturday, local authorities said. Army spokesman Majid al-Nuzaili blamed the Houthis and said three suicide drones were used, two days after a ship suspected of smuggling Iranian weapons was intercepted.\n\nIn Taiz, Saudi-backed government forces said they repelled several Houthi attempts to storm the city in a third day of heavy fighting. The Houthis said air raids killed 11 people in Sanaa.",
+    "long": "A drone attack on the coastguard headquarters in Aden, seat of Yemen's internationally recognised government, killed at least four people on Saturday, local authorities said; three were injured and two were missing. Army spokesman Majid al-Nuzaili blamed the Houthis and said three \"suicide drones\" were used. The army said the attack came two days after a ship suspected of smuggling Iranian weapons to the Houthis was intercepted. The information minister called it a \"dangerous escalation.\"\n\nIn Taiz, a government-held city besieged by the Houthis, Saudi-backed government forces said they shot down a Houthi drone, carried out more than 20 air raids and repelled several attempts to storm the city. Al Jazeera's correspondent described a third day of some of the fiercest fighting since the escalation began. The city's emergency committee said more than 1.6 million civilians faced a worsening catastrophe, with its only entry point closed for a third day.\n\nThe Houthis said air raids killed 11 people in Sanaa. Fighting has escalated since a four-year truce collapsed in July."
+   },
+   "relevance": 0.78,
+   "reason": "The Saudi-Houthi war keeps widening, with Gulf shipping at stake",
+   "tags": [
+    "yemen",
+    "houthis",
+    "saudi-arabia"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities"
+    }
+   ]
+  },
+  {
+   "module": "news",
+   "kind": "story",
+   "id": "somalia-military-helicopter-crash-baidoa",
+   "topic": "world",
+   "kicker": "Somalia",
+   "title": "Military Helicopter Crash Near Baidoa Kills All 13 on Board",
+   "body": {
+    "short": "A Somali army helicopter crashed near Baidoa, killing all 13 people on board, including two Ugandan pilots; Uganda said it would withdraw its remaining aircrew from Somalia.",
+    "medium": "A Somali National Army helicopter crashed about 30 km east of Baidoa, killing all 13 people on board, the defence ministry said. The civil aviation authority said the Bell 412's pilots reported an engine problem shortly after take-off; an investigation is under way.\n\nUganda's military said two of its pilots died and that it would withdraw its remaining aircrew from Somalia, ending its bilateral deployment against al-Shabaab.",
+    "long": "A Somali National Army helicopter crashed about 30 km east of Baidoa, in southern Somalia, killing all 13 people on board, the defence ministry said. The civil aviation authority identified the aircraft as a Bell 412 and said its pilots reported an engine problem to controllers about ten minutes after take-off. An investigation is under way.\n\nUganda's military said two of its pilots were among the dead and that it would withdraw its remaining military aircrew from Somalia, ending its bilateral deployment against al-Shabaab. It was not clear whether Ugandan troops under African Union arrangements would be affected.\n\nThe ministry's account, that the helicopter was returning to Mogadishu, conflicts with the report of a departure from Baidoa. The crash came amid fighting over Baidoa in which military and medical sources say up to 100 people have died since Sunday."
+   },
+   "relevance": 0.5,
+   "reason": "Ends Uganda's air support against al-Shabaab",
+   "tags": [
+    "somalia",
+    "uganda",
+    "al-shabaab"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+    }
+   ]
+  },
+  {
+   "module": "news",
+   "kind": "story",
+   "id": "pope-italian-clergy-good-news-generation",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope Tells Italian Clergy to Bring the Gospel to a Hard Age for Faith",
+   "body": {
+    "short": "Pope Leo XIV told Italian bishops and priests in St. Peter's Basilica that faith is no longer a social custom in Italy and urged them to put prayer and vocations before parish numbers.",
+    "medium": "Pope Leo XIV met Italian bishops and priests in St. Peter's Basilica at a gathering organised by the Italian Bishops' Conference. He said God is near even in \"our own time, which is not an easy one for faith,\" and that faith is no longer a social custom in Italy.\n\nHe called the ageing of Italy \"not merely an economic or social issue,\" asked pastors to put prayer and formation before measurable results, and said \"there is no future without caring for all vocations.\"",
+    "long": "Pope Leo XIV met Italian bishops and priests in St. Peter's Basilica on the eve of Gaudete Sunday, at a gathering organised by the Italian Bishops' Conference. He thanked them for their service and said God is near even in \"our own time, which is not an easy one for faith.\" Faith is no longer a social custom in Italy, he said, which calls for a missionary approach.\n\nHe asked the clergy to know the Gospel well enough to pass it on to this generation, and called Italy's ageing \"not merely an economic or social issue.\" Pastors, he said, should look at how they support families and help young people discern their vocations. Drawing on his letter A Fidelity That Generates the Future, he urged them to \"remain,\" putting prayer and formation before measurable results or parish numbers.\n\nHe asked bishops to face the burden of merged parishes realistically, said \"there is no future without caring for all vocations,\" and entrusted the clergy to Our Lady and St. John Vianney."
+   },
+   "relevance": 0.66,
+   "reason": "The Pope's main address of the day",
+   "tags": [
+    "pope-leo",
+    "vatican",
+    "vocations"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-italian-clergy-how-communicate-good-news-this-generation.html"
+    }
+   ]
+  },
+  {
+   "module": "news",
+   "kind": "story",
+   "id": "brent-falls-seven-percent-lowest-since-august",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Brent Falls Nearly 7% to Lowest Since August",
+   "body": {
+    "short": "Brent fell nearly 7% to about $84 a barrel on Friday, its lowest since August, as traders bet on a lower risk of renewed Gulf fighting and recovering Gulf exports.",
+    "medium": "Brent crude fell nearly 7% to about $84 a barrel on Friday, its lowest level since August, OilPrice.com reported, after settling at $90.18 on Thursday. WTI was near $77.\n\nThe site linked the drop to Netanyahu's ouster and a House bill to end the US war on Iran, which traders read as a lower risk of renewed Gulf fighting. Goldman Sachs said Gulf exports were recovering, and US crude stocks rose 2.4 million barrels.",
+    "long": "Brent crude fell nearly 7% to about $84 a barrel on Friday, its lowest level since August, OilPrice.com reported, a day after settling at $90.18. WTI traded near $77.\n\nThe site linked the drop to Benjamin Netanyahu's ouster, which lowered the risk of renewed Gulf fighting, and to a House bill to end the US war on Iran. Goldman Sachs said Gulf exports reached about 25.2 million barrels a day in early December, citing Reuters, and put Brent's fair value in the low $90s. US commercial crude stocks rose 2.4 million barrels in the week to December 4, the EIA said.\n\nChris Roth of Centalion said oversupply was coming in 2027 and that Brent would trade at $80-85 without the conflict."
+   },
+   "relevance": 0.7,
+   "reason": "Biggest daily oil move in months",
+   "tags": [
+    "oil",
+    "brent",
+    "iran"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-as-Recovering-Gulf-Exports-Ease-Supply-Fears.html"
+    }
+   ]
+  },
+  {
+   "module": "news",
+   "kind": "story",
+   "id": "us-sanctions-iran-oil-network-baranskyi",
+   "topic": "commodities",
+   "kicker": "Iran",
+   "title": "US Sanctions 32 People and Firms Over Iranian Oil Shipments",
+   "body": {
+    "short": "The US Treasury sanctioned 11 people and 21 companies it linked to former Ukrainian lawmaker Viktor Baranskyi, accused of moving hundreds of millions of dollars of Iranian oil.",
+    "medium": "The US Treasury sanctioned 11 people and 21 companies linked to former Ukrainian lawmaker Viktor Baranskyi, now a Russian citizen, saying they moved hundreds of millions of dollars' worth of Iranian oil, OilPrice.com reported.\n\nShip-trackers have reported no Iranian crude exports since August. Kpler said Chinese imports of Iranian crude fell to 225,000 barrels a day in November under the US blockade.",
+    "long": "The US Treasury sanctioned 11 people and 21 companies linked to former Ukrainian lawmaker Viktor Baranskyi, now a Russian citizen, saying they moved hundreds of millions of dollars' worth of Iranian oil, OilPrice.com reported.\n\nShip-tracking firms have reported no Iranian crude exports since August, although some oil may still leave on smaller tankers and through Iraq. Kpler said Chinese imports of Iranian crude fell to 225,000 barrels a day in November under the US maritime blockade.\n\nIran has closed government offices and public buildings, officially to limit flu and save energy, amid gas shortfalls."
+   },
+   "relevance": 0.5,
+   "reason": "Tightens the squeeze on Iranian oil",
+   "tags": [
+    "iran",
+    "oil",
+    "sanctions"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html"
+    }
+   ]
+  }
+ ]
+}
