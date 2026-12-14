@@ -1,0 +1,188 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-14T06:30:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "g20-miami-putin-video-zelenskyy-excluded",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "G20",
+   "title": "G20 Opens in Miami as Putin Joins by Video and Ukraine Is Left Out",
+   "body": {
+    "short": "The G20 summit opens today at Trump's Doral resort near Miami. Trump said Vladimir Putin would join by video; Ukraine was not invited, which Volodymyr Zelenskyy criticised.",
+    "medium": "The G20 summit runs today and tomorrow at the Trump National Doral resort in southern Florida. President Donald Trump said on Saturday that Vladimir Putin would join by video call; Moscow had not confirmed it. Foreign Minister Sergey Lavrov will attend in person.\n\nVolodymyr Zelenskyy said leaving Ukraine out meant it was not central to the world agenda. Trump will dine with Xi Jinping on Tuesday.",
+    "long": "The G20 summit runs today and tomorrow at the Trump National Doral golf resort in southern Florida, with Russia's war in Ukraine, trade and energy on the agenda. President Donald Trump said on Saturday that Vladimir Putin, who had declined to attend in person, would join by video \"because of the complexities of what's happening\". Moscow had not confirmed the plan. Foreign Minister Sergey Lavrov will attend in person.\n\nUkraine was not invited. Volodymyr Zelenskyy said the G20 \"is an opportunity\" and that excluding Ukraine meant it was not central to the world agenda. After a 50-minute call with Trump, Zelenskyy said he had accepted US-proposed holiday truces and that the largest prisoner exchange of the war was being prepared.\n\nTrump will hold a dinner with Xi Jinping on Tuesday; the White House said no announcements were expected, though an extension of a trade truce was possible. Trump is due to sign a trade deal with Vietnam. Saudi Crown Prince Mohammed bin Salman cancelled his trip amid near-daily Houthi attacks on his country."
+   },
+   "relevance": 0.9,
+   "reason": "Summit opens today with Ukraine war, trade and Iran in the background",
+   "tags": [
+    "g20",
+    "usa",
+    "russia",
+    "ukraine"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+    }
+   ],
+   "deck": "Zelenskyy says he accepted US-proposed holiday truces; Trump to dine with Xi on Tuesday"
+  },
+  {
+   "id": "serbia-baric-explosives-factory-blasts",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Serbia",
+   "title": "Death Toll From Serbian Explosives Factory Blasts Rises to 13",
+   "body": {
+    "short": "Thirteen people died and at least 1,772 were injured in explosions at the Prva Iskra factory in Baric, near Belgrade. Officials have not ruled out sabotage.",
+    "medium": "The death toll from Saturday's explosions at the state-owned Prva Iskra explosives factory in Baric, about 30 km southwest of Belgrade, rose to 13 after rescuers found two more bodies in nearby houses. At least 1,772 people were injured and thousands evacuated.\n\nThe cause is unknown. The caretaker defence minister said sabotage had not been ruled out, and organised crime prosecutors are investigating. Three days of national mourning were declared.",
+    "long": "The death toll from Saturday's explosions at the Prva Iskra explosives factory in Baric, about 30 km southwest of Belgrade, rose to 13 on Sunday after rescuers recovered two more bodies from houses near the complex. At least 1,772 people were injured and thousands were forced to leave their homes. Satellite images showed the plant reduced to blackened ruins.\n\nThe cause remains unknown. Caretaker Defence Minister Bratislav Gasic said the \"possibility of sabotage\" had not been ruled out, and organised crime prosecutors opened an investigation. Acting President Aleksandar Cupic urged people to avoid speculation and convened the National Security Council. Acting Prime Minister Duro Macut declared three days of national mourning.\n\n\"Baric does not exist any more,\" said Nenad Jevdjenovic, whose house stood 500 metres from the plant."
+   },
+   "relevance": 0.75,
+   "reason": "Major industrial disaster in Europe with possible sabotage",
+   "tags": [
+    "serbia",
+    "europe"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-atiku-convoy-attack-claim",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Nigeria",
+   "title": "Atiku's Party Says He Survived Assassination Attempt; Police Doubt It",
+   "body": {
+    "short": "Nigeria's opposition ADC said gunmen fired on Atiku Abubakar's convoy in Port Harcourt, killing two supporters. Police said they found nothing to support the claim.",
+    "medium": "The African Democratic Congress said armed men fired on presidential candidate Atiku Abubakar's convoy in Port Harcourt, Rivers State, and that two supporters were killed on their way to his rally. Police said they had received no report and found nothing to support the allegation.\n\nAl Jazeera could not verify the claims. Nigeria votes on January 16.",
+    "long": "The African Democratic Congress said on Sunday that armed men with AK-47s fired on the convoy of its presidential candidate, Atiku Abubakar, on the Obiri-Ikwerre Airport Road in Port Harcourt, Rivers State, after trucks blocked the route. The party said two supporters were killed on their way to his rally and called it a \"calculated attempt to assassinate\" him.\n\nThe Rivers State police said they had not received a report of an attack and \"found nothing to support the allegation\", blaming road blockages on protests and sanitation work. The ruling APC condemned the attack and asked for an investigation. Al Jazeera said it could not independently verify the claims.\n\nAtiku, a former vice president on his seventh run, went ahead with the rally. Nigeria votes on January 16."
+   },
+   "relevance": 0.55,
+   "reason": "Disputed violence ahead of Nigeria's January election",
+   "tags": [
+    "nigeria",
+    "elections"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
+    }
+   ]
+  },
+  {
+   "id": "haiti-carrefour-evacuation-gangs",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Haiti",
+   "title": "Haiti Evacuates Thousands From Carrefour as Forces Battle Gangs",
+   "body": {
+    "short": "Haitian authorities ferried thousands of residents out of Carrefour, near Port-au-Prince, as police, soldiers and Salvadoran troops fought gangs there.",
+    "medium": "Haitian authorities evacuated thousands of people by boat from Carrefour, a city of about 500,000 near Port-au-Prince, as police, soldiers and troops from El Salvador fought gangs. No official count was given.\n\nThe IOM reported more than 2,800 people displaced in the area from December 1 to 9.",
+    "long": "Haitian authorities on Saturday evacuated thousands of people from Carrefour, a city of about 500,000 near Port-au-Prince, as police and soldiers, working with troops from El Salvador and the private firm Vectus Global, fought gangs there. No official count was given.\n\nBoats carried families from Kwawolli port to the capital's main port, about 10 km away; they are to be taken on to Leogane, where schools serve as shelters. The International Organization for Migration reported more than 2,800 people displaced in the area from December 1 to 9.\n\nResidents described beatings and being kept at home as human shields; some criticised the operation for failing to capture gang leaders."
+   },
+   "relevance": 0.5,
+   "reason": "Escalating security operation in Haiti",
+   "tags": [
+    "haiti",
+    "gangs"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+    }
+   ]
+  },
+  {
+   "id": "pope-guadalupe-mass-humble",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Pope Leo",
+   "title": "Pope at Guadalupe Mass: God Works Through the Humble",
+   "body": {
+    "short": "Celebrating Our Lady of Guadalupe in Rome, Pope Leo XIV said God does not expect us to be perfect but asks us to be who we are, transformed by grace.",
+    "medium": "Pope Leo XIV celebrated Mass for Our Lady of Guadalupe on Saturday at her Roman parish. He said that, like St. Juan Diego, Christians are called to bring the Gospel into home, school and work.\n\n\"God does not expect us to be perfect; He asks us to be who we are, but transformed by His grace,\" he said.",
+    "long": "Pope Leo XIV celebrated Mass for the feast of Our Lady of Guadalupe on Saturday at the Roman parish of Our Lady of Guadalupe and St. Philip, served by the Legionaries of Christ.\n\nHe said all the faithful are called to take part in God's plan of salvation and that God can use people despite their weakness. Like St. Juan Diego, who felt unworthy of his mission, Christians are called to make the Gospel present at home, at school, at work and in society. Feeling incapable, he said, can be genuine humility or can hide a fear of mistakes and rejection.\n\n\"Mary not only gives us Jesus Christ; she also leads us to Him,\" the Pope said. \"God does not expect us to be perfect; He asks us to be who we are, but transformed by His grace.\""
+   },
+   "relevance": 0.65,
+   "reason": "Papal homily on holiness in ordinary life",
+   "tags": [
+    "pope",
+    "vatican",
+    "mary"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-guadalupe-reminds-us-god-works-through-the-humble.html"
+    }
+   ]
+  },
+  {
+   "id": "parolin-ukraine-christmas-truce",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Parolin: Christmas Truce in Ukraine Would Be \"a Small Positive Sign\"",
+   "body": {
+    "short": "Cardinal Parolin said a Christmas truce in Ukraine would be a small positive sign, but warned the world situation remains very grave, with 150 conflicts under way.",
+    "medium": "Cardinal Pietro Parolin, the Vatican Secretary of State, told journalists in Mestre on Saturday that a Christmas truce in Ukraine would be \"a small positive sign, but the overall situation remains very grave.\"\n\nHe said there are 150 conflicts in the world and urged Christians to pray for peace and be agents of reconciliation.",
+    "long": "Cardinal Pietro Parolin, the Vatican Secretary of State, told journalists in Mestre, near Venice, on Saturday that \"the global outlook is no longer encouraging.\" A Christmas truce in Ukraine, he said, would be \"a small positive sign, but the overall situation remains very grave.\"\n\nParolin said there are \"150 conflicts going on around the world\" and that both diplomacy and society must play their part. He urged Christians to pray for peace and to be \"agents of reconciliation\" in their communities, and said Christmas should remind people of the poor all year round."
+   },
+   "relevance": 0.55,
+   "reason": "Holy See view on the proposed Ukraine holiday truce",
+   "tags": [
+    "vatican",
+    "ukraine",
+    "peace"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-journalists-ukraine-truce-holy-see-diplomacy.html"
+    }
+   ]
+  },
+  {
+   "id": "goldman-gulf-oil-exports-recovering",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Goldman Sees Gulf Crude Exports at 98% of 2025 Levels This Month",
+   "body": {
+    "short": "Goldman Sachs expects Persian Gulf crude exports to reach 98% of their 2025 average in December, up from 93% in November, despite tanker attacks.",
+    "medium": "Goldman Sachs expects Persian Gulf crude exports to reach 98% of their 2025 average in December, up from 93% in November, OilPrice.com reported, citing a note carried by Bloomberg. Fuel exports are seen at 62% and LNG at 57% of 2025 levels, both rising.\n\nAt least five tankers have been attacked in the Gulf of Oman since December 4, according to UKMTO.",
+    "long": "Goldman Sachs expects Persian Gulf crude oil exports to reach 98% of their 2025 average in December, up from 93% in November, according to a note carried by Bloomberg and reported by OilPrice.com on Friday. Fuel exports are expected at 62% of 2025 levels and LNG exports at 57%, both also rising from November.\n\nThe forecast came despite continued attacks on shipping: at least five tankers have been hit in the Gulf of Oman since December 4, according to UKMTO reports. Oil prices fell 3% in Asian trade on Friday, which the report tied to oversupply expectations and hopes for de-escalation."
+   },
+   "relevance": 0.5,
+   "reason": "Supply recovery is driving the oil price slide",
+   "tags": [
+    "oil",
+    "gulf",
+    "opec"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-14T06:47:11.149237Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "8 out of the routine today, starting 10:30 with Daily."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Daily",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:15",
+            "end": "14:15",
+            "title": "Academia + almoço",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:45",
+            "end": "15:45",
+            "title": "Cortar cabelo",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:30",
+            "end": "18:00",
+            "title": "Preceptoria: Antonio ~ Diego",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:40",
+            "end": "18:15",
+            "title": "Casa -> centro",
+            "note": "Terço no trajeto. De Uber, sair ~18h.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:15",
+            "end": "19:00",
+            "title": "Confissão + Oração + Visita",
+            "note": "Confissão no centro + visita ao Santíssimo + oração da tarde (30 min).",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:00",
+            "end": "19:45",
+            "title": "Círculo",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:00",
+            "end": "21:30",
+            "title": "Jantar com Enzo",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "16:00",
+            "end": "16:30",
+            "title": "Preceptoria: Pietro ~ Diego",
+            "note": null,
+            "prep": "Prepare the preceptoria agenda for Pietro",
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:05",
+            "end": "19:00",
+            "title": "Analisar datas da viagem de fim de ano",
+            "note": null,
+            "prep": "Fix the family's Christmas dates; Wednesday's time-off request depends on them",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Carmelitas"
+        ],
+        "birthdays": [],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Pedido de Admissão: Otávio Lemos"
+        ],
+        "hidden_routine": 13,
+        "summary": null,
+        "plan": {
+          "headline": null,
+          "steps": [
+            {
+              "time": "10:30",
+              "text": "Daily"
+            },
+            {
+              "time": "12:15",
+              "text": "Gym, then lunch"
+            },
+            {
+              "time": "14:45",
+              "text": "Haircut in calendar; booking says Tue 15:00"
+            },
+            {
+              "time": "17:30",
+              "text": "Preceptoria with Antonio; then review it and record notes"
+            },
+            {
+              "time": "18:00",
+              "text": "Uber to the centre: confession, visita, circle"
+            },
+            {
+              "time": "20:00",
+              "text": "Dinner with Enzo"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Saint John of the Cross (memorial)",
+    "liturgical_notes": []
+  }
+}

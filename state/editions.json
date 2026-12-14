@@ -114,5 +114,21 @@
       "weather",
       "weight"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "number": 9,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "fx",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]

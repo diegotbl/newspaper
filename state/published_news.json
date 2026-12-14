@@ -800,5 +800,101 @@
       "sanctions"
     ],
     "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html"
+  },
+  {
+    "date": "2026-12-14",
+    "id": "g20-miami-putin-video-zelenskyy-excluded",
+    "key": "https-www-aljazeera-com-news-2026-12-13-trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+    "title": "G20 Opens in Miami as Putin Joins by Video and Ukraine Is Left Out",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "g20",
+      "usa",
+      "russia",
+      "ukraine"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+  },
+  {
+    "date": "2026-12-14",
+    "id": "serbia-baric-explosives-factory-blasts",
+    "key": "https-www-aljazeera-com-news-2026-12-13-serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+    "title": "Death Toll From Serbian Explosives Factory Blasts Rises to 13",
+    "code": "5",
+    "topic": "world",
+    "tags": [
+      "serbia",
+      "europe"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+  },
+  {
+    "date": "2026-12-14",
+    "id": "pope-guadalupe-mass-humble",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-guadalupe-reminds-us-god-works-through-the-humble-html",
+    "title": "Pope at Guadalupe Mass: God Works Through the Humble",
+    "code": "6",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "vatican",
+      "mary"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-guadalupe-reminds-us-god-works-through-the-humble.html"
+  },
+  {
+    "date": "2026-12-14",
+    "id": "nigeria-atiku-convoy-attack-claim",
+    "key": "https-www-aljazeera-com-news-2026-12-13-nigerian-presidential-candidate-survives-assassination-attempt-party-says",
+    "title": "Atiku's Party Says He Survived Assassination Attempt; Police Doubt It",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "nigeria",
+      "elections"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
+  },
+  {
+    "date": "2026-12-14",
+    "id": "parolin-ukraine-christmas-truce",
+    "key": "https-www-vaticannews-va-en-vatican-city-news-2026-12-cardinal-parolin-journalists-ukraine-truce-holy-see-diplomacy-html",
+    "title": "Parolin: Christmas Truce in Ukraine Would Be \"a Small Positive Sign\"",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "vatican",
+      "ukraine",
+      "peace"
+    ],
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-journalists-ukraine-truce-holy-see-diplomacy.html"
+  },
+  {
+    "date": "2026-12-14",
+    "id": "haiti-carrefour-evacuation-gangs",
+    "key": "https-www-aljazeera-com-news-2026-12-13-haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
+    "title": "Haiti Evacuates Thousands From Carrefour as Forces Battle Gangs",
+    "code": "7",
+    "topic": "world",
+    "tags": [
+      "haiti",
+      "gangs"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+  },
+  {
+    "date": "2026-12-14",
+    "id": "goldman-gulf-oil-exports-recovering",
+    "key": "https-oilprice-com-latest-energy-news-world-news-goldman-sachs-sees-gulf-oil-exports-rising-despite-attacks-html",
+    "title": "Goldman Sees Gulf Crude Exports at 98% of 2025 Levels This Month",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "gulf",
+      "opec"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html"
   }
 ]

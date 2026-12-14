@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-14T06:47:08.233121Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from AppBarber."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "AppBarber",
+            "subject": "AppBarber - Confirmação de Agendamento",
+            "action": "Haircut booked for Tue 15 at 15:00, not today as in the calendar; it overlaps the Veraxion meeting",
+            "due": "Tue 15",
+            "priority": "high",
+            "received": "Sun 20:48"
+          }
+        ],
+        "others": 12
+      },
+      "relevance": 0.9,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

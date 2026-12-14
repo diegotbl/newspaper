@@ -1,0 +1,350 @@
+{
+ "today_summary": {
+  "steps": [
+   {
+    "time": "10:30",
+    "text": "Daily"
+   },
+   {
+    "time": "12:15",
+    "text": "Gym, then lunch"
+   },
+   {
+    "time": "14:45",
+    "text": "Haircut in calendar; booking says Tue 15:00"
+   },
+   {
+    "time": "17:30",
+    "text": "Preceptoria with Antonio; then review it and record notes"
+   },
+   {
+    "time": "18:00",
+    "text": "Uber to the centre: confession, visita, circle"
+   },
+   {
+    "time": "20:00",
+    "text": "Dinner with Enzo"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[M] S. João da Cruz",
+   "title_en": "Saint John of the Cross",
+   "start": "2026-12-14",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Carmelitas",
+   "start": "2026-12-14",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Pedido de Admissão: Otávio Lemos",
+   "start": "2026-12-15",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-14T06:00:00-03:00",
+   "end": "2026-12-14T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-14T06:40:00-03:00",
+   "end": "2026-12-14T06:45:00-03:00",
+   "note": "Hoje: coloridas."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-14T06:45:00-03:00",
+   "end": "2026-12-14T08:30:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-14T08:30:00-03:00",
+   "end": "2026-12-14T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-14T09:00:00-03:00",
+   "end": "2026-12-14T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-14T09:15:00-03:00",
+   "end": "2026-12-14T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-14T09:45:00-03:00",
+   "end": "2026-12-14T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-14T10:30:00-03:00",
+   "end": "2026-12-14T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-14T11:45:00-03:00",
+   "end": "2026-12-14T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia + almoço",
+   "start": "2026-12-14T12:15:00-03:00",
+   "end": "2026-12-14T14:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-14T14:15:00-03:00",
+   "end": "2026-12-14T17:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Cortar cabelo",
+   "start": "2026-12-14T14:45:00-03:00",
+   "end": "2026-12-14T15:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-14T16:00:00-03:00",
+   "end": "2026-12-14T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-14T17:15:00-03:00",
+   "end": "2026-12-14T17:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preceptoria: Antonio ~ Diego",
+   "start": "2026-12-14T17:30:00-03:00",
+   "end": "2026-12-14T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa -> centro",
+   "start": "2026-12-14T17:40:00-03:00",
+   "end": "2026-12-14T18:15:00-03:00",
+   "note": "Terço no trajeto. De Uber, sair ~18h."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Confissão + Oração + Visita",
+   "start": "2026-12-14T18:15:00-03:00",
+   "end": "2026-12-14T19:00:00-03:00",
+   "note": "Confissão no centro + visita ao Santíssimo + oração da tarde (30 min)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Círculo",
+   "start": "2026-12-14T19:00:00-03:00",
+   "end": "2026-12-14T19:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar com Enzo",
+   "start": "2026-12-14T20:00:00-03:00",
+   "end": "2026-12-14T21:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-14T21:25:00-03:00",
+   "end": "2026-12-14T21:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-14T21:05:00-03:00",
+   "end": "2026-12-14T22:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-15T06:00:00-03:00",
+   "end": "2026-12-15T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trocar toalhas + lavar roupa",
+   "start": "2026-12-15T06:40:00-03:00",
+   "end": "2026-12-15T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-15T06:45:00-03:00",
+   "end": "2026-12-15T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-15T08:30:00-03:00",
+   "end": "2026-12-15T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender toalhas + lavar panos",
+   "start": "2026-12-15T09:00:00-03:00",
+   "end": "2026-12-15T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-15T09:15:00-03:00",
+   "end": "2026-12-15T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-15T09:45:00-03:00",
+   "end": "2026-12-15T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Daily",
+   "start": "2026-12-15T10:30:00-03:00",
+   "end": "2026-12-15T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-15T11:45:00-03:00",
+   "end": "2026-12-15T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender panos",
+   "start": "2026-12-15T12:15:00-03:00",
+   "end": "2026-12-15T12:20:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-15T12:15:00-03:00",
+   "end": "2026-12-15T12:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Geladeira + pedido do mercado",
+   "start": "2026-12-15T12:45:00-03:00",
+   "end": "2026-12-15T13:15:00-03:00",
+   "note": "Limpar a geladeira → conferir a despensa → fazer o pedido online com entrega na quarta (janela padrão 14h–16h; se escolher 10h–12h, ajustar o \"Guardar mercado\" daquela quarta)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Reunião Veraxion Brasil",
+   "start": "2026-12-15T13:30:00-03:00",
+   "end": "2026-12-15T15:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-15T13:30:00-03:00",
+   "end": "2026-12-15T16:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-15T15:45:00-03:00",
+   "end": "2026-12-15T16:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preceptoria: Pietro ~ Diego",
+   "start": "2026-12-15T16:00:00-03:00",
+   "end": "2026-12-15T16:30:00-03:00",
+   "prep": "Prepare the preceptoria agenda for Pietro"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-15T17:15:00-03:00",
+   "end": "2026-12-15T17:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração",
+   "start": "2026-12-15T17:35:00-03:00",
+   "end": "2026-12-15T18:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Analisar datas da viagem de fim de ano",
+   "start": "2026-12-15T18:05:00-03:00",
+   "end": "2026-12-15T19:00:00-03:00",
+   "note": "P0. Família (pais + irmão) vem passar o Natal aqui. Definir (~1h):\n- Dia de chegada e de ida embora. A chegada é o prazo de entrega dos pedidos online de quarta (colchão, roupa de cama etc.)\n- Quais dias vocês vão fazer passeio/viagem pra alguma cidade da região\n- Quais dias você vai precisar de folga\n\nSair daqui com as datas definidas, porque o pedido de folgas (quarta, 16/12) depende disso.\nDepois: sair com o pessoal do IGA às 19h.",
+   "prep": "Fix the family's Christmas dates; Wednesday's time-off request depends on them"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Sair com pessoal do IGA",
+   "start": "2026-12-15T19:00:00-03:00",
+   "end": "2026-12-15T20:30:00-03:00",
+   "location": "R. Moscou, 93"
+  }
+ ]
+}

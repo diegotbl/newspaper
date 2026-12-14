@@ -1,0 +1,5 @@
+{"window": "last 24 hours", "checked": 13,
+ "items": [{"from": "AppBarber", "subject": "AppBarber - Confirmação de Agendamento",
+            "action": "Haircut booked for Tue 15 at 15:00, not today as in the calendar; it overlaps the Veraxion meeting",
+            "due": "Tue 15", "priority": "high",
+            "received": "2026-12-13T20:48:14-03:00"}]}

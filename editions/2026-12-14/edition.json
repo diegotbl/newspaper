@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-14",
+  "number": 9,
+  "built_at": "2026-12-14T06:49:01.342387+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-14/nuntius-aurorae-2026-12-14.pdf",
+  "sha256": "a1fbf1024484c98343533a691e7e43fab54224298808908d0ef23aad3e150181",
+  "stories": [
+    {
+      "id": "g20-miami-putin-video-zelenskyy-excluded",
+      "key": "https-www-aljazeera-com-news-2026-12-13-trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+      "title": "G20 Opens in Miami as Putin Joins by Video and Ukraine Is Left Out",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "g20",
+        "usa",
+        "russia",
+        "ukraine"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+    },
+    {
+      "id": "serbia-baric-explosives-factory-blasts",
+      "key": "https-www-aljazeera-com-news-2026-12-13-serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+      "title": "Death Toll From Serbian Explosives Factory Blasts Rises to 13",
+      "code": "5",
+      "topic": "world",
+      "tags": [
+        "serbia",
+        "europe"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    },
+    {
+      "id": "pope-guadalupe-mass-humble",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-guadalupe-reminds-us-god-works-through-the-humble-html",
+      "title": "Pope at Guadalupe Mass: God Works Through the Humble",
+      "code": "6",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "vatican",
+        "mary"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-guadalupe-reminds-us-god-works-through-the-humble.html"
+    },
+    {
+      "id": "nigeria-atiku-convoy-attack-claim",
+      "key": "https-www-aljazeera-com-news-2026-12-13-nigerian-presidential-candidate-survives-assassination-attempt-party-says",
+      "title": "Atiku's Party Says He Survived Assassination Attempt; Police Doubt It",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "nigeria",
+        "elections"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
+    },
+    {
+      "id": "parolin-ukraine-christmas-truce",
+      "key": "https-www-vaticannews-va-en-vatican-city-news-2026-12-cardinal-parolin-journalists-ukraine-truce-holy-see-diplomacy-html",
+      "title": "Parolin: Christmas Truce in Ukraine Would Be \"a Small Positive Sign\"",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "vatican",
+        "ukraine",
+        "peace"
+      ],
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-journalists-ukraine-truce-holy-see-diplomacy.html"
+    },
+    {
+      "id": "haiti-carrefour-evacuation-gangs",
+      "key": "https-www-aljazeera-com-news-2026-12-13-haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
+      "title": "Haiti Evacuates Thousands From Carrefour as Forces Battle Gangs",
+      "code": "7",
+      "topic": "world",
+      "tags": [
+        "haiti",
+        "gangs"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+    },
+    {
+      "id": "goldman-gulf-oil-exports-recovering",
+      "key": "https-oilprice-com-latest-energy-news-world-news-goldman-sachs-sees-gulf-oil-exports-rising-despite-attacks-html",
+      "title": "Goldman Sees Gulf Crude Exports at 98% of 2025 Levels This Month",
+      "code": "4",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "gulf",
+        "opec"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "fx",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 5,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Lead: G20 opens today in Miami; Putin by video, Ukraine excluded.",
+    "Iran's new tanker-mine claims (IRGC) skipped: same pattern as stories already printed, no details available.",
+    "No fresh oil price move over the weekend; Goldman's Gulf export note used for Markets.",
+    "Source front pages were stored copies from Dec 13.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 9 — Monday, Dec 14, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "g20-miami-putin-video-zelenskyy-excluded",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "nigeria-atiku-convoy-attack-claim",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "parolin-ukraine-christmas-truce",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "goldman-gulf-oil-exports-recovering",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "serbia-baric-explosives-factory-blasts",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "pope-guadalupe-mass-humble",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "haiti-carrefour-evacuation-gangs",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "fx",
+              "id": "fx",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-5",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.169475537906328,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}
