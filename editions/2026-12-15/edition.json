@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-15",
+  "number": 10,
+  "built_at": "2026-12-15T06:48:58.511679+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-15/nuntius-aurorae-2026-12-15.pdf",
+  "sha256": "ed29768143d8c500f6fa07443b3e1372a5f79e4f8377db16083eefefbb3b8414",
+  "stories": [
+    {
+      "id": "gansu-earthquake-kills-62",
+      "key": "https-www-aljazeera-com-news-2026-12-14-earthquake-in-northwest-china-kills-at-least-39",
+      "title": "Earthquake in Gansu Kills at Least 62 as Rescuers Battle Snow",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "china",
+        "earthquake",
+        "disaster"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+    },
+    {
+      "id": "pope-leo-seven-new-cardinals",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-announces-7-new-cardinals-html",
+      "title": "Pope Leo to Create Seven New Cardinals on February 22",
+      "code": "4",
+      "topic": "church",
+      "tags": [
+        "pope leo",
+        "vatican",
+        "cardinals"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html"
+    },
+    {
+      "id": "israel-state-inquiry-october-7",
+      "key": "https-www-aljazeera-com-news-2026-12-14-israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures",
+      "title": "Eisenkot Government Approves State Inquiry Into October 7 Failures",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "israel",
+        "eisenkot",
+        "netanyahu"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+    },
+    {
+      "id": "iran-tankers-mines-hormuz-oil-rebound",
+      "key": "https-oilprice-com-latest-energy-news-world-news-iran-claims-three-more-oil-tankers-hit-mines-near-hormuz-html",
+      "title": "Oil Rebounds as Iran Claims More Tankers Hit Mines Near Hormuz",
+      "code": "2",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iran",
+        "hormuz"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html"
+    },
+    {
+      "id": "uk-accuses-russia-energy-cyberattack",
+      "key": "https-www-aljazeera-com-news-2026-12-14-uk-accuses-russia-of-cyberattack-on-energy-sector",
+      "title": "UK Accuses Russia's FSB of Cyberattack on Its Energy Sector",
+      "code": "3",
+      "topic": "geopolitics",
+      "tags": [
+        "russia",
+        "uk",
+        "cyberattack"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+    },
+    {
+      "id": "paul-martin-dies-88",
+      "key": "https-www-aljazeera-com-news-2026-12-14-former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88",
+      "title": "Paul Martin, Former Canadian Prime Minister and G20 Pioneer, Dies at 88",
+      "code": "6",
+      "topic": "world",
+      "tags": [
+        "canada",
+        "g20",
+        "obituary"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 6,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Gansu earthquake leads as the deadliest event.",
+    "Oil story combines Hormuz mine claims and Monday's price rebound; G20 summit itself not covered (opened Dec 13, already printed).",
+    "Paul Martin obituary as a lighter world item.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 10 — Tuesday, Dec 15, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "gansu-earthquake-kills-62",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "iran-tankers-mines-hormuz-oil-rebound",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "uk-accuses-russia-energy-cyberattack",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "pope-leo-seven-new-cardinals",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "israel-state-inquiry-october-7",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "paul-martin-dies-88",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-6",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 3.8947319931782065,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

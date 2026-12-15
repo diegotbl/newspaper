@@ -1,0 +1,46 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-15T06:47:21.621888Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "2 e-mails waiting for you, first from Matheus Mascarenhas."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Matheus Mascarenhas",
+            "subject": "Planilha compartilhada com você: \"Diego Barreto\"",
+            "action": "Open the spreadsheet he shared and invited you to edit",
+            "due": null,
+            "priority": "normal",
+            "received": "Mon 15:06"
+          },
+          {
+            "from": "Larissa Martini",
+            "subject": "Larissa acabou de enviar uma mensagem a você",
+            "action": "Read her new LinkedIn message and reply",
+            "due": null,
+            "priority": "normal",
+            "received": "Mon 09:17"
+          }
+        ],
+        "others": 24
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

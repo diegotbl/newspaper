@@ -1,0 +1,168 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-15T06:10:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "gansu-earthquake-kills-62",
+   "topic": "world",
+   "kicker": "China",
+   "title": "Earthquake in Gansu Kills at Least 62 as Rescuers Battle Snow",
+   "deck": "More than 900 rescuers were sent to Huining county, where people were still trapped under collapsed buildings.",
+   "body": {
+    "short": "A strong earthquake struck Huining county in Gansu, northwest China, early on Monday, killing at least 62 people and injuring more than 120, according to officials cited by Al Jazeera.",
+    "medium": "A strong earthquake struck Huining county in Baiyin city, Gansu province, at 5:13am local time on Monday. China's quake agency put it at magnitude 5.8; the US Geological Survey said 5.4.\n\nOfficials reported 60 dead and 116 injured in Gansu, and two dead and five injured in neighbouring Ningxia. More than 6,300 houses were damaged or destroyed, and people were still trapped under rubble.",
+    "long": "A strong earthquake struck Huining county in Baiyin city, in China's northwestern Gansu province, at 5:13am local time on Monday, at a depth of 10km. State media, citing the China Earthquake Networks Center, put the magnitude at 5.8; the US Geological Survey measured 5.4.\n\nOfficials reported 60 deaths and 116 injuries in Gansu, and two deaths and five injuries in neighbouring Ningxia, for a toll of at least 62. Figures in early reports varied. More than 6,300 houses in Gansu were confirmed damaged or destroyed, and people were still trapped under collapsed buildings.\n\nXinhua said more than 900 rescuers were deployed with 202 vehicles and 26 sniffer dogs. Snowfall, midday temperatures around minus 3°C, and debris and landslides blocking rural roads hampered the work. The Ministry of Emergency Management said it was sending winter tents, stoves and heavy coats.\n\nPresident Xi Jinping, who is in Miami for the G20 summit, ordered \"all-out\" efforts to rescue survivors and keep those affected warm. Gansu is one of China's most seismically active regions; a 2023 quake there killed 150 people."
+   },
+   "relevance": 0.9,
+   "reason": "Deadliest event of the day",
+   "tags": [
+    "china",
+    "earthquake",
+    "disaster"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "israel-state-inquiry-october-7",
+   "topic": "geopolitics",
+   "kicker": "Israel",
+   "title": "Eisenkot Government Approves State Inquiry Into October 7 Failures",
+   "body": {
+    "short": "Israel's new government approved a state commission of inquiry into the security lapses before the October 7, 2023 attack, something Benjamin Netanyahu had long rejected. His Likud party called it biased.",
+    "medium": "Israel's government approved a state commission of inquiry into the security lapses before the Hamas-led October 7, 2023 attack. Prime Minister Gadi Eisenkot called an independent commission \"the best way to begin providing answers.\"\n\nThe inquiry is expected to examine allegations that Benjamin Netanyahu ignored warnings and allowed funding into Gaza that strengthened Hamas. Netanyahu had rejected a state inquiry; his Likud party called it a \"biased, political commission.\"",
+    "long": "Israel's government approved on Monday the creation of a state commission of inquiry into the security lapses before the Hamas-led October 7, 2023 attack, which killed at least 1,139 people and saw 250 taken captive. Prime Minister Gadi Eisenkot said an \"independent and professional state commission of inquiry\" was \"the best way to begin providing answers.\"\n\nEisenkot had told Supreme Court President Yitzhak Amit on Sunday that he would set it up. Al Jazeera reported that the commission is expected to examine years of decisions, including allegations that then-prime minister Benjamin Netanyahu ignored warnings from regional leaders and allowed funding into Gaza that ultimately strengthened Hamas.\n\nNetanyahu had rejected a state inquiry and favoured a government-run investigation. His Likud party dismissed the commission as \"biased\" and political, with \"conclusions already known in advance.\" No chair was named."
+   },
+   "relevance": 0.75,
+   "reason": "First major step of the new Israeli government",
+   "tags": [
+    "israel",
+    "eisenkot",
+    "netanyahu"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "pope-leo-seven-new-cardinals",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope Leo to Create Seven New Cardinals on February 22",
+   "body": {
+    "short": "At Sunday's Angelus, Pope Leo XIV announced he will create seven new cardinals on February 22, 2027, among them the archbishops of Paris, Westminster, New York and Zagreb.",
+    "medium": "Pope Leo XIV announced at Sunday's Angelus that he will create seven new cardinals on February 22, 2027, the feast of the Chair of Saint Peter and the first day of a four-day Extraordinary Consistory.\n\nThey are Filippo Iannone, prefect of the Dicastery for Bishops; Archbishops Laurent Ulrich of Paris, José Manuel Imbamba of Saurimo, Richard Moth of Westminster, Dražen Kutleša of Zagreb, Ronald Hicks of New York and Tesfaye Tadesse Gebresilasie of Addis Ababa.",
+    "long": "Pope Leo XIV announced at the Angelus on Sunday that he will create seven new cardinals on February 22, 2027, the feast of the Chair of Saint Peter. It is the third consistory of his pontificate and will open a four-day Extraordinary Consistory, two days longer than the previous ones.\n\nThe cardinals-elect are Filippo Iannone, O.Carm., prefect of the Dicastery for Bishops; Laurent Ulrich, Archbishop of Paris; José Manuel Imbamba, Archbishop of Saurimo, Angola; Richard Moth, Archbishop of Westminster; Dražen Kutleša, Archbishop of Zagreb; Ronald Hicks, Archbishop of New York; and Tesfaye Tadesse Gebresilasie, M.C.C.I., Archbishop of Addis Ababa.\n\nThe Pope entrusted them to \"the Virgin Mary, Mother of the Church.\" According to Vatican News, the College will then have 246 members, 122 of them electors."
+   },
+   "relevance": 0.8,
+   "reason": "Major Church appointment news",
+   "tags": [
+    "pope leo",
+    "vatican",
+    "cardinals"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "iran-tankers-mines-hormuz-oil-rebound",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Rebounds as Iran Claims More Tankers Hit Mines Near Hormuz",
+   "body": {
+    "short": "Brent rose to about $86 as Iran said three more tankers hit mines near Hormuz and the Houthis claimed strikes on Saudi Arabia. The US denied any ships struck mines in the shipping lanes.",
+    "medium": "Oil prices rebounded from last week's losses, with Brent at $85.71 a barrel and WTI at $77.93 on Monday, Oilprice.com reported, after the Houthis claimed strikes on Jeddah port and Saudi Arabia's East-West pipeline. Saudi Arabia had not verified the claims.\n\nIran's navy said three more tankers hit mines east of the Strait of Hormuz. US Central Command said no vessels had struck mines in the recognised lanes, which it said had been cleared.",
+    "long": "Oil prices recovered some of last week's losses on Monday, Oilprice.com reported, with Brent at $85.71 a barrel and West Texas Intermediate at $77.93. The Houthis said they hit the Jeddah port and Saudi Arabia's East-West pipeline on Saturday; Saudi authorities had not verified the claims.\n\nIran's navy said three oil tankers hit naval mines and caught fire east of the Strait of Hormuz early on Monday, after it claimed five vessels were hit at the weekend. The claim could not be independently verified. US Central Command said no ships had struck mines in the internationally recognised lanes, which US forces cleared earlier this year.\n\nThe UK Maritime Trade Operations centre separately reported a tanker struck by an unknown projectile 11 nautical miles northeast of Limah, Oman, causing a fire but no casualties."
+   },
+   "relevance": 0.7,
+   "reason": "Moves crude prices",
+   "tags": [
+    "oil",
+    "iran",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html"
+    },
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "uk-accuses-russia-energy-cyberattack",
+   "topic": "geopolitics",
+   "kicker": "Britain",
+   "title": "UK Accuses Russia's FSB of Cyberattack on Its Energy Sector",
+   "body": {
+    "short": "Britain said Russia's FSB \"almost certainly\" carried out a cyberattack on a UK energy target in June, the first known such attack, and sanctioned the unit it blamed.",
+    "medium": "The UK government said Russia's FSB security service \"almost certainly\" carried out a cyberattack on a target in Britain's energy sector in June 2026. It called it the first known attack of its kind and said it had limited impact.\n\nBritain sanctioned FSB Centre 16, which it said was likely also behind a 2025 attack on Poland's energy system. \"Russian aggression doesn't stop at Ukraine's borders,\" Prime Minister Andy Burnham said.",
+    "long": "The UK government said on Monday that Russia's Federal Security Service (FSB) \"almost certainly\" carried out an offensive cyberattack on a target in Britain's energy sector in June 2026. It gave no details of the target and said the attack had limited impact and did not threaten energy supply. It described it as the first known attack of its kind by the Russian state against the UK.\n\nBritain sanctioned FSB Centre 16, which it said was likely also behind a December 2025 cyberattack on Poland's energy system. \"Russian aggression doesn't stop at Ukraine's borders,\" Prime Minister Andy Burnham said.\n\nA declassified UK intelligence assessment said Russia does not want war with the West but is likely to intensify hybrid attacks in Europe in 2027. Al Jazeera's report carried no response from Moscow."
+   },
+   "relevance": 0.6,
+   "reason": "Escalation in Russia–West hybrid conflict",
+   "tags": [
+    "russia",
+    "uk",
+    "cyberattack"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  },
+  {
+   "id": "paul-martin-dies-88",
+   "topic": "world",
+   "kicker": "Canada",
+   "title": "Paul Martin, Former Canadian Prime Minister and G20 Pioneer, Dies at 88",
+   "body": {
+    "short": "Paul Martin, Canada's prime minister from 2003 to 2006 and the G20's first chair, has died at 88, his family said. No cause was given.",
+    "medium": "Paul Martin, Canada's 21st prime minister, has died aged 88, his sons said on Sunday. No cause was disclosed.\n\nAs finance minister from 1993 he led cuts that produced Canada's first budget surplus in nearly three decades. After the 1994 Mexican peso crisis he worked with Lawrence Summers to create the G20, and became its first chair in 1999.",
+    "long": "Paul Martin, Canada's 21st prime minister, has died aged 88, his sons announced on Sunday. No cause was disclosed.\n\nAs finance minister from 1993, Martin inherited a deficit near 6 percent of GDP and led spending cuts; Canada recorded its first budget surplus in nearly three decades in 1997–98. He was prime minister from 2003 to 2006.\n\nAfter the 1994 Mexican peso crisis he pushed for a more inclusive economic forum and worked with US Treasury Secretary Lawrence Summers to create the G20, becoming its first chair in 1999. Prime Minister Mark Carney said much of Canada's fiscal strength \"rests on foundations Paul Martin helped lay.\""
+   },
+   "relevance": 0.4,
+   "reason": "Death of a world statesman during the G20",
+   "tags": [
+    "canada",
+    "g20",
+    "obituary"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
+    }
+   ],
+   "module": "news",
+   "kind": "story"
+  }
+ ]
+}

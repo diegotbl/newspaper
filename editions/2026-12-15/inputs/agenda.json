@@ -1,0 +1,145 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-15T06:47:05.607522Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "8 out of the routine today, starting 10:30 with Daily."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Daily",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:45",
+            "end": "13:15",
+            "title": "Geladeira + pedido do mercado",
+            "note": "Limpar a geladeira → conferir a despensa → fazer o pedido online com entrega na quarta…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "13:15",
+            "end": "13:30",
+            "title": "Combinar carro + busca do colchão",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "13:30",
+            "end": "15:30",
+            "title": "Reunião Veraxion Brasil",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:00",
+            "end": "16:30",
+            "title": "Preceptoria: Pietro ~ Diego",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:05",
+            "end": "19:00",
+            "title": "Pedidos online: roupa de cama, toalhas, capinha",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:00",
+            "end": "20:30",
+            "title": "Sair com pessoal do IGA",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "11:00",
+            "end": "11:15",
+            "title": "Pedir folgas de fim de ano",
+            "note": null,
+            "prep": "Request days off for Dec 24, 25, 31 and Jan 1 (today if possible)",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [
+          "Pedido de Admissão: Otávio Lemos"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Rosa Carmem",
+          "Aniversário de Francisco Barguil"
+        ],
+        "hidden_routine": 14,
+        "summary": null,
+        "plan": {
+          "headline": "Getting the house ready for the family's visit",
+          "steps": [
+            {
+              "time": "10:30",
+              "text": "Daily"
+            },
+            {
+              "time": "12:45",
+              "text": "Clean the fridge, place grocery order; arrange car for mattress"
+            },
+            {
+              "time": "13:30",
+              "text": "Veraxion Brasil meeting; FORDW & RM catch-up at 15:00"
+            },
+            {
+              "time": "16:00",
+              "text": "Preceptoria with Pietro; then review it and record notes"
+            },
+            {
+              "time": "18:05",
+              "text": "Order bedding, towels, table linen and phone case online"
+            },
+            {
+              "time": "19:00",
+              "text": "Out with the IGA group (R. Moscou, 93)"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Tuesday of the Third Week of Advent",
+    "liturgical_notes": []
+  }
+}
