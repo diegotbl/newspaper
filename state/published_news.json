@@ -980,5 +980,107 @@
       "obituary"
     ],
     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "russia-ukraine-largest-prisoner-swap",
+    "key": "https-www-aljazeera-com-news-2026-12-15-russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+    "title": "Russia and Ukraine Swap 1,000 Prisoners in Largest Exchange of the War",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "russia",
+      "prisoners",
+      "diplomacy"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "iraq-disbands-kataib-hezbollah-brigades",
+    "key": "https-www-aljazeera-com-news-2026-12-16-iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+    "title": "Iraqi PM Orders Kataib Hezbollah-Linked Brigades to Disband",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "iraq",
+      "iran",
+      "militias"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "second-qatari-lng-tanker-hit",
+    "key": "https-oilprice-com-latest-energy-news-world-news-second-qatari-lng-tanker-attacked-in-a-week-as-gulf-shipping-risks-mount-html",
+    "title": "Second Qatari LNG Carrier Hit in Hormuz in a Week",
+    "code": "6",
+    "topic": "commodities",
+    "tags": [
+      "lng",
+      "qatar",
+      "hormuz",
+      "shipping"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "g20-miami-doral-declaration",
+    "key": "https-www-aljazeera-com-news-2026-12-15-ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+    "title": "G20 Ends With Declaration Silent on Ukraine and Climate; Brazil Declines to Sign",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "g20",
+      "brazil",
+      "diplomacy",
+      "trump"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "balochistan-pasni-highway-attack",
+    "key": "https-www-aljazeera-com-news-2026-12-16-separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians",
+    "title": "Separatists Kill 10 Civilians on Balochistan Coastal Highway",
+    "code": "3",
+    "topic": "world",
+    "tags": [
+      "pakistan",
+      "balochistan",
+      "india"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "parolin-call-pezeshkian",
+    "key": "https-www-vaticannews-va-en-vatican-city-news-2026-12-cardinal-parolin-telephone-call-iran-president-pezeshkin-html",
+    "title": "Parolin Tells Iran's President Only Dialogue Can Bring Lasting Peace",
+    "code": "7",
+    "topic": "church",
+    "tags": [
+      "vatican",
+      "iran",
+      "diplomacy",
+      "pope"
+    ],
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "russia-bans-lpg-exports",
+    "key": "https-oilprice-com-latest-energy-news-world-news-russia-bans-lpg-exports-as-fuel-crisis-deepens-html",
+    "title": "Russia Bans LPG Motor-Fuel Exports Until April as Fuel Crisis Deepens",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "russia",
+      "ukraine",
+      "fuel"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html"
   }
 ]

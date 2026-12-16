@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-16",
+  "number": 11,
+  "built_at": "2026-12-16T06:49:35.219541+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-16/nuntius-aurorae-2026-12-16.pdf",
+  "sha256": "7a98260199e0b05db04a3cbae9952b75d5ed065c6723569882e168644e974586",
+  "stories": [
+    {
+      "id": "russia-ukraine-largest-prisoner-swap",
+      "key": "https-www-aljazeera-com-news-2026-12-15-russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+      "title": "Russia and Ukraine Swap 1,000 Prisoners in Largest Exchange of the War",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "ukraine",
+        "russia",
+        "prisoners",
+        "diplomacy"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    },
+    {
+      "id": "iraq-disbands-kataib-hezbollah-brigades",
+      "key": "https-www-aljazeera-com-news-2026-12-16-iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+      "title": "Iraqi PM Orders Kataib Hezbollah-Linked Brigades to Disband",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "iraq",
+        "iran",
+        "militias"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+    },
+    {
+      "id": "second-qatari-lng-tanker-hit",
+      "key": "https-oilprice-com-latest-energy-news-world-news-second-qatari-lng-tanker-attacked-in-a-week-as-gulf-shipping-risks-mount-html",
+      "title": "Second Qatari LNG Carrier Hit in Hormuz in a Week",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "lng",
+        "qatar",
+        "hormuz",
+        "shipping"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
+    },
+    {
+      "id": "g20-miami-doral-declaration",
+      "key": "https-www-aljazeera-com-news-2026-12-15-ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+      "title": "G20 Ends With Declaration Silent on Ukraine and Climate; Brazil Declines to Sign",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "g20",
+        "brazil",
+        "diplomacy",
+        "trump"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+    },
+    {
+      "id": "balochistan-pasni-highway-attack",
+      "key": "https-www-aljazeera-com-news-2026-12-16-separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians",
+      "title": "Separatists Kill 10 Civilians on Balochistan Coastal Highway",
+      "code": "3",
+      "topic": "world",
+      "tags": [
+        "pakistan",
+        "balochistan",
+        "india"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+    },
+    {
+      "id": "parolin-call-pezeshkian",
+      "key": "https-www-vaticannews-va-en-vatican-city-news-2026-12-cardinal-parolin-telephone-call-iran-president-pezeshkin-html",
+      "title": "Parolin Tells Iran's President Only Dialogue Can Bring Lasting Peace",
+      "code": "7",
+      "topic": "church",
+      "tags": [
+        "vatican",
+        "iran",
+        "diplomacy",
+        "pope"
+      ],
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html"
+    },
+    {
+      "id": "russia-bans-lpg-exports",
+      "key": "https-oilprice-com-latest-energy-news-world-news-russia-bans-lpg-exports-as-fuel-crisis-deepens-html",
+      "title": "Russia Bans LPG Motor-Fuel Exports Until April as Fuel Crisis Deepens",
+      "code": "4",
+      "topic": "commodities",
+      "tags": [
+        "russia",
+        "ukraine",
+        "fuel"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "weather",
+    "weight"
+  ],
+  "quote": null,
+  "errors": [],
+  "log": [
+    "Lead: largest prisoner swap of the war, with a broader 3,404 exchange agreed.",
+    "Left out a Dec 14 oil-price slide piece (overlaps yesterday's oil story) and the Iran blockade live blog (unverified claims).",
+    "One Church story: no fresh Vatican item from Dec 15-16 found on the starting pages.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 11 — Wednesday, Dec 16, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "russia-ukraine-largest-prisoner-swap",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "g20-miami-doral-declaration",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "balochistan-pasni-highway-attack",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "russia-bans-lpg-exports",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "iraq-disbands-kataib-hezbollah-brigades",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "second-qatari-lng-tanker-hit",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "parolin-call-pezeshkian",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "weight",
+              "id": "weight",
+              "size": "long",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.546309376470548,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

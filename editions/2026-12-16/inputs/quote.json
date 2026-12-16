@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-16T06:47:24.430460Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-7",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Não tenhas espírito de “caipira”. — Dilata o teu coração, até que seja universal, “católico”.\n\nNão voes como ave de capoeira, quando podes subir como as águias."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 7,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

@@ -1,0 +1,194 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-16T07:10:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "russia-ukraine-largest-prisoner-swap",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Ukraine",
+   "title": "Russia and Ukraine Swap 1,000 Prisoners in Largest Exchange of the War",
+   "body": {
+    "short": "Russia and Ukraine exchanged 500 prisoners of war each in Belarus on Tuesday, the largest swap since the full-scale invasion, with US and UAE mediation.",
+    "medium": "Russia and Ukraine exchanged 1,000 prisoners of war, 500 from each side, in Belarus's Homel region on Tuesday, in what Al Jazeera called the largest swap since Moscow's full-scale invasion. The United States and the United Arab Emirates mediated.\n\nPresident Volodymyr Zelenskyy said the first stage was complete and that \"the next stages must continue in the near future.\" Final numbers were due to be confirmed on Wednesday.",
+    "long": "Russia and Ukraine exchanged 1,000 prisoners of war, 500 from each side, in Belarus on Tuesday, in what Al Jazeera called the largest swap since Moscow launched its full-scale invasion in February 2022. The United States and the United Arab Emirates acted as mediators.\n\nBelarus's state agency BelTA said the exchange runs on Tuesday and Wednesday in the Homel region, which borders both countries. Three planes carrying Ukrainian prisoners landed at Homel airport on Tuesday morning before buses took them to the border. Russia's Defence Ministry confirmed that 500 servicemen from each side had been exchanged.\n\nPresident Volodymyr Zelenskyy said the first stage was complete and that \"the next stages must continue in the near future.\" US President Donald Trump said a call with Vladimir Putin on Saturday had finalised a broader exchange of 3,404 prisoners, half from each side. The deal was reached in talks in Abu Dhabi in November.\n\nOn Monday Moscow announced three 48-hour ceasefires over Christmas and New Year. Zelenskyy said Kyiv supports the truces. Peace efforts remain stalled, with the two sides still far apart on terms."
+   },
+   "relevance": 0.9,
+   "reason": "Largest prisoner exchange of the war, with more stages promised alongside holiday truces",
+   "tags": [
+    "ukraine",
+    "russia",
+    "prisoners",
+    "diplomacy"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    }
+   ],
+   "deck": "A broader exchange of 3,404 prisoners was agreed, and Kyiv backs Moscow's holiday truces"
+  },
+  {
+   "id": "iraq-disbands-kataib-hezbollah-brigades",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Iraq",
+   "title": "Iraqi PM Orders Kataib Hezbollah-Linked Brigades to Disband",
+   "body": {
+    "short": "Prime Minister Ali al-Zaidi ordered PMF brigades linked to Kataib Hezbollah to disband and hand their weapons to the state within 72 hours.",
+    "medium": "Iraqi Prime Minister Ali al-Zaidi ordered the disbandment of Popular Mobilisation Forces units linked to the Iran-backed Kataib Hezbollah: the Peninsula Operations Command and the 45th, 46th and 47th brigades. Fighters have 72 hours to move to camps and surrender weapons, vehicles and buildings.\n\nThe order followed the group's refusal to leave its stronghold at Jurf al-Sakhar by a Tuesday deadline. A Kataib Hezbollah spokesman said it broke agreements with the ruling Shia coalition but urged restraint.",
+    "long": "Iraqi Prime Minister Ali al-Zaidi ordered the disbandment of Popular Mobilisation Forces (PMF) units linked to the Iran-backed Kataib Hezbollah, military spokesman Sabah al-Numan announced on Tuesday. The order covers the Peninsula Operations Command and the 45th, 46th and 47th brigades.\n\nFighters have 72 hours to move to designated camps, reportedly in Balad, al-Khalis and Karbala, and to hand weapons, vehicles and buildings to the state. The order followed the group's refusal to withdraw from its stronghold at Jurf al-Sakhar, south of Baghdad, by a Tuesday deadline. Reuters reported at least 2,000 of its fighters still hold four positions there.\n\nKataib Hezbollah spokesman Jaafar al-Hussaini said the decision contradicted agreements with the ruling Shia coalition, but urged fighters to show restraint. The Defence Ministry warned that taking up arms against the state would meet firm legal action. The US-backed campaign is part of al-Zaidi's push to bring armed factions under state control."
+   },
+   "relevance": 0.75,
+   "reason": "Major test of state control over Iran-backed militias amid the Iran war",
+   "tags": [
+    "iraq",
+    "iran",
+    "militias"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+    }
+   ]
+  },
+  {
+   "id": "balochistan-pasni-highway-attack",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Pakistan",
+   "title": "Separatists Kill 10 Civilians on Balochistan Coastal Highway",
+   "body": {
+    "short": "Separatist gunmen fired on vehicles near Pasni in Balochistan, killing at least 10 civilians, Pakistan's military said; the BLF claimed an attack in the town.",
+    "medium": "Separatist gunmen fired on vehicles on a coastal highway near Pasni, in Pakistan's Balochistan province, killing at least 10 civilians and wounding three, the military said. It said a soldier and six fighters died in a clearance operation.\n\nThe Balochistan Liberation Front said it attacked navy and coastguard headquarters in Pasni. Interior Minister Mohsin Naqvi blamed groups the government says India backs; New Delhi denies this.",
+    "long": "Separatist gunmen fired on vehicles on a coastal highway near Pasni, in Pakistan's Balochistan province, killing at least 10 civilians and wounding three, the military said. It said the attackers had first tried to attack the town, and that a soldier and six fighters, one of them a woman, died in a clearance operation.\n\nThe Balochistan Liberation Front said its fighters attacked the navy and coastguard headquarters in Pasni, in Gwadar district. Interior Minister Mohsin Naqvi blamed \"Fitna al Hindustan\", the government's term for Baloch groups it says India backs. New Delhi denies supporting the rebellion.\n\nThe attack came less than two weeks after separatists struck the Reko Diq copper-gold project, where eight hostages were killed."
+   },
+   "relevance": 0.6,
+   "reason": "Second major separatist attack in Balochistan in two weeks",
+   "tags": [
+    "pakistan",
+    "balochistan",
+    "india"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+    }
+   ]
+  },
+  {
+   "id": "g20-miami-doral-declaration",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "G20",
+   "title": "G20 Ends With Declaration Silent on Ukraine and Climate; Brazil Declines to Sign",
+   "body": {
+    "short": "The G20 summit in Miami closed with a \"Doral Declaration\" that does not mention Ukraine, climate change or the Iran war. Brazil declined to sign it.",
+    "medium": "The G20 summit in Miami ended with the \"Doral Declaration\", named after the Trump golf course that hosted it. It does not mention climate change, the war in Ukraine, the war on Iran or tariffs, and Brazil declined to sign. It calls free navigation through Hormuz, Bab al-Mandab and the Black Sea \"essential\" to growth.\n\nRussia's Lavrov said the US opposed a European push to mention the war. The UK takes the presidency in 2027.",
+    "long": "The G20 summit in Miami ended with the \"Doral Declaration\", named after the Trump golf course that hosted it. The text does not mention climate change, the war in Ukraine, the US-Israel war on Iran or tariffs. Brazil declined to sign; South Africa and Ukraine were not invited.\n\nThe declaration says free, safe and predictable navigation through the Strait of Hormuz, Bab al-Mandab and the Black Sea is \"essential\" to growth. Russian Foreign Minister Sergey Lavrov said the US opposed a European push to reference the war. Italy's Giorgia Meloni said Zelenskyy should have been invited.\n\nTrump announced that Türkiye, Uzbekistan and Kazakhstan will join the TRIPP transport route across southern Armenia. The UK takes the G20 presidency in 2027, with AI expected to dominate."
+   },
+   "relevance": 0.65,
+   "reason": "Brazil refused to sign the summit declaration",
+   "tags": [
+    "g20",
+    "brazil",
+    "diplomacy",
+    "trump"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+    }
+   ]
+  },
+  {
+   "id": "parolin-call-pezeshkian",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Holy See",
+   "title": "Parolin Tells Iran's President Only Dialogue Can Bring Lasting Peace",
+   "body": {
+    "short": "Cardinal Parolin spoke by phone with Iranian President Pezeshkian, conveying the Pope's closeness to the Iranian people and urging dialogue and protection of civilians.",
+    "medium": "Cardinal Pietro Parolin, the Vatican Secretary of State, spoke by phone on Monday with Iranian President Masoud Pezeshkian, the Holy See Press Office said.\n\nParolin conveyed Pope Leo XIV's closeness to the Iranian people and the Holy See's concern about the Middle East, saying only dialogue and negotiation can produce a just and lasting peace. He urged protection of civilians and stressed religious freedom.",
+    "long": "Cardinal Pietro Parolin, the Vatican Secretary of State, spoke by phone on Monday with Iranian President Masoud Pezeshkian, Holy See Press Office director Matteo Bruni announced.\n\nParolin conveyed Pope Leo XIV's closeness to the Iranian people and the Holy See's concern about the situation in the Middle East. He said only dialogue and negotiation can produce a just and lasting peace, and expressed hope that the civilian population would be protected.\n\nHe also reminded the president of the value of every person's life and dignity, and of the importance of religious freedom, including its communal and institutional dimensions."
+   },
+   "relevance": 0.6,
+   "reason": "Direct Holy See diplomacy with Tehran during the war",
+   "tags": [
+    "vatican",
+    "iran",
+    "diplomacy",
+    "pope"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html"
+    }
+   ]
+  },
+  {
+   "id": "second-qatari-lng-tanker-hit",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "LNG",
+   "title": "Second Qatari LNG Carrier Hit in Hormuz in a Week",
+   "body": {
+    "short": "The Qatari LNG carrier Al Kharsaah was damaged by an unidentified object in the Strait of Hormuz on Monday, Nakilat said, a week after another carrier was hit.",
+    "medium": "The LNG carrier Al Kharsaah, jointly owned by Qatar Gas Transport Company (Nakilat), was damaged by an unidentified object while crossing the Strait of Hormuz on Monday. No crew injuries were reported.\n\nIt was the second Qatari LNG carrier hit in a week, after the Umm Slal caught fire on December 7. QatarEnergy has been loading two cargoes a day, about 66% of pre-war rates, according to Kpler data.",
+    "long": "The LNG carrier Al Kharsaah, jointly owned by Qatar Gas Transport Company (Nakilat), was damaged by an unidentified object while crossing the Strait of Hormuz on Monday, Nakilat said on Tuesday. Damage was being assessed and no crew injuries were reported.\n\nIt was the second Qatari LNG carrier hit in a week. On December 7 the Nakilat-owned Umm Slal was struck in the Gulf and caught fire.\n\nSince early December QatarEnergy has loaded two LNG cargoes a day, the most since the war on Iran began but about 66% of pre-war rates, according to Kpler data cited by Bloomberg. Goldman Sachs expects Gulf LNG exports in December to reach only 57% of the 2025 average. Vitol's Claudio Ribeiro said: \"Supply risk is today well-priced for the first time.\""
+   },
+   "relevance": 0.7,
+   "reason": "Gulf LNG supply risk",
+   "tags": [
+    "lng",
+    "qatar",
+    "hormuz",
+    "shipping"
+   ],
+   "sources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Second-Qatari-LNG-Tanker-Attacked-in-a-Week-as-Gulf-Shipping-Risks-Mount.html"
+    }
+   ]
+  },
+  {
+   "id": "russia-bans-lpg-exports",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Russia",
+   "title": "Russia Bans LPG Motor-Fuel Exports Until April as Fuel Crisis Deepens",
+   "body": {
+    "short": "Russia banned exports of LPG used as motor fuel by non-producers until April 30, 2027, after Ukrainian drone strikes on refineries cut fuel supply.",
+    "medium": "Russia's government banned exports of liquefied petroleum gas used as motor fuel by non-producers until April 30, 2027, to keep the domestic market stable.\n\nUkrainian drone strikes on refineries have cut gasoline and diesel supply for most of the year. Gasoline and diesel export bans are already in force until at least January 31, and Tatneft, Rosneft and Gazprom Neft have capped sales.",
+    "long": "Russia's government banned exports of liquefied petroleum gas used as motor fuel by non-producers until April 30, 2027, saying the aim is a stable domestic fuel market. Intergovernmental deals, humanitarian aid and transit shipments are exempt.\n\nRussia has faced a fuel crisis for most of the year as Ukrainian drone strikes repeatedly damaged refineries and cut gasoline and diesel supply. Gasoline and diesel export bans are already in force until at least January 31, 2027.\n\nTatneft recently limited fuel sales nationwide; Rosneft and Gazprom Neft already had caps."
+   },
+   "relevance": 0.55,
+   "reason": "Russian product exports keep shrinking",
+   "tags": [
+    "russia",
+    "ukraine",
+    "fuel"
+   ],
+   "sources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html"
+    }
+   ]
+  }
+ ]
+}

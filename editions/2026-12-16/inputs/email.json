@@ -1,0 +1,54 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-16T06:47:45.418993Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "3 e-mails waiting for you, first from Equipe Contabilizei."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Equipe Contabilizei",
+            "subject": "Não conseguimos cobrar sua mensalidade no cartão",
+            "action": "Card declined for the monthly fee; check the card on file",
+            "due": null,
+            "priority": "normal",
+            "received": "Tue 17:14"
+          },
+          {
+            "from": "Francisco Castro",
+            "subject": "Francisco acabou de enviar uma mensagem a você",
+            "action": "Read the four new LinkedIn messages and reply",
+            "due": null,
+            "priority": "normal",
+            "received": "Tue 16:35"
+          },
+          {
+            "from": "Contabilizei",
+            "subject": "O imposto DARF Unificado vence em 3 dias",
+            "action": "Pay the DARF Unificado for 11/2026 (R$ 11.00)",
+            "due": "Fri 18",
+            "priority": "normal",
+            "received": "Tue 09:37"
+          }
+        ],
+        "others": 30
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

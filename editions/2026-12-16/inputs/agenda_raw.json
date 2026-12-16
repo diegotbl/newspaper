@@ -1,0 +1,397 @@
+{
+ "today_summary": {
+  "headline": "Orders and repairs before the family's visit",
+  "steps": [
+   {
+    "time": "10:30",
+    "text": "Semantic Model catch-up"
+   },
+   {
+    "time": "11:00",
+    "text": "Ask for days off: Dec 24, 25, 31 and Jan 1"
+   },
+   {
+    "time": "12:45",
+    "text": "Grocery order at Tauste; clean the bathroom stain"
+   },
+   {
+    "time": "15:00",
+    "text": "FORDW & RM catch-up"
+   },
+   {
+    "time": "19:15",
+    "text": "Fix the kitchen cabinet"
+   },
+   {
+    "time": "20:15",
+    "text": "Order bedding, towels and phone case; deliver by Mon 21"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Rosa Carmem",
+   "start": "2026-12-16",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Francisco Barguil",
+   "start": "2026-12-16",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Salomão Studart",
+   "start": "2026-12-17",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Papa Francisco",
+   "start": "2026-12-17",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Dia de Guarda",
+   "start": "2026-12-16",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Papa Francisco",
+   "start": "2026-12-17",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-16T06:00:00-03:00",
+   "end": "2026-12-16T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-16T06:40:00-03:00",
+   "end": "2026-12-16T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-16T06:45:00-03:00",
+   "end": "2026-12-16T08:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-16T08:30:00-03:00",
+   "end": "2026-12-16T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-16T09:00:00-03:00",
+   "end": "2026-12-16T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-16T09:15:00-03:00",
+   "end": "2026-12-16T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-16T09:45:00-03:00",
+   "end": "2026-12-16T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Semantic Model Catch-up",
+   "start": "2026-12-16T10:30:00-03:00",
+   "end": "2026-12-16T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Pedir folgas de fim de ano",
+   "start": "2026-12-16T11:00:00-03:00",
+   "end": "2026-12-16T11:15:00-03:00",
+   "note": "P1. Pedir folga nestes dias (uns 15 min):\n- Quinta, 24/12\n- Sexta, 25/12\n- Quinta, 31/12\n- Sexta, 01/01\n\nFamília aqui de terça (22/12, fim da tarde) até segunda (28/12, de manhã cedo).\nSe der, já pede hoje."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-16T11:45:00-03:00",
+   "end": "2026-12-16T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia + almoço",
+   "start": "2026-12-16T12:15:00-03:00",
+   "end": "2026-12-16T14:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Geladeira + pedido do mercado",
+   "start": "2026-12-16T12:45:00-03:00",
+   "end": "2026-12-16T13:15:00-03:00",
+   "note": "Remarcado de terça (15/12), porque a saída com o IGA se estendeu.\nConferir a despensa → fazer o pedido no Tauste. Escolher a entrega mais cedo disponível e ajustar o \"Guardar mercado\" (hoje às 14h15) para o horário escolhido.\nGeladeira: se faltar tempo, pular. A diarista vem amanhã."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Limpar mancha do banheiro",
+   "start": "2026-12-16T13:15:00-03:00",
+   "end": "2026-12-16T13:35:00-03:00",
+   "note": "P0 (~20 min). Precisa ficar pronto antes da diarista, que vem amanhã (17/12).\nLogo depois do pedido do mercado. Hoje o horário de academia e almoço fica com almoço, mercado e mancha; sobram uns 40 min no fim, se quiser treinar um pouco."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Guardar mercado",
+   "start": "2026-12-16T14:15:00-03:00",
+   "end": "2026-12-16T14:30:00-03:00",
+   "note": "Marcador; na prática, pausa de 15 min quando a entrega chegar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-16T14:15:00-03:00",
+   "end": "2026-12-16T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "FORDW & RM Catch-up",
+   "start": "2026-12-16T15:00:00-03:00",
+   "end": "2026-12-16T15:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-16T16:30:00-03:00",
+   "end": "2026-12-16T16:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-16T18:00:00-03:00",
+   "end": "2026-12-16T19:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Consertar móvel da cozinha",
+   "start": "2026-12-16T19:15:00-03:00",
+   "end": "2026-12-16T20:15:00-03:00",
+   "note": "P0. Consertar o móvel da cozinha (~1h)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Pedidos online: roupa de cama, toalhas, capinha",
+   "start": "2026-12-16T20:15:00-03:00",
+   "end": "2026-12-16T21:15:00-03:00",
+   "note": "P0 (~1h, contando escolher e pedir). Seus pais e seu irmão chegam na terça (22/12), no fim da tarde. Tudo precisa ser ENTREGUE ATÉ SEGUNDA (21/12). Olhe o prazo de entrega antes de fechar cada pedido.\n1. Roupa de cama 2. Toalhas de banho 3. Toalhas de mesa 4. Jogo americano 5. Capinha do celular"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-16T21:30:00-03:00",
+   "end": "2026-12-16T22:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-16T21:30:00-03:00",
+   "end": "2026-12-16T22:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-17T06:00:00-03:00",
+   "end": "2026-12-17T06:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-17T06:15:00-03:00",
+   "end": "2026-12-17T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-17T06:40:00-03:00",
+   "end": "2026-12-17T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-17T06:45:00-03:00",
+   "end": "2026-12-17T08:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-17T08:30:00-03:00",
+   "end": "2026-12-17T09:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Cfi Franzoni",
+   "start": "2026-12-17T08:30:00-03:00",
+   "end": "2026-12-17T09:00:00-03:00",
+   "prep": "Prepare the agenda for Franzoni's confidência at 08:30"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-17T09:00:00-03:00",
+   "end": "2026-12-17T09:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-17T09:45:00-03:00",
+   "end": "2026-12-17T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Semantic Model Catch-up",
+   "start": "2026-12-17T10:30:00-03:00",
+   "end": "2026-12-17T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-17T11:45:00-03:00",
+   "end": "2026-12-17T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar meias bonitas",
+   "start": "2026-12-17T12:15:00-03:00",
+   "end": "2026-12-17T12:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-17T12:15:00-03:00",
+   "end": "2026-12-17T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Responder email importante",
+   "start": "2026-12-17T12:45:00-03:00",
+   "end": "2026-12-17T13:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Carta ao pároco",
+   "start": "2026-12-17T13:05:00-03:00",
+   "end": "2026-12-17T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-17T14:00:00-03:00",
+   "end": "2026-12-17T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "FORDW & RM Catch-up",
+   "start": "2026-12-17T15:00:00-03:00",
+   "end": "2026-12-17T15:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-17T16:00:00-03:00",
+   "end": "2026-12-17T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-17T17:30:00-03:00",
+   "end": "2026-12-17T18:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Bouldering (se estiver tranquilo)",
+   "start": "2026-12-17T18:30:00-03:00",
+   "end": "2026-12-17T20:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-17T20:35:00-03:00",
+   "end": "2026-12-17T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-17T21:00:00-03:00",
+   "end": "2026-12-17T21:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-17T21:00:00-03:00",
+   "end": "2026-12-17T21:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-17T21:00:00-03:00",
+   "end": "2026-12-17T21:30:00-03:00"
+  }
+ ]
+}

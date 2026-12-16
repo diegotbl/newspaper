@@ -1,0 +1,156 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-16T06:47:09.147782Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "9 out of the routine today, starting 10:30 with Semantic Model Catch-up."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "11:00",
+            "end": "11:15",
+            "title": "Pedir folgas de fim de ano",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:15",
+            "end": "14:15",
+            "title": "Academia + almoço",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:45",
+            "end": "13:15",
+            "title": "Geladeira + pedido do mercado",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "13:15",
+            "end": "13:35",
+            "title": "Limpar mancha do banheiro",
+            "note": "P0 (~20 min). Precisa ficar pronto antes da diarista, que vem amanhã (17/12).",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:15",
+            "end": "14:30",
+            "title": "Guardar mercado",
+            "note": "Marcador; na prática, pausa de 15 min quando a entrega chegar.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:15",
+            "end": "20:15",
+            "title": "Consertar móvel da cozinha",
+            "note": "P0. Consertar o móvel da cozinha (~1h).",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:15",
+            "end": "21:15",
+            "title": "Pedidos online: roupa de cama, toalhas, capinha",
+            "note": "P0 (~1h, contando escolher e pedir). Seus pais e seu irmão chegam na terça (22/12), no…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "08:30",
+            "end": "09:00",
+            "title": "Cfi Franzoni",
+            "note": null,
+            "prep": "Prepare the agenda for Franzoni's confidência at 08:30",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Dia de Guarda"
+        ],
+        "birthdays": [
+          "Aniversário de Rosa Carmem",
+          "Aniversário de Francisco Barguil"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Salomão Studart",
+          "Aniversário de Papa Francisco"
+        ],
+        "hidden_routine": 13,
+        "summary": null,
+        "plan": {
+          "headline": "Orders and repairs before the family's visit",
+          "steps": [
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up"
+            },
+            {
+              "time": "11:00",
+              "text": "Ask for days off: Dec 24, 25, 31 and Jan 1"
+            },
+            {
+              "time": "12:45",
+              "text": "Grocery order at Tauste; clean the bathroom stain"
+            },
+            {
+              "time": "15:00",
+              "text": "FORDW & RM catch-up"
+            },
+            {
+              "time": "19:15",
+              "text": "Fix the kitchen cabinet"
+            },
+            {
+              "time": "20:15",
+              "text": "Order bedding, towels and phone case; deliver by Mon 21"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Wednesday of the Third Week of Advent",
+    "liturgical_notes": []
+  }
+}

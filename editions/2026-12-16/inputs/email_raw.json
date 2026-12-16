@@ -1,0 +1,12 @@
+{"window": "last 24 hours", "checked": 33,
+ "items": [
+  {"from": "Contabilizei", "subject": "O imposto DARF Unificado vence em 3 dias",
+   "action": "Pay the DARF Unificado for 11/2026 (R$ 11.00)",
+   "due": "Fri 18", "received": "2026-12-15T09:37:06-03:00"},
+  {"from": "Equipe Contabilizei", "subject": "Não conseguimos cobrar sua mensalidade no cartão",
+   "action": "Card declined for the monthly fee; check the card on file",
+   "received": "2026-12-15T17:14:31-03:00"},
+  {"from": "Francisco Castro", "subject": "Francisco acabou de enviar uma mensagem a você",
+   "action": "Read the four new LinkedIn messages and reply",
+   "received": "2026-12-15T16:35:46-03:00"}
+ ]}
