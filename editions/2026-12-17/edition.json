@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-17",
+  "number": 12,
+  "built_at": "2026-12-17T06:48:43.931596+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-17/nuntius-aurorae-2026-12-17.pdf",
+  "sha256": "1f1fd6597fc1e09638a3a02db46f3e569d0457279e0895f75ead7d5576ec87c8",
+  "stories": [
+    {
+      "id": "tanker-sunk-off-djibouti",
+      "key": "https-www-aljazeera-com-news-2026-12-16-oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+      "title": "Tanker Sinks Off Djibouti After Attack; Four Crew Missing",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "houthis",
+        "saudi-arabia",
+        "red-sea",
+        "shipping"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+    },
+    {
+      "id": "oil-jumps-iraq-tanker-drones",
+      "key": "https-oilprice-com-latest-energy-news-world-news-oil-jumps-as-drones-hit-tankers-off-iraq-for-a-second-day-html",
+      "title": "Oil Jumps as Drones Hit Tankers Off Iraq",
+      "code": "4",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iraq",
+        "shipping",
+        "prices"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html"
+    },
+    {
+      "id": "pope-herzog-call-gaza",
+      "key": "https-www-aljazeera-com-news-2026-12-16-pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president",
+      "title": "Pope Presses Herzog on Gaza and West Bank in Rare Phone Call",
+      "code": "5",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "israel",
+        "gaza",
+        "holy-land"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president"
+    },
+    {
+      "id": "pope-audience-common-easter",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-general-audience-eastern-churches-html",
+      "title": "Pope: A Common Easter Date Would Be a Step Toward Unity",
+      "code": "2",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "ecumenism",
+        "vatican-ii"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html"
+    },
+    {
+      "id": "argentina-suspends-primaries",
+      "key": "https-www-aljazeera-com-news-2026-12-17-argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects",
+      "title": "Argentina Suspends 2027 Primaries in Win for Milei",
+      "code": "3",
+      "topic": "world",
+      "tags": [
+        "argentina",
+        "milei",
+        "elections"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects"
+    },
+    {
+      "id": "israeli-fire-un-post-syria",
+      "key": "https-www-aljazeera-com-news-2026-12-16-israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+      "title": "Israeli Shell Hits UN Post in Southern Syria",
+      "code": "6",
+      "topic": "geopolitics",
+      "tags": [
+        "israel",
+        "syria",
+        "united-nations"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 7,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Lead: tanker sunk off Djibouti plus Houthi strike on Saudi power plant, a new escalation",
+    "Two Church stories: Pope–Herzog call and the audience on Eastern Churches",
+    "Oil story tied to the Iraq tanker attacks; iron ore left out for space",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: dropped 'France's Top Court Rejects Le Pen's Challenge Ahead of Appeal' (the news fits on the front page only)",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 12 — Thursday, Dec 17, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "tanker-sunk-off-djibouti",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pope-audience-common-easter",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "argentina-suspends-primaries",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "oil-jumps-iraq-tanker-drones",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "pope-herzog-call-gaza",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "israeli-fire-un-post-syria",
+                    "size": "long",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-7",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 3.9659927750674537,
+    "off_front": [
+      "France's Top Court Rejects Le Pen's Challenge Ahead of Appeal"
+    ],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-17T03:48:43-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "tanker-sunk-off-djibouti",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Red Sea",
+   "title": "Tanker Sinks Off Djibouti After Attack; Four Crew Missing",
+   "body": {
+    "short": "A tanker sank in the Gulf of Aden after being hit by an unknown projectile on Wednesday. Nineteen of 23 crew were rescued; four are missing. Analysts blamed the Houthis, who also struck a Saudi power plant.",
+    "medium": "A tanker sank about 33 nautical miles northeast of Djibouti, near the Bab al-Mandeb Strait, after it was struck by an unknown projectile on Wednesday, the UK Maritime Trade Operations agency (UKMTO) said. The security firm Vanguard Tech said 19 of its 23 crew were rescued by a passing sailing yacht and four were missing.\n\nNo group claimed the attack. Analysts said it fitted the Houthi target profile. On Thursday, Saudi Arabia said a Houthi attack on a power plant in Jazan caused a limited outage and no casualties.",
+    "long": "A tanker sank in the Gulf of Aden on Wednesday after it was struck by an unknown projectile about 33 nautical miles (61km) northeast of Djibouti, near the Bab al-Mandeb Strait, the UK Maritime Trade Operations agency (UKMTO) said. It reported \"multiple casualties\" but did not confirm the ship's name, flag, cargo or who was responsible.\n\nThe maritime security firm Vanguard Tech said 23 crew were on board. Nineteen were rescued by a sailing yacht whose master saw the attack, and four were missing. Djibouti's coast guard is coordinating the search.\n\nNo group claimed responsibility. Martin Kelly of Orbital Risk Intelligence said the ship was probably the Dominica-flagged tanker Lilac, owned by the Saudi-based Bakri Group, and that the attack fitted the \"Houthi target profile\". Vanguard Tech also said the Houthis were likely behind it. Neither claim could be verified.\n\nOn Thursday, Saudi Arabia's energy ministry said a Houthi attack hit a power plant in the southern Jazan region, cutting power to a limited number of customers. It reported no casualties and said supply was being restored. Fighting between the Houthis and Saudi-backed Yemeni forces resumed in July after a four-year truce collapsed."
+   },
+   "relevance": 0.9,
+   "reason": "New escalation of the Saudi–Houthi war at sea and on Saudi soil",
+   "tags": [
+    "houthis",
+    "saudi-arabia",
+    "red-sea",
+    "shipping"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage"
+    }
+   ],
+   "deck": "Analysts blame the Houthis, who also hit a Saudi power plant in Jazan"
+  },
+  {
+   "id": "oil-jumps-iraq-tanker-drones",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Jumps as Drones Hit Tankers Off Iraq",
+   "body": {
+    "short": "Brent rose 4.2% to $86.65 on Wednesday after drones struck tankers near Iraq's Basra port for a second day and US crude stocks fell unexpectedly.",
+    "medium": "Brent crude rose 4.18% to $86.65 a barrel on Wednesday and WTI gained 3.6% to $78.82, rebounding from four-month lows, Oilprice.com reported. Drones hit two tankers loading fuel about 7–8km west of Basra; one caught fire and both crews were evacuated.\n\nBaghdad called the strikes an attempt to disrupt Iraqi exports. The American Petroleum Institute estimated US crude stocks fell 1.43 million barrels last week, against an expected build.",
+    "long": "Oil prices rose sharply on Wednesday after drones struck tankers off Iraq for a second day. Brent was up 4.18% at $86.65 a barrel and WTI up 3.6% at $78.82, rebounding from four-month lows after both fell about 2% on Tuesday, Oilprice.com reported.\n\nDrones hit two tankers loading petroleum products about 7–8km west of Basra port; one caught fire and both crews were evacuated, according to Iraqi officials cited by Arab News. An oil ministry source said a third tanker carrying Iraqi crude was targeted more than 185km away. Baghdad said the ships included tankers contracted by the state marketer SOMO. No group claimed the attacks.\n\nThe American Petroleum Institute estimated US crude inventories fell 1.43 million barrels in the week to December 11, against an expected build of 500,000. The IEA still projects a surplus of 2.5 million barrels a day next year."
+   },
+   "relevance": 0.75,
+   "reason": "Gulf attacks keep moving oil prices",
+   "tags": [
+    "oil",
+    "iraq",
+    "shipping",
+    "prices"
+   ],
+   "sources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html"
+    }
+   ]
+  },
+  {
+   "id": "pope-herzog-call-gaza",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Holy See",
+   "title": "Pope Presses Herzog on Gaza and West Bank in Rare Phone Call",
+   "body": {
+    "short": "Pope Leo XIV phoned Israeli President Isaac Herzog on Wednesday, raising Gaza's humanitarian emergency and settler violence in the West Bank, and urged dialogue for a \"just and lasting peace\".",
+    "medium": "Pope Leo XIV phoned Israeli President Isaac Herzog on Wednesday. According to the Vatican, he raised the humanitarian emergency in Gaza and repeated violence against civilians in the occupied West Bank, including by settlers, and urged a return to dialogue for a \"just and lasting peace\".\n\nHerzog said on X that he repeated his condemnation of recent attacks on Christian sites and that Israel protects freedom of worship.",
+    "long": "Pope Leo XIV phoned Israeli President Isaac Herzog on Wednesday, a step Al Jazeera noted the pope rarely takes with foreign leaders. According to a Vatican statement, he raised the humanitarian emergency in Gaza and repeated violence against civilians in the occupied West Bank, including settler violence, stressed the importance of Christian communities, and urged a return to diplomatic dialogue to reach a \"just and lasting peace\".\n\nEarlier this month the pope condemned settler attacks on two churches and a monastery in the West Bank as \"racist and anti-Christian\".\n\nHerzog said on X that he had repeated his condemnation of the recent violence against Christian sites in the Holy Land and that Israel was committed to freedom of worship for all faiths. The same day, a coalition including a network of more than 2,600 Catholic priests asked church leaders to back an arms embargo on Israel."
+   },
+   "relevance": 0.75,
+   "reason": "Direct papal diplomacy on the Holy Land",
+   "tags": [
+    "pope",
+    "israel",
+    "gaza",
+    "holy-land"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president"
+    }
+   ]
+  },
+  {
+   "id": "pope-audience-common-easter",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope: A Common Easter Date Would Be a Step Toward Unity",
+   "body": {
+    "short": "At Wednesday's audience on the Eastern Catholic Churches, Pope Leo XIV said a single date for Easter would be \"a significant step\" toward unity with Eastern Christians.",
+    "medium": "Continuing his catechesis on the Second Vatican Council, Pope Leo XIV spoke on Wednesday about the decree on the Eastern Catholic Churches, which affirmed their \"equal dignity\" with the West. \"Our faith is a light that arose from the East,\" he said.\n\nRegretting that Catholics are not yet in full communion with most Eastern Christians, he said a single date for Easter would be \"a significant step\", and asked prayers for Christians suffering in the Middle East, Ukraine and Ethiopia.",
+    "long": "Pope Leo XIV devoted Wednesday's general audience to Orientalium Ecclesiarum, the Second Vatican Council's decree on the Eastern Catholic Churches, as part of his catechesis series on the Council. \"Our faith is a light that arose from the East,\" he said.\n\nHe described the Church as a communion of Churches and rites, recalled the Byzantine, Alexandrian, Syriac, Armenian and Syro-Oriental traditions, and said the Council affirmed their \"equal dignity\" with the Latin West. \"To rediscover the Christian East means to know, respect and help these brothers and sisters.\"\n\n\"Unfortunately, we are not yet in full communion with the majority of Eastern Christians,\" he said, adding that a significant step would be \"to establish a single date for the celebration of Easter\", as the decree had already proposed.\n\nHe asked prayers for Eastern Christians suffering in the Middle East, Ukraine and Ethiopia, noted the start of the Christmas Novena, and encouraged Advent retreats to prepare for Confession."
+   },
+   "relevance": 0.6,
+   "reason": "Weekly papal catechesis; ecumenism",
+   "tags": [
+    "pope",
+    "ecumenism",
+    "vatican-ii"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html"
+    }
+   ]
+  },
+  {
+   "id": "argentina-suspends-primaries",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Argentina",
+   "title": "Argentina Suspends 2027 Primaries in Win for Milei",
+   "body": {
+    "short": "Argentina's lower house voted 139–113 on Wednesday to suspend presidential primaries for one year, a reform analysts say helps Javier Milei's re-election bid in October 2027.",
+    "medium": "Argentina's Chamber of Deputies voted 139–113 on Wednesday to suspend the compulsory PASO primaries for one year, after the Senate approved it 43–29 in November. The law also cuts public funding for parties and ends mandatory presidential debates.\n\nMilei's government called the primaries costly and flawed. Critics said the change weakens democracy; analysts said it spares Milei an early test after a recession and a rise in poverty.",
+    "long": "Argentina's Congress approved a one-year suspension of presidential primaries before the October 2027 election. The Chamber of Deputies passed it 139–113 on Wednesday, after the Senate voted 43–29 in late November.\n\nThe compulsory nationwide primaries, known as PASO, were created in 2009; every eligible voter must take part, even when a candidate runs unopposed. Milei's office called it a \"fundamentally flawed system\" that the state should not fund. The law also cuts taxpayer funding for parties and ends mandatory presidential debates. Milei had wanted to scrap primaries permanently.\n\nCritics said the change could weaken democracy. Analysts said it shields Milei from an early backlash: his austerity lowered inflation but is linked to a recession, and INDEC estimated more than 24% of households were poor in the first half of 2026. The Peronist opposition is divided."
+   },
+   "relevance": 0.6,
+   "reason": "Regional politics, election rules",
+   "tags": [
+    "argentina",
+    "milei",
+    "elections"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects"
+    }
+   ]
+  },
+  {
+   "id": "le-pen-court-cassation",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "France",
+   "title": "France's Top Court Rejects Le Pen's Challenge Ahead of Appeal",
+   "body": {
+    "short": "France's Court of Cassation refused to send Marine Le Pen's constitutional questions to the Constitutional Council. It will hear her appeal on March 4, weeks before the presidential vote.",
+    "medium": "France's Court of Cassation said on Wednesday it would not refer Marine Le Pen's constitutional questions, which argued EU funds are not public funds, to the Constitutional Council. It will hear her appeal against her embezzlement conviction on March 4, with a ruling expected about a month later.\n\nThe presidential election's first round is on April 18. Le Pen denies wrongdoing.",
+    "long": "France's highest court, the Court of Cassation, said on Wednesday it \"will not send\" Marine Le Pen's priority constitutional questions to the Constitutional Council. Her defence had argued that European Union funds do not count as public funds.\n\nLe Pen was convicted in March 2025 of misusing EU money to pay party staff and sentenced to four years (two suspended, two under home detention), a five-year ban from office and a €100,000 fine. A July appeal ruling shortened the ban, clearing her to run.\n\nThe court will hear her final appeal on March 4, 2027, with a decision expected about a month later. The presidential election's first round is on April 18 and the runoff on May 2; some polls favour her. Le Pen, who denies wrongdoing, said she would campaign with a \"ball and chain\" on her ankle if necessary."
+   },
+   "relevance": 0.55,
+   "reason": "Shapes France's 2027 presidential race",
+   "tags": [
+    "france",
+    "le-pen",
+    "courts"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+    }
+   ]
+  },
+  {
+   "id": "israeli-fire-un-post-syria",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Syria",
+   "title": "Israeli Shell Hits UN Post in Southern Syria",
+   "body": {
+    "short": "Israel said one of its artillery shells \"inadvertently\" struck a UN observer force site in southern Syria on Wednesday. UN sources first said two were killed; later reports put the toll at four.",
+    "medium": "An Israeli artillery shell struck a site of the UN Disengagement Observer Force (UNDOF) in southern Syria on Wednesday. UN sources first told Al Jazeera two people were killed; Al Jazeera later reported at least four peacekeepers dead.\n\nThe Israeli military said the strike was \"inadvertent\", expressed regret and opened an investigation.",
+    "long": "An Israeli artillery shell struck a site of the UN Disengagement Observer Force (UNDOF) in southern Syria on Wednesday, in a \"security zone\" where Israeli forces operate. UN sources first told Al Jazeera that two people were killed and others injured; Al Jazeera later reported that at least four UN peacekeepers were killed. The nationalities of the dead were not given.\n\nThe Israeli military said its forces had \"inadvertently\" hit the UN facility, expressed regret and said the circumstances would be investigated. Chief of Staff Eyal Zamir ordered a quick inquiry, and Channel 12 reported that Prime Minister Gadi Eisenkot met the heads of the security services to assess the situation."
+   },
+   "relevance": 0.6,
+   "reason": "Deadly incident involving UN peacekeepers",
+   "tags": [
+    "israel",
+    "syria",
+    "united-nations"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+    }
+   ]
+  }
+ ]
+}

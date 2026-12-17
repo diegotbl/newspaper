@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-17T06:47:15.034858Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from Nubank."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Nubank",
+            "subject": "Seu cartão Nu Empresas chegou!",
+            "action": "Activate the Nu Empresas card in the app",
+            "due": null,
+            "priority": "normal",
+            "received": "Wed 20:08"
+          }
+        ],
+        "others": 30
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

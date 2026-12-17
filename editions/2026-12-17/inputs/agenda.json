@@ -1,0 +1,164 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-17T06:47:06.090485Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "10 out of the routine today, starting 08:30 with Cfi Franzoni."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "08:30",
+            "end": "09:00",
+            "title": "Cfi Franzoni",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "09:15",
+            "end": "09:45",
+            "title": "Pedido do mercado",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:15",
+            "end": "12:45",
+            "title": "Lavar meias bonitas",
+            "note": "~30 min: pôr de molho no começo do almoço, lavar à mão (15 min de trabalho) e estender.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:45",
+            "end": "13:40",
+            "title": "Pedidos online: roupa de cama, toalhas, capinha",
+            "note": "P0. Família chega terça (22/12): tudo precisa ser ENTREGUE ATÉ SEGUNDA (21/12). Falta:…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "13:40",
+            "end": "14:00",
+            "title": "Responder email importante",
+            "note": "P1 (~20 min). Importante, mas sem pressa. Adyen.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:30",
+            "end": "20:30",
+            "title": "Bouldering (se estiver tranquilo)",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:35",
+            "end": "19:35",
+            "title": "Consertar móvel da cozinha",
+            "note": "P0 (~1h). Remarcado de quarta (16/12). A diarista vem hoje: fazer o conserto depois que…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:35",
+            "end": "19:55",
+            "title": "Limpar mancha do banheiro",
+            "note": "P0 (~20 min). Como a diarista vem hoje, vale pedir pra ela tentar tirar a mancha.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "18:00",
+            "end": "18:30",
+            "title": "Cfi",
+            "note": null,
+            "prep": "Prepare the agenda for your confidência",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Papa Francisco"
+        ],
+        "birthdays": [
+          "Aniversário de Salomão Studart",
+          "Aniversário de Papa Francisco"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Casamento: Alexandre Barreto",
+          "Aniversário de Casamento: Cecília Barreto"
+        ],
+        "hidden_routine": 16,
+        "summary": null,
+        "plan": {
+          "headline": "Last orders and repairs before the family arrives",
+          "steps": [
+            {
+              "time": "08:30",
+              "text": "Confidência with Franzoni"
+            },
+            {
+              "time": "09:15",
+              "text": "Grocery order at Tauste; earliest delivery"
+            },
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up; FORDW & RM at 15:00"
+            },
+            {
+              "time": "12:15",
+              "text": "Wash the good socks; order bedding, towels, table linen, phone case"
+            },
+            {
+              "time": "13:40",
+              "text": "Reply to the important e-mail (Adyen)"
+            },
+            {
+              "time": "18:35",
+              "text": "Fix the kitchen cabinet, then the bathroom stain; bouldering if time"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Thursday of Advent, 17 December",
+    "liturgical_notes": []
+  }
+}

@@ -1082,5 +1082,92 @@
       "fuel"
     ],
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html"
+  },
+  {
+    "date": "2026-12-17",
+    "id": "tanker-sunk-off-djibouti",
+    "key": "https-www-aljazeera-com-news-2026-12-16-oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+    "title": "Tanker Sinks Off Djibouti After Attack; Four Crew Missing",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "houthis",
+      "saudi-arabia",
+      "red-sea",
+      "shipping"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+  },
+  {
+    "date": "2026-12-17",
+    "id": "oil-jumps-iraq-tanker-drones",
+    "key": "https-oilprice-com-latest-energy-news-world-news-oil-jumps-as-drones-hit-tankers-off-iraq-for-a-second-day-html",
+    "title": "Oil Jumps as Drones Hit Tankers Off Iraq",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iraq",
+      "shipping",
+      "prices"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html"
+  },
+  {
+    "date": "2026-12-17",
+    "id": "pope-herzog-call-gaza",
+    "key": "https-www-aljazeera-com-news-2026-12-16-pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president",
+    "title": "Pope Presses Herzog on Gaza and West Bank in Rare Phone Call",
+    "code": "5",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "israel",
+      "gaza",
+      "holy-land"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president"
+  },
+  {
+    "date": "2026-12-17",
+    "id": "pope-audience-common-easter",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-general-audience-eastern-churches-html",
+    "title": "Pope: A Common Easter Date Would Be a Step Toward Unity",
+    "code": "2",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "ecumenism",
+      "vatican-ii"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html"
+  },
+  {
+    "date": "2026-12-17",
+    "id": "argentina-suspends-primaries",
+    "key": "https-www-aljazeera-com-news-2026-12-17-argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects",
+    "title": "Argentina Suspends 2027 Primaries in Win for Milei",
+    "code": "3",
+    "topic": "world",
+    "tags": [
+      "argentina",
+      "milei",
+      "elections"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects"
+  },
+  {
+    "date": "2026-12-17",
+    "id": "israeli-fire-un-post-syria",
+    "key": "https-www-aljazeera-com-news-2026-12-16-israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+    "title": "Israeli Shell Hits UN Post in Southern Syria",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "israel",
+      "syria",
+      "united-nations"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
   }
 ]
