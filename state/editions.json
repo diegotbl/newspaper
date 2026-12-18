@@ -175,5 +175,20 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "number": 13,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]

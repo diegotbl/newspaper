@@ -1,0 +1,156 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-18T06:47:09.230893Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "8 out of the routine today, starting 08:10 with Feira + ☕."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "08:10",
+            "end": "09:15",
+            "title": "Feira + ☕",
+            "note": "Perecíveis (frutas, legumes, verduras); tapioca na feira; volta de Uber.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "09:15",
+            "end": "09:30",
+            "title": "Guardar feira",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "11:30",
+            "end": "12:00",
+            "title": "Weekly",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:15",
+            "end": "14:15",
+            "title": "Academia + almoço",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:45",
+            "end": "13:15",
+            "title": "Terminar pedidos online",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:00",
+            "end": "18:30",
+            "title": "Cfi",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "08:15",
+            "end": "09:15",
+            "title": "Carta ao pároco",
+            "note": "Escrever e enviar a carta ao pároco da Igreja Nossa Senhora da Boa Viagem sobre o abuso…",
+            "prep": "Write the letter to the parish priest right after Mass",
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "09:45",
+            "end": "11:00",
+            "title": "Banho + unhas do Hiro",
+            "note": null,
+            "prep": "Check the forecast: Hiro's bath needs a warm, sunny day",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Pais"
+        ],
+        "birthdays": [
+          "Aniversário de Casamento: Alexandre Barreto",
+          "Aniversário de Casamento: Cecília Barreto"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de João Pedro",
+          "Aniversário de André Guerreiro"
+        ],
+        "hidden_routine": 13,
+        "summary": null,
+        "plan": {
+          "headline": "Last online orders before the family arrives",
+          "steps": [
+            {
+              "time": "08:10",
+              "text": "Street market, then put the shopping away"
+            },
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up; Weekly at 11:30"
+            },
+            {
+              "time": "12:45",
+              "text": "Finish online orders; all must arrive by Monday 21"
+            },
+            {
+              "time": "15:00",
+              "text": "FORDW & RM catch-up"
+            },
+            {
+              "time": "18:00",
+              "text": "cfi (your own); bring the agenda prepared"
+            }
+          ]
+        },
+        "observances": [
+          "Our Lady of Expectation"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Friday of Advent, 18 December",
+    "liturgical_notes": [
+      "Our Lady of Expectation"
+    ]
+  }
+}

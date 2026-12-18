@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-18T06:47:19.419078Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from Contabilizei Contabilidade…."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Contabilizei Contabilidade…",
+            "subject": "O imposto DARF Unificado vence amanhã",
+            "action": "Pay the company's DARF Unificado (Nov 2026), R$ 11,00",
+            "due": "Fri 18",
+            "priority": "high",
+            "received": "Thu 08:53"
+          }
+        ],
+        "others": 36
+      },
+      "relevance": 0.9,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

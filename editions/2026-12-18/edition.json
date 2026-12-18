@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-18",
+  "number": 13,
+  "built_at": "2026-12-18T06:49:14.808799+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-18/nuntius-aurorae-2026-12-18.pdf",
+  "sha256": "e1455ae36109bc5eac4af4c6d523bb8d485fcdd68b7724f6755bc28a5ec97469",
+  "stories": [
+    {
+      "id": "iran-tankers-record-day",
+      "key": "https-www-aljazeera-com-news-2026-12-17-iran-attacks-most-tankers-in-single-day-since-start-of-war",
+      "title": "Iran Hits at Least Eight Tankers in Record Day of Attacks",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "hormuz",
+        "tankers",
+        "oil"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    },
+    {
+      "id": "oil-weekly-gain-tanker-attacks",
+      "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-set-for-5-weekly-gain-as-iran-escalates-tanker-attacks-html",
+      "title": "Oil Heads for 5% Weekly Gain as Tanker Attacks Mount",
+      "code": "4",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iran",
+        "hormuz"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+    },
+    {
+      "id": "eu-22nd-sanctions-package-russia",
+      "key": "https-oilprice-com-latest-energy-news-world-news-eu-targets-735-shadow-fleet-vessels-in-new-russia-sanctions-package-html",
+      "title": "EU Adopts 22nd Sanctions Package, Blacklisting 735 Shadow Fleet Ships",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "russia",
+        "eu",
+        "sanctions",
+        "oil"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html"
+    },
+    {
+      "id": "romania-foils-russian-sabotage",
+      "key": "https-www-aljazeera-com-news-2026-12-18-romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
+      "title": "Romania Says It Foiled Russian-Linked Sabotage Plots",
+      "code": "6",
+      "topic": "world",
+      "tags": [
+        "russia",
+        "romania",
+        "nato"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+    },
+    {
+      "id": "cuba-strengthens-defences",
+      "key": "https-www-aljazeera-com-news-2026-12-18-cuba-strengthens-defences-as-us-military-pressure-mounts",
+      "title": "Cuba Readies Defences, Fearing US Air Strikes",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "cuba",
+        "united states"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+    },
+    {
+      "id": "timika-bishop-papua-dialogue",
+      "key": "https-www-vaticannews-va-en-church-news-2026-12-indonesian-bishop-of-timika-calls-for-dialogue-and-peace-papua-html",
+      "title": "Bishop of Timika Calls for Dialogue and Peace in Papua",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "church",
+        "indonesia",
+        "papua"
+      ],
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/indonesian-bishop-of-timika-calls-for-dialogue-and-peace-papua.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 8,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Lead: record day of tanker attacks, a development on earlier tanker stories.",
+    "Oil kept as the market follow-up; EU sanctions for Russian oil shipping.",
+    "Church: no new Vatican items for Dec 18; Timika bishop interview (Dec 17) used.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 13 — Friday, Dec 18, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "iran-tankers-record-day",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "cuba-strengthens-defences",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "timika-bishop-papua-dialogue",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "oil-weekly-gain-tanker-attacks",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "eu-22nd-sanctions-package-russia",
+                    "size": "long",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "romania-foils-russian-sabotage",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-8",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 3.945222243457149,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

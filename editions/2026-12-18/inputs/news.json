@@ -1,0 +1,169 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-18T06:49:14.167216+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "iran-tankers-record-day",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Gulf",
+   "title": "Iran Hits at Least Eight Tankers in Record Day of Attacks",
+   "body": {
+    "short": "Iran hit at least eight oil tankers in 24 hours, the most in a single day since the war began, Reuters reported, citing maritime security sources.",
+    "medium": "Iran hit at least eight oil tankers in 24 hours, the most in a single day since the US-Israel war on Iran began, Reuters reported, citing maritime security sources. Six of them were carrying crude.\n\nThe sources said Iran has increasingly targeted ships carrying Gulf oil through the Omani side of the Strait of Hormuz in response to the US blockade of Iranian oil. Iran did not respond to a request for comment.",
+    "long": "Iran hit at least eight oil tankers in 24 hours, the most in a single day since the US-Israel war on Iran began nearly a year ago, Reuters reported, citing maritime security sources. Six of the eight were carrying crude. Al Jazeera counted nine incidents across the region, from damaged ships to one that sank.\n\nThe sources said Iran has increasingly targeted vessels carrying Gulf oil through the Omani side of the Strait of Hormuz in response to the continued US blockade of Iranian oil. Off Fujairah, a drone strike hit three tankers, including the Ocean Loyalty, where a fire injured a sailor. East of Saudi Arabia's Ras al-Khafji, a projectile set the Mulberry's engine room ablaze; three sailors were reported missing. The Iraqi army said drones hit two tankers near Basra but did not blame Iran.\n\nOff Djibouti, the tanker Lilac sank after being hit by an unknown projectile; 19 of the 26 people aboard were rescued and seven remain missing. Reuters' sources said the Houthis might have carried out that attack; they have not claimed it.\n\nIran did not respond to a request for comment. An Iranian army strategist told ISNA that Tehran might carry out \"preemptive operations\" against US ships enforcing the blockade. President Masoud Pezeshkian urged Iranians to back the government through a wartime energy crisis."
+   },
+   "relevance": 0.92,
+   "reason": "Biggest single-day escalation of the tanker war; moves oil prices",
+   "tags": [
+    "iran",
+    "hormuz",
+    "tankers",
+    "oil"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+    }
+   ],
+   "deck": "Six of the ships carried crude; a tanker sank off Djibouti with seven people missing"
+  },
+  {
+   "id": "oil-weekly-gain-tanker-attacks",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Heads for 5% Weekly Gain as Tanker Attacks Mount",
+   "body": {
+    "short": "Brent stood at $89.31 and WTI at $81.28, both on track for weekly gains of more than 5%, as attacks on tankers reversed this month's slide.",
+    "medium": "Brent crude stood at $89.31 a barrel and West Texas Intermediate at $81.28, both on track for gains of more than 5% since Monday, OilPrice.com reported. The rise reversed a decline earlier in the month.\n\nThe gains followed reports that at least eight tankers were hit in 24 hours. Fears for supply outweighed forecasts of a global glut.",
+    "long": "Brent crude stood at $89.31 a barrel and West Texas Intermediate at $81.28, both on track for gains of more than 5% since Monday, OilPrice.com reported. The rise reversed a decline earlier in the month.\n\nThe gains followed reports that at least eight tankers were hit by Iranian strikes in 24 hours. Iran is using mines, projectiles and drones against energy vessels in response to the US naval blockade, and the Revolutionary Guards announced \"a new phase of management\" of Hormuz.\n\nCorey Ranslem of Dryad Global told Reuters that Iran would keep up attacks to press Gulf states to persuade Washington to end the blockade. Rebecca Babin of CIBC Private Wealth told Bloomberg that crude had been oversold but that the market's bearish mood had not broadly shifted."
+   },
+   "relevance": 0.78,
+   "reason": "Weekly oil move driven by the tanker war",
+   "tags": [
+    "oil",
+    "iran",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+    }
+   ]
+  },
+  {
+   "id": "eu-22nd-sanctions-package-russia",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "EU",
+   "title": "EU Adopts 22nd Sanctions Package, Blacklisting 735 Shadow Fleet Ships",
+   "body": {
+    "short": "The EU adopted its 22nd sanctions package against Russia, adding 74 ships to its shadow fleet blacklist for a total of 735.",
+    "medium": "The European Union adopted its 22nd sanctions package against Russia on Thursday, adding 74 vessels to its shadow fleet blacklist for a total of 735; 11 ships were removed.\n\nEU firms may no longer service oil and LNG tankers insured in Russia, and transactions with the Moscow and Omsk refineries are banned. The measures were extended for three years, to December 2029.",
+    "long": "The European Union adopted its 22nd sanctions package against Russia on Thursday, adding 74 vessels to its shadow fleet blacklist for a total of 735. Eleven ships were removed after taking steps to comply. Listed vessels are barred from EU ports and services.\n\nEU companies may no longer service oil and LNG tankers insured in Russia, even if they are not listed. The package bans transactions with the Moscow and Omsk refineries and two oil terminals, bars imports of products refined abroad from Russian fuel oil, and stops European firms from repairing Russian refineries, gas terminals and power infrastructure.\n\nSixty-three banks and credit institutions, some outside Russia, face transaction bans, along with Russian crypto platforms. The sanctions were extended for three years, to December 2029."
+   },
+   "relevance": 0.72,
+   "reason": "New sanctions on Russian oil shipping",
+   "tags": [
+    "russia",
+    "eu",
+    "sanctions",
+    "oil"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html"
+    }
+   ]
+  },
+  {
+   "id": "romania-foils-russian-sabotage",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Romania",
+   "title": "Romania Says It Foiled Russian-Linked Sabotage Plots",
+   "body": {
+    "short": "Romania's defence ministry said it had foiled several Russian-coordinated sabotage attempts since late November, including against a NATO airbase.",
+    "medium": "Romania's defence ministry said on Thursday that authorities had prevented several Russian-coordinated sabotage attempts since late November. Targets included the Mihail Kogalniceanu airbase, which hosts NATO troops, drone and explosives makers, and energy sites.\n\nRecruiters mainly used Telegram job ads and crypto payments, the ministry said. Russia denies waging hybrid war in Europe.",
+    "long": "Romania's defence ministry said on Thursday that authorities had prevented several Russian-coordinated sabotage attempts since late November. The targets included the Mihail Kogalniceanu airbase, which hosts NATO troops, state and private makers of drones and explosives, and energy infrastructure in Bucharest and three counties.\n\nThe ministry said coordinators mostly targeted foreigners with money problems or addictions, recruiting them mainly through Telegram job ads and paying in cryptocurrency. Authorities said the risk \"remains at a high level\" and have stepped up patrols.\n\nIn October, Romania's intelligence service blamed a Russian-coordinated network for a September fire at the weapons maker Carfil. Russia has repeatedly denied waging a hybrid war against European states."
+   },
+   "relevance": 0.62,
+   "reason": "Russian hybrid war on NATO's eastern flank",
+   "tags": [
+    "russia",
+    "romania",
+    "nato"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+    }
+   ]
+  },
+  {
+   "id": "cuba-strengthens-defences",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Cuba",
+   "title": "Cuba Readies Defences, Fearing US Air Strikes",
+   "body": {
+    "short": "Cuba said it had revised emergency plans for possible US air strikes and accused Washington of stepping up surveillance flights around the island.",
+    "medium": "A senior Cuban general told the National Assembly on Thursday that Cuba had revised its emergency plans for possible US air strikes and that US reconnaissance flights had increased this year.\n\nParliament warned that an intervention would cost many lives and called for dialogue. The Pentagon declined to comment on reports of more troops at Guantanamo.",
+    "long": "Gen. Roberto Legra Sotolongo, first deputy minister of Cuba's armed forces, told the National Assembly on Thursday that Cuba had revised its emergency plans for possible US air strikes. He said US reconnaissance flights had increased between February and mid-December, and accused the Trump administration of trying to provoke unrest.\n\nCuba has reinforced territorial defences, increased training for reservists and militia and reviewed plans to move civilians away from likely targets, he said. Parliament warned that a US intervention would cause heavy loss of life and pledged to respond \"with all our forces\", while calling for dialogue.\n\nThe Pentagon declined to confirm or deny reports of more US troops at Guantanamo Bay. At the G20 in Miami, Trump called Cuba a \"failed nation\". The Cuban claims about US surveillance were not independently verified."
+   },
+   "relevance": 0.6,
+   "reason": "Rising US–Cuba tension",
+   "tags": [
+    "cuba",
+    "united states"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+    }
+   ]
+  },
+  {
+   "id": "timika-bishop-papua-dialogue",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Indonesia",
+   "title": "Bishop of Timika Calls for Dialogue and Peace in Papua",
+   "body": {
+    "short": "Bishop Bernardus Bopitwos Baru of Timika called for political dialogue in Papua, where about 127,000 people are displaced.",
+    "medium": "Bishop Bernardus Bopitwos Baru of Timika, in Indonesia's Papua, called for political dialogue to end a crisis he said has lasted some 60 years, with about 127,000 people displaced.\n\n\"If we remain silent, we are effectively taking the side of evil,\" he told the Indonesian bishops' podcast.",
+    "long": "Bishop Bernardus Bopitwos Baru of Timika, in Indonesia's Papua, called for dialogue and peace in a region where about 127,000 people are internally displaced, Vatican News reported. He said the humanitarian crisis has lasted around 60 years.\n\nDisplaced families struggle to get food, healthcare and schooling, and malnutrition is reported among children and pregnant women. Catholic schools are enrolling displaced children, and Catholic and Protestant leaders launched a joint forum, HONAI, in September.\n\nThe bishop said dialogue \"must begin with honesty about history\" and hoped Indonesia's president would lead a process from 2027 to 2030. \"If we remain silent, we are effectively taking the side of evil,\" he said."
+   },
+   "relevance": 0.55,
+   "reason": "Church voice on a forgotten conflict",
+   "tags": [
+    "church",
+    "indonesia",
+    "papua"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/indonesian-bishop-of-timika-calls-for-dialogue-and-peace-papua.html"
+    }
+   ]
+  }
+ ]
+}

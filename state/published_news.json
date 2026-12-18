@@ -1169,5 +1169,90 @@
       "united-nations"
     ],
     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "iran-tankers-record-day",
+    "key": "https-www-aljazeera-com-news-2026-12-17-iran-attacks-most-tankers-in-single-day-since-start-of-war",
+    "title": "Iran Hits at Least Eight Tankers in Record Day of Attacks",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "hormuz",
+      "tankers",
+      "oil"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "oil-weekly-gain-tanker-attacks",
+    "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-set-for-5-weekly-gain-as-iran-escalates-tanker-attacks-html",
+    "title": "Oil Heads for 5% Weekly Gain as Tanker Attacks Mount",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iran",
+      "hormuz"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "eu-22nd-sanctions-package-russia",
+    "key": "https-oilprice-com-latest-energy-news-world-news-eu-targets-735-shadow-fleet-vessels-in-new-russia-sanctions-package-html",
+    "title": "EU Adopts 22nd Sanctions Package, Blacklisting 735 Shadow Fleet Ships",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "russia",
+      "eu",
+      "sanctions",
+      "oil"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "romania-foils-russian-sabotage",
+    "key": "https-www-aljazeera-com-news-2026-12-18-romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
+    "title": "Romania Says It Foiled Russian-Linked Sabotage Plots",
+    "code": "6",
+    "topic": "world",
+    "tags": [
+      "russia",
+      "romania",
+      "nato"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "cuba-strengthens-defences",
+    "key": "https-www-aljazeera-com-news-2026-12-18-cuba-strengthens-defences-as-us-military-pressure-mounts",
+    "title": "Cuba Readies Defences, Fearing US Air Strikes",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "cuba",
+      "united states"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+  },
+  {
+    "date": "2026-12-18",
+    "id": "timika-bishop-papua-dialogue",
+    "key": "https-www-vaticannews-va-en-church-news-2026-12-indonesian-bishop-of-timika-calls-for-dialogue-and-peace-papua-html",
+    "title": "Bishop of Timika Calls for Dialogue and Peace in Papua",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "church",
+      "indonesia",
+      "papua"
+    ],
+    "url": "https://www.vaticannews.va/en/church/news/2026-12/indonesian-bishop-of-timika-calls-for-dialogue-and-peace-papua.html"
   }
 ]

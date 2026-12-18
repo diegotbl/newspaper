@@ -1,0 +1,355 @@
+{
+ "today_summary": {
+  "headline": "Last online orders before the family arrives",
+  "steps": [
+   {
+    "time": "08:10",
+    "text": "Street market, then put the shopping away"
+   },
+   {
+    "time": "10:30",
+    "text": "Semantic Model catch-up; Weekly at 11:30"
+   },
+   {
+    "time": "12:45",
+    "text": "Finish online orders; all must arrive by Monday 21"
+   },
+   {
+    "time": "15:00",
+    "text": "FORDW & RM catch-up"
+   },
+   {
+    "time": "18:00",
+    "text": "cfi (your own); bring the agenda prepared"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "Dia de Nossa Senhora do Ó",
+   "start": "2026-12-18",
+   "all_day": true,
+   "title_en": "Our Lady of Expectation"
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Pais",
+   "start": "2026-12-18",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Casamento: Alexandre Barreto",
+   "start": "2026-12-18",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Casamento: Cecília Barreto",
+   "start": "2026-12-18",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de João Pedro",
+   "start": "2026-12-19",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de André Guerreiro",
+   "start": "2026-12-19",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-18T06:00:00-03:00",
+   "end": "2026-12-18T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-18T06:45:00-03:00",
+   "end": "2026-12-18T08:10:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Feira + ☕",
+   "start": "2026-12-18T08:10:00-03:00",
+   "end": "2026-12-18T09:15:00-03:00",
+   "note": "Perecíveis (frutas, legumes, verduras); tapioca na feira; volta de Uber."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Guardar feira",
+   "start": "2026-12-18T09:15:00-03:00",
+   "end": "2026-12-18T09:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-18T09:30:00-03:00",
+   "end": "2026-12-18T09:50:00-03:00",
+   "note": "Lavar tigelas de água e comida → passeio ~15 min → limpar a pata → dar comida → encher a água.\nSe atrasar, entra na daily e termina comida e água logo depois."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-18T09:50:00-03:00",
+   "end": "2026-12-18T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Semantic Model Catch-up",
+   "start": "2026-12-18T10:30:00-03:00",
+   "end": "2026-12-18T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Weekly",
+   "start": "2026-12-18T11:30:00-03:00",
+   "end": "2026-12-18T12:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-18T11:45:00-03:00",
+   "end": "2026-12-18T12:15:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Ângelus + Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia + almoço",
+   "start": "2026-12-18T12:15:00-03:00",
+   "end": "2026-12-18T14:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Terminar pedidos online",
+   "start": "2026-12-18T12:45:00-03:00",
+   "end": "2026-12-18T13:15:00-03:00",
+   "note": "P0 (~30 min). Terminar os itens que faltam. Família chega terça (22/12), no fim da tarde: tudo precisa ser ENTREGUE ATÉ SEGUNDA (21/12). Escolha só opções com entrega a tempo. Se algum item não chegar a tempo, considere comprar no shopping no domingo.\n\nItens da lista (marque o que já foi):\n- Roupa de cama: a sua e a do colchão do seu irmão (a de hóspedes já está resolvida)\n- Toalhas de banho (4 pessoas)\n- Toalhas de mesa (ceia de Natal)\n- Jogo americano\n- Capinha do celular\n\nNo horário de academia e almoço: almoço 12h15, pedidos 12h45, academia depois (13h15–14h15)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-18T14:15:00-03:00",
+   "end": "2026-12-18T17:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "FORDW & RM Catch-up",
+   "start": "2026-12-18T15:00:00-03:00",
+   "end": "2026-12-18T15:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-18T16:00:00-03:00",
+   "end": "2026-12-18T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-18T17:05:00-03:00",
+   "end": "2026-12-18T17:25:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-18T17:30:00-03:00",
+   "end": "2026-12-18T18:05:00-03:00",
+   "note": "Visita ao Santíssimo + oração da tarde (30 min), no centro."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Cfi",
+   "start": "2026-12-18T18:00:00-03:00",
+   "end": "2026-12-18T18:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-18T18:50:00-03:00",
+   "end": "2026-12-18T19:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-18T19:15:00-03:00",
+   "end": "2026-12-18T19:30:00-03:00",
+   "note": "Louça + bancada/fogão — único bloco de louça do dia."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-18T20:45:00-03:00",
+   "end": "2026-12-18T21:00:00-03:00",
+   "note": "Hoje: academia (de quinta), recolhida na hora.\nReset = guardar o que está fora do lugar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-18T21:00:00-03:00",
+   "end": "2026-12-18T21:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-19T06:00:00-03:00",
+   "end": "2026-12-19T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-19T06:45:00-03:00",
+   "end": "2026-12-19T08:15:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Carta ao pároco",
+   "start": "2026-12-19T08:15:00-03:00",
+   "end": "2026-12-19T09:15:00-03:00",
+   "note": "Escrever e enviar a carta ao pároco da Igreja Nossa Senhora da Boa Viagem sobre o abuso litúrgico visto na Missa da festa de Cristo Rei.\n\nEra pra 10/12 e depois pra quinta (17/12). Veio pra sábado depois da Missa pra liberar o almoço de quinta pros pedidos online, que são P0. Se não terminar, remarcar o resto na revisão semanal de domingo (20/12).",
+   "prep": "Write the letter to the parish priest right after Mass"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-19T09:15:00-03:00",
+   "end": "2026-12-19T09:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Banho + unhas do Hiro",
+   "start": "2026-12-19T09:45:00-03:00",
+   "end": "2026-12-19T11:00:00-03:00",
+   "note": "Banho (P1, ~1h) + cortar unhas (P3, ~10 min).\nPrecisa de dia quente e com sol: conferir a previsão na véspera. Depois da faxina da diarista (quinta, 17/12).\nSe não tiver sol: tentar domingo de manhã (trocar com o bloco de pelos/unha do pé) ou um almoço de dia de semana.",
+   "prep": "Check the forecast: Hiro's bath needs a warm, sunny day"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar meias bonitas",
+   "start": "2026-12-19T11:00:00-03:00",
+   "end": "2026-12-19T11:30:00-03:00",
+   "note": "~30 min. Remarcado de quinta (17/12). Pôr de molho logo depois do banho do Hiro, enquanto começa o \"Organizar a casa\"; depois lavar à mão (15 min) e estender."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Organizar a casa",
+   "start": "2026-12-19T11:15:00-03:00",
+   "end": "2026-12-19T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-19T11:45:00-03:00",
+   "end": "2026-12-19T12:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço + louça",
+   "start": "2026-12-19T12:15:00-03:00",
+   "end": "2026-12-19T13:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-19T13:15:00-03:00",
+   "end": "2026-12-19T13:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa -> centro",
+   "start": "2026-12-19T14:00:00-03:00",
+   "end": "2026-12-19T14:30:00-03:00",
+   "note": "Terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tertúlia",
+   "start": "2026-12-19T17:00:00-03:00",
+   "end": "2026-12-19T17:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Meditação",
+   "start": "2026-12-19T17:30:00-03:00",
+   "end": "2026-12-19T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Bênção",
+   "start": "2026-12-19T18:00:00-03:00",
+   "end": "2026-12-19T18:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Volta + Hiro + jantar",
+   "start": "2026-12-19T19:00:00-03:00",
+   "end": "2026-12-19T20:00:00-03:00",
+   "note": "Volta → passeio do Hiro → jantar + louça → reset (sem roupa para dobrar). Se jantar no centro, ignorar; normas da noite ao chegar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Analisar planilha compartilhada",
+   "start": "2026-12-19T20:00:00-03:00",
+   "end": "2026-12-19T21:00:00-03:00",
+   "note": "P2 (~1h). Pessoal, sem pressa. Olhar com calma e pensar sobre a planilha que foi compartilhada com você na segunda (14/12).\nSaiu de quarta (16/12) pra dar lugar aos pedidos online, que são P0. Fica pra quando você voltar do centro."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-19T21:00:00-03:00",
+   "end": "2026-12-19T21:30:00-03:00"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-18T06:47:11.600516Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-8",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Serenidade. — Por que te zangas, se zangando-te ofendes a Deus, incomodas os outros, passas tu mesmo um mau bocado... e, por fim, tens de acalmar-te?"
+      },
+      "data": {
+        "book": "caminho",
+        "number": 8,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}
