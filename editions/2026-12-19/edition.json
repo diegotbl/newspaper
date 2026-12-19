@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-19",
+  "number": 14,
+  "built_at": "2026-12-19T06:49:11.042505+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-19/nuntius-aurorae-2026-12-19.pdf",
+  "sha256": "dddd54f39ad3a2f29f020c5ff7825d20ac4b1564ee02b8d1d99c6dab36c9ee0c",
+  "stories": [
+    {
+      "id": "un-caretaker-secretary-general",
+      "key": "https-www-aljazeera-com-news-2026-12-19-un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+      "title": "UN to Name Caretaker Chief After Failing to Pick Guterres's Successor",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "un",
+        "diplomacy"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+    },
+    {
+      "id": "drones-hit-ships-off-romania",
+      "key": "https-www-aljazeera-com-news-2026-12-18-drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+      "title": "Drones Hit Three Ships Off Romania; One Captain Missing",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "romania",
+        "ukraine",
+        "russia",
+        "shipping"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+    },
+    {
+      "id": "houthis-claim-saudi-refinery-attacks",
+      "key": "https-oilprice-com-latest-energy-news-world-news-houthis-claim-attacks-on-two-saudi-oil-refineries-html",
+      "title": "Houthis Claim Strikes on Two Saudi Refineries; Riyadh Confirms One Hit",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "saudi-arabia",
+        "houthis",
+        "oil",
+        "yemen"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
+    },
+    {
+      "id": "unifil-phased-withdrawal-resolution",
+      "key": "https-www-aljazeera-com-news-2026-12-18-lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+      "title": "UN Council Sets Limited Tasks for UNIFIL During 2027 Withdrawal",
+      "code": "2",
+      "topic": "geopolitics",
+      "tags": [
+        "lebanon",
+        "israel",
+        "un",
+        "hezbollah"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal"
+    },
+    {
+      "id": "pasolini-third-advent-meditation-esther",
+      "key": "https-www-vaticannews-va-en-vatican-city-news-2026-12-preacher-papal-household-pasolini-third-advent-meditation-html",
+      "title": "Papal Preacher: Esther Teaches Not to Let Fear Decide for Us",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "vatican",
+        "advent"
+      ],
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/preacher-papal-household-pasolini-third-advent-meditation.html"
+    },
+    {
+      "id": "china-india-gulf-oil-escape-clauses",
+      "key": "https-oilprice-com-latest-energy-news-world-news-china-and-india-want-escape-clauses-in-2027-gulf-oil-contracts-html",
+      "title": "China and India Seek Escape Clauses in 2027 Gulf Oil Deals",
+      "code": "7",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "china",
+        "india",
+        "gulf"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html"
+    },
+    {
+      "id": "peru-huancavelica-mudslide",
+      "key": "https-www-aljazeera-com-news-2026-12-19-death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+      "title": "Mudslide in Peru's Andes Kills 21; 11 Missing",
+      "code": "4",
+      "topic": "world",
+      "tags": [
+        "peru",
+        "disaster"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 9,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "UN leadership deadlock is the day's most consequential world story",
+    "Church: only the papal preacher's Advent meditation was fresh; Vatican News front page had nothing newer",
+    "Left out: Iran arms-seizure claim (single state-media claim), Mangione sentencing, oil weekly gain (already printed)",
+    "email: nothing for the reader today, omitted (omit_when_empty)",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 14 — Saturday, Dec 19, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "un-caretaker-secretary-general",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "unifil-phased-withdrawal-resolution",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pasolini-third-advent-meditation-esther",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "peru-huancavelica-mudslide",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "drones-hit-ships-off-romania",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "houthis-claim-saudi-refinery-attacks",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "china-india-gulf-oil-escape-clauses",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-9",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.1187802967675635,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

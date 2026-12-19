@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-19T06:47:03.815588Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-9",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Isso mesmo que disseste, dize-o noutro tom, sem ira, e ganhará força o teu raciocínio, e sobretudo não ofenderás a Deus."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 9,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

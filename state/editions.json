@@ -190,5 +190,19 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "number": 14,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]

@@ -1,0 +1,114 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-19T06:47:13.158085Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "6 out of the routine today, starting 08:15 with Carta ao pároco."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "08:15",
+            "end": "09:15",
+            "title": "Carta ao pároco",
+            "note": "Escrever e enviar a carta ao pároco da Igreja Nossa Senhora da Boa Viagem sobre o abuso…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "09:45",
+            "end": "11:00",
+            "title": "Banho + unhas do Hiro",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "11:00",
+            "end": "11:30",
+            "title": "Terminar pedidos online",
+            "note": "P0 (~30 min). Remarcado de sexta (18/12). Ponha as meias de molho e faça os pedidos…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:00",
+            "end": "14:30",
+            "title": "Casa -> centro",
+            "note": "Terço no trajeto.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:00",
+            "end": "17:30",
+            "title": "Tertúlia",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:00",
+            "end": "21:00",
+            "title": "Analisar planilha compartilhada",
+            "note": "P2 (~1h). Pessoal, sem pressa. Olhar com calma e pensar sobre a planilha que foi…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [
+          "Aniversário de João Pedro",
+          "Aniversário de André Guerreiro"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [],
+        "hidden_routine": 12,
+        "summary": null,
+        "plan": {
+          "headline": "Online orders, then the afternoon at the centre",
+          "steps": [
+            {
+              "time": "08:15",
+              "text": "Write and send the letter to the parish priest"
+            },
+            {
+              "time": "09:45",
+              "text": "Bathe Hiro and trim his nails; sun until about 10:00"
+            },
+            {
+              "time": "11:00",
+              "text": "Finish the online orders while the good socks soak"
+            },
+            {
+              "time": "14:00",
+              "text": "Leave for the centre; tertúlia at 17:00"
+            },
+            {
+              "time": "20:00",
+              "text": "Look over the shared spreadsheet, no rush"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Saturday of Advent, 19 December",
+    "liturgical_notes": []
+  }
+}

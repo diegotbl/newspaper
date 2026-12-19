@@ -1,0 +1,192 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-19T06:49:10.185301+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "un-caretaker-secretary-general",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "United Nations",
+   "title": "UN to Name Caretaker Chief After Failing to Pick Guterres's Successor",
+   "body": {
+    "short": "The Security Council failed to agree on a new secretary-general and will name a caretaker instead, diplomats said. Guterres's term ends on December 31.",
+    "medium": "The UN Security Council failed to agree on a new secretary-general and resolved to appoint a caretaker leader, diplomats said on Friday. Members will consult their capitals and meet again on Monday; the General Assembly makes the final decision.\n\nDiplomats speaking anonymously named Catherine Pollard of Guyana, a senior UN management official. The council has failed in 11 votes since July. António Guterres's term ends on December 31.",
+    "long": "The UN Security Council failed to agree on a new secretary-general and resolved to appoint a caretaker leader instead, diplomats said on Friday. Panama's ambassador, Eloy Alfaro de Alba, said the 15 members would consult their capitals over the weekend and meet again on Monday. The 193-member General Assembly makes the final decision.\n\nDiplomats speaking anonymously to AP and Reuters said Catherine Pollard, 66, a UN official from Guyana in charge of management strategy since 2019, had been put forward. The caretaker would serve two months at first, extendable, and would not be expected to make appointments or take diplomatic initiatives.\n\nThe council has failed in 11 votes since July. Seven candidates have run, and none won the backing of all five veto-holding members. Costa Rica's Rebeca Grynspan topped almost every informal poll, but the US and Russia could veto her.\n\nIt is the first time since 1961 that the council has failed to choose a secretary-general. António Guterres's term ends on December 31."
+   },
+   "relevance": 0.85,
+   "reason": "First failure to pick a UN chief since 1961",
+   "tags": [
+    "un",
+    "diplomacy"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+    }
+   ],
+   "deck": "Catherine Pollard of Guyana is put forward as interim leader after 11 failed votes"
+  },
+  {
+   "id": "drones-hit-ships-off-romania",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Black Sea",
+   "title": "Drones Hit Three Ships Off Romania; One Captain Missing",
+   "body": {
+    "short": "Drones hit three merchant ships near Romania's port of Sulina on Friday. A tanker caught fire and its captain is missing; Romania did not say where the drones came from.",
+    "medium": "Drones hit three merchant ships off Romania's Black Sea coast near Sulina, close to the Ukrainian border, on Friday. The empty tanker Oris Sofi caught fire; 13 of its 14 crew were rescued and the captain is missing.\n\nRomania sent rescue vessels, a helicopter and two F-16s. Officials did not say where the drones came from. Drones struck more than a dozen ships off Romania and Bulgaria in October and November.",
+    "long": "Drones hit three merchant ships off Romania's Black Sea coast near the port of Sulina, close to the Ukrainian border, on Friday, Romania's emergency chief Raed Arafat said. The Panama-flagged tanker Oris Sofi, sailing empty from Turkey to the Ukrainian port of Izmail, caught fire about 13 km southeast of Sulina. Thirteen of its 14 crew were rescued; the captain is missing.\n\nA Togo-flagged cargo ship, the GMA Sultan, was also hit, and authorities had no news of its crew. A Cyprus-flagged container ship reported no fire or injuries.\n\nRomania sent rescue vessels, a Black Hawk helicopter and two F-16 jets. The defence minister said \"seven aerial targets\" had entered the area, but officials did not say where the drones came from.\n\nThe Sulina Canal has become Ukraine's main export route. Drones struck more than a dozen ships off Romania and Bulgaria in October and November. Russia denies waging a hybrid war against European states."
+   },
+   "relevance": 0.75,
+   "reason": "Black Sea attacks reach NATO waters again",
+   "tags": [
+    "romania",
+    "ukraine",
+    "russia",
+    "shipping"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+    }
+   ]
+  },
+  {
+   "id": "unifil-phased-withdrawal-resolution",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Lebanon",
+   "title": "UN Council Sets Limited Tasks for UNIFIL During 2027 Withdrawal",
+   "body": {
+    "short": "The Security Council voted 13–0, with Russia and China abstaining, to let UNIFIL keep limited duties as it withdraws from southern Lebanon in 2027.",
+    "medium": "The UN Security Council adopted a French resolution on Friday letting UNIFIL keep limited duties, such as mine clearance, during its withdrawal from southern Lebanon in 2027. Thirteen members voted in favour; Russia and China abstained.\n\nPrime Minister Nawaf Salam said it \"helps prevent any security vacuum in the south\" but fell short of hopes for a permanent ceasefire. Hezbollah said it did not demand an Israeli withdrawal.",
+    "long": "The UN Security Council adopted a French resolution on Friday letting UNIFIL peacekeepers keep limited duties during their withdrawal from southern Lebanon, planned for 2027. Thirteen members voted in favour; Russia and China abstained.\n\nDuring the withdrawal UNIFIL will clear mines and unexploded weapons, assist Lebanon's navy and help the Lebanese and Israeli militaries communicate to prevent clashes. The council will decide on future international support by the end of March. The force has about 7,500 personnel from 45 countries.\n\nPrime Minister Nawaf Salam said the text \"helps prevent any security vacuum in the south\" but fell short of Lebanon's hopes, especially a permanent ceasefire. Hezbollah said it did not demand an Israeli withdrawal or an end to Israeli attacks, and warned that any foreign force deployed without a UN mandate and Lebanese consent would be treated as an occupier."
+   },
+   "relevance": 0.6,
+   "reason": "Sets the shape of the UN's exit from Lebanon",
+   "tags": [
+    "lebanon",
+    "israel",
+    "un",
+    "hezbollah"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal"
+    }
+   ]
+  },
+  {
+   "id": "houthis-claim-saudi-refinery-attacks",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Saudi Arabia",
+   "title": "Houthis Claim Strikes on Two Saudi Refineries; Riyadh Confirms One Hit",
+   "body": {
+    "short": "The Houthis claimed attacks on refineries in Riyadh and Jazan and a gas plant. Saudi Arabia confirmed only a hit on a Jazan power station; no oil disruption was confirmed.",
+    "medium": "Yemen's Houthis claimed attacks on Friday on refineries and power stations in Riyadh and Jazan and on the Hawiyah gas plant. The claims were not independently verified.\n\nSaudi Arabia confirmed an attack on an electricity station in Jazan and reported no damage to the refineries or the gas plant. OilPrice.com said there was no confirmed disruption to Saudi oil output or exports.",
+    "long": "Yemen's Houthis claimed attacks on Friday on two Saudi refineries, two power stations and a gas plant: a refinery and power station each in Riyadh and Jazan, and the Hawiyah gas plant in the Eastern Province. Spokesman Yahya Saree said they caused fires and significant damage. The claims were not independently verified.\n\nSaudi Arabia confirmed an attack on an electricity distribution station in Jazan and did not report damage to either refinery or the gas plant. OilPrice.com said there was no confirmed disruption to Saudi oil production or exports.\n\nThe 400,000-barrel-a-day Jazan refinery was shut in July after an earlier Houthi strike. A Houthi blockade at Bab el-Mandeb has led Saudi Arabia to send most of its crude exports back through the Gulf."
+   },
+   "relevance": 0.65,
+   "reason": "Supply risk in the world's top exporter",
+   "tags": [
+    "saudi-arabia",
+    "houthis",
+    "oil",
+    "yemen"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html"
+    }
+   ]
+  },
+  {
+   "id": "china-india-gulf-oil-escape-clauses",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil Contracts",
+   "title": "China and India Seek Escape Clauses in 2027 Gulf Oil Deals",
+   "body": {
+    "short": "Chinese and Indian refiners want clauses letting them cancel 2027 Gulf crude contracts without penalty if conditions escalate, Reuters reported. Many deals are still unsigned.",
+    "medium": "Chinese and Indian refiners are seeking clauses in their 2027 term contracts with Middle Eastern producers that would let them cancel without penalty if conditions escalate, Reuters reported. Many buyers had not signed, though deals are usually done by October.\n\nSome producers want compensation for volumes delayed this year. China's imports from the region are expected to fall below 4 million barrels a day in 2026, a 2018 low.",
+    "long": "Chinese and Indian refiners are seeking flexibility in their 2027 term contracts with Middle Eastern producers after this year's disruption from the Iran war, OilPrice.com reported, citing Reuters. Many buyers had not signed with two weeks to go; before the war, deals were usually done by the end of October.\n\nOne proposed clause seen by Reuters would let a buyer \"cancel the transaction without penalty\" if no workable solution is found. Some producers, in turn, want buyers to compensate for volumes delayed or not delivered this year, which could prolong talks.\n\nChina's imports from the Middle East are expected to fall below 4 million barrels a day in 2026, the lowest since 2018. India's purchases fell 13.6% from January to November."
+   },
+   "relevance": 0.5,
+   "reason": "Asian demand for Gulf crude is changing shape",
+   "tags": [
+    "oil",
+    "china",
+    "india",
+    "gulf"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html"
+    }
+   ]
+  },
+  {
+   "id": "peru-huancavelica-mudslide",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Peru",
+   "title": "Mudslide in Peru's Andes Kills 21; 11 Missing",
+   "body": {
+    "short": "A mudslide in Huancavelica, in Peru's Andes, killed at least 21 people and left 11 missing after days of heavy rain, officials said.",
+    "medium": "A mudslide in Huancavelica, in Peru's Andes, killed 21 people, and 11 are missing, the deputy defence minister said on Friday. About 40 houses were destroyed and 350 people moved to shelters.\n\nA water channel broke after days of rain and hail. A 2018 report had warned of very high landslide risk in the area.",
+    "long": "A mudslide that swept through the Ascension district of Huancavelica, in Peru's Andes, on Wednesday night killed 21 people, Deputy Defence Minister Edwin Zegarra said on Friday. Eleven people are missing. \"We will keep searching until we find all the bodies,\" he said.\n\nAbout 40 houses were destroyed and 48 damaged; some 350 people were moved to shelters in schools. A water channel fed by a small stream broke after several days of heavy rain and hail. A 2018 report by the national geological institute had warned of a very high landslide risk in the area.\n\nPeru is under a nationwide state of emergency over El Niño. Authorities have not said whether it played a part in the Huancavelica rains."
+   },
+   "relevance": 0.45,
+   "reason": "Deadly disaster in Latin America",
+   "tags": [
+    "peru",
+    "disaster"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+    }
+   ]
+  },
+  {
+   "id": "pasolini-third-advent-meditation-esther",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Papal Preacher: Esther Teaches Not to Let Fear Decide for Us",
+   "body": {
+    "short": "In his last Advent meditation before Pope Leo and the Curia, Fr. Roberto Pasolini presented Queen Esther as a model of courage that prepared the way for Mary's \"yes\".",
+    "medium": "Capuchin Fr. Roberto Pasolini, Preacher of the Papal Household, gave his third and last Advent meditation on Friday before Pope Leo XIV and the Roman Curia, on Queen Esther.\n\nCourage, he said, is not the absence of fear but refusing to let fear \"decide for us\". He warned of a risk \"in every position of responsibility, even within the Church\", of forgetting that authority is for service.",
+    "long": "Capuchin Fr. Roberto Pasolini, Preacher of the Papal Household, gave his third and final Advent meditation on Friday in the Paul VI Hall, before Pope Leo XIV and the Roman Curia. It closed a series on biblical women who prepared the way for Mary's \"yes\", after Ruth and Judith.\n\nHe presented Queen Esther as a model of courage, humility in power and readiness to take risks for others. Courage, he said, lies not in having no fear but in refusing to let fear \"decide for us\".\n\nHe warned of a risk \"inherent in every position of responsibility, even within the Church\", of forgetting that authority is meant for service, and linked Esther's prayer, fasting and risk for her people to Mary's \"yes\" at the Annunciation."
+   },
+   "relevance": 0.55,
+   "reason": "Advent preaching to the Pope and Curia",
+   "tags": [
+    "pope",
+    "vatican",
+    "advent"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/preacher-papal-household-pasolini-third-advent-meditation.html"
+    }
+   ]
+  }
+ ]
+}
