@@ -64,6 +64,8 @@
     weight-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "fx" {
     fx-block(st, cands.at(it.id), it.size, width-of(it.width))
+  } else if kind == "study" {
+    study-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "email" {
     email-block(st, cands.at(it.id), it.size, width-of(it.width))
   } else if kind == "votes" {
