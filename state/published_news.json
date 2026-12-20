@@ -1354,5 +1354,92 @@
       "disaster"
     ],
     "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+  },
+  {
+    "date": "2026-12-20",
+    "id": "israel-biggest-protest-eisenkot",
+    "key": "https-www-aljazeera-com-news-2026-12-20-thousands-join-israels-biggest-protest-yet-against-new-government",
+    "title": "Thousands Join Israel's Biggest Protest Yet Against Eisenkot Government",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "israel",
+      "eisenkot",
+      "netanyahu"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+  },
+  {
+    "date": "2026-12-20",
+    "id": "houthis-threaten-saudi-red-sea-ports",
+    "key": "https-www-irishtimes-com-world-middle-east-2026-12-19-yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+    "title": "Houthis Threaten Saudi Red Sea Ports After Coalition Acts on Ras Isa Ships",
+    "code": "3",
+    "topic": "geopolitics",
+    "tags": [
+      "yemen",
+      "houthis",
+      "saudi-arabia",
+      "red-sea"
+    ],
+    "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+  },
+  {
+    "date": "2026-12-20",
+    "id": "brazil-martyrs-meruri-beatification",
+    "key": "https-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-authorizes-beatification-of-three-martyrs-html",
+    "title": "Pope Clears Beatification of Two Martyrs Killed in Mato Grosso",
+    "code": "5",
+    "topic": "church",
+    "tags": [
+      "vatican",
+      "pope-leo",
+      "brazil",
+      "saints"
+    ],
+    "url": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-authorizes-beatification-of-three-martyrs.html"
+  },
+  {
+    "date": "2026-12-20",
+    "id": "trump-south-korea-troops-trade",
+    "key": "https-www-aljazeera-com-news-2026-12-19-trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+    "title": "Trump Threatens to Pull US Troops From South Korea Over Trade",
+    "code": "4",
+    "topic": "geopolitics",
+    "tags": [
+      "united-states",
+      "south-korea",
+      "trump",
+      "trade"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+  },
+  {
+    "date": "2026-12-20",
+    "id": "iran-gas-shortages-industry-power",
+    "key": "https-oilprice-com-latest-energy-news-world-news-irans-factories-lose-power-as-gas-shortages-worsen-html",
+    "title": "Iran Cuts Power to Industry as Gas Shortages Worsen",
+    "code": "6",
+    "topic": "commodities",
+    "tags": [
+      "iran",
+      "natural-gas",
+      "oil"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html"
+  },
+  {
+    "date": "2026-12-20",
+    "id": "ecuador-floods-san-vicente-manta",
+    "key": "https-www-aljazeera-com-news-2026-12-19-powerful-floods-leave-11-dead-and-more-missing-in-ecuador",
+    "title": "Floods Kill at Least 11 in Western Ecuador; 12 Missing",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "ecuador",
+      "floods",
+      "el-nino"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
   }
 ]

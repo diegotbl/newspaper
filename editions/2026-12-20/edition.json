@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-20",
+  "number": 15,
+  "built_at": "2026-12-20T06:50:11.251917+00:00",
+  "style": "classic",
+  "template": "trio",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-20/nuntius-aurorae-2026-12-20.pdf",
+  "sha256": "abb577f54d30a6ba86cd437c335b884848ea1248d6c7389e8a997e250a4e4a06",
+  "stories": [
+    {
+      "id": "israel-biggest-protest-eisenkot",
+      "key": "https-www-aljazeera-com-news-2026-12-20-thousands-join-israels-biggest-protest-yet-against-new-government",
+      "title": "Thousands Join Israel's Biggest Protest Yet Against Eisenkot Government",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "israel",
+        "eisenkot",
+        "netanyahu"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    },
+    {
+      "id": "houthis-threaten-saudi-red-sea-ports",
+      "key": "https-www-irishtimes-com-world-middle-east-2026-12-19-yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+      "title": "Houthis Threaten Saudi Red Sea Ports After Coalition Acts on Ras Isa Ships",
+      "code": "3",
+      "topic": "geopolitics",
+      "tags": [
+        "yemen",
+        "houthis",
+        "saudi-arabia",
+        "red-sea"
+      ],
+      "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+    },
+    {
+      "id": "brazil-martyrs-meruri-beatification",
+      "key": "https-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-authorizes-beatification-of-three-martyrs-html",
+      "title": "Pope Clears Beatification of Two Martyrs Killed in Mato Grosso",
+      "code": "5",
+      "topic": "church",
+      "tags": [
+        "vatican",
+        "pope-leo",
+        "brazil",
+        "saints"
+      ],
+      "url": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-authorizes-beatification-of-three-martyrs.html"
+    },
+    {
+      "id": "trump-south-korea-troops-trade",
+      "key": "https-www-aljazeera-com-news-2026-12-19-trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+      "title": "Trump Threatens to Pull US Troops From South Korea Over Trade",
+      "code": "4",
+      "topic": "geopolitics",
+      "tags": [
+        "united-states",
+        "south-korea",
+        "trump",
+        "trade"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+    },
+    {
+      "id": "iran-gas-shortages-industry-power",
+      "key": "https-oilprice-com-latest-energy-news-world-news-irans-factories-lose-power-as-gas-shortages-worsen-html",
+      "title": "Iran Cuts Power to Industry as Gas Shortages Worsen",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "iran",
+        "natural-gas",
+        "oil"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html"
+    },
+    {
+      "id": "ecuador-floods-san-vicente-manta",
+      "key": "https-www-aljazeera-com-news-2026-12-19-powerful-floods-leave-11-dead-and-more-missing-in-ecuador",
+      "title": "Floods Kill at Least 11 in Western Ecuador; 12 Missing",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "ecuador",
+        "floods",
+        "el-nino"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "weather",
+    "weight"
+  ],
+  "quote": null,
+  "errors": [],
+  "log": [
+    "Lead: largest protest yet against Israel's new government.",
+    "Brazilian martyrs of Meruri chosen for Church (reader in Brazil).",
+    "Oil weekly gain skipped: same event as last edition's 5% weekly gain story.",
+    "Church sources had little fresh news on Sunday morning; Angelus not yet held.",
+    "layout: template 'trio', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 15 — Sunday, Dec 20, 2026"
+  },
+  "plan": {
+    "template": "trio",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "israel-biggest-protest-eisenkot",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "ecuador-floods-san-vicente-manta",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "houthis-threaten-saudi-red-sea-ports",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "trump-south-korea-troops-trade",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "brazil-martyrs-meruri-beatification",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "iran-gas-shortages-industry-power",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "col",
+              "col",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "weight",
+              "id": "weight",
+              "size": "long",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.188607109425133,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

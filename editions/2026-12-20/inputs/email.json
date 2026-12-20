@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-20T06:47:44.072118Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from Nubank."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Nubank",
+            "subject": "Atualize os dados do seu cartão virtual",
+            "action": "Virtual card ending 3398 no longer works; update it where it is saved for recurring charges",
+            "due": null,
+            "priority": "normal",
+            "received": "Sat 15:07"
+          }
+        ],
+        "others": 29
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

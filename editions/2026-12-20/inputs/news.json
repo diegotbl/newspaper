@@ -1,0 +1,167 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-20T07:00:00-03:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "israel-biggest-protest-eisenkot",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Israel",
+   "title": "Thousands Join Israel's Biggest Protest Yet Against Eisenkot Government",
+   "body": {
+    "short": "Thousands rallied in Tel Aviv on Saturday in the largest protest yet against Prime Minister Gadi Eisenkot's government. Police said 29 officers were hurt and more than 20 people were arrested.",
+    "medium": "Thousands of Israelis rallied in Tel Aviv on Saturday in the largest protest yet against Prime Minister Gadi Eisenkot's new government. Demonstrators lit bonfires and blocked a major highway; police said 29 officers were hurt and more than 20 people were arrested.\n\nOpposition leader Benjamin Netanyahu, who calls the government illegitimate because it lacks a \"Jewish majority\", addressed the crowd by video and urged supporters to rally again next Saturday.",
+    "long": "Thousands of Israelis rallied in Tel Aviv on Saturday in the largest protest yet against the government of Prime Minister Gadi Eisenkot, who took office this month. AFP put the crowd at 7,000 to 8,000 as the rally began. Demonstrators lit bonfires and blocked a major highway, and police said hundreds of \"rioters\" threw stones and set off fireworks. Officers used water cannon and stun grenades; 29 officers were hurt and more than 20 people were arrested.\n\nFormer prime minister Benjamin Netanyahu, now opposition leader, calls the new government illegitimate because it lacks a \"Jewish majority\". Speaking by livestream, he said: \"We will fight in the Knesset, in the streets and everywhere for our identity and our very existence\", and urged supporters to return next Saturday.\n\nAl Jazeera reported that protesters at recent rallies assaulted Arab motorists and passers-by. Eisenkot called for calm, and National Security Minister Yair Golan wrote that \"lynching innocent Arab citizens is not protest\". Arab parties backed Eisenkot in the December 10 confidence vote but are not in his coalition."
+   },
+   "relevance": 0.86,
+   "reason": "Largest street challenge yet to Israel's new government",
+   "tags": [
+    "israel",
+    "eisenkot",
+    "netanyahu"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    }
+   ],
+   "deck": "Netanyahu, now in opposition, calls the government illegitimate and urges more rallies"
+  },
+  {
+   "id": "houthis-threaten-saudi-red-sea-ports",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Yemen",
+   "title": "Houthis Threaten Saudi Red Sea Ports After Coalition Acts on Ras Isa Ships",
+   "body": {
+    "short": "The Houthis threatened to strike Saudi Arabia's Red Sea ports and told workers to evacuate, after the Saudi-led coalition acted against three ships it accused of smuggling to the port of Ras Isa.",
+    "medium": "Yemen's Houthis threatened on Saturday to strike Saudi Arabia's Red Sea ports, and their military spokesman, Yahya Saree, told workers and shipping companies to evacuate them.\n\nThe threat followed action by the Saudi-led coalition against three vessels it accused of smuggling vital resources to the Houthi-held port of Ras Isa without permits and bypassing UN inspection. The coalition gave no further details, Reuters reported.",
+    "long": "Yemen's Iran-aligned Houthis threatened on Saturday to strike Saudi Arabia's Red Sea ports. Their military spokesman, Yahya Saree, told workers and shipping companies to evacuate the ports.\n\nThe threat came after the Saudi-led coalition said it had taken action against three vessels it accused of smuggling and carrying vital resources to the Houthi-controlled port of Ras Isa. The coalition said the ships had entered and stayed in Yemeni waters without permits and bypassed a UN inspection mechanism; it gave no further details.\n\nFighting has intensified since the Houthis captured strategic areas on Yemen's Red Sea coast in September, and they are advancing toward the Bab el-Mandeb Strait, a key route for Gulf oil, according to Reuters.\n\nSeparately, Iranian state media said the IRGC navy reported four tankers on fire after explosions during oil transfers in the Strait of Hormuz. Reuters could not immediately verify the claim."
+   },
+   "relevance": 0.8,
+   "reason": "Widens the threat to Gulf shipping and Saudi oil exports",
+   "tags": [
+    "yemen",
+    "houthis",
+    "saudi-arabia",
+    "red-sea"
+   ],
+   "sources": [
+    {
+     "name": "The Irish Times (Reuters)",
+     "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+    }
+   ]
+  },
+  {
+   "id": "brazil-martyrs-meruri-beatification",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Saints",
+   "title": "Pope Clears Beatification of Two Martyrs Killed in Mato Grosso",
+   "body": {
+    "short": "Pope Leo XIV approved the martyrdom of Salesian Fr Rudolf Lunkenbein and Simão Bororo, killed in Meruri, Mato Grosso, in 1976, opening the way to their beatification.",
+    "medium": "Pope Leo XIV on Saturday approved decrees opening the way to beatify three martyrs, two of them killed in Brazil: German Salesian Fr Rudolf Lunkenbein and Simão Cristino Koge Kudugodu (Simão Bororo).\n\nBoth were killed in Meruri, Mato Grosso, on 15 July 1976, the priest while defending the rights and lands of the Bororo people and Simão while trying to protect him. The Pope also recognised a Lithuanian martyr and four new Venerables.",
+    "long": "Pope Leo XIV on Saturday authorised decrees opening the way to the beatification of three martyrs, in an audience with Cardinal Marcello Semeraro, Prefect of the Dicastery for the Causes of Saints, Vatican News reported.\n\nTwo of them were killed in Brazil. Fr Rudolf Lunkenbein, a German Salesian missionary born in 1939, was killed in Meruri, Mato Grosso, on 15 July 1976 while defending the rights and lands of the Bororo people. Simão Cristino Koge Kudugodu, known as Simão Bororo, a layman of the Meruri community, was killed alongside him while trying to protect the priest.\n\nThe third is Fr Alfonsas Lipniūnas, a Lithuanian priest imprisoned under the Nazis, who survived the death march toward Puck and died in hospital in March 1945.\n\nThe Pope also recognised the heroic virtues of four Servants of God, now Venerable, among them Sr Petra Dinadasi, founder of a society serving the poor in Kerala, India."
+   },
+   "relevance": 0.78,
+   "reason": "Brazilian martyrs on the way to the altars",
+   "tags": [
+    "vatican",
+    "pope-leo",
+    "brazil",
+    "saints"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-authorizes-beatification-of-three-martyrs.html"
+    }
+   ]
+  },
+  {
+   "id": "trump-south-korea-troops-trade",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "South Korea",
+   "title": "Trump Threatens to Pull US Troops From South Korea Over Trade",
+   "body": {
+    "short": "Meeting President Lee Jae Myung at Mar-a-Lago, Trump said the US could withdraw its troops from South Korea unless Seoul agrees a deal on trade and military costs.",
+    "medium": "Donald Trump told South Korean President Lee Jae Myung on Friday that the US could pull its troops from the peninsula unless Seoul reaches a deal on trade and military costs. Citing a $90bn trade deficit, he said: \"if we can't, we'll have to leave.\"\n\nAbout 28,500 US troops are in South Korea. Congress has limited Trump's power to cut that number. Lee said Seoul is raising defence spending toward 3.5% of GDP.",
+    "long": "Donald Trump told South Korean President Lee Jae Myung on Friday that the United States could withdraw its troops from the Korean Peninsula unless Seoul reaches a deal on trade and military costs. Speaking to reporters with Lee at Mar-a-Lago, Trump cited a $90bn US trade deficit with South Korea and said the US had provided \"essentially free military\" support. \"If we can't, we'll have to leave,\" he said.\n\nThe US keeps about 28,500 troops in South Korea. Congress has restricted Trump's ability to cut troop levels in the annual defence bill, so a major change could need its approval.\n\nLee said South Korea is raising its defence budget toward 3.5% of GDP and will pay 1.52 trillion won ($1.1bn) this year toward US troop costs. His national security adviser said Washington placed \"particular emphasis\" on the trade imbalance but no concrete measures were agreed. Trump said he plans to meet Kim Jong Un \"sometime next year\"."
+   },
+   "relevance": 0.7,
+   "reason": "Pressure on a key US alliance in Asia",
+   "tags": [
+    "united-states",
+    "south-korea",
+    "trump",
+    "trade"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+    }
+   ]
+  },
+  {
+   "id": "iran-gas-shortages-industry-power",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Iran",
+   "title": "Iran Cuts Power to Industry as Gas Shortages Worsen",
+   "body": {
+    "short": "Iran is cutting power to industrial parks for up to three days a week and keeping universities online as households take nearly three-quarters of its gas output, OilPrice.com reported.",
+    "medium": "Iran is cutting electricity to industrial parks for up to three days a week and moved university classes online as winter gas shortages worsen, OilPrice.com reported.\n\nThe national gas company said households and small users took 574 million cubic metres in a day, against output of 787 mcm. March attacks on South Pars plants knocked out about 230 mcm a day; consultancy FGE says about half has been restored, while officials claim 60–70%.",
+    "long": "Iran is keeping universities closed and cutting electricity to industrial parks for up to three days a week as natural gas shortages worsen, OilPrice.com reported, citing Reuters and Iranian officials.\n\nThe National Iranian Gas Company warned on Friday that household use was taking gas needed by power plants and industry: residential, commercial and small industrial customers used 574 million cubic metres in 24 hours, against national output of 787 mcm. The science ministry said university classes will stay online until the end of the semester, which has prompted student protests.\n\nAttacks in March on four South Pars processing plants knocked out about 230 mcm a day of capacity. Consultancy FGE NexantECA says about half has been restored and does not expect the rest before late 2028; Iranian officials claimed 60% to 70%. FGE says Iran could close the gap by cutting gas injected into oil fields, which could reduce future crude output."
+   },
+   "relevance": 0.62,
+   "reason": "Iran's energy squeeze could hit its future oil output",
+   "tags": [
+    "iran",
+    "natural-gas",
+    "oil"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html"
+    }
+   ]
+  },
+  {
+   "id": "ecuador-floods-san-vicente-manta",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Ecuador",
+   "title": "Floods Kill at Least 11 in Western Ecuador; 12 Missing",
+   "body": {
+    "short": "At least 11 people died and 12 were missing after floods in San Vicente and Manta, in western Ecuador, where El Niño rains have killed 74 since late August.",
+    "medium": "Floods in the western Ecuadorian towns of San Vicente and Manta killed at least 11 people and left 12 missing, emergency services said, after President Daniel Noboa declared a state of emergency.\n\nThe World Meteorological Organization says this year's El Niño is the strongest since 1950; Ecuador has recorded 74 deaths linked to it since August 29.",
+    "long": "Floods in the western Ecuadorian towns of San Vicente and Manta killed at least 11 people and left 12 missing, emergency services said. President Daniel Noboa had declared a state of emergency over the rains, which AFP linked to El Niño storms.\n\nSan Vicente's fire chief, Abad Leones, said nine bodies had been recovered in the town of about 10,000 people; two more deaths were reported in Manta. Two weeks earlier, landslides in San Vicente killed four.\n\nThe World Meteorological Organization says this year's El Niño is the strongest since modern records began in 1950. Ecuador's risk agency has recorded 74 deaths linked to it since August 29."
+   },
+   "relevance": 0.55,
+   "reason": "Strongest El Niño on record hitting South America",
+   "tags": [
+    "ecuador",
+    "floods",
+    "el-nino"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (AFP)",
+     "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+    }
+   ]
+  }
+ ]
+}

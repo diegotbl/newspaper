@@ -1,0 +1,144 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-20T06:47:35.381861Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "7 out of the routine today, starting 10:00 with Devolver jogo americano azul-marinho (Mercado Livre)."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:00",
+            "end": "10:20",
+            "title": "Devolver jogo americano azul-marinho (Mercado Livre)",
+            "note": "~20 min. Motivo: cheiro forte, material muito fino e difícil de limpar. Prazo: até 30…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:35",
+            "end": "10:55",
+            "title": "Responder email importante",
+            "note": "P1 (~20 min). Importante, mas sem pressa. Adyen.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:55",
+            "end": "11:10",
+            "title": "Cortar unhas do Hiro",
+            "note": "~10 min. Ficou de sábado (19/12): o banho foi dado, faltaram as unhas.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "11:10",
+            "end": "11:40",
+            "title": "Empacotar computadores da Opus",
+            "note": "P0 (~30 min). A Opus Software está cobrando os equipamentos de volta. 1º envio: só os…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "13:00",
+            "end": "14:00",
+            "title": "Consertar móvel da cozinha",
+            "note": "P0 (~1h).",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:00",
+            "end": "16:00",
+            "title": "Arrumar árvore de Natal",
+            "note": "P2 (~2h). Se quiser, deixe parte dos enfeites para a família, que chega na terça (22/12).",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:00",
+            "end": "18:30",
+            "title": "Bouldering",
+            "note": "Chegar por volta das 16h, ficar até 18h ou 18h30.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "08:45",
+            "end": "09:00",
+            "title": "Pedir código de postagem à Opus",
+            "note": "P0 (~10 min). Logo no começo do dia, pra dar tempo de postar ainda amanhã.",
+            "prep": "Note the packed box's measurements and weight, in case Opus asks",
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:00",
+            "end": "16:30",
+            "title": "Cfi João Siscato",
+            "note": null,
+            "prep": "Prepare the agenda for João Siscato's confidência",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Prova concurso Teresa (Enzo)"
+        ],
+        "birthdays": [],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Giovane Suss"
+        ],
+        "hidden_routine": 14,
+        "summary": null,
+        "plan": {
+          "headline": "Chores at home, the Christmas tree, then bouldering",
+          "steps": [
+            {
+              "time": "10:00",
+              "text": "Start the Mercado Livre return of the navy placemats"
+            },
+            {
+              "time": "10:35",
+              "text": "Answer the important email (Adyen); trim Hiro's nails"
+            },
+            {
+              "time": "11:10",
+              "text": "Pack the Opus Software computers to send back"
+            },
+            {
+              "time": "13:00",
+              "text": "Fix the kitchen furniture, then set up the tree"
+            },
+            {
+              "time": "16:00",
+              "text": "Bouldering until about 18:00–18:30"
+            }
+          ]
+        },
+        "observances": [
+          "Quicumque"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Fourth Sunday of Advent",
+    "liturgical_notes": [
+      "Quicumque"
+    ]
+  }
+}

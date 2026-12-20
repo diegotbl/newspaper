@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-20T06:47:36.137237Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-10",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Não repreendas quando sentes a indignação pela falta cometida. — Espera pelo dia seguinte, ou mais tempo ainda. — E depois, trangiúilo e com a intenção purificada, não deixes de repreender.\n\n— Conseguirás mais com uma palavra afetuosa do que com três horas de briga. — Modera o teu gênio."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 10,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}
