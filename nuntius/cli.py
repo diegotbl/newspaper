@@ -8,6 +8,8 @@
     python -m nuntius fx       [--date D] [--raw-file F]  # PTAX dollar and euro -> fx.json (Mondays)
     python -m nuntius travel   [--date D] [--lat X --lon Y]  # agenda_raw.json -> travel.json (city of the day)
     python -m nuntius agenda   [--date D]          # agenda_raw.json -> agenda.json
+    python -m nuntius feeds    [--date D]          # news feeds -> feeds_raw.json (headlines by outlet)
+    python -m nuntius article  URL                 # an article's text (for outlets the web tool cannot open)
     python -m nuntius uploads  [--seen ID]         # photos sent in the project chat (vote sheets)
     python -m nuntius feedback [--date D]          # votes_raw.json -> state/interests.yaml
     python -m nuntius validate [--date D]          # check every inputs/*.json
@@ -20,6 +22,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 
 from .config import load_config
@@ -157,7 +160,46 @@ def cmd_travel(cfg, ctx, args) -> int:
     return 0
 
 
-RAW_FILES = {"agenda_raw.json", "travel.json", "weight_raw.json", "fx_raw.json", "votes_raw.json", "email_raw.json"}
+def cmd_feeds(cfg, ctx, args) -> int:
+    from .sources import news_feeds
+    ncfg = cfg.module("news")
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=ncfg.get("feed_hours", 30))
+    feeds = news_feeds.read_feeds(ncfg.get("feeds", []), since, ncfg.get("feed_items", 15))
+    ctx.inputs.mkdir(parents=True, exist_ok=True)
+    (ctx.inputs / "feeds_raw.json").write_text(
+        json.dumps({"since": since.isoformat(), "feeds": feeds}, indent=1, ensure_ascii=False), encoding="utf-8")
+    for f in feeds:
+        print(f"{f['name']}: {len(f['items'])} item(s)" + (f" — ERROR {f['error']}" if "error" in f else ""))
+    return 0
+
+
+def cmd_article(cfg, ctx, args) -> int:
+    from .sources import news_feeds
+    if not args.url:
+        print("article: give the URL", file=sys.stderr)
+        return 2
+    try:
+        _print(news_feeds.fetch_article(args.url))
+    except Exception as exc:
+        print(f"article: {type(exc).__name__}: {exc}", file=sys.stderr)
+        return 1
+    return 0
+
+
+def source_counts(news_path) -> dict[str, int]:
+    """How many news candidates cite each outlet (first source only)."""
+    out = ModuleOutput.read(news_path)
+    counts: dict[str, int] = {}
+    for c in out.candidates:
+        srcs = getattr(c, "sources", None) or []
+        if srcs:
+            name = srcs[0]["name"] if isinstance(srcs[0], dict) else srcs[0].name
+            name = re.sub(r"\s*\(.*\)$", "", name).strip().lower()
+            counts[name] = counts.get(name, 0) + 1
+    return counts
+
+
+RAW_FILES = {"feeds_raw.json", "agenda_raw.json", "travel.json", "weight_raw.json", "fx_raw.json", "votes_raw.json", "email_raw.json"}
 
 
 def cmd_uploads(cfg, ctx, args) -> int:
@@ -195,6 +237,13 @@ def cmd_validate(cfg, ctx, args) -> int:
             else:
                 out = ModuleOutput.read(path)
                 print(f"{path.name}: {out.status}, {len(out.candidates)} candidate(s)")
+                if path.name == "news.json":
+                    counts = source_counts(path)
+                    total = sum(counts.values())
+                    top = max(counts.items(), key=lambda kv: kv[1], default=None)
+                    if top and total >= 4 and top[1] * 2 > total:
+                        print(f"news.json: WARNING {top[1]} of {total} stories come from {top[0]}; "
+                              "spread them across outlets (prompts/daily-edition.md, step 3)")
                 continue
             print(f"{path.name}: ok")
         except Exception as exc:
@@ -224,7 +273,7 @@ def cmd_commit(cfg, ctx, args) -> int:
 
 
 COMMANDS = {
-    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "fx": cmd_fx, "feedback": cmd_feedback, "uploads": cmd_uploads, "email": cmd_email,
+    "context": cmd_context, "weather": cmd_weather, "quote": cmd_quote, "agenda": cmd_agenda, "travel": cmd_travel, "weight": cmd_weight, "fx": cmd_fx, "feedback": cmd_feedback, "feeds": cmd_feeds, "article": cmd_article, "uploads": cmd_uploads, "email": cmd_email,
     "validate": cmd_validate, "build": cmd_build, "commit": cmd_commit,
 }
 
@@ -232,6 +281,7 @@ COMMANDS = {
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="nuntius")
     p.add_argument("command", choices=COMMANDS)
+    p.add_argument("url", nargs="?", help="article: the article's URL")
     p.add_argument("--date", type=dt.date.fromisoformat, help="edition date (default: today, local time)")
     p.add_argument("--config", help="path to newspaper.yaml")
     p.add_argument("--raw-file", type=lambda s: __import__("pathlib").Path(s), help="weather: saved Open-Meteo response; fx: saved PTAX closings")

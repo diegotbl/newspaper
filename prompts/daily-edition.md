@@ -245,23 +245,39 @@ No new photo: skip this step.
 
 ## 3. News (web)
 
-Goal: a few important stories, not many. Topics and their descriptions are in
-`news.topics`; starting pages are in `config/newspaper.yaml` under
-`modules.news.sources`. Use your web tools (search and fetch).
+Goal: a few important stories, not many, from **several outlets**. Topics and
+their descriptions are in `news.topics`; the outlets are the RSS feeds in
+`config/newspaper.yaml` under `modules.news.feeds`.
 
-1. Collect candidate stories from the last ~24 hours for each topic. The
-   reader's profile is in `news.interests`: search also for each
-   `more_about` request (it counts as an extra topic), avoid `less_about`
-   and `disliked_tags`, and use `liked_tags` as a tie-breaker. Give your own
-   honest `relevance`; the editor applies the profile on top of it.
+```bash
+python -m nuntius feeds
+```
+
+It saves the headlines of the last ~30 hours, grouped by outlet, in
+`<inputs_dir>/feeds_raw.json`. A feed that prints `ERROR` could not be read from
+the shell: if it is marked `web: ok` in the config, fetch the feed URL with your
+web tool instead; otherwise skip it. Use web search only to fill a topic that
+no feed covers.
+
+1. Collect candidate stories from the feeds for each topic. When the same event
+   is in several feeds, note every outlet that has it.
 2. Drop anything in `news.recently_published` (same event, even if the
    headline differs) unless there is a substantial new development — then
    write about the development.
 3. Keep between `min_stories` and `max_stories`; prefer one or two per topic
    and give the most important story of the day the highest relevance.
+   **Spread the stories across outlets:** no outlet may be the first source of
+   more than half of the stories (`validate` warns when one is). For world and
+   geopolitics, prefer wire copy (AP on CBS or PBS) or BBC, Guardian and DW,
+   and read a second outlet for any story built on one side's claims.
 4. Open each chosen article and write the story **only from what the source
    says**. Never add facts from memory. When sources disagree, say so. Name
    claims that were not verified ("Iran says...", "could not be verified").
+   Open articles with your web tool; if it refuses the site (BBC, Guardian and
+   DW usually), run `python -m nuntius article <url>`, which prints the
+   article's paragraphs. List every outlet you used in `sources`, first the one
+   the story mainly comes from; credit the wire when the page names one
+   (`"CBS News (AP)"`).
 5. Write in plain newspaper English, past tense, no opinions.
 
 Write `<inputs_dir>/news.json`:
@@ -288,7 +304,7 @@ Write `<inputs_dir>/news.json`:
       "relevance": 0.85,
       "reason": "why it matters today",
       "tags": ["ukraine", "russia"],
-      "sources": [{"name": "Al Jazeera", "url": "https://..."}]
+      "sources": [{"name": "BBC News", "url": "https://..."}, {"name": "PBS NewsHour (AP)", "url": "https://..."}]
     }
   ]
 }
