@@ -137,14 +137,27 @@ modules:
     recommendation: true           # nudge relevance with state/interests.yaml (vote sheets)
     min_stories: 3
     avoid_repeat_days: 14
-    # Starting points for the daily search. Pages verified to give fresh results
-    # through WebFetch from Claude's cloud environment are marked (ok).
-    sources:
-      - {url: "https://www.aljazeera.com/news/", for: [world, geopolitics]}        # ok
-      - {url: "https://www.vaticannews.va/en.html", for: [church]}                 # ok
-      - {url: "https://oilprice.com/", for: [commodities]}                        # ok
-      - {url: "https://opusdei.org/en/", for: [church]}
-      - {url: "https://www.catholicnewsagency.com/headlines", for: [church]}
+    # RSS feeds read by `python -m nuntius feeds` (headlines of the last `feed_hours`,
+    # grouped by outlet, in inputs/feeds_raw.json). Spread the stories across outlets:
+    # no single outlet may supply more than half of them. `web: ok` marks feeds and
+    # articles that Claude's web tool also opens; the others (BBC, Guardian, DW; the Opus Dei feed, whose web copy is months old) are
+    # read only through `nuntius feeds` / `nuntius article`, so their hosts must be in
+    # the cloud environment's allowed hosts.
+    feed_hours: 30
+    feed_items: 15
+    feeds:
+      - {name: "BBC News", url: "https://feeds.bbci.co.uk/news/world/rss.xml", for: [world, geopolitics]}
+      - {name: "The Guardian", url: "https://www.theguardian.com/world/rss", for: [world, geopolitics]}
+      - {name: "DW", url: "https://rss.dw.com/rdf/rss-en-world", for: [world, geopolitics]}
+      - {name: "CBS News (AP)", url: "https://www.cbsnews.com/latest/rss/world", for: [world, geopolitics], web: ok}
+      - {name: "PBS NewsHour (AP)", url: "https://www.pbs.org/newshour/feeds/rss/world", for: [world, geopolitics], web: ok}
+      - {name: "Al Jazeera", url: "https://www.aljazeera.com/xml/rss/all.xml", for: [world, geopolitics], web: ok}
+      - {name: "Vatican News", url: "https://www.vaticannews.va/en.rss.xml", for: [church], web: ok}
+      # Official news of the Prelature (Atom). It publishes a few times a week, so it
+      # looks back 7 days; recently_published keeps repeats out.
+      - {name: "Opus Dei", url: "https://opusdei.org/en/lastarticles.xml", for: [church], hours: 168}
+      - {name: "EWTN News / CNA", url: "https://www.ewtnnews.com/rss", for: [church], web: ok}
+      - {name: "OilPrice.com", url: "https://oilprice.com/rss/main", for: [commodities], web: ok}
     topics:
       - {id: world, label: "World", description: "Major world events of the last 24 hours"}
       - {id: church, label: "Church", description: "Catholic Church: Vatican, the Pope, Opus Dei and other relevant Church news"}
