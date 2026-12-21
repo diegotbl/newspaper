@@ -270,6 +270,9 @@ no feed covers.
    more than half of the stories (`validate` warns when one is). For world and
    geopolitics, prefer wire copy (AP on CBS or PBS) or BBC, Guardian and DW,
    and read a second outlet for any story built on one side's claims.
+   For the church topic, include one story from the **Opus Dei** feed (the
+   Prelature's official news) when it has one not yet published; write it
+   from the article on opusdei.org.
 4. Open each chosen article and write the story **only from what the source
    says**. Never add facts from memory. When sources disagree, say so. Name
    claims that were not verified ("Iran says...", "could not be verified").

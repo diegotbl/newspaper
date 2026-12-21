@@ -50,3 +50,19 @@ def test_feed_errors_do_not_stop_the_run(monkeypatch):
     monkeypatch.setattr(nf.requests, "Session", Boom)
     out = nf.read_feeds([{"name": "A", "url": "https://a/rss"}], dt.datetime.now(dt.timezone.utc))
     assert out[0]["items"] == [] and "blocked" in out[0]["error"]
+
+
+def test_feed_hours_overrides_window(monkeypatch):
+    class R:
+        content = ATOM
+        def raise_for_status(self):
+            pass
+    class S:
+        headers = {}
+        def get(self, *a, **k):
+            return R()
+    monkeypatch.setattr(nf.requests, "Session", S)
+    now = dt.datetime(2026, 12, 25, 12, tzinfo=dt.timezone.utc)
+    since = now - dt.timedelta(hours=30)
+    out = nf.read_feeds([{"name": "Daily", "url": "u"}, {"name": "Weekly", "url": "u", "hours": 168}], since, now=now)
+    assert out[0]["items"] == [] and out[1]["items"][0]["title"] == "Atom story"

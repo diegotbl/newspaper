@@ -92,8 +92,14 @@ def recent(items: list[dict], since: dt.datetime, limit: int) -> list[dict]:
     return keep[:limit]
 
 
-def read_feeds(feeds: list[dict], since: dt.datetime, per_feed: int = 15, timeout: float = 20) -> list[dict]:
-    """One entry per feed: name, url, topics, items (or error)."""
+def read_feeds(feeds: list[dict], since: dt.datetime, per_feed: int = 15, timeout: float = 20,
+               now: dt.datetime | None = None) -> list[dict]:
+    """One entry per feed: name, url, topics, items (or error).
+
+    A feed with its own ``hours`` (an outlet that publishes a few times a week)
+    looks back that far instead of ``since``.
+    """
+    now = now or dt.datetime.now(dt.timezone.utc)
     session = requests.Session()
     session.headers["User-Agent"] = USER_AGENT
     result = []
@@ -102,7 +108,8 @@ def read_feeds(feeds: list[dict], since: dt.datetime, per_feed: int = 15, timeou
         try:
             r = session.get(f["url"], timeout=timeout)
             r.raise_for_status()
-            entry["items"] = recent(parse_feed(r.content), since, per_feed)
+            start = now - dt.timedelta(hours=f["hours"]) if f.get("hours") else since
+            entry["items"] = recent(parse_feed(r.content), start, per_feed)
         except Exception as exc:
             entry["error"] = f"{type(exc).__name__}: {str(exc)[:200]}"
             entry["items"] = []
