@@ -1,0 +1,183 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-21T06:47:14.870834Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "13 out of the routine today, starting 06:35 with Preparar ☕."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "06:35",
+            "end": "06:45",
+            "title": "Preparar ☕",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "08:45",
+            "end": "09:00",
+            "title": "Pedir código de postagem à Opus",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:05",
+            "end": "13:00",
+            "title": "Analisar planilha compartilhada",
+            "note": "P1 (~1h ou mais). Continuar a análise da planilha compartilhada (orçamento 2027 para a…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:00",
+            "end": "16:30",
+            "title": "Cfi João Siscato",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:30",
+            "end": "17:00",
+            "title": "Preceptoria: Pietro ~ Diego",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:30",
+            "end": "18:15",
+            "title": "Casa -> centro",
+            "note": "Terço no trajeto. Passar na agência Mercado Livre (Rua Euclides da Cunha, 102) no caminho.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:30",
+            "end": "17:45",
+            "title": "Devolver jogo americano azul-marinho (Mercado Livre)",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:15",
+            "end": "19:00",
+            "title": "Confissão + Oração + Visita",
+            "note": "Confissão no centro + visita ao Santíssimo + oração da tarde (30 min).",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:00",
+            "end": "19:35",
+            "title": "Círculo",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:15",
+            "end": "21:00",
+            "title": "Tertúlia",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "21:00",
+            "end": "21:30",
+            "title": "Centro -> casa",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "16:30",
+            "end": "17:15",
+            "title": "Postar computadores da Opus nos Correios",
+            "note": "P0 (~45 min com o Uber). Levar a caixa dos computadores até uma agência dos Correios com…",
+            "prep": "Check the post office hours and have the box and Opus postage code ready",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [
+          "Aniversário de Giovane Suss"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [],
+        "hidden_routine": 15,
+        "summary": null,
+        "plan": {
+          "headline": "Cfi, preceptoria, then an evening at the centre",
+          "steps": [
+            {
+              "time": "08:45",
+              "text": "Ask Opus for the Correios postage code for the computers"
+            },
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up; FORDW & RM at 15:00"
+            },
+            {
+              "time": "12:05",
+              "text": "Keep analysing the 2027 budget spreadsheet (due Dec 31)"
+            },
+            {
+              "time": "16:00",
+              "text": "Cfi with João Siscato, then preceptoria with Pietro"
+            },
+            {
+              "time": "17:05",
+              "text": "Review the preceptoria and record notes"
+            },
+            {
+              "time": "17:30",
+              "text": "Return placemats at Mercado Livre; confession, circle, tertúlia at the centre"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Monday of Advent, 21 December",
+    "liturgical_commemoration": "Saint Peter Canisius",
+    "liturgical_notes": []
+  }
+}

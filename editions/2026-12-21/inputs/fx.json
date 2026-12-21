@@ -1,0 +1,115 @@
+{
+  "module": "fx",
+  "generated_at": "2026-12-21T06:47:15.781485Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "fx",
+      "module": "fx",
+      "kind": "fx",
+      "title": "Dollar",
+      "body": {
+        "short": "USD R$ 5.6807 (-1.05% on the week)."
+      },
+      "data": {
+        "week_start": "2026-12-14",
+        "week_end": "2026-12-20",
+        "weeks": 2,
+        "source": "PTAX, Central Bank of Brazil",
+        "rate": "selling",
+        "currencies": [
+          {
+            "code": "USD",
+            "name": "US dollar",
+            "days": [
+              {
+                "date": "2026-12-14",
+                "weekday": "Mon",
+                "sell": 5.7686
+              },
+              {
+                "date": "2026-12-15",
+                "weekday": "Tue",
+                "sell": 5.7868
+              },
+              {
+                "date": "2026-12-16",
+                "weekday": "Wed",
+                "sell": 5.7691
+              },
+              {
+                "date": "2026-12-17",
+                "weekday": "Thu",
+                "sell": 5.7256
+              },
+              {
+                "date": "2026-12-18",
+                "weekday": "Fri",
+                "sell": 5.6807
+              }
+            ],
+            "close": 5.6807,
+            "close_date": "2026-12-18",
+            "prev_close": 5.7407,
+            "prev_close_date": "2026-12-11",
+            "change": -0.06,
+            "change_pct": -1.05,
+            "high": 5.7868,
+            "low": 5.6807,
+            "history": [
+              {
+                "date": "2026-12-07",
+                "sell": 5.6706
+              },
+              {
+                "date": "2026-12-08",
+                "sell": 5.7726
+              },
+              {
+                "date": "2026-12-09",
+                "sell": 5.6853
+              },
+              {
+                "date": "2026-12-10",
+                "sell": 5.7344
+              },
+              {
+                "date": "2026-12-11",
+                "sell": 5.7407
+              },
+              {
+                "date": "2026-12-14",
+                "sell": 5.7686
+              },
+              {
+                "date": "2026-12-15",
+                "sell": 5.7868
+              },
+              {
+                "date": "2026-12-16",
+                "sell": 5.7691
+              },
+              {
+                "date": "2026-12-17",
+                "sell": 5.7256
+              },
+              {
+                "date": "2026-12-18",
+                "sell": 5.6807
+              }
+            ]
+          }
+        ],
+        "missing": []
+      },
+      "relevance": 0.6,
+      "reason": "weekly exchange rates",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

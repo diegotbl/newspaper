@@ -1,0 +1,356 @@
+{
+ "today_summary": {
+  "headline": "Cfi, preceptoria, then an evening at the centre",
+  "steps": [
+   {
+    "time": "08:45",
+    "text": "Ask Opus for the Correios postage code for the computers"
+   },
+   {
+    "time": "10:30",
+    "text": "Semantic Model catch-up; FORDW & RM at 15:00"
+   },
+   {
+    "time": "12:05",
+    "text": "Keep analysing the 2027 budget spreadsheet (due Dec 31)"
+   },
+   {
+    "time": "16:00",
+    "text": "Cfi with João Siscato, then preceptoria with Pietro"
+   },
+   {
+    "time": "17:05",
+    "text": "Review the preceptoria and record notes"
+   },
+   {
+    "time": "17:30",
+    "text": "Return placemats at Mercado Livre; confession, circle, tertúlia at the centre"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] S. Pedro Canísio",
+   "title_en": "Saint Peter Canisius",
+   "start": "2026-12-21",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Giovane Suss",
+   "start": "2026-12-21",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-21T05:30:00-03:00",
+   "end": "2026-12-21T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-21T06:00:00-03:00",
+   "end": "2026-12-21T06:05:00-03:00",
+   "note": "Hoje: coloridas."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-21T06:05:00-03:00",
+   "end": "2026-12-21T06:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preparar ☕",
+   "start": "2026-12-21T06:35:00-03:00",
+   "end": "2026-12-21T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-21T06:45:00-03:00",
+   "end": "2026-12-21T08:15:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-21T08:15:00-03:00",
+   "end": "2026-12-21T08:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-21T08:15:00-03:00",
+   "end": "2026-12-21T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-21T08:45:00-03:00",
+   "end": "2026-12-21T13:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Pedir código de postagem à Opus",
+   "start": "2026-12-21T08:45:00-03:00",
+   "end": "2026-12-21T09:00:00-03:00",
+   "note": "P0 (~10 min). Logo no começo do dia, pra dar tempo de postar ainda amanhã.\n- Pedir à Opus o código dos Correios pro 1º envio (computadores). Eles já sabem que o monitor vai num 2º envio.\n- Perguntar se o código permite coleta em casa (às vezes a logística reversa permite), o que evitaria ir até a agência\n- Conferir as medidas e o peso da caixa, caso peçam"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Semantic Model Catch-up",
+   "start": "2026-12-21T10:30:00-03:00",
+   "end": "2026-12-21T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Ângelus",
+   "start": "2026-12-21T12:00:00-03:00",
+   "end": "2026-12-21T12:05:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Analisar planilha compartilhada",
+   "start": "2026-12-21T12:05:00-03:00",
+   "end": "2026-12-21T13:00:00-03:00",
+   "note": "P1 (~1h ou mais). Continuar a análise da planilha compartilhada (orçamento 2027 para a comissão), no projeto Orçamento do Claude. Prazo do orçamento: 31/12."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas",
+   "start": "2026-12-21T13:00:00-03:00",
+   "end": "2026-12-21T13:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-21T13:30:00-03:00",
+   "end": "2026-12-21T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-21T14:00:00-03:00",
+   "end": "2026-12-21T17:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "FORDW & RM Catch-up",
+   "start": "2026-12-21T15:00:00-03:00",
+   "end": "2026-12-21T15:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Cfi João Siscato",
+   "start": "2026-12-21T16:00:00-03:00",
+   "end": "2026-12-21T16:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-21T16:00:00-03:00",
+   "end": "2026-12-21T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preceptoria: Pietro ~ Diego",
+   "start": "2026-12-21T16:30:00-03:00",
+   "end": "2026-12-21T17:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-21T17:05:00-03:00",
+   "end": "2026-12-21T17:25:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa -> centro",
+   "start": "2026-12-21T17:30:00-03:00",
+   "end": "2026-12-21T18:15:00-03:00",
+   "note": "Terço no trajeto. Passar na agência Mercado Livre (Rua Euclides da Cunha, 102) no caminho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Devolver jogo americano azul-marinho (Mercado Livre)",
+   "start": "2026-12-21T17:30:00-03:00",
+   "end": "2026-12-21T17:45:00-03:00",
+   "note": "No caminho para o centro.\n\n1. Fechar a embalagem original com fita.\n2. Deixar na agência Mercado Livre (Rua Euclides da Cunha, 102, Vila Ema) com o código de devolução do app.\n\nPrazo: 5 dias úteis desde a solicitação (20/12).",
+   "location": "Agência Mercado Livre, Rua Euclides da Cunha, 102, Vila Ema, São José dos Campos"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Confissão + Oração + Visita",
+   "start": "2026-12-21T18:15:00-03:00",
+   "end": "2026-12-21T19:00:00-03:00",
+   "note": "Confissão no centro + visita ao Santíssimo + oração da tarde (30 min)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Círculo",
+   "start": "2026-12-21T19:00:00-03:00",
+   "end": "2026-12-21T19:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar no centro",
+   "start": "2026-12-21T19:45:00-03:00",
+   "end": "2026-12-21T20:15:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tertúlia",
+   "start": "2026-12-21T20:15:00-03:00",
+   "end": "2026-12-21T21:00:00-03:00",
+   "location": "Centro"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Centro -> casa",
+   "start": "2026-12-21T21:00:00-03:00",
+   "end": "2026-12-21T21:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-21T21:30:00-03:00",
+   "end": "2026-12-21T22:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-22T05:30:00-03:00",
+   "end": "2026-12-22T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trocar toalhas + lavar roupa",
+   "start": "2026-12-22T06:00:00-03:00",
+   "end": "2026-12-22T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-22T06:45:00-03:00",
+   "end": "2026-12-22T08:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-22T08:45:00-03:00",
+   "end": "2026-12-22T13:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Semantic Model Catch-up",
+   "start": "2026-12-22T10:30:00-03:00",
+   "end": "2026-12-22T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Carta ao pároco",
+   "start": "2026-12-22T12:05:00-03:00",
+   "end": "2026-12-22T13:00:00-03:00",
+   "note": "Escrever e enviar a carta ao pároco da Igreja Nossa Senhora da Boa Viagem sobre o abuso litúrgico visto na Missa da festa de Cristo Rei."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-22T13:30:00-03:00",
+   "end": "2026-12-22T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-22T14:00:00-03:00",
+   "end": "2026-12-22T16:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "FORDW & RM Catch-up",
+   "start": "2026-12-22T15:00:00-03:00",
+   "end": "2026-12-22T15:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Postar computadores da Opus nos Correios",
+   "start": "2026-12-22T16:30:00-03:00",
+   "end": "2026-12-22T17:15:00-03:00",
+   "note": "P0 (~45 min com o Uber). Levar a caixa dos computadores até uma agência dos Correios com o código que a Opus enviou. Guardar o comprovante de postagem e mandar o rastreio pra Opus.\nVai no lugar do começo da academia. Os Correios costumam fechar por volta das 17h, então confira o horário da agência antes. Sua família chega no fim da tarde.",
+   "prep": "Check the post office hours and have the box and Opus postage code ready"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-22T18:00:00-03:00",
+   "end": "2026-12-22T19:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-22T19:05:00-03:00",
+   "end": "2026-12-22T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Geladeira + pedido do mercado",
+   "start": "2026-12-22T20:05:00-03:00",
+   "end": "2026-12-22T20:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-22T21:00:00-03:00",
+   "end": "2026-12-22T21:30:00-03:00"
+  }
+ ]
+}
