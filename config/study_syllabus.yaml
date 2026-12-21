@@ -1,0 +1,71 @@
+# The Study Desk: syllabus. One lesson per edition (Tuesdays: commodities, Thursdays: data).
+# Lessons are taught in this order, unless the weekly focus (state/study_focus.yaml) picks
+# other ids of the same track. Topics are generic textbook subjects: nothing here, in the
+# focus file or in the paper may come from the reader's client work.
+#
+# id: lowercase words joined by hyphens, stable (the focus file and the state refer to it).
+# title: the lesson's headline. angle: what the lesson must cover, in one line.
+
+tracks:
+  commodities:
+    label: Commodities
+    lessons:
+      - {id: units-and-conversions, title: "Barrels, Tonnes and Density", angle: "How oil volumes and weights convert (API gravity, kt vs kb), and why every quantity needs its unit"}
+      - {id: physical-vs-paper, title: "Physical and Paper Trading", angle: "Physical cargoes versus futures, swaps and options; why a trading house does both"}
+      - {id: price-benchmarks, title: "Price Benchmarks", angle: "Brent, WTI, Dubai and LME prices; who assesses them and how a cargo is priced off a benchmark plus a differential"}
+      - {id: contango-backwardation, title: "Contango and Backwardation", angle: "The shape of the forward curve and what it pays to store or to sell now"}
+      - {id: hedging-with-futures, title: "Hedging a Cargo with Futures", angle: "Locking the price of a physical cargo with an opposite futures position, with numbers"}
+      - {id: basis-risk, title: "Basis Risk", angle: "Why a hedge never matches the physical exactly: location, quality and timing spreads"}
+      - {id: positions-and-exposure, title: "Positions and Exposure", angle: "Long and short, net position by delivery period, and how exposure is measured"}
+      - {id: mark-to-market, title: "Mark-to-Market and P&L", angle: "Valuing open trades at today's curve; realised versus unrealised P&L"}
+      - {id: incoterms, title: "Incoterms: FOB, CIF and DAP", angle: "Who pays freight and insurance, and where risk and title pass to the buyer"}
+      - {id: trade-lifecycle, title: "The Life of a Physical Trade", angle: "Deal capture, confirmation, nomination, lifting, invoicing and settlement, step by step"}
+      - {id: pricing-periods, title: "Pricing Periods and Price Fixation", angle: "Average pricing windows (e.g. days around the bill of lading date) and fixing a floating price"}
+      - {id: charter-types, title: "Hiring a Ship: Charter Types", angle: "Voyage charter, time charter and contract of affreightment; who bears which cost"}
+      - {id: the-fixture, title: "How a Fixture Is Agreed", angle: "Cargo and vessel matched by brokers; 'on subs', 'fixed', the recap and the charter party"}
+      - {id: laycan-and-demurrage, title: "Laycan, Laytime and Demurrage", angle: "The loading window, the time allowed in port, and what delays cost"}
+      - {id: tanker-classes, title: "Tanker Classes", angle: "MR, LR1, LR2, Aframax, Suezmax and VLCC; deadweight, typical cargoes and routes"}
+      - {id: worldscale, title: "Worldscale Freight Rates", angle: "How a WS number becomes dollars per tonne on a given route"}
+      - {id: voyage-economics, title: "Voyage Economics and TCE", angle: "Freight income minus bunkers, port costs and canal fees; the time-charter equivalent per day"}
+      - {id: netbacks, title: "Netbacks", angle: "Working back from a delivered price to the value at origin after freight and costs"}
+      - {id: arbitrage, title: "Geographic Arbitrage", angle: "When a price gap between two regions pays for the freight to move a cargo"}
+      - {id: shipping-documents, title: "The Bill of Lading", angle: "What the B/L proves, why its date matters for pricing, and other shipping documents"}
+      - {id: quality-and-specs, title: "Quality, Specifications and Assays", angle: "Grades, specifications, inspection certificates and quality price differentials"}
+      - {id: metal-concentrates, title: "Trading Metal Concentrates", angle: "Payable metal, treatment and refining charges, penalties and assays"}
+      - {id: counterparty-credit, title: "Counterparty Credit Risk", angle: "Credit limits, exposure to a counterparty and how it is secured"}
+      - {id: trade-finance, title: "Trade Finance", angle: "Letters of credit and transactional financing of cargoes"}
+      - {id: value-at-risk, title: "Value at Risk", angle: "What VaR measures, how it is computed in principle, and its limits"}
+      - {id: options-basics, title: "Options for Hedgers", angle: "Calls and puts on commodities; paying a premium to cap a price"}
+      - {id: gas-and-power, title: "How Gas and Power Trade Differently", angle: "Hubs, delivery periods, non-storability of power and balancing"}
+      - {id: sanctions-and-vetting, title: "Sanctions and Vessel Vetting", angle: "Screening counterparties and ships before a deal or a charter"}
+  data:
+    label: Data
+    lessons:
+      - {id: uom-normalization, title: "Normalising Units of Measure", angle: "Storing quantity and unit together, conversion tables, and where in the pipeline to convert"}
+      - {id: data-products, title: "Source-, Domain- and Consumer-Aligned Data Products", angle: "The three layers of data products in a data mesh and what logic belongs in each"}
+      - {id: medallion-architecture, title: "The Medallion Architecture", angle: "Bronze, silver and gold tables in a lakehouse and the rules for moving between them"}
+      - {id: data-contracts, title: "Data Contracts", angle: "Schema, semantics, quality rules and service levels agreed between producer and consumer"}
+      - {id: source-to-target-mapping, title: "Source-to-Target Mapping", angle: "Documenting each target column: source fields, transformation and business rule"}
+      - {id: facts-and-dimensions, title: "Facts and Dimensions", angle: "The star schema: measures in facts, context in dimensions"}
+      - {id: grain, title: "Declaring the Grain", angle: "Deciding what one row means before choosing columns, and the bugs a wrong grain causes"}
+      - {id: scd-type-2, title: "Slowly Changing Dimensions (Type 2)", angle: "Keeping history with valid-from/valid-to rows and a current flag"}
+      - {id: snapshot-facts, title: "Periodic Snapshot Facts", angle: "Daily snapshots (e.g. end-of-day positions) versus transaction facts"}
+      - {id: bitemporal-data, title: "Bitemporal Data", angle: "Valid time versus recorded time; answering 'what did we know on that date' after amendments"}
+      - {id: window-functions, title: "SQL Window Functions", angle: "Latest status per key, running totals and gaps with ROW_NUMBER, SUM OVER and LAG"}
+      - {id: delta-merge, title: "Upserts with MERGE", angle: "Delta Lake MERGE for inserts, updates and deletes in one statement"}
+      - {id: delta-time-travel, title: "Delta Lake Time Travel", angle: "Querying a table as of a version or timestamp, and what retention limits it"}
+      - {id: unity-catalog, title: "Unity Catalog Basics", angle: "Catalog.schema.table names, grants and why governance sits in one place"}
+      - {id: incremental-loads, title: "Incremental Loads and Change Data Capture", angle: "Processing only what changed: watermarks, CDC feeds and change data feed"}
+      - {id: idempotent-pipelines, title: "Idempotent Pipelines", angle: "Designing a job that can be rerun safely without duplicating data"}
+      - {id: data-quality-dimensions, title: "Dimensions of Data Quality", angle: "Completeness, validity, accuracy, consistency, timeliness and uniqueness, with checks for each"}
+      - {id: quarantine-pattern, title: "The Quarantine Pattern", angle: "Routing rows that fail checks to a side table instead of dropping or loading them"}
+      - {id: deduplication, title: "Deduplication and Entity Resolution", angle: "Exact and fuzzy matching, survivorship rules and keeping the link to every source"}
+      - {id: reference-and-master-data, title: "Reference, Master and Transactional Data", angle: "What each kind is, who owns it and how it changes"}
+      - {id: llm-extraction, title: "Extracting Structured Data from Text with LLMs", angle: "Classify then extract, fixed output schemas, provenance (raw text, model, confidence)"}
+      - {id: extraction-evaluation, title: "Measuring an Extraction", angle: "Gold sets, field-level accuracy, precision and recall, and blank versus wrong values"}
+      - {id: plsql-to-spark, title: "From Stored Procedures to Spark", angle: "Turning row-by-row PL/SQL loops into set-based Spark SQL or PySpark"}
+      - {id: migration-reconciliation, title: "Reconciling a Migration", angle: "Parallel runs, row counts, checksums and tolerance rules between old and new systems"}
+      - {id: data-lineage, title: "Data Lineage", angle: "Tracing a number back to its sources at table and column level, and why auditors care"}
+      - {id: semantic-layer, title: "The Semantic Layer", angle: "Defining a metric once (e.g. P&L) so every tool computes it the same way"}
+      - {id: partitioning-and-clustering, title: "Partitioning and Clustering in Delta", angle: "File layout, partition pruning, Z-order and liquid clustering, and when each helps"}
+      - {id: data-ownership-roles, title: "Owners, Stewards and Custodians", angle: "Who decides, who reviews definitions and who runs the platform in data governance"}

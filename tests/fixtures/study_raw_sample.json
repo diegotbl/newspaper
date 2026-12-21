@@ -1,0 +1,10 @@
+{"topic": "units-and-conversions",
+ "title": "Barrels, Tonnes and Density",
+ "concept": "Oil is traded in two kinds of unit. A barrel is a volume: 42 US gallons, about 159 litres. A tonne is a weight. There is no single factor between them, because it depends on the oil's density: a tonne of heavy distillates is about 6.1 barrels, of crude oil about 6.5 and of gasoline about 7.9, generally between 6 and 8. The industry states density as API gravity, where lighter oil has a higher number: crude above 31.1° API is called light, 22.3° to 31.1° medium and below 22.3° heavy. Liquids also expand with heat, so a measured volume is converted to its volume at a standard temperature.",
+ "example": "A metric ton of West Texas Intermediate, a light crude of 39.6° API, fills about 7.6 barrels, so a 100,000-tonne cargo is roughly 760,000 barrels. The same 100,000 tonnes of heavy distillate, at about 6.1 barrels a tonne, is about 610,000 barrels: the same weight, 150,000 barrels apart.",
+ "in_the_data": "Never store a bare number. Keep the quantity and its unit side by side, with the density or API gravity used to convert and whether the volume is ambient or at standard temperature. Adding a column of kilotonnes to a column of thousand barrels is a silent bug.",
+ "question": "Which gives more barrels per tonne, a light crude or a heavy one, and why?",
+ "answer": "The light crude. It is less dense, so one tonne takes up more volume: about 7.6 barrels for WTI against about 6.5 for an average crude.",
+ "sources": [{"name": "Wikipedia, API gravity", "url": "https://en.wikipedia.org/wiki/API_gravity"},
+             {"name": "Wikipedia, Barrel (unit)", "url": "https://en.wikipedia.org/wiki/Barrel_(unit)"},
+             {"name": "Oracle JD Edwards docs", "url": "https://docs.oracle.com/en/applications/jd-edwards/supply-chain-manufacturing/9.2/eoabs/how-temperature-and-density-affect-volume.html"}]}

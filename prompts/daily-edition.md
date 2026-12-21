@@ -18,7 +18,7 @@ python -m nuntius context
 
 Read the JSON. If `"paused": true`, stop here and do nothing else.
 Note `date`, `tomorrow`, `window_start`, `inputs_dir`, `calendars`, `news`,
-`email_module`, `weight`, `fx`, `votes` and `delivery`. All files below go in `inputs_dir` (e.g. `editions/2026-12-06/inputs/`).
+`email_module`, `weight`, `fx`, `study`, `votes` and `delivery`. All files below go in `inputs_dir` (e.g. `editions/2026-12-06/inputs/`).
 
 ## 1. Agenda and travel (Google Calendar connector)
 
@@ -153,6 +153,45 @@ Copy the numbers exactly; skip empty or unreadable rows, then run
 Run `python -m nuntius fx`. It reads the PTAX closings of the US dollar from the Central Bank of Brazil (`olinda.bcb.gov.br`, no key) and saves
 them in `<inputs_dir>/fx_raw.json`. If it reports an error (network blocked),
 move on: the footer notes the missing module. Never type rates by hand.
+
+### The Study Desk (only when `study.due` is true; Tuesdays and Thursdays)
+
+One short lesson that helps the reader grow at work: commodity trading on
+Tuesdays, data engineering on Thursdays. It must fit in half a page.
+
+```bash
+python -m nuntius study-plan
+```
+
+It prints today's lesson: `track`, `topic`, `title`, `angle` (what the lesson
+must cover), `previous` (the last lesson's question and answer, printed by the
+module), and the word limits. Do not change the topic.
+
+1. Search the web and **open** one to three good public pages on the topic
+   (exchange or agency education pages such as CME, EIA or IEA, official
+   documentation such as Databricks, Delta Lake or the SQL engine's docs,
+   reference articles). Write **only from what those pages say**. Numbers in
+   the worked example must come from a source, or be simple arithmetic on
+   numbers that do.
+2. Write `<inputs_dir>/study_raw.json`, in plain English, for a reader who is a
+   software engineer new to commodities:
+
+```json
+{"topic": "<the plan's topic>",
+ "title": "<the plan's title, or a better one of at most 10 words>",
+ "concept": "The idea in a few plain sentences (at most 120 words).",
+ "example": "A small worked example with numbers, or the setting for the code below (at most 90 words).",
+ "code": "Optional: at most 8 lines of SQL or PySpark, 64 characters per line (data lessons mostly).",
+ "in_the_data": "How this shows up as tables, fields, grain or rules (at most 60 words).",
+ "question": "One question to check understanding (at most 30 words).",
+ "answer": "Its answer, printed in the next lesson (at most 45 words).",
+ "sources": [{"name": "CME Group Education", "url": "https://..."}]}
+```
+
+   Never mention the reader's employer, client, colleagues or projects.
+3. Run `python -m nuntius study`. If it reports problems (too many words, the
+   block taller than half a page, no source), fix the file and run it again.
+   If it still fails, move on: the footer notes the missing lesson.
 
 ## 2b. E-mail (Gmail connector; only when `email_module.enabled` is true)
 
@@ -331,7 +370,7 @@ If `email.enabled` is true, send the PDF with the Gmail connector
 
 ```bash
 python -m nuntius commit --sent      # omit --sent if the e-mail was not sent
-git add editions/<date> state
+git add editions/<date> state      # state/published_study.json keeps the lessons taught
 git commit -m "Edition <number> — <date>"
 git push
 ```

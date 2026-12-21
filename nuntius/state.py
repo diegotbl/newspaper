@@ -61,6 +61,20 @@ def record_quote(date: dt.date, book: str, number: int) -> None:
     _save("published_quotes.json", items)
 
 
+# --- study desk ------------------------------------------------------------
+
+def published_study() -> list[dict]:
+    return _load("published_study.json")
+
+
+def record_study(date: dt.date, lesson: dict) -> None:
+    """Keep what the next lesson needs: the topic (not repeated) and the question to answer."""
+    items = [i for i in _load("published_study.json") if i["date"] != date.isoformat()]
+    items.append({"date": date.isoformat(), **{k: lesson[k] for k in ("track", "topic", "title", "question", "answer")}})
+    items.sort(key=lambda i: i["date"])
+    _save("published_study.json", items)
+
+
 # --- editions -------------------------------------------------------------
 
 def editions() -> list[dict]:

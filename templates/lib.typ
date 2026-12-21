@@ -710,3 +710,77 @@
     text(font: st.sans, size: 5.8pt, style: "italic", ligatures: false, d.receipt)
   }
 })
+
+// ---------------------------------------------------------------------------
+// The Study Desk: one short lesson (Tuesdays commodities, Thursdays data)
+// ---------------------------------------------------------------------------
+
+#let study-block(st, c, size, width) = block(width: width, breakable: false, spacing: 0pt, {
+  let d = c.data
+  let label(t) = text(font: st.sans, size: 6.2pt, weight: "semibold", tracking: 0.07em, upper(t))
+  section-header(st, c.title, aside: d.track_label + " · Lesson " + str(d.lesson_no)
+    + " · Tuesdays commodities, Thursdays data")
+  set par(justify: true, first-line-indent: 0pt, leading: st.leading, spacing: st.leading + 0.4em)
+  set text(font: st.body, size: st.body-size, hyphenate: true, lang: "en")
+  let prev = d.at("previous", default: none)
+  if prev != none {
+    block(width: 100%, spacing: 0pt, {
+      set par(justify: false, leading: 0.36em)
+      set text(size: st.body-size - 0.6pt)
+      label("Last lesson  ")
+      text(style: "italic", ligatures: false, prev.question)
+      [ ]
+      text(font: st.sans, size: 6.4pt, weight: "semibold", "Answer: ")
+      prev.answer
+    })
+    v(1.2mm)
+    rule(st, weight: 0.3pt)
+    v(1.4mm)
+  }
+  let gut = 5mm
+  let right-w = (width - 2 * gut) / 3
+  let left-w = width - gut - right-w
+  let main = {
+    label(d.track_label)
+    v(0.2mm)
+    {
+      set par(justify: false, leading: 0.22em)
+      text(font: st.head, size: 14pt, weight: st.head-weight, hyphenate: false, d.title)
+    }
+    v(1mm)
+    par(d.concept)
+    v(0.6mm)
+    label("Worked example")
+    v(0.2mm)
+    par(d.example)
+    if d.at("code", default: none) != none {
+      v(0.4mm)
+      block(width: 100%, inset: (x: 1.6mm, y: 1.2mm), stroke: (left: 0.8pt + st.ink), spacing: 0pt,
+        {
+          show raw: set text(font: "DejaVu Sans Mono", size: 6.8pt)
+          set par(justify: false, leading: 0.45em)
+          raw(d.code, block: true)
+        })
+    }
+  }
+  let side = {
+    set par(justify: false)
+    label("In the data")
+    v(0.2mm)
+    par(d.in_the_data)
+    v(1.2mm)
+    rule(st, weight: 0.3pt)
+    v(0.8mm)
+    label("Check yourself")
+    v(0.2mm)
+    text(style: "italic", ligatures: false, par(d.question))
+    v(0.2mm)
+    text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Answer in the next lesson.")
+  }
+  ruled-columns(st, (left-w, right-w), (main, side), gutter: gut)
+  v(1mm)
+  {
+    set par(justify: false, leading: 0.3em)
+    text(font: st.sans, size: 5.8pt, fill: st.ink-soft, "Sources: " + d.sources.map(s => s.name).join(", "))
+  }
+})
