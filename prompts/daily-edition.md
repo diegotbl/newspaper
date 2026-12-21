@@ -125,6 +125,24 @@ python -m nuntius weather
 python -m nuntius quote
 ```
 
+### Proofread the quote before printing
+
+The Caminho text came from an OCR'd eBook and still has typos. Before the
+quote goes to print, read the point in `<inputs_dir>/quote.json`
+(`body.short`) word by word, as a Portuguese proofreader. Look for:
+
+- wrong letters (`trangiúilo` → `tranquilo`, `defimtiva` → `definitiva`);
+- missing accents (`dificil` → `difícil`, `Es tão jovem` → `És tão jovem`);
+- words glued or split (`sema oração` → `sem a oração`, `ou-tros` → `outros`);
+- stray marks (`*`, a loose `di —`) and broken Latin (`mmhi` → `mihi`).
+
+Fix every error in `data/quotes/caminho.json` (the point with the same
+`number`), then run `python -m nuntius quote` again so the corrected text is
+printed. Fix spelling only: never reword, and keep the edition's pre-2009
+spelling (`idéia`, `heróico`, `pára`, `jóias`), which is correct. If a passage
+seems to be missing words and you cannot tell what they were, leave it as is
+and say so in the report.
+
 If `weather` reports an error because the network blocks Open-Meteo, try to
 fetch the forecast URL with your web tool, save the raw JSON to
 `<inputs_dir>/open_meteo_raw.json` and run
@@ -331,10 +349,10 @@ If `email.enabled` is true, send the PDF with the Gmail connector
 
 ```bash
 python -m nuntius commit --sent      # omit --sent if the e-mail was not sent
-git add editions/<date> state
+git add editions/<date> state data/quotes
 git commit -m "Edition <number> — <date>"
 git push
 ```
 
 Finish with a short report: pages, template, stories printed, errors, whether
-the e-mail was sent.
+the e-mail was sent, and any typos fixed in the quote.
