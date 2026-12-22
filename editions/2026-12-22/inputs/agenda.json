@@ -1,0 +1,115 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-22T06:48:43.652059Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "6 out of the routine today, starting 10:30 with Semantic Model Catch-up."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:15",
+            "end": "13:00",
+            "title": "Postar computadores da Opus nos Correios",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:00",
+            "end": "15:00",
+            "title": "Conta de gastos de dezembro",
+            "note": "Fazer a conta de gastos de dezembro no modelo antigo, na planilha \"Controle financeiro -…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:35",
+            "end": "17:30",
+            "title": "Carta ao pároco",
+            "note": "Escrever e enviar a carta ao pároco da Igreja Nossa Senhora da Boa Viagem sobre o abuso…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:05",
+            "end": "20:35",
+            "title": "Geladeira + pedido do mercado",
+            "note": "Limpar a geladeira → conferir a despensa → fazer o pedido online com entrega na quarta…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [],
+        "holidays": [],
+        "tomorrow_all_day": [],
+        "hidden_routine": 20,
+        "summary": null,
+        "plan": {
+          "headline": "Post office at midday, family arriving later",
+          "steps": [
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up; FORDW & RM at 15:00"
+            },
+            {
+              "time": "12:15",
+              "text": "Post the Opus computers; keep receipt, send Opus the tracking"
+            },
+            {
+              "time": "14:00",
+              "text": "December expenses, in the old spreadsheet (due Wednesday)"
+            },
+            {
+              "time": "16:35",
+              "text": "Write and send the letter to the parish priest"
+            },
+            {
+              "time": null,
+              "text": "Family arrives in the late afternoon"
+            },
+            {
+              "time": "20:05",
+              "text": "Clean the fridge; order groceries for Wednesday delivery"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Tuesday of Advent, 22 December",
+    "liturgical_notes": []
+  }
+}

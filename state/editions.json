@@ -234,5 +234,19 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "number": 17,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]

@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-22",
+  "number": 17,
+  "built_at": "2026-12-22T06:48:44.247117+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-22/nuntius-aurorae-2026-12-22.pdf",
+  "sha256": "3e8e5a70f2892d79ebd1309e189c7fbe468556a0dbbaf5bb3dc1f23b2b481158",
+  "stories": [
+    {
+      "id": "us-congress-ai-chip-export-controls",
+      "key": "https-www-cbsnews-com-news-ai-export-controls-nvidia-congress",
+      "title": "Congress Sends Trump Sweeping Limits on AI Chip Exports to China",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "united-states",
+        "china",
+        "ai",
+        "nvidia"
+      ],
+      "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+    },
+    {
+      "id": "eisenkot-trump-florida-meeting",
+      "key": "https-www-pbs-org-newshour-world-eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
+      "title": "Eisenkot Meets Trump Today as Israeli Strikes Kill Seven in Gaza",
+      "code": "4",
+      "topic": "geopolitics",
+      "tags": [
+        "israel",
+        "gaza",
+        "united-states"
+      ],
+      "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump"
+    },
+    {
+      "id": "pope-curia-christmas-address-2026",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-roman-curia-christmas-greetings-unity-gratitude-html",
+      "title": "Pope Asks Curia to Serve Unity and Keep Fighting Abuse",
+      "code": "5",
+      "topic": "church",
+      "tags": [
+        "pope-leo",
+        "vatican",
+        "curia"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-roman-curia-christmas-greetings-unity-gratitude.html"
+    },
+    {
+      "id": "kerch-bridge-strike-zaporizhzhia",
+      "key": "https-www-pbs-org-newshour-world-rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says",
+      "title": "Trains Return to Kerch Bridge After Ukrainian Strike",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "ukraine",
+        "russia",
+        "crimea"
+      ],
+      "url": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says"
+    },
+    {
+      "id": "opus-dei-fazio-exaudi-interview",
+      "key": "https-opusdei-org-en-article-interview-exaudi-mariano-fazio-catechesis-family-holiness",
+      "title": "Msgr. Fazio: Everyday Holiness at Work Starts With Being \"Very Human\"",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "opus-dei",
+        "work",
+        "holiness"
+      ],
+      "url": "https://opusdei.org/en/article/interview-exaudi-mariano-fazio-catechesis-family-holiness/"
+    },
+    {
+      "id": "oil-slips-saudi-exports-eight-month-high",
+      "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-slip-as-saudi-crude-exports-hit-an-eight-month-high-html",
+      "title": "Oil Slips as Saudi Exports Reach Eight-Month High",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "saudi-arabia",
+        "china"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 11,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "BBC article pages are blocked (www.bbc.co.uk not in the network allowlist); BBC used only for its feed summary in the lead.",
+    "UN caretaker chief (Pollard), Ecuador flood toll and Israel protests left out: follow-ups to stories already published.",
+    "Opus Dei story: Fazio interview, the feed's most recent news item not yet published.",
+    "email: nothing for the reader today, omitted (omit_when_empty)",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: dropped 'Mexico and US Bishops Call for Restraint and Dialogue Over Cuba' (the news fits on the front page only)",
+    "layout: dropped 'WHO Chief: Violence Could Keep Congo's Ebola Outbreak Going Until a Vaccine' (the news fits on the front page only)",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 17 — Tuesday, Dec 22, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "us-congress-ai-chip-export-controls",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "kerch-bridge-strike-zaporizhzhia",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "opus-dei-fazio-exaudi-interview",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "eisenkot-trump-florida-meeting",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "pope-curia-christmas-address-2026",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "oil-slips-saudi-exports-eight-month-high",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-11",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.529062888835951,
+    "off_front": [
+      "Mexico and US Bishops Call for Restraint and Dialogue Over Cuba",
+      "WHO Chief: Violence Could Keep Congo's Ebola Outbreak Going Until a Vaccine"
+    ],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

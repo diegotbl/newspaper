@@ -1,0 +1,250 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-22T06:48:43.533719+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "us-congress-ai-chip-export-controls",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Technology",
+   "title": "Congress Sends Trump Sweeping Limits on AI Chip Exports to China",
+   "body": {
+    "short": "The US House voted 331–0 on Monday to tighten controls on exports of advanced AI chips, a day after the Senate approved the package unanimously. It now goes to President Trump for signature.",
+    "medium": "The US House voted 331–0 on Monday to tighten controls on exports of advanced artificial intelligence chips, a day after the Senate approved the package unanimously. The Export Controls Modernization Act now goes to President Trump for signature.\n\nIt would require exported chips to be trackable, demand licences for sales of advanced AI chips to China and other countries of concern, and restrict chipmaking equipment. China's foreign ministry said it firmly opposed the US \"abusing export controls\".",
+    "long": "The US House voted 331–0 on Monday to tighten controls on exports of advanced artificial intelligence chips, a day after the Senate approved the package unanimously. The Export Controls Modernization Act now goes to President Trump for signature.\n\nThe package joins three bills. One would require exported chips to carry location verification or other tracking. Another would require licences to sell advanced AI chips to China, Iran, North Korea, Russia and other countries of concern, with at least 15 days' notice to Congress before approval. The third targets chipmaking equipment and seeks similar limits from US allies.\n\nLawmakers acted after weeks of scrutiny over how Nvidia's most advanced chips reached China despite existing restrictions. Commerce Secretary Howard Lutnick, criticised at a Senate hearing last week, blamed other agencies. Republican Senator John Kennedy said current laws were \"not being enforced\".\n\nBefore the vote, China's foreign ministry said it firmly opposed the US \"abusing export controls\" and urged Washington to stop \"politicising and weaponising\" trade. Beijing's Commerce Ministry warned of countermeasures if the US presses ahead, the BBC reported."
+   },
+   "relevance": 0.92,
+   "reason": "Unanimous vote with direct consequences for US-China relations and the AI industry",
+   "tags": [
+    "united-states",
+    "china",
+    "ai",
+    "nvidia"
+   ],
+   "sources": [
+    {
+     "name": "CBS News (AP)",
+     "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+    }
+   ],
+   "deck": "The House voted 331–0 after Nvidia's most advanced chips reached China despite existing restrictions; Beijing objects."
+  },
+  {
+   "id": "eisenkot-trump-florida-meeting",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Middle East",
+   "title": "Eisenkot Meets Trump Today as Israeli Strikes Kill Seven in Gaza",
+   "body": {
+    "short": "Israeli Prime Minister Gadi Eisenkot was due to meet President Trump in Florida on Tuesday, their first meeting since he took office. Israeli strikes killed at least seven people in Gaza, health officials said Monday.",
+    "medium": "Israeli Prime Minister Gadi Eisenkot was due to meet President Trump at Mar-a-Lago on Tuesday, their first meeting since he took office on December 10. The Gaza ceasefire plan and the Iran war were expected on the agenda.\n\nIsraeli strikes in Gaza killed at least seven people, including a woman and a child, health officials said Monday. Israel's military said it struck Hamas militants. The Board of Peace said Eisenkot had confirmed he would implement all agreements reached under Benjamin Netanyahu.",
+    "long": "Israeli Prime Minister Gadi Eisenkot was due to meet President Trump at Mar-a-Lago on Tuesday, their first meeting since he took office on December 10. Eisenkot said it would be \"very short and focused\". The stalled 20-point US plan for Gaza and the war in Iran were expected on the agenda.\n\nBefore leaving, he met senior members of the Board of Peace, which oversees the Gaza ceasefire. The board said he had confirmed his government would implement all agreements reached under Benjamin Netanyahu, and that Israel would not accept Hamas remaining armed.\n\nIsraeli strikes in Gaza killed at least seven people, including a woman and a child, health officials said Monday. Israel's military said it struck Hamas militants. A UN spokesperson said shells hit a closed office building of the agency for Palestinian refugees in Gaza City.\n\nFrance's foreign minister, Jean-Noël Barrot, went to the Kerem Shalom crossing on Monday to send in seven trucks of tents."
+   },
+   "relevance": 0.82,
+   "reason": "First Trump-Eisenkot meeting takes place today",
+   "tags": [
+    "israel",
+    "gaza",
+    "united-states"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect"
+    }
+   ]
+  },
+  {
+   "id": "kerch-bridge-strike-zaporizhzhia",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Ukraine",
+   "title": "Trains Return to Kerch Bridge After Ukrainian Strike",
+   "body": {
+    "short": "Trains crossed the Kerch Bridge to Crimea again on Monday, Russian-installed officials said, a day after a Ukrainian drone and rocket attack. Russian strikes killed six people in and around Zaporizhzhia, a Ukrainian official said.",
+    "medium": "Trains crossed the Kerch Bridge between Russia and occupied Crimea again on Monday, Russian-installed officials said, a day after a Ukrainian attack. Ukraine's General Staff said the bridge was hit more than 20 times; the claim could not be independently verified.\n\nRussian attacks killed six people and wounded 17 in and around Zaporizhzhia within 24 hours, a regional official said. Brief ceasefires are planned for Christmas and New Year, and the Kremlin expects three-way talks with Ukraine and the US to continue after January 1.",
+    "long": "Trains crossed the Kerch Bridge between Russia and occupied Crimea again on Monday, Russian-installed officials said, a day after Ukraine launched more than 200 drones and rockets at it. Ukraine's General Staff said the bridge was hit more than 20 times and its railway arch damaged. The Associated Press could not verify the claims. Commuter trains resumed, but long-distance passengers were being moved by ferry.\n\nIt was the second attack on the bridge in three days. Strikes last month collapsed its road section.\n\nRussian attacks killed six people and wounded 17 in and around the city of Zaporizhzhia within 24 hours, a regional official said. President Volodymyr Zelenskyy called the situation there \"extremely difficult\".\n\nBrief ceasefires are planned for Christmas and New Year. Kremlin spokesman Dmitry Peskov said Moscow expected three-way talks with Ukraine and the US to continue after January 1."
+   },
+   "relevance": 0.78,
+   "reason": "Fighting intensifies days before the planned Christmas ceasefire",
+   "tags": [
+    "ukraine",
+    "russia",
+    "crimea"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/"
+    }
+   ]
+  },
+  {
+   "id": "pope-curia-christmas-address-2026",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope Asks Curia to Serve Unity and Keep Fighting Abuse",
+   "body": {
+    "short": "In his Christmas address to the Roman Curia on Monday, Pope Leo XIV spoke of unity, hope and gratitude, and asked its offices to keep working together to prevent and address abuse in the Church.",
+    "medium": "Pope Leo XIV received the Roman Curia on Monday for the traditional exchange of Christmas greetings and offered three reflections: on the Church as a living organism, on hope and on gratitude.\n\nHe asked its offices to continue working together \"to prevent, address, and bring healing to the grave problem of sexual abuse, abuse of power and abuse of conscience\". He also thanked those who had prayed for him during his recent health difficulties.",
+    "long": "Pope Leo XIV received the Roman Curia on Monday for the traditional exchange of Christmas greetings and offered three reflections: on the Church as a living organism, on hope and on gratitude.\n\nInstitutions, he said, provide \"the necessary structure for building communion, unity, and cohesion\". He invited officials to deepen their understanding of Praedicate Evangelium, the constitution that governs the Curia, especially its synodal and missionary dimensions.\n\nOn hope, he asked for more dialogue among the dicasteries and for continued joint work \"to prevent, address, and bring healing to the grave problem of sexual abuse, abuse of power and abuse of conscience\", with humility, transparency and determination.\n\n\"Gratitude is a form of charity,\" he said. He asked whether people observing the Church today would say, \"See how much these people love one another\", and thanked all who had prayed for him during his recent health difficulties."
+   },
+   "relevance": 0.8,
+   "reason": "The Pope's main year-end address to the Curia",
+   "tags": [
+    "pope-leo",
+    "vatican",
+    "curia"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-roman-curia-christmas-greetings-unity-gratitude.html"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-stresses-role-of-roman-curia-in-building-church-unity"
+    }
+   ]
+  },
+  {
+   "id": "opus-dei-fazio-exaudi-interview",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Opus Dei",
+   "title": "Msgr. Fazio: Everyday Holiness at Work Starts With Being \"Very Human\"",
+   "body": {
+    "short": "Work needs an \"ethical and humanistic revolution\" that keeps the dignity of the person at the centre, Msgr. Mariano Fazio, Auxiliary Vicar of Opus Dei, said in an interview with Exaudi.",
+    "medium": "Work needs an \"ethical and humanistic revolution\" that keeps the dignity of the person at the centre, Msgr. Mariano Fazio, Auxiliary Vicar of Opus Dei, said in an interview with Exaudi excerpted on the Prelature's website.\n\nAsked how to seek holiness amid remote work, artificial intelligence and digital stress, he said a first step was to be \"very human\", as Pope Leo XIV urges. He advised protecting time for prayer, family and rest, so that hyperconnectivity and activism do not steal inner peace.",
+    "long": "Work needs an \"ethical and humanistic revolution\" that keeps the dignity of the person at the centre, Msgr. Mariano Fazio, Auxiliary Vicar of Opus Dei, said in an interview with Exaudi published on December 17 and excerpted on the Prelature's website.\n\nAsked how to seek holiness amid remote work, artificial intelligence and digital stress, he said a first step was to be \"very human\", as Pope Leo XIV urges. He warned against seeking success or performance at the expense of others, and advised protecting time for prayer, family and rest, so that competition, hyperconnectivity and activism do not steal inner peace.\n\nSaint Josemaría, he said, would be surprised to see so many different faces in Opus Dei today, in so many cultures and new generations. What remains, he added, is to bring \"the freshness of the Gospel to each new situation, new context, new challenge\"."
+   },
+   "relevance": 0.76,
+   "reason": "Official Opus Dei news; holiness in daily work",
+   "tags": [
+    "opus-dei",
+    "work",
+    "holiness"
+   ],
+   "sources": [
+    {
+     "name": "Opus Dei",
+     "url": "https://opusdei.org/en/article/interview-exaudi-mariano-fazio-catechesis-family-holiness/"
+    }
+   ]
+  },
+  {
+   "id": "cuba-sheinbaum-us-bishops-appeal",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Cuba",
+   "title": "Mexico and US Bishops Call for Restraint and Dialogue Over Cuba",
+   "body": {
+    "short": "Mexican President Claudia Sheinbaum called on Monday for no military intervention in Cuba. The head of the US bishops' conference urged Washington and Havana to pursue honest dialogue and put humanitarian aid first.",
+    "medium": "Mexican President Claudia Sheinbaum called on Monday for \"no military intervention in Cuba\", amid speculation that US forces could act against the island's communist government. US officials told CBS News that troops would go to Guantanamo Bay for training.\n\nArchbishop Paul Coakley, president of the US bishops' conference, urged President Trump and Cuban leaders to pursue \"effective, honest dialogue\". He said the policy of maximum pressure was hurting the most vulnerable, and credited Havana for agreeing to pardon more than 700 political prisoners.",
+    "long": "Mexican President Claudia Sheinbaum called on Monday for \"no military intervention in Cuba\", amid speculation that US forces could soon act against the island's communist government. \"It is the Cuban people who define Cuba's future,\" she said.\n\nUS officials told CBS News last week that troops would go to the Guantanamo Bay naval base for training. Mike Waltz, the incoming White House press secretary, said the next steps were President Trump's choice and did not suggest that military action was imminent. Cuban President Miguel Díaz-Canel vowed on Saturday that any attacker would meet \"hell on Earth\".\n\nArchbishop Paul Coakley, president of the US bishops' conference, urged both governments on Monday to pursue \"effective, honest dialogue\" and prioritise humanitarian aid. He said the policy of maximum pressure, including the \"energy stranglehold\", was hurting the most vulnerable, and credited Havana for agreeing to pardon more than 700 political prisoners after dialogue with Pope Leo XIV."
+   },
+   "relevance": 0.72,
+   "reason": "New appeals from Mexico and the US bishops as pressure on Cuba grows",
+   "tags": [
+    "cuba",
+    "united-states",
+    "mexico",
+    "bishops"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/world/us/u-s-bishops-conference-urges-peace-dialogue-with-cuba-humanitarian-aid"
+    }
+   ]
+  },
+  {
+   "id": "congo-ebola-who-tedros-truce",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Congo",
+   "title": "WHO Chief: Violence Could Keep Congo's Ebola Outbreak Going Until a Vaccine",
+   "body": {
+    "short": "Fighting in eastern Congo could keep the Ebola outbreak going at least until vaccines and treatments are ready, WHO chief Tedros Adhanom Ghebreyesus told the AP, pressing for a series of truces.",
+    "medium": "Fighting in eastern Congo could keep the Ebola outbreak going at least until vaccines and treatments are ready, WHO chief Tedros Adhanom Ghebreyesus told the Associated Press, pressing for a series of truces.\n\nMore than 13,500 people have been infected since May and half have died, according to government data. Transmission has stopped in four provinces free of armed conflict but continues in four others. First results on vaccine efficacy are expected in early 2027.",
+    "long": "Fighting in eastern Congo could keep the Ebola outbreak going at least until vaccines and treatments are ready, WHO chief Tedros Adhanom Ghebreyesus told the Associated Press, pressing for a series of truces.\n\nMore than 13,500 people have been infected since the outbreak was declared in May, and half have died, according to government data. It is Congo's 17th outbreak and its deadliest, caused by the rare Bundibugyo virus, which has no approved vaccine or treatment.\n\nTedros, who visited the affected areas at the weekend, said transmission had stopped in four provinces free of armed conflict but continued in four with active violence. He counted 138 attacks on health workers. In November, fighting in North Kivu displaced nearly 34,000 people, among them more than 1,000 contacts of patients who could no longer be traced.\n\nPreliminary results on vaccine efficacy are expected in early 2027. Tedros said he believed the outbreak could end that year."
+   },
+   "relevance": 0.7,
+   "reason": "Deadliest Ebola outbreak in Congo; WHO asks for truces",
+   "tags": [
+    "congo",
+    "ebola",
+    "health"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says"
+    }
+   ]
+  },
+  {
+   "id": "oil-slips-saudi-exports-eight-month-high",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Slips as Saudi Exports Reach Eight-Month High",
+   "body": {
+    "short": "Oil prices slipped after data showed Saudi crude exports rose to 6.27 million barrels a day in October, the most in eight months. Brent traded at $90.39 a barrel.",
+    "medium": "Oil prices slipped after data showed Saudi crude exports rose to 6.27 million barrels a day in October, 16.5% more than in September and the most in eight months. Brent traded at $90.39 a barrel and West Texas Intermediate at $81.43.\n\nSaudi Arabia also overtook Russia as China's top supplier in November, customs data showed, with 2.93 million barrels a day. RBC Capital Markets said hostilities in the Gulf made a supply glut in 2027 doubtful.",
+    "long": "Oil prices slipped after data showed Saudi crude exports rose to 6.27 million barrels a day in October, 16.5% more than in September and the most in eight months. Brent traded at $90.39 a barrel and West Texas Intermediate at $81.43, after gains on Monday.\n\nSaudi output rose to 10.56 million barrels a day from 8.37 million in September, according to the Joint Organizations Data Initiative. An analyst at StoneX credited the restart of the East-West pipeline and a surge in Chinese buying.\n\nSaudi Arabia overtook Russia as China's top supplier in November, Chinese customs data showed, with 2.93 million barrels a day against 2.38 million.\n\nTanker attacks continue, and shipping companies remain wary of the Gulf. RBC Capital Markets said the hostilities made a supply glut in 2027 doubtful and that disruption would \"extend deep into 2027 and potentially beyond\"."
+   },
+   "relevance": 0.74,
+   "reason": "Main oil price driver of the day",
+   "tags": [
+    "oil",
+    "saudi-arabia",
+    "china"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html"
+    }
+   ]
+  }
+ ]
+}

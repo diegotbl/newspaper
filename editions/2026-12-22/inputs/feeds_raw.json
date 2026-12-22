@@ -1,0 +1,641 @@
+{
+ "since": "2026-12-21T00:46:30.822497+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T06:38:41+00:00",
+     "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
+    },
+    {
+     "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+     "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T03:36:05+00:00",
+     "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+    },
+    {
+     "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T23:06:49+00:00",
+     "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
+    },
+    {
+     "title": "Why Canada is asking citizens to keep cash on hand",
+     "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T23:02:47+00:00",
+     "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
+    },
+    {
+     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T22:46:57+00:00",
+     "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+    },
+    {
+     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T22:44:35+00:00",
+     "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+    },
+    {
+     "title": "Two polar bears killed in Iceland after rare sighting in country",
+     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T18:58:37+00:00",
+     "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
+    },
+    {
+     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T18:35:49+00:00",
+     "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
+    },
+    {
+     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+     "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T17:59:27+00:00",
+     "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+    },
+    {
+     "title": "Greenland's PM says plan made in case he was seized by US",
+     "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T16:47:35+00:00",
+     "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
+    },
+    {
+     "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T15:23:05+00:00",
+     "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
+    },
+    {
+     "title": "Four Seasons singer Frankie Valli dies aged 92",
+     "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T13:26:08+00:00",
+     "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+    },
+    {
+     "title": "European investigators to help Serbia establish cause of deadly explosion",
+     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T13:08:30+00:00",
+     "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
+    },
+    {
+     "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+     "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T13:01:36+00:00",
+     "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977."
+    },
+    {
+     "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+     "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T12:47:35+00:00",
+     "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Why Asia continues to struggle with deadly mining accidents",
+     "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-21T13:44:00+00:00",
+     "summary": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction."
+    },
+    {
+     "title": "Why are Iran's top universities slipping in the rankings?",
+     "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-21T13:36:00+00:00",
+     "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
+     "url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
+     "published": "2026-12-21T22:35:37-05:00",
+     "summary": "Victor Manuel Rocha was arrested in 2023 and later sentenced to 15 years in federal prison after admitting he worked for decades as a covert agent for Cuba."
+    },
+    {
+     "title": "Ukraine increasingly relying on F-16s to counter Russian drones",
+     "url": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones/",
+     "published": "2026-12-21T19:44:06-05:00",
+     "summary": "Russia fired more than 2,200 drones in the past week, leaving Ukraine's pilots stretched thin, according to President Volodymyr Zelenskyy."
+    },
+    {
+     "title": "Russia and Ukraine intensify fighting ahead of planned Christmas ceasefire",
+     "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
+     "published": "2026-12-21T19:41:01-05:00",
+     "summary": "Russian strikes knocked out power in several Ukrainian areas on Monday as the winter settled in and everyone awaited the Christmas weekend ceasefire. Aidan Stretch has more."
+    },
+    {
+     "title": "12/21: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/122126-cbs-evening-news/",
+     "published": "2026-12-21T18:30:00-05:00",
+     "summary": "Half a foot of snow causes holiday travel chaos; cameras catch a thief stealing a high-end car from an LA neighborhood."
+    },
+    {
+     "title": "Mexico warns against military action in Cuba amid U.S. pressure",
+     "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+     "published": "2026-12-21T13:20:00-05:00",
+     "summary": "Mexico's president warned against military action in Cuba, amid growing speculation that U.S. forces could intervene soon to topple the island's communist leadership."
+    },
+    {
+     "title": "Man jailed for drugging and raping wife, inviting others to take part",
+     "url": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse/",
+     "published": "2026-12-21T11:48:31-05:00",
+     "summary": "Philip Young was sentenced to at least 24 years in prison for drugging and raping his ex-wife, Joanne Young, and inviting others to take part in the abuse."
+    },
+    {
+     "title": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+     "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+     "published": "2026-12-21T11:14:20-05:00",
+     "summary": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology."
+    },
+    {
+     "title": "Thousands rally against Israel's new government amid rising tensions",
+     "url": "https://www.cbsnews.com/video/thousands-rally-against-israels-new-government-amid-rising-tensions/",
+     "published": "2026-12-21T10:12:12-05:00",
+     "summary": "Thousands rallied against Israel's new government over the weekend in the largest protest since Prime Minister Gadi Eisenkot took office. Chris Livesay reports on the demonstration and the challenges facing the new government."
+    },
+    {
+     "title": "Burial shaft, treasures linked to iconic king's son found in Egypt",
+     "url": "https://www.cbsnews.com/news/burial-shaft-treasures-king-ramses-ii-son-found-egypt/",
+     "published": "2026-12-21T10:10:13-05:00",
+     "summary": "Archaeologists unveiled a new burial shaft in Egypt that includes a collection of artifacts and funerary furnishings at the necropolis of Saqqara, officials said."
+    },
+    {
+     "title": "French foreign minister enters Gaza, hails greater aid access",
+     "url": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/",
+     "published": "2026-12-21T10:03:40-05:00",
+     "summary": "French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip Monday, becoming the first foreign minister to publicly enter the Palestinian enclave since the war started more than three years ago."
+    },
+    {
+     "title": "U.K. tells Saudi diplomats to obey law after 2 reportedly flee rape claims",
+     "url": "https://www.cbsnews.com/news/uk-saudi-arabia-diplomats-rape-flee-country-claims-respect-law/",
+     "published": "2026-12-21T07:46:05-05:00",
+     "summary": "U.K. authorities tell Saudi Arabia it must respect the law after The Sun reports that two diplomats fled the country following accusations of rape."
+    },
+    {
+     "title": "2 polar bears, likely a mother and cub, killed by police in Iceland",
+     "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
+     "published": "2026-12-21T07:32:23-05:00",
+     "summary": "Polar bears are not native to Iceland but occasionally come ashore after traveling on ice floes from Greenland."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
+     "url": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
+     "published": "2026-12-21T18:35:59-05:00",
+     "summary": "For most of this year, the Strait of Hormuz has been a focal point of global anxiety. Iran effectively shut it down after the U.S. and Israel attacked in late March, and it has taken a herculean effort to restore flows of oil and natural gas in the face of Iranian attacks. Special correspondent…"
+    },
+    {
+     "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+     "url": "https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages",
+     "published": "2026-12-21T15:21:59-05:00",
+     "summary": "Pakistani officials shared transcripts of WhatsApp messages at a televised news conference and played recordings of what they said were conversations between the attackers and their handlers in Afghanistan's southwestern Nimroz province."
+    },
+    {
+     "title": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+     "url": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
+     "published": "2026-12-21T15:10:34-05:00",
+     "summary": "The State Department announced Monday that Secretary of State Marco Rubio had taken action against the nine over allegations of involvement with Beijing to promote pro-China rhetoric and policies at the expense of U.S. policy and business interests."
+    },
+    {
+     "title": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
+     "published": "2026-12-21T13:52:42-05:00",
+     "summary": "Eisenkot plans to discuss the Gaza peace plan with Trump and aims to restore bipartisan U.S. support for Israel. He also emphasized the importance of dismantling Hamas."
+    },
+    {
+     "title": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro",
+     "url": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
+     "published": "2026-12-21T13:32:22-05:00",
+     "summary": "Greenlandic and Danish leaders worried that the U.S. would take military action to control the Arctic island, a semiautonomous territory of Denmark. A U.S. official called Nielsen's comments absurd."
+    },
+    {
+     "title": "Former Prince Andrew appears by video at trial of a man accused of threatening him",
+     "url": "https://www.pbs.org/newshour/world/former-prince-andrew-appears-by-video-at-trial-of-a-man-accused-of-threatening-him",
+     "published": "2026-12-21T12:48:03-05:00",
+     "summary": "The former Prince Andrew appeared by video in a court on Monday to give evidence in the trial of a man accused of threatening him near his home on King Charles III's Sandringham Estate."
+    },
+    {
+     "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+     "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
+     "published": "2026-12-21T12:24:27-05:00",
+     "summary": "Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until vaccines and treatments are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces."
+    },
+    {
+     "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+     "url": "https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says",
+     "published": "2026-12-21T10:38:54-05:00",
+     "summary": "Rail traffic on a landmark bridge linking Russia to the illegally annexed Crimean Peninsula resumed Monday after Ukrainian drone and rocket strikes damaged the structure a day earlier, Russian authorities said."
+    },
+    {
+     "title": "Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump",
+     "url": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump",
+     "published": "2026-12-21T09:27:40-05:00",
+     "summary": "At the president's Mar-a-Lago resort, President Donald Trump will get a clearer sense of Gadi Eisenkot's thinking during the meeting, which the new Israeli leader says will be \"very short and focused.\""
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Why cleaning human waste in Pakistan is a question of caste",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
+     "published": "2026-12-22T06:01:05+00:00",
+     "summary": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases."
+    },
+    {
+     "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+     "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+     "published": "2026-12-22T05:30:27+00:00",
+     "summary": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on."
+    },
+    {
+     "title": "UN appoints caretaker chief as search for Guterres successor stalls",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+     "published": "2026-12-22T05:11:45+00:00",
+     "summary": "Catherine Pollard will serve as caretaker UN secretary-general from January 1."
+    },
+    {
+     "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
+     "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+     "published": "2026-12-22T05:06:16+00:00",
+     "summary": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space."
+    },
+    {
+     "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+     "published": "2026-12-22T05:05:02+00:00",
+     "summary": "The death toll from flash floods in Ecuador has more than doubled to 19."
+    },
+    {
+     "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+     "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+     "published": "2026-12-22T05:00:41+00:00",
+     "summary": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions."
+    },
+    {
+     "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+     "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+     "published": "2026-12-22T04:15:33+00:00",
+     "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running."
+    },
+    {
+     "title": "Palestinian man saves puppy after Israeli demolition",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+     "published": "2026-12-22T03:58:42+00:00",
+     "summary": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank."
+    },
+    {
+     "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+     "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+     "published": "2026-12-22T03:40:06+00:00",
+     "summary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack."
+    },
+    {
+     "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+     "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+     "published": "2026-12-22T03:24:09+00:00",
+     "summary": "Revised document sets out rules for Claude when working with other AI systems."
+    },
+    {
+     "title": "UN Security Council recommends Catherine Pollard as interim chief",
+     "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+     "published": "2026-12-22T03:03:14+00:00",
+     "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres."
+    },
+    {
+     "title": "SpaceX catches Starship booster, part one of double catch",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+     "published": "2026-12-22T02:33:04+00:00",
+     "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight."
+    },
+    {
+     "title": "Eisenkot leaves for first meeting with President Trump",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+     "published": "2026-12-22T02:26:20+00:00",
+     "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting."
+    },
+    {
+     "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+     "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+     "published": "2026-12-22T02:17:27+00:00",
+     "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi."
+    },
+    {
+     "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+     "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+     "published": "2026-12-22T02:00:14+00:00",
+     "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Christmas in St Peter’s with the Madonna del Pilerio",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/christmas-in-st-peter-s-with-the-madonna-del-pilerio.html",
+     "published": "2026-12-21T16:39:00+01:00",
+     "summary": "From 24 December to 6 January, the icon of the Virgin enshrined in Cosenza Cathedral will be displayed at the Altar of the Confession in St Peter’s Basilica. She has been the city’s patroness since 1576, the year of the plague. Read all"
+    },
+    {
+     "title": "Jordan invites pilgrims to celebrate 2,000 years since Jesus’ Baptism in 2030",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/jordan-tourism-minister-baptism-2000-anniversary-2030.html",
+     "published": "2026-12-21T10:48:00+01:00",
+     "summary": "In an interview with Vatican News, Jordan’s Minister of Tourism and Antiquities, Emad Naim Hijazeen, explores preparations at Bethany Beyond the Jordan, and invites all Christians to visit Jordan to take part in the 2030 Jubilee of Jesus’ Baptism. Read all"
+    },
+    {
+     "title": "Pope to Vatican employees: We all serve on the Barque of Peter",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-vatican-employees-we-are-all-at-the-service.html",
+     "published": "2026-12-21T10:46:00+01:00",
+     "summary": "Pope Leo XIV exchanges Christmas greetings with employees of the Holy See and the Governorate of Vatican City State, encouraging them to cultivate a spirit of communion in their work and to remember that, whatever their responsibilities, they share a common mission of serving the Church and the…"
+    },
+    {
+     "title": "Pope to Roman Curia: May Church grow in unity for good of humanity",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-roman-curia-christmas-greetings-unity-gratitude.html",
+     "published": "2026-12-21T10:07:00+01:00",
+     "summary": "Pope Leo XIV exchanges Christmas greetings with the Roman Curia, inviting Curia officials to work together to foster unity in the Church and to prevent and address sexual abuse and abuse of power and conscience. Read all"
+    },
+    {
+     "title": "In Cameroon, women in the Archdiocese of Garoua combine faith and leadership",
+     "url": "https://www.vaticannews.va/en/africa/news/2026-12/in-cameroon-women-in-the-archdiocese-of-garoua-combine-faith-an.html",
+     "published": "2026-12-21T10:03:00+01:00",
+     "summary": "In northern Cameroon, more than 1,600 members of the Catholic Women’s Association (AFC) of the Archdiocese of Garoua gathered recently in Djamboutou for their annual diocesan assembly. Read all"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "The Art of Waiting",
+     "url": "https://opusdei.org/en/article/pray-with-art-advent-caravaggio-penitent-magdalene/",
+     "published": "2026-12-20T18:40:38.726538+00:00",
+     "summary": "Caravaggio's Penitent Magdalene looks sad, but she is waiting, and her sorrow is about to turn to joy. This Advent, let her teach you to open your heart to God's surprises."
+    },
+    {
+     "title": "Consecration to the Holy Family",
+     "url": "https://opusdei.org/en/article/consecration-holy-family-opus-dei/",
+     "published": "2026-12-18T21:59:55.473409+00:00",
+     "summary": "The full text of this consecration, which Saint Josemaría made for the first time on 14 May 1951. Since then, the consecration has been renewed every year in Opus Dei centres. In the consecration, the Work puts the families of its members under the Holy Family's protection and prayers for their joy…"
+    },
+    {
+     "title": "“Opus Dei is a form of catechesis for tens of thousands of people; one that is renewed day by day”",
+     "url": "https://opusdei.org/en/article/interview-exaudi-mariano-fazio-catechesis-family-holiness/",
+     "published": "2026-12-17T20:51:37.250202+00:00",
+     "summary": "Msgr. Mariano Fazio, Auxiliary Vicar of Opus Dei, talks about what St. Josemaría would be surprised by today, 100 years later, and how to live everyday holiness at work in the age of remote work and artificial intelligence. This is an excerpt from an interview originally published in Exaudi."
+    },
+    {
+     "title": "“Our faith is a light that arose from the East”",
+     "url": "https://opusdei.org/en/article/catechesis-pope-leo-second-vatican-council-35-orientalium-ecclesiarum/",
+     "published": "2026-12-16T11:51:34.336418+00:00",
+     "summary": "In his 16 December general audience, Pope Leo XIV continued the catechetical cycle on the Second Vatican Council, speaking about the decree “Orientalium Ecclesiarum” and the Eastern Catholic Churches."
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "156 clergy accused of sexual abuse in Detroit since 1950s; archbishop apologizes",
+     "url": "https://www.ewtnnews.com/world/us/156-clergy-accused-of-sexual-abuse-in-detroit-since-1950s-archbishop-apologizes",
+     "published": "2026-12-22T00:06:00+00:00",
+     "summary": "The allegations span 75 years, and most of the alleged perpetrators are no longer alive. None of the living people who are accused are active in ministry."
+    },
+    {
+     "title": "‘Culture of vocation’: Australia’s only cardinal appeals for more priests",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/culture-of-vocation-australia-s-only-cardinal-appeals-for-more-priests",
+     "published": "2026-12-21T23:36:00+00:00",
+     "summary": "A 2025 study found almost 47% of clergy surveyed were born overseas."
+    },
+    {
+     "title": "Trump administration proposes childcare subsidy for stay-at-home parents",
+     "url": "https://www.ewtnnews.com/world/us/government-proposes-subsidy-for-stay-at-home-parents-to-help-with-childcare",
+     "published": "2026-12-21T22:56:00+00:00",
+     "summary": "The proposed new rules would provide childcare subsidies to married couples with a stay-at-home spouse."
+    },
+    {
+     "title": "U.S. bishops’ conference urges peace, dialogue with Cuba, humanitarian aid",
+     "url": "https://www.ewtnnews.com/world/us/u-s-bishops-conference-urges-peace-dialogue-with-cuba-humanitarian-aid",
+     "published": "2026-12-21T22:16:04+00:00",
+     "summary": "“I urge President Trump and Cuban leaders to actively engage in effective, honest dialogue for the good of the Cuban people,” Archbishop Paul Coakley said."
+    },
+    {
+     "title": "Cuban bishop can’t forget seeing a mother ‘searching for food in the garbage’",
+     "url": "https://www.ewtnnews.com/world/americas/cuban-bishop-can-t-forget-seeing-a-mother-searching-for-food-in-the-garbage",
+     "published": "2026-12-21T19:58:13+00:00",
+     "summary": "The president of the Cuban Bishops’ Conference states that many people are returning to the Church because faith is the only thing that remains and sustains them amid the profound crisis."
+    },
+    {
+     "title": "Russian drone attack in Ukraine destroys Orthodox church dedicated to Mary",
+     "url": "https://www.ewtnnews.com/world/europe/russian-drone-attack-in-ukraine-destroys-orthodox-church-dedicated-to-mary",
+     "published": "2026-12-21T18:32:06+00:00",
+     "summary": "The attack took place just before the start of the Christmas and New Year truces agreed upon by both governments."
+    },
+    {
+     "title": "French court upholds life without parole for Nice basilica killer",
+     "url": "https://www.ewtnnews.com/world/europe/french-court-upholds-life-without-parole-for-nice-basilica-killer",
+     "published": "2026-12-21T16:00:00+00:00",
+     "summary": "The presiding judge told the Muslim attacker his “ideological rage” justified the sentence. The defense said it will take the case to France’s Court of Cassation."
+    },
+    {
+     "title": "Marian statues beheaded as 3 Catholic sites hit in Brussels area",
+     "url": "https://www.ewtnnews.com/world/europe/marian-statues-beheaded-as-3-catholic-sites-hit-in-brussels-area",
+     "published": "2026-12-21T15:20:00+00:00",
+     "summary": "Mayor Benoît Cerexhe called the Stockel chapel attack “more than likely a premeditated and deliberate act,” and police have opened investigations into two of the three incidents."
+    },
+    {
+     "title": "Pope Leo XIV stresses role of Roman Curia in building Church unity",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-stresses-role-of-roman-curia-in-building-church-unity",
+     "published": "2026-12-21T14:40:00+00:00",
+     "summary": "In his annual Christmas address to top Vatican officials, the pope called for greater cooperation in combating abuse and emphasized the importance of hope and gratitude."
+    },
+    {
+     "title": "German bishop leaves lay preaching at Mass to priests despite Vatican ‘no’",
+     "url": "https://www.ewtnnews.com/world/europe/german-bishop-leaves-lay-preaching-at-mass-to-priests-despite-vatican-no",
+     "published": "2026-12-21T14:00:00+00:00",
+     "summary": "Pastoral council minutes approved by Bishop Georg Bätzing of Limburg say a parish priest’s decision on lay homilies is “binding,” even after Rome ruled the practice out in June."
+    },
+    {
+     "title": "Pope Leo XIV urges Vatican employees to work in a spirit of service",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-vatican-employees-to-work-in-a-spirit-of-service",
+     "published": "2026-12-21T13:20:06+00:00",
+     "summary": "In his annual Christmas greetings to Vatican employees, the pope emphasized the importance of a shared mission and fostering a positive working environment."
+    },
+    {
+     "title": "Here’s what we know about Pope Leo XIV’s schedule for 2027",
+     "url": "https://www.ewtnnews.com/vatican/here-s-what-we-know-about-pope-leo-xiv-s-schedule-for-2027",
+     "published": "2026-12-21T12:00:00+00:00",
+     "summary": "Two apostolic trips have been confirmed thus far: to Croatia and Slovenia from May 15–17, and to South Korea from Aug. 3–8, for World Youth Day."
+    },
+    {
+     "title": "In New York, an archbishop who survived atomic bomb tells Catholics ‘listen to Christ’",
+     "url": "https://www.ewtnnews.com/world/us/in-new-york-an-archbishop-who-survived-atomic-bomb-tells-catholics-listen-to-christ",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "Nagasaki Archbishop Emeritus Joseph Takami was in New York City with a delegation of prelates who advocate global nuclear disarmament."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+     "published": "2026-12-21T23:50:00-06:00",
+     "summary": "Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains. At the time of writing, Brent crude was trading at $90.39 per barrel and West Texas Intermediate was changing hands for $81.43 per barrel, after media reported…"
+    },
+    {
+     "title": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
+     "url": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html",
+     "published": "2026-12-21T18:00:00-06:00",
+     "summary": "For the first time since 2023, China in November shipped gallium to the United States, a 505-kilogram cargo that Chinese customs data released on Sunday recorded, Reuters reported. While it makes for a good headline at a time of critical need for Washington, it changes nothing for American buyers.…"
+    },
+    {
+     "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
+     "published": "2026-12-21T17:00:00-06:00",
+     "summary": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories right now, but demand is soon about to peak. According to customs data released…"
+    },
+    {
+     "title": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
+     "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
+     "published": "2026-12-21T16:00:00-06:00",
+     "summary": "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry. While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed at cutting away the red tape and improving connectivity times for energy…"
+    },
+    {
+     "title": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
+     "published": "2026-12-21T15:00:00-06:00",
+     "summary": "The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever. ExxonMobil, Chevron, BP, Shell, and TotalEnergies have recently signaled no to little increase in…"
+    },
+    {
+     "title": "Can NABEP’s Oil Expansion Help Revive Venezuela?",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
+     "published": "2026-12-21T14:00:00-06:00",
+     "summary": "Recent production, export, and restoration data offer a way to examine whether Venezuela's recovering oil-sector activity can translate into sustained employment, stronger domestic businesses, and increased public revenues. When senior members of five US House committees and subcommittees sought…"
+    },
+    {
+     "title": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
+     "published": "2026-12-21T13:30:00-06:00",
+     "summary": "Saudi Arabia pumped more crude in October than in January, before the Iran war, but exported less of it. Production rose about 26% from September to 10.56 million bpd, above January's 10.10 million bpd, according to Joint Organizations Data Initiative figures released Monday. Exports reached 6.27…"
+    },
+    {
+     "title": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
+     "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Faces-a-Winter-Fuel-Crisis-as-Supplies-Run-Short.html",
+     "published": "2026-12-21T13:00:00-06:00",
+     "summary": "As winter kicks in, Central Asian states are grappling with fuel shortages. Kyrgyzstan, Tajikistan and Uzbekistan have all introduced emergency steps in recent days to address the brewing supply crisis. In Bishkek, Adylbek Kasymaliev, chairman of the Cabinet of Ministers, announced state subsidies…"
+    },
+    {
+     "title": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
+     "published": "2026-12-21T12:30:00-06:00",
+     "summary": "A 1-million-barrel cargo of Brazilian government crude from the Bacalhau field is scheduled to load Jan. 28–29. It is the first government cargo from the 220,000-bpd field since output was halted on Nov. 18 after an incident damaged equipment aboard its floating production vessel. Equinor has given…"
+    },
+    {
+     "title": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis",
+     "url": "https://oilprice.com/Geopolitics/South-America/Why-Colombia-Cannot-Bomb-Its-Way-Out-of-the-Cocaine-Crisis.html",
+     "published": "2026-12-21T12:00:00-06:00",
+     "summary": "From the security of Colombia’s presidential palace, hard-right President Abelardo de la Espriella is preparing a fresh military offensive against the country’s illegal armed groups. But unless the playbook is rewritten, his strategy, which eerily resembles early U.S. intervention in Southeast…"
+    },
+    {
+     "title": "Washington Moves Against Cuba's Solar Supply",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Washington-Moves-Against-Cubas-Solar-Supply.html",
+     "published": "2026-12-21T11:30:00-06:00",
+     "summary": "The State Department on Friday sanctioned two companies that import Chinese solar panels into Cuba, where solar has kept roughly a fifth of the island's electricity running through nearly a year of U.S. fuel blockade. In the same week, defense officials confirmed plans to send hundreds of troops to…"
+    },
+    {
+     "title": "The US Microreactor Race Heats Up With $465 Million in Fresh Funding",
+     "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-US-Microreactor-Race-Heats-Up-With-465-Million-in-Fresh-Funding.html",
+     "published": "2026-12-21T11:00:00-06:00",
+     "summary": "With the previous week's nuclear headlines being dominated by France's final investment decision for the first phase of their new grid-scale reactor fleet, the opposite end of the capacity spectrum was left to the back page. This recent week was different. Over just the past week, a funding round…"
+    },
+    {
+     "title": "Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Output-Remains-Flat-at-329-Million-Tons-as-EU-Ban-Looms.html",
+     "published": "2026-12-21T10:30:00-06:00",
+     "summary": "Russia’s LNG production is set to remain flat this year compared to 2025, but Moscow will have to pivot to new export markets after the EU ban on LNG imports takes effect on January 1. Russia’s production of liquefied natural gas is expected to remain this year at the 2025 level of 32.9 million…"
+    },
+    {
+     "title": "The $500 Billion U.S.-India Deal Targeting China’s Rare Earth Dominance",
+     "url": "https://oilprice.com/Geopolitics/Asia/The-500-Billion-US-India-Deal-Targeting-Chinas-Rare-Earth-Dominance.html",
+     "published": "2026-12-21T10:00:00-06:00",
+     "summary": "From the 15 June 2020 military clash between India and China in the disputed territory of the Galwan Valley in the Himalayas to today, Washington has sought to cement New Delhi into the Western sphere of influence. The objective remains establishing India as the economic, political, and military…"
+    },
+    {
+     "title": "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html",
+     "published": "2026-12-21T09:30:00-06:00",
+     "summary": "Australia’s LNG export earnings are set to exceed the value of gold exports in 2026-2027 as soaring LNG prices amid the Iran war are boosting gas revenues, the Australian government said in its Resources and Energy Quarterly report on Monday. Iron ore will remain Australia’s top export by value in…"
+    }
+   ]
+  }
+ ]
+}
