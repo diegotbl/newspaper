@@ -81,6 +81,14 @@ def test_met_norway_window_and_days(ctx):
     assert (later["tmin"], later["tmax"], later["precip_mm"]) == (15, 31, 24.0)
 
 
+def test_met_norway_morning_fog_does_not_name_a_dry_day(ctx):
+    raw = met_raw(ctx)
+    for i, entry in enumerate(raw["properties"]["timeseries"][:20]):
+        entry["data"]["next_1_hours"]["summary"]["symbol_code"] = "fog" if i < 5 else "fair_day"
+    data = met_norway.parse(raw, ctx)
+    assert data["hourly"][0]["condition"] == "Fog" and data["daily"][0]["condition"] == "Mostly clear"
+
+
 def test_met_norway_must_cover_the_edition_day(ctx):
     raw = met_raw(ctx)
     raw["properties"]["timeseries"] = raw["properties"]["timeseries"][30:]

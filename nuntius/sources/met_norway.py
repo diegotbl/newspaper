@@ -22,7 +22,7 @@ CREDIT = "Weather data: MET Norway, CC BY 4.0 (creativecommons.org/licenses/by/4
 USER_AGENT = "personal-daily-newspaper/1.0"
 
 # symbol_code without its _day/_night suffix -> (condition, icon, severity).
-# A day shows its most severe symbol, as Open-Meteo's daily weather_code does.
+# 10 and above is wet. A wet day shows its most severe symbol, a dry day its most common one.
 SYMBOLS: dict[str, tuple[str, str, int]] = {
     "clearsky": ("Clear", "sun", 0),
     "fair": ("Mostly clear", "sun", 1),
@@ -53,6 +53,20 @@ def condition(symbol: str) -> tuple[str, str, int]:
     return text, icon, severity
 
 
+WET = 10
+
+
+def _day_symbol(symbols: list[tuple[str, int]]) -> str:
+    """The symbol that sums up a day, from (symbol, hours) pairs."""
+    wet = [s for s, _ in symbols if condition(s)[2] >= WET]
+    if wet:
+        return max(wet, key=lambda s: condition(s)[2])
+    hours: dict[str, int] = {}
+    for symbol, n in symbols:   # an hour of morning fog must not name a sunny day
+        hours[symbol] = hours.get(symbol, 0) + n
+    return max(hours, key=lambda s: (hours[s], condition(s)[2]))
+
+
 def fetch(ctx: EditionContext, timeout: float = 20) -> dict:
     resp = requests.get(API, params={"lat": round(ctx.latitude, 4), "lon": round(ctx.longitude, 4)},
                         headers={"User-Agent": USER_AGENT}, timeout=timeout)
@@ -78,9 +92,10 @@ def parse(raw: dict, ctx: EditionContext, daily_days: int = 7) -> dict:
             continue
         details = period.get("details", {})
         mm = details.get("precipitation_amount", 0.0)
-        text, icon, severity = condition(period["summary"]["symbol_code"])
+        symbol = period["summary"]["symbol_code"]
+        text, icon, _ = condition(symbol)
         day["mm"] += mm
-        day["symbols"].append((severity, period["summary"]["symbol_code"].partition("_")[0]))
+        day["symbols"].append((symbol.partition("_")[0], 1 if hour else 6))
         if not hour:
             # temperatures between two 6-hour steps are only in the period's extremes
             day["temps"] += [details[k] for k in ("air_temperature_min", "air_temperature_max") if k in details]
@@ -99,7 +114,7 @@ def parse(raw: dict, ctx: EditionContext, daily_days: int = 7) -> dict:
     daily = []
     for date in sorted(d for d in days if d >= ctx.date and days[d]["symbols"])[:daily_days]:
         day = days[date]
-        text, icon, _ = condition(max(day["symbols"])[1])
+        text, icon, _ = condition(_day_symbol(day["symbols"]))
         daily.append({
             "date": date.isoformat(),
             "weekday": date.strftime("%a"),
