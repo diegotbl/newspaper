@@ -12,7 +12,7 @@ tarefa agendada do Claude Code (≈ 04:00)
   ├─ Claude lê o Google Calendar  ──►   inputs/agenda_raw.json
   │     ├─ python -m nuntius travel       cidade do dia (viagem) → Tempo e cabeçalho
   │     └─ python -m nuntius agenda
-  ├─ python -m nuntius weather          Tempo: Open-Meteo, hora a hora até 10h de amanhã + 7 dias
+  ├─ python -m nuntius weather          Tempo: Open-Meteo (reserva: MET Norway), hora a hora até 10h de amanhã + 7 dias
   ├─ python -m nuntius quote            Citação: ponto de Caminho que não saiu recentemente
   ├─ python -m nuntius weight           Peso (quartas e domingos): Google Health API, tendência ± incerteza e fase (legenda)
   ├─ python -m nuntius fx               Câmbio (segundas): dólar PTAX do Banco Central, semana anterior

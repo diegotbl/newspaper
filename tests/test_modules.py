@@ -1,9 +1,13 @@
 import datetime as dt
 import json
 
+import pytest
+import requests
+
 from nuntius.context import build_context
 from nuntius.contract import ModuleOutput
 from nuntius.modules import agenda, quote, weather
+from nuntius.sources import met_norway
 
 from .conftest import FIX
 
@@ -44,6 +48,65 @@ def test_weather_failure_does_not_raise(ctx, tmp_path):
     bad.write_text("{}")
     out = weather.run(ctx, {}, bad)
     assert out.status == "error" and "KeyError" in out.error
+
+
+def met_raw(ctx, hours=60):
+    """A Locationforecast response: hourly for `hours`, then 6-hour steps (times in UTC)."""
+    start = dt.datetime(2026, 12, 6, 6, tzinfo=dt.timezone.utc)   # 03:00 in São Paulo
+    series = []
+    for i in [*range(hours), *range(hours, 220, 6)]:
+        when = start + dt.timedelta(hours=i)
+        data = {"instant": {"details": {"air_temperature": 20 + when.hour / 4}},
+                "next_6_hours": {"summary": {"symbol_code": "rain"},
+                                 "details": {"precipitation_amount": 6.0, "air_temperature_max": 31.0,
+                                             "air_temperature_min": 15.0}}}
+        if i < hours:
+            symbol = "heavyrainshowersandthunder_day" if i == 14 else "fair_night" if i < 3 else "partlycloudy_day"
+            data["next_1_hours"] = {"summary": {"symbol_code": symbol},
+                                    "details": {"precipitation_amount": 4.2 if i == 14 else 0.0}}
+        series.append({"time": when.strftime("%Y-%m-%dT%H:%M:%SZ"), "data": data})
+    return {"type": "Feature", "properties": {"timeseries": series}}
+
+
+def test_met_norway_window_and_days(ctx):
+    data = met_norway.parse(met_raw(ctx), ctx)
+    assert [data["hourly"][0]["time"], data["hourly"][-1]["time"]] == ["05:00", "10:00"]   # local time, not UTC
+    assert len(data["hourly"]) == 25
+    assert (data["hourly"][0]["icon"], data["hourly"][0]["condition"]) == ("moon", "Clear")
+    storm = next(h for h in data["hourly"] if h["time"] == "17:00")
+    assert storm["condition"] == "Thunderstorm" and storm["precip_mm"] == 4.2 and storm["precip"] is None
+    today, later = data["daily"][0], data["daily"][4]
+    assert len(data["daily"]) == 7 and today["date"] == "2026-12-06"
+    assert today["condition"] == "Thunderstorm" and today["precip_mm"] == 4.2   # 6-hour totals not added on top
+    assert (later["tmin"], later["tmax"], later["precip_mm"]) == (15, 31, 24.0)
+
+
+def test_met_norway_must_cover_the_edition_day(ctx):
+    raw = met_raw(ctx)
+    raw["properties"]["timeseries"] = raw["properties"]["timeseries"][30:]
+    with pytest.raises(ValueError):
+        met_norway.parse(raw, ctx)
+
+
+def test_weather_falls_back_when_open_meteo_refuses(ctx, cfg, monkeypatch):
+    def refuse(ctx):
+        raise requests.HTTPError("429 Client Error: Too Many Requests")
+    monkeypatch.setattr(weather, "fetch", refuse)
+    monkeypatch.setattr(met_norway, "fetch", met_raw)
+    out = weather.run(ctx, cfg.module("weather"))
+    assert out.status == "ok" and out.candidates[0].sources[0].name == "MET Norway"
+    assert "429" in out.candidates[0].reason
+
+    monkeypatch.setattr(met_norway, "fetch", refuse)
+    out = weather.run(ctx, cfg.module("weather"))
+    assert out.status == "error" and "open-meteo" in out.error and "met-norway" in out.error
+
+
+def test_weather_does_not_ask_the_second_service_when_the_first_answers(ctx, cfg, weather_raw, monkeypatch):
+    monkeypatch.setattr(weather, "fetch", lambda ctx: weather_raw)
+    monkeypatch.setattr(met_norway, "fetch", lambda ctx: pytest.fail("not needed"))
+    out = weather.run(ctx, cfg.module("weather"))
+    assert out.candidates[0].sources[0].name == "Open-Meteo" and "credit" not in out.candidates[0].data
 
 
 def test_agenda_build(ctx):

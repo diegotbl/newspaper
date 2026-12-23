@@ -81,7 +81,8 @@ def cmd_weather(cfg, ctx, args) -> int:
     from .modules import weather
     out = weather.run(ctx, cfg.module("weather"), args.raw_file)
     out.write(ctx.inputs / "weather.json")
-    print(f"weather: {out.status} {out.error or ''}".strip())
+    # with a fallback, `reason` says why the first service was not used
+    print(f"weather: {out.status} " + (out.error or f"from {out.candidates[0].sources[0].name} ({out.candidates[0].reason})"))
     return 0
 
 
@@ -284,7 +285,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("url", nargs="?", help="article: the article's URL")
     p.add_argument("--date", type=dt.date.fromisoformat, help="edition date (default: today, local time)")
     p.add_argument("--config", help="path to newspaper.yaml")
-    p.add_argument("--raw-file", type=lambda s: __import__("pathlib").Path(s), help="weather: saved Open-Meteo response; fx: saved PTAX closings")
+    p.add_argument("--raw-file", type=lambda s: __import__("pathlib").Path(s), help="weather: saved Open-Meteo or MET Norway response; fx: saved PTAX closings")
     p.add_argument("--style", help="build: font set (classic, victorian, telegraph)")
     p.add_argument("--template", help="build: force a front template (lead, trio)")
     p.add_argument("--lat", type=float, help="travel: latitude of the detected city (if geocoding is blocked)")

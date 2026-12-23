@@ -143,8 +143,9 @@ spelling (`idéia`, `heróico`, `pára`, `jóias`), which is correct. If a passa
 seems to be missing words and you cannot tell what they were, leave it as is
 and say so in the report.
 
-If `weather` reports an error because the network blocks Open-Meteo, try to
-fetch the forecast URL with your web tool, save the raw JSON to
+`weather` uses MET Norway by itself when Open-Meteo fails; mention it in the
+report. If it still reports an error (both services failed), try to
+fetch the Open-Meteo forecast URL with your web tool, save the raw JSON to
 `<inputs_dir>/open_meteo_raw.json` and run
 `python -m nuntius weather --raw-file <inputs_dir>/open_meteo_raw.json`.
 If that also fails, move on: the paper notes the missing module.

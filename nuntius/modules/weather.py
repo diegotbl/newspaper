@@ -1,6 +1,8 @@
 """Weather module (script level, no AI).
 
-Source: Open-Meteo forecast API (free, no key, non-commercial use).
+Sources, tried in the order of `modules.weather.providers`: Open-Meteo (free, no
+key, non-commercial use; its daily quota is counted per IP address, which cloud
+machines share) and MET Norway (`nuntius/sources/met_norway.py`).
 Hourly: from the delivery time until `hourly_until_next_day` of the next day.
 Daily: the next `daily_days` days (today included).
 """
@@ -14,7 +16,8 @@ from pathlib import Path
 import requests
 
 from ..context import EditionContext
-from ..contract import Body, Candidate, ModuleOutput
+from ..contract import Body, Candidate, ModuleOutput, Source
+from ..sources import met_norway
 
 API = "https://api.open-meteo.com/v1/forecast"
 
@@ -77,14 +80,11 @@ def fetch(ctx: EditionContext, timeout: float = 20) -> dict:
 def parse(raw: dict, ctx: EditionContext, daily_days: int = 7) -> dict:
     """Turn an Open-Meteo response into the weather data payload."""
     tz = ctx.window_start.tzinfo
-    start = ctx.window_start.replace(minute=0, second=0, microsecond=0)
-    # tomorrow starts at the same hour as today (no small hours of the night)
-    tomorrow_start = start + dt.timedelta(days=1)
     h = raw["hourly"]
     hourly = []
     for i, t in enumerate(h["time"]):
         when = dt.datetime.fromisoformat(t).replace(tzinfo=tz)
-        if (start.date() == when.date() and when >= start) or (tomorrow_start <= when <= ctx.hourly_until):
+        if ctx.in_hourly_window(when):
             is_day = bool(h.get("is_day", [1] * len(h["time"]))[i])
             text, icon = condition(h["weather_code"][i], is_day)
             pp = h.get("precipitation_probability", [None] * len(h["time"]))[i]
@@ -114,7 +114,7 @@ def parse(raw: dict, ctx: EditionContext, daily_days: int = 7) -> dict:
             "sunrise": (d.get("sunrise") or [None] * len(d["time"]))[i],
             "sunset": (d.get("sunset") or [None] * len(d["time"]))[i],
         })
-    return {"city": ctx.city, "hourly": hourly, "daily": daily}
+    return {"city": ctx.city, "hourly": hourly, "daily": daily, "source": "Open-Meteo"}
 
 
 def summary_line(data: dict) -> str:
@@ -133,13 +133,40 @@ def ear_lines(data: dict) -> list[str]:
     return [today["condition"], f"{today['tmin']}°–{today['tmax']}°"]
 
 
+PROVIDERS = {
+    "open-meteo": (lambda ctx: fetch(ctx), parse),
+    "met-norway": (lambda ctx: met_norway.fetch(ctx), met_norway.parse),
+}
+
+
+def _checked(data: dict) -> dict:
+    if not data["hourly"] or not data["daily"]:
+        raise ValueError("forecast has no data for the edition window")
+    return data
+
+
+def forecast(ctx: EditionContext, module_cfg: dict) -> tuple[dict, list[str]]:
+    """The first provider that answers, plus the errors of the ones before it."""
+    errors: list[str] = []
+    for name in module_cfg.get("providers", list(PROVIDERS)):
+        try:
+            get, read = PROVIDERS[name]
+            return _checked(read(get(ctx), ctx, module_cfg.get("daily_days", 7))), errors
+        except Exception as exc:
+            errors.append(f"{name}: {type(exc).__name__}: {exc}")
+    raise RuntimeError("; ".join(errors) or "no weather provider configured")
+
+
 def run(ctx: EditionContext, module_cfg: dict, raw_file: Path | None = None) -> ModuleOutput:
     now = dt.datetime.now(dt.timezone.utc)
     try:
-        raw = json.loads(raw_file.read_text()) if raw_file else fetch(ctx)
-        data = parse(raw, ctx, module_cfg.get("daily_days", 7))
-        if not data["hourly"] and not data["daily"]:
-            raise ValueError("forecast has no data for the edition window")
+        failed: list[str] = []
+        if raw_file:
+            raw = json.loads(raw_file.read_text())
+            read = met_norway.parse if "properties" in raw else parse   # the shape tells the service
+            data = _checked(read(raw, ctx, module_cfg.get("daily_days", 7)))
+        else:
+            data, failed = forecast(ctx, module_cfg)
     except Exception as exc:  # a failing module never stops the edition
         return ModuleOutput(module="weather", generated_at=now, status="error", error=f"{type(exc).__name__}: {exc}")
     cand = Candidate(
@@ -150,6 +177,7 @@ def run(ctx: EditionContext, module_cfg: dict, raw_file: Path | None = None) -> 
         body=Body(short=summary_line(data)),
         data=data,
         relevance=1.0,
-        reason="required daily module",
+        reason="; ".join(["required daily module", *failed]),
+        sources=[Source(name=data["source"])],
     )
     return ModuleOutput(module="weather", generated_at=now, candidates=[cand])
