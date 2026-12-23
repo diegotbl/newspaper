@@ -114,7 +114,7 @@ def test_weather_does_not_ask_the_second_service_when_the_first_answers(ctx, cfg
     monkeypatch.setattr(weather, "fetch", lambda ctx: weather_raw)
     monkeypatch.setattr(met_norway, "fetch", lambda ctx: pytest.fail("not needed"))
     out = weather.run(ctx, cfg.module("weather"))
-    assert out.candidates[0].sources[0].name == "Open-Meteo" and "credit" not in out.candidates[0].data
+    assert out.candidates[0].sources[0].name == "Open-Meteo"
 
 
 def test_agenda_build(ctx):

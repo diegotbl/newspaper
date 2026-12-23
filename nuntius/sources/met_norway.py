@@ -1,7 +1,8 @@
 """MET Norway forecast (api.met.no Locationforecast 2.0): the second weather service.
 
 Used when Open-Meteo refuses the request. Free, worldwide, no key; data under
-CC BY 4.0, so the paper prints a credit. Its terms ask for an identifying
+CC BY 4.0. The paper is private, so it prints no credit; add one if it is ever
+shared. Its terms ask for an identifying
 User-Agent and at most 4 decimals in the coordinates.
 
 Outside the Nordic countries it gives the *amount* of rain (mm) but not the
@@ -18,7 +19,6 @@ from ..context import EditionContext
 
 API = "https://api.met.no/weatherapi/locationforecast/2.0/complete"
 NAME = "MET Norway"
-CREDIT = "Weather data: MET Norway, CC BY 4.0 (creativecommons.org/licenses/by/4.0), summarized."
 USER_AGENT = "personal-daily-newspaper/1.0"
 
 # symbol_code without its _day/_night suffix -> (condition, icon, severity).
@@ -127,4 +127,4 @@ def parse(raw: dict, ctx: EditionContext, daily_days: int = 7) -> dict:
             "sunrise": None,
             "sunset": None,
         })
-    return {"city": ctx.city, "hourly": hourly, "daily": daily, "source": NAME, "credit": CREDIT}
+    return {"city": ctx.city, "hourly": hourly, "daily": daily, "source": NAME}
