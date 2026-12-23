@@ -1,0 +1,749 @@
+{
+ "since": "2026-12-22T00:46:29.845197+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T06:15:28+00:00",
+     "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+    },
+    {
+     "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T03:54:52+00:00",
+     "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
+    },
+    {
+     "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+     "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T03:03:02+00:00",
+     "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
+    },
+    {
+     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T01:18:57+00:00",
+     "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
+    },
+    {
+     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T01:08:35+00:00",
+     "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+    },
+    {
+     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+     "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T00:36:26+00:00",
+     "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
+    },
+    {
+     "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+     "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T00:24:28+00:00",
+     "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison."
+    },
+    {
+     "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+     "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T00:23:56+00:00",
+     "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say."
+    },
+    {
+     "title": "Inside Trump's $25m deal to buy American Red Cross building",
+     "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T23:17:10+00:00",
+     "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
+    },
+    {
+     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T22:17:03+00:00",
+     "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+    },
+    {
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T20:13:34+00:00",
+     "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+    },
+    {
+     "title": "What we know about Ukraine's new ballistic missile",
+     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T20:04:03+00:00",
+     "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+    },
+    {
+     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T18:05:19+00:00",
+     "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash."
+    },
+    {
+     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T17:38:10+00:00",
+     "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
+    },
+    {
+     "title": "Houthis and Yemen government trade blame after strike kills 17",
+     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T17:11:51+00:00",
+     "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T06:02:00+00:00",
+     "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
+    },
+    {
+     "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T04:01:00+00:00",
+     "summary": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. The actor and filmmaker has died at 96."
+    },
+    {
+     "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+     "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-22T20:41:00+00:00",
+     "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles."
+    },
+    {
+     "title": "Christmas comes early for Spain's El Gordo lottery winners",
+     "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-22T20:34:00+00:00",
+     "summary": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions."
+    },
+    {
+     "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+     "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-22T17:11:00+00:00",
+     "summary": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm."
+    },
+    {
+     "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+     "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-22T16:42:00+00:00",
+     "summary": "Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict."
+    },
+    {
+     "title": "Can West fend off North Korea's cryptocurrency hackers?",
+     "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-22T14:39:00+00:00",
+     "summary": "Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year."
+    },
+    {
+     "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+     "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-22T14:39:00+00:00",
+     "summary": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?"
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+     "published": "2026-12-22T23:34:00-05:00",
+     "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay."
+    },
+    {
+     "title": "Eisenkot holds first face-to-face meeting with Trump",
+     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+     "published": "2026-12-22T20:14:00-05:00",
+     "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel."
+    },
+    {
+     "title": "What we know about MERS as Chinese officials report 3 confirmed cases",
+     "url": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/",
+     "published": "2026-12-22T19:27:29-05:00",
+     "summary": "Health officials are looking into MERS, or Middle East respiratory syndrome, in China. At least one person among three known cases has died, according to Chinese officials. Dr. Jon LaPook has more on the coronavirus infection."
+    },
+    {
+     "title": "U.S. deportees sent to war-torn African country they're not from",
+     "url": "https://www.cbsnews.com/video/us-deportees-sent-war-torn-african-country-not-from/",
+     "published": "2026-12-22T19:21:44-05:00",
+     "summary": "The Trump administration sends some deportees to countries other than the ones they came from, like the Central African Republic, one of the most dangerous in the world. Camilo Montoya-Galvez traveled to the war-torn country and spoke with deportees there."
+    },
+    {
+     "title": "12/22: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/122226-cbs-evening-news/",
+     "published": "2026-12-22T18:30:00-05:00",
+     "summary": "A massive snowstorm strands drivers; SpaceX makes history with a double-catch."
+    },
+    {
+     "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
+     "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
+     "published": "2026-12-22T14:23:38-05:00",
+     "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July."
+    },
+    {
+     "title": "Ukraine uses its own ballistic missile on Russia, Zelenskyy says",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-domestically-produced-ballistic-missile-strike-first-time/",
+     "published": "2026-12-22T12:59:16-05:00",
+     "summary": "Ukraine has used a domestically produced ballistic missile to strike Russian military infrastructure for the first time, President Volodymyr Zelenskyy said."
+    },
+    {
+     "title": "Kushner says Europe must make security compromise with Russia",
+     "url": "https://www.cbsnews.com/news/us-ukraine-russia-jared-kushner-europe-kyiv-security/",
+     "published": "2026-12-22T10:38:56-05:00",
+     "summary": "The comments come as relations between the Ukraine and the U.S. have grown increasingly strained."
+    },
+    {
+     "title": "Parmesan made in the USA? Italy irked by plan to rebrand U.S. cheeses",
+     "url": "https://www.cbsnews.com/news/us-cheeses-using-italian-names-sparks-backlash/",
+     "published": "2026-12-22T10:02:00-05:00",
+     "summary": "Italy's biggest farmers union accused the U.S. of trying to \"legally legitimize the theft of Italian and European agri-food identity.\""
+    },
+    {
+     "title": "Congress passes sweeping measures to keep AI chips out of China",
+     "url": "https://www.cbsnews.com/video/congress-passes-sweeping-measures-to-keep-ai-chips-out-of-china/",
+     "published": "2026-12-22T09:15:55-05:00",
+     "summary": "Congress passed sweeping measures Monday to control AI chip exports amid Jensen Huang's affairs with foreign nationals. Nikole Killion reports."
+    },
+    {
+     "title": "Trump gears up for high-stakes meeting with new Israeli prime minister",
+     "url": "https://www.cbsnews.com/video/trump-gears-up-for-high-stakes-meeting-with-new-israeli-prime-minister/",
+     "published": "2026-12-22T08:57:40-05:00",
+     "summary": "President Trump is gearing up for a high-stakes meeting at his Mar-a-Lago property in Florida on Tuesday with Israel's new prime minister, Gadi Eisenkot. Jonah Kaplan reports."
+    },
+    {
+     "title": "U.S. conducts training exercises near Cuba",
+     "url": "https://www.cbsnews.com/video/us-conducts-training-exercises-near-cuba/",
+     "published": "2026-12-22T08:50:02-05:00",
+     "summary": "The U.S. military conducted training exercises near Guantanamo Bay in Cuba amid recent Trump administration threats. Charlie D'Agata reports."
+    },
+    {
+     "title": "4 girls charged in fatal beating of fellow student in bullying case",
+     "url": "https://www.cbsnews.com/news/girls-charged-murder-fatal-beating-indonesia-bullying-case/",
+     "published": "2026-12-22T08:02:42-05:00",
+     "summary": "Indonesian authorities charged four teenagers with premeditated murder over the death of a fellow schoolgirl, a lawyer for the victim's family said."
+    },
+    {
+     "title": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
+     "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+     "published": "2026-12-22T07:48:00-05:00",
+     "summary": "Iran's top security official has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians."
+    },
+    {
+     "title": "Vampire novelist accused of inspiring woman's murder is arrested",
+     "url": "https://www.cbsnews.com/news/vampire-novelist-accused-inspiring-woman-murder-arrested-mexico/",
+     "published": "2026-12-22T06:27:36-05:00",
+     "summary": "Sergio Jesus Rodriguez's novel \"Expediente Is 34:14\" follows a blood-drinking killer who attacks female high school students."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "What's at stake as Israel's Eisenkot meets with Trump",
+     "url": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
+     "published": "2026-12-22T18:55:02-05:00",
+     "summary": "Israel's newly elected prime minister met with President Donald Trump for their first face-to-face talks. It comes less than two weeks after Gadi Eisenkot took office. With Iran, Gaza and military aid on the agenda, the talks come as domestic political tensions in Israel have hit a boiling point.…"
+    },
+    {
+     "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+     "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china",
+     "published": "2026-12-22T18:45:05-05:00",
+     "summary": "Congress passed sweeping new legislation tightening restrictions on advanced AI chips and the equipment used to make them. The new bill aims to block China's access to crucial hardware and crack down on the kind of smuggling that has engulfed U.S. chipmaker Nvidia and CEO Jensen Huang. Amna Nawaz…"
+    },
+    {
+     "title": "North Korea's Kim calls for further expansion of nuclear forces in 2027",
+     "url": "https://www.pbs.org/newshour/world/north-koreas-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+     "published": "2026-12-22T17:45:46-05:00",
+     "summary": "North Korean leader Kim Jong Un has called for expansion of his country's nuclear forces and vows to resist outside attempts to undermine what he calls its strategic position as a nuclear weapons state."
+    },
+    {
+     "title": "Jamaica nears a milestone as homicides on pace to fall below 500 for 1st time since 1989",
+     "url": "https://www.pbs.org/newshour/world/jamaica-nears-a-milestone-as-homicides-on-pace-to-fall-below-500-for-1st-time-since-1989",
+     "published": "2026-12-22T16:55:42-05:00",
+     "summary": "This improvement follows a multipronged overhaul of policing strategies, including anti-gang raids and tighter border controls."
+    },
+    {
+     "title": "Why China's 'Dune' event cancellations highlight the Dalai Lama's significance",
+     "url": "https://www.pbs.org/newshour/arts/why-chinas-dune-event-cancellations-highlight-the-dalai-lamas-significance",
+     "published": "2026-12-22T16:01:44-05:00",
+     "summary": "China has canceled the premiere and screenings of \"Dune: Part Three\" after the film's costume designer mentioned drawing inspiration from the Dalai Lama."
+    },
+    {
+     "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+     "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
+     "published": "2026-12-22T15:34:16-05:00",
+     "summary": "The U.S. has not claimed responsibility for the strike, which hit a car in Dhi Qar province on Monday."
+    },
+    {
+     "title": "Diego Maradona's doctors and caregivers receive prison sentences for soccer icon's death",
+     "url": "https://www.pbs.org/newshour/world/diego-maradonas-doctors-and-caregivers-receive-prison-sentences-for-soccer-icons-death",
+     "published": "2026-12-22T13:57:57-05:00",
+     "summary": "An Argentine court has sentenced six healthcare professionals to prison for their roles in Diego Maradona's 2020 death. Maradona died of heart failure at 60 while recovering from surgery."
+    },
+    {
+     "title": "In the lands of Hitler, Mussolini and Franco, the far right is rising again",
+     "url": "https://www.pbs.org/newshour/world/in-the-lands-of-hitler-mussolini-and-franco-the-far-right-is-rising-again",
+     "published": "2026-12-22T13:21:10-05:00",
+     "summary": "Have these parties moved toward the mainstream — or has the mainstream moved toward them?"
+    },
+    {
+     "title": "PHOTOS: Crowds cheer sunrise at Stonehenge, marking return of longer daylight hours",
+     "url": "https://www.pbs.org/newshour/world/photos-crowds-cheer-sunrise-at-stonehenge-marking-return-of-longer-daylight-hours",
+     "published": "2026-12-22T12:09:43-05:00",
+     "summary": "Stonehenge has been at the heart of solstice celebrations for thousands of years."
+    },
+    {
+     "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
+     "url": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+     "published": "2026-12-22T11:24:44-05:00",
+     "summary": "President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for the first time Tuesday."
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+     "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+     "published": "2026-12-23T06:18:09+00:00",
+     "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say."
+    },
+    {
+     "title": "Why ancient Greece and Rome still matter to the European far right",
+     "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+     "published": "2026-12-23T06:14:47+00:00",
+     "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today."
+    },
+    {
+     "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+     "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+     "published": "2026-12-23T06:07:12+00:00",
+     "summary": "This is a breaking news story."
+    },
+    {
+     "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+     "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+     "published": "2026-12-23T05:32:08+00:00",
+     "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California."
+    },
+    {
+     "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+     "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+     "published": "2026-12-23T05:14:58+00:00",
+     "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine."
+    },
+    {
+     "title": "US says all Somali refugees must leave by February 15 or face deportation",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+     "published": "2026-12-23T04:54:18+00:00",
+     "summary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns."
+    },
+    {
+     "title": "UK man filmed threatening to ‘go to mosque and kill’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+     "published": "2026-12-23T04:38:18+00:00",
+     "summary": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’."
+    },
+    {
+     "title": "Clint Eastwood dead at 96",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+     "published": "2026-12-23T04:34:14+00:00",
+     "summary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96."
+    },
+    {
+     "title": "Plane’s dicey landing in Las Vegas",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+     "published": "2026-12-23T03:10:49+00:00",
+     "summary": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing."
+    },
+    {
+     "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+     "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+     "published": "2026-12-23T02:55:49+00:00",
+     "summary": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter."
+    },
+    {
+     "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+     "published": "2026-12-23T02:55:23+00:00",
+     "summary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says."
+    },
+    {
+     "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+     "published": "2026-12-23T01:49:45+00:00",
+     "summary": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister."
+    },
+    {
+     "title": "Anti-Eisenkot government protests in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+     "published": "2026-12-23T01:48:47+00:00",
+     "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government."
+    },
+    {
+     "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+     "published": "2026-12-23T01:20:45+00:00",
+     "summary": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support."
+    },
+    {
+     "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+     "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+     "published": "2026-12-23T01:08:42+00:00",
+     "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "3D images of Pope Leo XIV to appear on giant screens in Rome and Milan",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/3d-images-pope-leo-xiv-giant-screens-rome-milan.html",
+     "published": "2026-12-22T15:26:00+01:00",
+     "summary": "From 23 December to 2 January, official photographs of Pope Leo XIV will be displayed with a three-dimensional effect on giant screens in Rome and Milan, as part of a collaboration between the Dicastery for Communication and the Selfiestreet platform. Read all"
+    },
+    {
+     "title": "Ethiopian Cardinal-elect: 'Pray for peace and reconciliation'",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/ethiopia-cardinal-designate-gebresilasie-pray-peace.html",
+     "published": "2026-12-22T15:13:00+01:00",
+     "summary": "One of the seven Cardinal-elects announced by Pope Leo for the upcoming Consistory is Archbishop Tesfaye Tadesse Gebresilasie. Speaking to Vatican News, he shares his concerns about the “difficult and complex situations facing our people,” and emphasizes “no one serves alone.” Read all"
+    },
+    {
+     "title": "IOM chief: Fewer migrants reach Europe but routes are becoming deadlier",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/iom-director-general-interview-migration-pope-church-governments.html",
+     "published": "2026-12-22T15:11:00+01:00",
+     "summary": "In an interview with Vatican Radio/ Vatican News, Amy Pope warns that growing pressures from conflict, poverty and climate change are forcing people to leave their homes, while shrinking opportunities for safe migration are exposing them to greater risks. Read all"
+    },
+    {
+     "title": "Simbang Gabi at St. Peter’s: Filipinos bear witness to missionary vocation",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/filipinos-simbang-gabi-saint-peters-basilica-cardinal-tagle-mass.html",
+     "published": "2026-12-22T15:00:00+01:00",
+     "summary": "Thousands of faithful gather at St. Peter’s Basilica for the traditional Filipino Simbang Gabi, a celebration that goes beyond cultural and geographical boundaries, highlighting the missionary vocation of Filipinos wherever they find themselves. Read all"
+    },
+    {
+     "title": "Christmas and history",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/christmas-and-history.html",
+     "published": "2026-12-22T14:00:00+01:00",
+     "summary": "How the birth of a \"marginal Jew\"—God incarnate—split human history in two, and what historical research tells us about the celebration of Christmas in December. Read all"
+    },
+    {
+     "title": "Ukraine: From ‘Shchedryk’ to ‘Carol of the Bells,’ transcending borders",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/ukraine-christmas-carol-of-bells-opera.html",
+     "published": "2026-12-22T13:44:00+01:00",
+     "summary": "The ancient melody of the \"Carol of the Bells,\" arranged and popularized in the early 20th century by Ukrainian composer Mykola Leontovych, is now brought to life through dance by the National Opera of Ukraine’s ballet company at the Kyiv theatre damaged in a Russian attack earlier this month. Read…"
+    },
+    {
+     "title": "Pope merges Pontifical Academies of Sciences and Social Sciences",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-merges-pontifical-academies-of-sciences-and-social-sciences.html",
+     "published": "2026-12-22T12:09:00+01:00",
+     "summary": "Pope Leo XIV has approved new statutes uniting the two Academies into a single Pontifical Academy of Sciences and Social Sciences, with a common Chancellery and Secretariat and two sections, each with its own president to preserve its distinctive scientific identity and rich heritage. Read all"
+    },
+    {
+     "title": "Fr. Spadaro to develop \"Francis Chair\" at Pontifical Gregorian University",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/antonio-spadaro-establish-francis-chair-gregorian-university.html",
+     "published": "2026-12-22T12:02:00+01:00",
+     "summary": "The Superior General of the Society of Jesus, Fr. Arturo Sosa, has entrusted Fr. Antonio Spadaro, SJ, former Undersecretary of the Dicastery for Culture and Education, with developing an interdisciplinary programme of study at the Pontifical University dedicated to the legacy of Pope Francis. Read…"
+    },
+    {
+     "title": "Christmas in southern Lebanon: Between joy and fear",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/christmas-southern-lebanon-oevre-d-orient-christian-schools.html",
+     "published": "2026-12-22T12:00:00+01:00",
+     "summary": "Some 400,000 people in southern Lebanon remain displaced since fighting resumed in March. In Marjaayoun and Qlayaa, near the Israeli border, L’Œuvre d’Orient has organized Christmas celebrations in Christian schools that are among the region’s last remaining places of peace and coexistence, with…"
+    },
+    {
+     "title": "Four sisters and 481,215 stars: The forgotten story of the sky mapping project",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/the-forgotten-story-of-the-sky-mapping-project-sisters.html",
+     "published": "2026-12-22T11:53:00+01:00",
+     "summary": "Between 1910 and 1921, Sister Emilia Ponzoni, Sister Regina Colombo, Sister Concetta Finardi and Sister Luigia Panceri worked on a mapping project promoted by Pope Leo XIII called “Carte du Ciel” ( Map of the Sky), aimed at showing the Church’s openness to science. A century later, Father…"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "The Art of Waiting",
+     "url": "https://opusdei.org/en/article/pray-with-art-advent-caravaggio-penitent-magdalene/",
+     "published": "2026-12-20T18:40:38.726538+00:00",
+     "summary": "Caravaggio's Penitent Magdalene looks sad, but she is waiting, and her sorrow is about to turn to joy. This Advent, let her teach you to open your heart to God's surprises."
+    },
+    {
+     "title": "Consecration to the Holy Family",
+     "url": "https://opusdei.org/en/article/consecration-holy-family-opus-dei/",
+     "published": "2026-12-18T21:59:55.473409+00:00",
+     "summary": "The full text of this consecration, which Saint Josemaría made for the first time on 14 May 1951. Since then, the consecration has been renewed every year in Opus Dei centres. In the consecration, the Work puts the families of its members under the Holy Family's protection and prayers for their joy…"
+    },
+    {
+     "title": "🎄 Christmas Greeting from the Prelate of Opus Dei (2026)",
+     "url": "https://opusdei.org/en/article/christmas-greeting-prelate-opus-dei-2026/",
+     "published": "2026-12-18T20:11:57.197944+00:00",
+     "summary": "The Prelate of Opus Dei invites us to live these holidays with great joy and hope, reminding us that true peace is Jesus, our “God with us.”"
+    },
+    {
+     "title": "“Opus Dei is a form of catechesis for tens of thousands of people; one that is renewed day by day”",
+     "url": "https://opusdei.org/en/article/interview-exaudi-mariano-fazio-catechesis-family-holiness/",
+     "published": "2026-12-17T20:51:37.250202+00:00",
+     "summary": "Msgr. Mariano Fazio, Auxiliary Vicar of Opus Dei, talks about what St. Josemaría would be surprised by today, 100 years later, and how to live everyday holiness at work in the age of remote work and artificial intelligence. This is an excerpt from an interview originally published in Exaudi."
+    },
+    {
+     "title": "“Our faith is a light that arose from the East”",
+     "url": "https://opusdei.org/en/article/catechesis-pope-leo-second-vatican-council-35-orientalium-ecclesiarum/",
+     "published": "2026-12-16T11:51:34.336418+00:00",
+     "summary": "In his 16 December general audience, Pope Leo XIV continued the catechetical cycle on the Second Vatican Council, speaking about the decree “Orientalium Ecclesiarum” and the Eastern Catholic Churches."
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "New Chinese app would have priests log locations, worshippers check in",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/new-chinese-app-would-have-priests-log-locations-worshippers-check-in",
+     "published": "2026-12-22T22:56:43+00:00",
+     "summary": "The WeChat mini-program, under development in Wuhan, would also let users report people who break religious rules, with photos as evidence, according to NetAskari."
+    },
+    {
+     "title": "U.S. Senate confirms Cissie Graham Lynch as international religious freedom ambassador",
+     "url": "https://www.ewtnnews.com/world/us/senate-confirms-cissie-graham-lynch-as-u-s-international-religious-freedom-ambassador",
+     "published": "2026-12-22T21:13:32+00:00",
+     "summary": "The ambassador is tasked with representing the U.S. on religious freedom issues and integrating those priorities into American foreign policy."
+    },
+    {
+     "title": "Pennsylvania teenager, potential first Gen Z saint, had profound faith, love of God, archbishop says",
+     "url": "https://www.ewtnnews.com/world/us/pennsylvania-teenager-with-deadly-diagnosis-could-be-made-a-saint",
+     "published": "2026-12-22T20:07:00+00:00",
+     "summary": "Archbishop Nelson Pérez of Philadelphia, who is facilitating Maria Middleton’s cause for sainthood, shared memories of the teenager’s “vibrant” faith."
+    },
+    {
+     "title": "Pope Leo XIV merges Vatican academies of sciences and social sciences",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-merges-vatican-academies-of-sciences-and-social-sciences",
+     "published": "2026-12-22T19:27:00+00:00",
+     "summary": "The new institution will have 140 members and a single chancellor while preserving the scientific autonomy and historical identity of both academies."
+    },
+    {
+     "title": "Pope Leo XIV meets youngest-ever Formula 1 champion",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-meets-youngest-ever-formula-1-champion",
+     "published": "2026-12-22T18:47:00+00:00",
+     "summary": "Italian racing driver Kimi Antonelli, who won the Formula 1 world championship at just 20 years old, presented the pope with an autographed helmet."
+    },
+    {
+     "title": "Father Spadaro, close collaborator of Pope Francis, leaves Vatican post",
+     "url": "https://www.ewtnnews.com/vatican/father-antonio-spadaro-close-collaborator-of-pope-francis-leaves-vatican-post",
+     "published": "2026-12-22T18:07:00+00:00",
+     "summary": "The Jesuit priest and journalist ends his service at the Dicastery for Culture and Education to begin a new project on the late pope’s legacy."
+    },
+    {
+     "title": "Texas bishops oppose vaccine conscience objections at diocesan schools",
+     "url": "https://www.ewtnnews.com/world/us/texas-bishops-oppose-proposed-rule-change-requiring-catholic-schools-to-allow-conscience",
+     "published": "2026-12-22T17:27:59+00:00",
+     "summary": "Under a proposed state rule, diocesan schools must allow vaccine exemptions for reasons of conscience or risk becoming ineligible for the state’s education savings account program."
+    },
+    {
+     "title": "St. Louis Archdiocese says priests will be given access to detainees at federal immigration center",
+     "url": "https://www.ewtnnews.com/world/us/st-louis-archdiocese-says-priests-will-be-given-access-to-detainees-at-federal-immigration",
+     "published": "2026-12-22T16:27:55+00:00",
+     "summary": "Priests will be allowed to celebrate Mass, distribute Communion, and hear confessions at the Ste. Genevieve County detention center."
+    },
+    {
+     "title": "Father Regoli: The Ratzinger Prize rewards ‘the best Catholic thought in the world’",
+     "url": "https://www.ewtnnews.com/vatican/father-regoli-the-ratzinger-prize-supports-the-best-catholic-thought-in-the-world",
+     "published": "2026-12-22T15:20:00+00:00",
+     "summary": "The president of the Vatican’s Ratzinger Foundation also praised Professor John Cavadini, the 2026 award winner."
+    },
+    {
+     "title": "Paris archbishop defends record after abuse victims oppose his cardinalate",
+     "url": "https://www.ewtnnews.com/world/europe/paris-archbishop-defends-record-after-abuse-victims-oppose-his-cardinalate",
+     "published": "2026-12-22T14:40:00+00:00",
+     "summary": "Ulrich says he barred former priest Jacques Delfosse from all pastoral activity in 2008. The victims’ group says Delfosse stayed in the clerical state until 2025."
+    },
+    {
+     "title": "‘My door is open’: German premier reacts to snub by Catholic singers",
+     "url": "https://www.ewtnnews.com/world/europe/my-door-is-open-afd-premier-regrets-snub-by-carol-singers",
+     "published": "2026-12-22T14:00:00+00:00",
+     "summary": "Church officials say they do not want to see the “star singers” used for political purposes. Ulrich Siegmund says his doors remain open."
+    },
+    {
+     "title": "Far from home, Filipino migrants keep Simbang Gabi in Singapore",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/far-from-home-filipino-migrants-keep-simbang-gabi-in-singapore",
+     "published": "2026-12-22T13:00:00+00:00",
+     "summary": "In the Philippines, the Christmas novena begins before sunrise; in Singapore, Filipino Catholics keep it after the day’s work is done."
+    },
+    {
+     "title": "‘Invite Christ to your Christmas party’ campaign underway in Spain",
+     "url": "https://www.ewtnnews.com/world/europe/invite-christ-to-your-christmas-party-campaign-underway-in-spain",
+     "published": "2026-12-22T12:00:00+00:00",
+     "summary": "A Christmas season publicity campaign in Spain aims to help people \"enjoy the traditions of these dates without losing sight of what gives them meaning.”"
+    },
+    {
+     "title": "After 45 years of evangelization, NET Ministries welcomes new leader",
+     "url": "https://www.ewtnnews.com/world/us/after-45-years-of-evangelization-net-ministries-welcomes-new-leader",
+     "published": "2026-12-22T11:00:00+00:00",
+     "summary": "Dan Hackman, the new leader of NET Ministries in the U.S., a national Catholic evangelization ministry to young people, spoke to EWTN News about what’s next for the apostolate."
+    },
+    {
+     "title": "Jimmy Lai reportedly hospitalized in Hong Kong",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/jimmy-lai-reportedly-hospitalized-in-hong-kong",
+     "published": "2026-12-22T10:23:21+00:00",
+     "summary": "The 79-year-old Apple Daily founder, serving a 20-year national security sentence, was reportedly admitted days ago. Hong Kong officials declined to comment, citing prisoner privacy."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+     "published": "2026-12-22T23:38:00-06:00",
+     "summary": "Crude oil prices moved lower today after President Trump said there were no immediate plans to resume strikes on Iran. At the time of writing, Brent crude was trading at $92.95 per barrel, and West Texas Intermediate was trading at $83.73, both down from Tuesday’s close but higher than they were at…"
+    },
+    {
+     "title": "Industry Surveys Point To Higher Oil for Longer",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+     "published": "2026-12-22T19:00:00-06:00",
+     "summary": "Oil prices are down again on reports about continued growth in exports from the Middle East, and everyone seems to be preparing for a glut—except energy industry executives and banks lending to the industry. They expect higher prices to persist into next year and beyond. The latest driver of lower…"
+    },
+    {
+     "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+     "published": "2026-12-22T18:00:00-06:00",
+     "summary": "As Washington boasts that its naval blockade has choked off Iran's oil exports, Iranian crude is reportedly still slipping out through Iraq, where smugglers spent years blending it with Iraqi oil, forging the paperwork and bribing officials to pass it off as Iraqi, according to the U.S. Treasury.…"
+    },
+    {
+     "title": "BAAJA Puts Utilities’ Profit Machine Under Pressure",
+     "url": "https://oilprice.com/Energy/Energy-General/BAAJA-Puts-Utilities-Profit-Machine-Under-Pressure.html",
+     "published": "2026-12-22T16:00:00-06:00",
+     "summary": "The United States’ new energy permitting reform laws are a double-edged sword for utilities. By speeding up approval timelines and granting the federal government more control over transmission lines crossing state borders, the new law makes life a lot easier in some ways for utilities. However,…"
+    },
+    {
+     "title": "US Petroleum Inventories See Big Gains",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
+     "published": "2026-12-22T16:00:00-06:00",
+     "summary": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States rose 2.484 million barrels in the week ending December 18. In the week prior, US crude oil inventories fell 1.432 million barrels. Commercial crude oil inventories excluding the SPR have lost almost 47…"
+    },
+    {
+     "title": "OPEC Loses Its Grip on Oil Markets After Iran War",
+     "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
+     "published": "2026-12-22T15:00:00-06:00",
+     "summary": "The year 2026 began with expectations of an oversupplied oil market, where OPEC and the wider OPEC+ group would keep production in check to prevent a price slide. Just two months into 2026, the market was hurled into the Iran war, which upended supply and demand outlooks and eroded OPEC's ability…"
+    },
+    {
+     "title": "Iraq’s Oil Smuggling Crackdown Could Make or Break Its Prime Minister",
+     "url": "https://oilprice.com/Geopolitics/Middle-East/Iraqs-Oil-Smuggling-Crackdown-Could-Make-or-Break-Its-Prime-Minister.html",
+     "published": "2026-12-22T14:00:00-06:00",
+     "summary": "Iraq’s Prime Minister Ali Al-Zaidi’s campaign against oil smuggling (and related cross-border smuggling) is about more than stolen petroleum. It is an attempt to protect and recover public revenue, reassert Baghdad’s authority over borders and natural resources, and weaken the financial autonomy of…"
+    },
+    {
+     "title": "American Nuclear Giant Eyes 680 MW Power Plant in Uzbekistan",
+     "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/American-Nuclear-Giant-Eyes-680-MW-Power-Plant-in-Uzbekistan.html",
+     "published": "2026-12-22T13:00:00-06:00",
+     "summary": "An American firm has confirmed it is laying the groundwork for the construction of at least one small modular nuclear reactor (SMR) plant in Uzbekistan. Executives at Florida-based Holtec International revealed in a statement on December 16 that the company had signed a technical cooperation…"
+    },
+    {
+     "title": "Nigeria Bets $2.5 Billion on Turning Wasted Gas Into Exports",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Bets-25-Billion-on-Turning-Wasted-Gas-Into-Exports.html",
+     "published": "2026-12-22T12:30:00-06:00",
+     "summary": "Nigeria has approved a $2.5 billion floating LNG project that would allow it to sell natural gas that would otherwise be burned off at its oilfields. The country is one of the world's largest gas flarers, despite sitting on more than 200 trillion cubic feet of proven gas reserves. Yet it still…"
+    },
+    {
+     "title": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
+     "url": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
+     "published": "2026-12-22T12:00:00-06:00",
+     "summary": "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire. Asked by Lara Trump whether the US was…"
+    },
+    {
+     "title": "Shell Ditches More Renewable Energy Assets",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Ditches-More-Renewable-Energy-Assets.html",
+     "published": "2026-12-22T11:30:00-06:00",
+     "summary": "Shell has agreed to sell its remaining 31% stake in U.S. solar developer Silicon Ranch to funds managed by Apollo Global Management for $1.46 billion, adding another renewable energy business to the list of assets the oil majors are shedding. Shell expects the sale to deliver about $1.28 billion in…"
+    },
+    {
+     "title": "Brent Surges to $94 in Pre-Christmas Rally",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+     "published": "2026-12-22T10:39:00-06:00",
+     "summary": "Brent surged by $10 to $94 during the last week before Christmas as escalating Middle East tensions threaten to reignite the global oil supply crisis. High LNG Prices Are Sowing the Seeds of Their Own Collapse - Even though global LNG prices have been shooting through the roof in 2026, particularly…"
+    },
+    {
+     "title": "France Urges Fuel Retailers to Maintain Discounts until End of February",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/France-Urges-Fuel-Retailers-to-Maintain-Discounts-until-End-of-February.html",
+     "published": "2026-12-22T10:30:00-06:00",
+     "summary": "France is urging fuel retailers to maintain their current discounts on the prices of fuels until the end of February, Mathieu Lefevre, spokesperson for the French government, told franceinfo radio on Tuesday. French retailers, including supermajor TotalEnergies, have capped this year the price of…"
+    },
+    {
+     "title": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+     "published": "2026-12-22T10:00:00-06:00",
+     "summary": "Norway’s crude oil output plunged nearly 9% year-on-year in November, while natural gas supplies also weakened ahead of peak European winter demand, with both commodities falling short of the Norwegian Offshore Directorate’s forecasts.Preliminary production figures released by the Norwegian…"
+    },
+    {
+     "title": "Big Tech Emissions Soar on Growing AI Demand",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Big-Tech-Emissions-Soar-on-Growing-AI-Demand.html",
+     "published": "2026-12-22T09:30:00-06:00",
+     "summary": "Emissions from energy use at the world’s biggest hyperscalers jumped by one-fifth in 2025 from 2024 as utilities serving their power needs boosted gas-fired power generation and delayed coal plant retirements, an analysis by the Financial Times of this year’s corporate disclosures has shown. Total…"
+    }
+   ]
+  }
+ ]
+}

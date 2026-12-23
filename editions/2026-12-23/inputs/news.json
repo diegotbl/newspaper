@@ -1,0 +1,236 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-23T06:50:06.024776+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "kyiv-zaporizhzhia-strikes-before-truce",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Ukraine",
+   "title": "Russian Strikes Kill at Least Seven in Ukraine Hours Before Truce",
+   "body": {
+    "short": "Russian air attacks on Kyiv and Zaporizhzhia killed at least seven people, Ukrainian authorities said, hours before the first of three 48-hour holiday ceasefires was due to begin.",
+    "medium": "Russian air attacks on Kyiv and Zaporizhzhia killed at least seven people, Ukrainian authorities said, hours before the first of three 48-hour holiday ceasefires was due to begin.\n\nSix died in Zaporizhzhia and one in Kyiv, where power, heating and water were disrupted. Russia's defence ministry set the first truce, brokered by the US, from 12:01 a.m. Moscow time on Thursday until the same hour on Saturday. Others are planned for New Year and Orthodox Christmas.",
+    "long": "Russian air attacks on Kyiv and Zaporizhzhia killed at least seven people, Ukrainian authorities said, hours before the first of three 48-hour holiday ceasefires was due to begin.\n\nIn Zaporizhzhia, authorities said six people were killed in an attack that lasted almost three hours, and almost 60,000 households lost electricity. In Kyiv, where jet-powered drones were followed by at least a dozen ballistic missiles, one person was killed and electricity, heating and water were disrupted. A Moscow-installed governor said Ukrainian drones had shut a bridge linking occupied mainland Ukraine to Crimea.\n\nRussia's defence ministry set the first truce, brokered by the US, from 12:01 a.m. Moscow time on Thursday until the same hour on Saturday. Two more are planned for New Year and Orthodox Christmas. Moscow has said the pauses apply only if Ukraine does the same.\n\nPresident Zelensky said Ukraine \"should not return to war after this ceasefire\". Experts told DW that neither side wanted a longer pause, and that both would use the days to evacuate wounded and repair positions."
+   },
+   "relevance": 0.95,
+   "reason": "Deadly strikes on the eve of a US-brokered Christmas truce",
+   "tags": [
+    "ukraine",
+    "russia",
+    "ceasefire"
+   ],
+   "sources": [
+    {
+     "name": "BBC News (via Yahoo)",
+     "url": "https://www.yahoo.com/news/world/articles/russian-air-strikes-kill-least-035459756.html"
+    },
+    {
+     "name": "AFP (via Yahoo)",
+     "url": "https://uk.news.yahoo.com/russian-attacks-kill-seven-ukraine-004816537.html"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    }
+   ],
+   "deck": "Kyiv and Zaporizhzhia were hit on the eve of the first of three 48-hour pauses brokered by the US."
+  },
+  {
+   "id": "trump-eisenkot-no-immediate-iran-plan",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Middle East",
+   "title": "Trump Says \"No Immediate Plan\" to Strike Iran After Meeting Eisenkot",
+   "body": {
+    "short": "President Trump said after his first meeting with Israeli Prime Minister Gadi Eisenkot that there was \"no immediate plan\" for action against Iran, and indicated that US military aid to Israel would end.",
+    "medium": "President Trump said on Tuesday, after his first meeting with Israeli Prime Minister Gadi Eisenkot in Florida, that there was \"no immediate plan\" for action against Iran. He added that the US would decide if Tehran did not \"virtually surrender\".\n\nTrump also said Israel did not \"expect to get that money anymore\", referring to US military aid of $3.8 billion a year. An Israeli official had told CBS News that Eisenkot would ask him not to halt it.",
+    "long": "President Trump said on Tuesday, after his first meeting with Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, that there was \"no immediate plan\" for action against Iran. He added that the US would decide if Tehran did not \"virtually surrender\".\n\nTrump also said Israel did not \"expect to get that money anymore\", referring to US military aid of $3.8 billion a year. An official in Eisenkot's office had told CBS News that the prime minister would ask him not to halt it.\n\nEisenkot, who took no questions, called the meeting \"very good\". Unlike his predecessor, Benjamin Netanyahu, he has not spoken of regime change in Iran and says his main goal is to keep it from acquiring nuclear weapons.\n\nOn Gaza, Trump said he would support Israel \"going in and taking care of Hamas\" if the group refused to disarm. He also said he believed Israel would return territory to Syria, without saying which."
+   },
+   "relevance": 0.88,
+   "reason": "Sets the course of the Iran war and US-Israel ties",
+   "tags": [
+    "israel",
+    "iran",
+    "united-states"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    }
+   ]
+  },
+  {
+   "id": "iran-blames-us-iraq-drone-strike",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Iraq",
+   "title": "Iran Blames US for Drone Strike That Killed Four in Iraq",
+   "body": {
+    "short": "Iran blamed the US on Tuesday for a drone strike on a car in southern Iraq that killed three Iranians and an Iraqi. Washington has not claimed responsibility, and its Central Command declined to comment.",
+    "medium": "Iran blamed the US on Tuesday for a drone strike that killed three Iranians and an Iraqi in a car in southern Iraq a day earlier. Washington has not claimed responsibility, and its Central Command declined to comment.\n\nIraqi officials told the AP that the dead were a commander of the Iran-backed Kataib Hezbollah militia and three advisers linked to Iran's Revolutionary Guard. The Iraqi prime minister's office condemned a \"criminal attack that violated Iraqi sovereignty\".",
+    "long": "Iran blamed the US on Tuesday for a drone strike that killed three Iranians and an Iraqi in a car in southern Iraq a day earlier. Washington has not claimed responsibility, and its Central Command declined to comment.\n\nIraqi officials, speaking anonymously, told the AP that the dead were a commander of the Iran-backed Kataib Hezbollah militia and three advisers linked to Iran's Revolutionary Guard. It was the first strike on Iran-backed militias or Iranian personnel in Iraq in months.\n\nThe office of Prime Minister Ali al-Zaidi condemned a \"criminal attack that violated Iraqi sovereignty\" but did not publicly blame the US. The head of Iran's Supreme National Security Council, Mohsen Rezaei, promised \"painful retaliation\" for \"hasty assassinations\"."
+   },
+   "relevance": 0.75,
+   "reason": "New escalation around the Iran war",
+   "tags": [
+    "iraq",
+    "iran",
+    "united-states"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+    }
+   ]
+  },
+  {
+   "id": "oil-falls-trump-no-iran-strikes",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Eases as Trump Signals No Immediate Strikes on Iran",
+   "body": {
+    "short": "Brent crude traded at $92.95 a barrel and US crude at $83.73 early Wednesday, both down from Tuesday's close, after President Trump said there were no immediate plans to strike Iran.",
+    "medium": "Brent crude traded at $92.95 a barrel and US crude at $83.73 early Wednesday, both down from Tuesday's close, after President Trump said there were no immediate plans to strike Iran. Prices were still higher than at the start of the week.\n\nIranian forces have hit at least four tankers since the week began. RBC said an escalation could take Brent back above $100, and as high as $120.",
+    "long": "Brent crude traded at $92.95 a barrel and US crude at $83.73 early Wednesday, both down from Tuesday's close, after President Trump said there were no immediate plans to strike Iran. Prices were still higher than at the start of the week.\n\nIranian forces have hit at least four tankers since the week began, and Yemen's Houthis have kept targeting Saudi energy infrastructure. The disruption has put a floor under prices, OilPrice.com reported, while the market focuses on the workarounds exporters have found.\n\nRBC said prices would stay elevated even without further escalation. If the conflict worsened, it said, Brent could return above $100 and go as high as $120."
+   },
+   "relevance": 0.72,
+   "reason": "Moves the main energy benchmark",
+   "tags": [
+    "oil",
+    "iran"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+    }
+   ]
+  },
+  {
+   "id": "wmo-el-nino-peak-january",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Climate",
+   "title": "UN Says Record El Niño Will Peak in January and Stay Strong",
+   "body": {
+    "short": "This year's El Niño, the strongest since modern records began in 1950, will peak in January and remain very strong over the next three months, the UN weather agency said on Tuesday.",
+    "medium": "This year's El Niño, the strongest since modern records began in 1950, will peak in January and remain very strong over the next three months, the World Meteorological Organization said on Tuesday.\n\nThe UN agency warned that its effects, including on food and water security and supply chains, would probably extend into 2027. WMO chief Celeste Saulo said 2027 was expected to be even hotter than 2026, itself among the warmest years on record.",
+    "long": "This year's El Niño, the strongest since modern records began in 1950, will peak in January and remain very strong over the next three months, the World Meteorological Organization said on Tuesday.\n\n\"This is an exceptional El Niño,\" said WMO chief Celeste Saulo. \"We expect it to weaken in the first months of 2027, but people and economies will feel its effects long afterwards.\"\n\nThe UN agency said the consequences for livelihoods, food and water security and global supply chains were likely to extend into 2027. Saulo said that year was expected to be even hotter than 2026, itself among the warmest on record. Consolidated temperature figures are due on January 14."
+   },
+   "relevance": 0.68,
+   "reason": "Affects weather, harvests and prices worldwide",
+   "tags": [
+    "climate",
+    "el-nino"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
+    }
+   ]
+  },
+  {
+   "id": "pope-merges-pontifical-academies",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope Merges Academies of Sciences and Social Sciences",
+   "body": {
+    "short": "Pope Leo XIV has united the Pontifical Academies of Sciences and of Social Sciences in a single institution with two sections and one chancellor, under statutes published on Tuesday.",
+    "medium": "Pope Leo XIV has united the Pontifical Academies of Sciences and of Social Sciences in a single institution, under statutes published on Tuesday. Its two sections will share a chancellor but keep their own presidents.\n\nThe Pope said he wanted to give \"new impetus\" to their mission \"in the service of the Church and the entire human family\". The new academy will have 140 members, EWTN News reported.",
+    "long": "Pope Leo XIV has united the Pontifical Academies of Sciences and of Social Sciences in a single institution, under statutes approved on December 9 and published on Tuesday. Its two sections will share a chancellor and a secretariat but keep their own presidents.\n\nThe Pope said he wanted to give \"new impetus to the mission of the two Academies, uniting their scientific contribution in the service of the Church and the entire human family\". The new academy will have 140 members appointed for five-year terms, EWTN News reported.\n\nPius XI re-established the Academy of Sciences in 1936; its roots go back to the Accademia dei Lincei, founded in Rome in 1603. St John Paul II created the Academy of Social Sciences in 1994."
+   },
+   "relevance": 0.66,
+   "reason": "Reform of two Vatican institutions",
+   "tags": [
+    "vatican",
+    "pope-leo",
+    "science"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-merges-pontifical-academies-of-sciences-and-social-sciences.html"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-merges-vatican-academies-of-sciences-and-social-sciences"
+    }
+   ]
+  },
+  {
+   "id": "prelate-opus-dei-christmas-greeting-2026",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Opus Dei",
+   "title": "Prelate's Christmas Greeting: Be \"Sowers of Peace and Joy\"",
+   "body": {
+    "short": "In his Christmas greeting, the Prelate of Opus Dei asked the faithful to pray for peace with the Pope and, in St Josemaría's words, to be \"sowers of peace and joy\".",
+    "medium": "In his Christmas greeting, the Prelate of Opus Dei asked the faithful to unite themselves with the Pope's prayer for peace in the world. In many places, he said, \"our part is only to pray, and prayer is worth so, so much\".\n\nPeace is also lacking in civil and family life, he said. He recalled St Josemaría's call to be \"sowers of peace and joy\", also amid personal difficulties.",
+    "long": "In his Christmas greeting, the Prelate of Opus Dei asked the faithful to unite themselves with the Pope's prayer for peace in the world. In many places, he said, \"our part is only to pray, and prayer is worth so, so much\".\n\nPeace is also lacking in civil and family life, he said, because what is often missing is \"the great peace that is Jesus Christ\". He recalled St Josemaría's call to be \"sowers of peace and joy\", also amid personal difficulties.\n\n\"There are many problems in the world,\" he said, \"but we always have the strength of God: the Deus nobiscum, God with us.\""
+   },
+   "relevance": 0.62,
+   "reason": "The Prelature's Christmas message",
+   "tags": [
+    "opus-dei",
+    "christmas"
+   ],
+   "sources": [
+    {
+     "name": "Opus Dei",
+     "url": "https://opusdei.org/en/article/christmas-greeting-prelate-opus-dei-2026/"
+    }
+   ]
+  },
+  {
+   "id": "clint-eastwood-dies-96",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Obituary",
+   "title": "Clint Eastwood, Star and Oscar-Winning Director, Dies at 96",
+   "body": {
+    "short": "Clint Eastwood, the star of \"Dirty Harry\" who won Oscars directing \"Unforgiven\" and \"Million Dollar Baby\", has died at 96 at his ranch in Carmel, California, a family spokesperson said on Tuesday.",
+    "medium": "Clint Eastwood, the American actor and director, has died at 96. He died peacefully of natural causes at his ranch in Carmel, California, a family spokesperson said on Tuesday.\n\nHe rose to international fame with \"A Fistful of Dollars\" in 1964 and played the tough lawman of \"Dirty Harry\" in 1971. As a director he won Oscars for \"Unforgiven\" and \"Million Dollar Baby\". He was still directing in his 90s, with \"Juror No 2\" in 2024.",
+    "long": "Clint Eastwood, the American actor and director, has died at 96. He died peacefully of natural causes at his ranch in Carmel, California, a family spokesperson said on Tuesday.\n\nBorn in San Francisco in 1930, he became known in the television series \"Rawhide\" and rose to international fame with \"A Fistful of Dollars\" in 1964. He played the tough lawman of \"Dirty Harry\" in 1971.\n\nAs a director he won the Best Director and Best Picture Oscars for \"Unforgiven\" and \"Million Dollar Baby\". He kept making films into his 90s, directing \"Juror No 2\" in 2024. He was also mayor of Carmel from 1986 to 1988."
+   },
+   "relevance": 0.64,
+   "reason": "Death of a major figure of world cinema",
+   "tags": [
+    "cinema",
+    "united-states"
+   ],
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027"
+    }
+   ]
+  }
+ ]
+}

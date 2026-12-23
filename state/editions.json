@@ -248,5 +248,21 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "number": 18,
+    "pages": 2,
+    "template": "trio",
+    "errors": [
+      "Weather (HTTPError: 429 Client Error: Too Many Requests for url: http)"
+    ],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote",
+      "weight"
+    ]
   }
 ]

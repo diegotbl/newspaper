@@ -1,0 +1,369 @@
+{
+ "today_summary": {
+  "headline": "Expenses and the post office before lunch",
+  "steps": [
+   {
+    "time": "08:45",
+    "text": "December expenses, in the old spreadsheet; due early afternoon"
+   },
+   {
+    "time": "10:30",
+    "text": "Semantic Model catch-up"
+   },
+   {
+    "time": "12:05",
+    "text": "Post the Opus computers; keep receipt, send Opus the tracking"
+   },
+   {
+    "time": "14:15",
+    "text": "Put the groceries away when the delivery arrives"
+   },
+   {
+    "time": "15:00",
+    "text": "FORDW & RM catch-up"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] S. João Câncio",
+   "title_en": "Saint John of Kanty",
+   "start": "2026-12-23",
+   "all_day": true
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Dia de Guarda",
+   "start": "2026-12-23",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-23T05:30:00-03:00",
+   "end": "2026-12-23T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-23T06:00:00-03:00",
+   "end": "2026-12-23T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-23T06:05:00-03:00",
+   "end": "2026-12-23T06:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preparar ☕",
+   "start": "2026-12-23T06:35:00-03:00",
+   "end": "2026-12-23T06:45:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-23T06:45:00-03:00",
+   "end": "2026-12-23T08:15:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-23T08:15:00-03:00",
+   "end": "2026-12-23T08:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-23T08:15:00-03:00",
+   "end": "2026-12-23T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-23T08:45:00-03:00",
+   "end": "2026-12-23T13:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Conta de gastos de dezembro",
+   "start": "2026-12-23T08:45:00-03:00",
+   "end": "2026-12-23T10:30:00-03:00",
+   "note": "Fazer a conta de gastos de dezembro no modelo antigo, na planilha \"Controle financeiro - Dezembro 2026\" do Drive. Não usar ainda a planilha nova (\"Diego Barreto\"). Entrega: quarta (23/12), começo da tarde."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Semantic Model Catch-up",
+   "start": "2026-12-23T10:30:00-03:00",
+   "end": "2026-12-23T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Ângelus",
+   "start": "2026-12-23T12:00:00-03:00",
+   "end": "2026-12-23T12:05:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Postar computadores da Opus nos Correios",
+   "start": "2026-12-23T12:05:00-03:00",
+   "end": "2026-12-23T13:00:00-03:00",
+   "note": "P0 (~45 min com o Uber). Levar a caixa dos computadores até uma agência dos Correios com o código que a Opus enviou. Guardar o comprovante de postagem e mandar o rastreio pra Opus.\nVai no lugar do começo da academia. Os Correios costumam fechar por volta das 17h, então confira o horário da agência antes. Sua família chega no fim da tarde.\nSe o código chegar cedo na segunda (21/12), dá pra tentar postar já na segunda.\nSe a Opus oferecer coleta em casa, este evento vira só \"deixar a caixa pronta pra coleta\"."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas",
+   "start": "2026-12-23T13:00:00-03:00",
+   "end": "2026-12-23T13:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-23T13:30:00-03:00",
+   "end": "2026-12-23T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-23T14:00:00-03:00",
+   "end": "2026-12-23T17:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Guardar mercado",
+   "start": "2026-12-23T14:15:00-03:00",
+   "end": "2026-12-23T14:30:00-03:00",
+   "note": "Marcador; na prática, pausa de 15 min quando a entrega chegar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "FORDW & RM Catch-up",
+   "start": "2026-12-23T15:00:00-03:00",
+   "end": "2026-12-23T15:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-23T16:00:00-03:00",
+   "end": "2026-12-23T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-23T17:30:00-03:00",
+   "end": "2026-12-23T18:35:00-03:00",
+   "note": "Visita ao Santíssimo + oração da tarde (30 min); terço no trajeto. Paróquia: levar o Hiro (passeio do fim da tarde)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-23T18:35:00-03:00",
+   "end": "2026-12-23T19:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-23T19:00:00-03:00",
+   "end": "2026-12-23T19:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-23T19:15:00-03:00",
+   "end": "2026-12-23T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-23T19:30:00-03:00",
+   "end": "2026-12-23T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-23T21:00:00-03:00",
+   "end": "2026-12-23T21:30:00-03:00"
+  },
+  {
+   "calendar": "Feriados no Brasil",
+   "role": "holidays",
+   "title": "Véspera de Natal (após às 13 horas)",
+   "start": "2026-12-24",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Panta",
+   "start": "2026-12-24",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Ivan Guilhon",
+   "start": "2026-12-24",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-24T05:30:00-03:00",
+   "end": "2026-12-24T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-24T06:00:00-03:00",
+   "end": "2026-12-24T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-24T06:05:00-03:00",
+   "end": "2026-12-24T06:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preparar ☕",
+   "start": "2026-12-24T06:35:00-03:00",
+   "end": "2026-12-24T06:45:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-24T06:45:00-03:00",
+   "end": "2026-12-24T08:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-24T08:15:00-03:00",
+   "end": "2026-12-24T08:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-24T08:15:00-03:00",
+   "end": "2026-12-24T08:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Ângelus",
+   "start": "2026-12-24T12:00:00-03:00",
+   "end": "2026-12-24T12:05:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas",
+   "start": "2026-12-24T13:00:00-03:00",
+   "end": "2026-12-24T13:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-24T13:30:00-03:00",
+   "end": "2026-12-24T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-24T16:00:00-03:00",
+   "end": "2026-12-24T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia",
+   "start": "2026-12-24T16:30:00-03:00",
+   "end": "2026-12-24T18:00:00-03:00",
+   "note": "Treino + banho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-24T18:00:00-03:00",
+   "end": "2026-12-24T19:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-24T19:05:00-03:00",
+   "end": "2026-12-24T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-24T19:30:00-03:00",
+   "end": "2026-12-24T19:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-24T19:45:00-03:00",
+   "end": "2026-12-24T20:10:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-24T20:10:00-03:00",
+   "end": "2026-12-24T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-24T21:00:00-03:00",
+   "end": "2026-12-24T21:30:00-03:00"
+  }
+ ]
+}

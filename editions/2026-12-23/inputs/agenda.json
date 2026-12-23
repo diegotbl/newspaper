@@ -1,0 +1,110 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-23T06:50:06.449941Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "5 out of the routine today, starting 08:45 with Conta de gastos de dezembro."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "08:45",
+            "end": "10:30",
+            "title": "Conta de gastos de dezembro",
+            "note": "Fazer a conta de gastos de dezembro no modelo antigo, na planilha \"Controle financeiro -…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:05",
+            "end": "13:00",
+            "title": "Postar computadores da Opus nos Correios",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:15",
+            "end": "14:30",
+            "title": "Guardar mercado",
+            "note": "Marcador; na prática, pausa de 15 min quando a entrega chegar.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [],
+        "all_day": [],
+        "intentions": [
+          "Dia de Guarda"
+        ],
+        "birthdays": [],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Véspera de Natal (após às 13 horas)",
+          "Aniversário de Panta",
+          "Aniversário de Ivan Guilhon"
+        ],
+        "hidden_routine": 19,
+        "summary": null,
+        "plan": {
+          "headline": "Expenses and the post office before lunch",
+          "steps": [
+            {
+              "time": "08:45",
+              "text": "December expenses, in the old spreadsheet; due early afternoon"
+            },
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up"
+            },
+            {
+              "time": "12:05",
+              "text": "Post the Opus computers; keep receipt, send Opus the tracking"
+            },
+            {
+              "time": "14:15",
+              "text": "Put the groceries away when the delivery arrives"
+            },
+            {
+              "time": "15:00",
+              "text": "FORDW & RM catch-up"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Wednesday of Advent, 23 December",
+    "liturgical_commemoration": "Saint John of Kanty",
+    "liturgical_notes": []
+  }
+}

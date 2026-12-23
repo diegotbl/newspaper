@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-23T06:46:33.814811Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-12",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Cresce perante os obstáculos. — A graça do Senhor não te há de faltar: “Inter medium montium pertransibunt aquae!”: — passarás através das montanhas!\n\nQue importa que de momento tenhas de restringir a tua atividade, se em breve, como mola que foi comprimida, chegarás incomparavelmente mais longe do que nunca sonhaste?"
+      },
+      "data": {
+        "book": "caminho",
+        "number": 12,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

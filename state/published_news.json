@@ -1609,5 +1609,113 @@
       "china"
     ],
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "kyiv-zaporizhzhia-strikes-before-truce",
+    "key": "https-www-yahoo-com-news-world-articles-russian-air-strikes-kill-least-035459756-html",
+    "title": "Russian Strikes Kill at Least Seven in Ukraine Hours Before Truce",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "ukraine",
+      "russia",
+      "ceasefire"
+    ],
+    "url": "https://www.yahoo.com/news/world/articles/russian-air-strikes-kill-least-035459756.html"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "trump-eisenkot-no-immediate-iran-plan",
+    "key": "https-www-cbsnews-com-news-gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting",
+    "title": "Trump Says \"No Immediate Plan\" to Strike Iran After Meeting Eisenkot",
+    "code": "3",
+    "topic": "geopolitics",
+    "tags": [
+      "israel",
+      "iran",
+      "united-states"
+    ],
+    "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "iran-blames-us-iraq-drone-strike",
+    "key": "https-www-pbs-org-newshour-world-iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
+    "title": "Iran Blames US for Drone Strike That Killed Four in Iraq",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "iraq",
+      "iran",
+      "united-states"
+    ],
+    "url": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "oil-falls-trump-no-iran-strikes",
+    "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-fall-as-trump-signals-no-immediate-strikes-on-iran-html",
+    "title": "Oil Eases as Trump Signals No Immediate Strikes on Iran",
+    "code": "7",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iran"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "wmo-el-nino-peak-january",
+    "key": "https-www-aljazeera-com-news-2026-12-23-un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
+    "title": "UN Says Record El Niño Will Peak in January and Stay Strong",
+    "code": "4",
+    "topic": "world",
+    "tags": [
+      "climate",
+      "el-nino"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "pope-merges-pontifical-academies",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-merges-pontifical-academies-of-sciences-and-social-sciences-html",
+    "title": "Pope Merges Academies of Sciences and Social Sciences",
+    "code": "2",
+    "topic": "church",
+    "tags": [
+      "vatican",
+      "pope-leo",
+      "science"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-merges-pontifical-academies-of-sciences-and-social-sciences.html"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "clint-eastwood-dies-96",
+    "key": "https-www-dw-com-en-clint-eastwood-oscar-winning-director-and-actor-dies-at-96-a-80283027",
+    "title": "Clint Eastwood, Star and Oscar-Winning Director, Dies at 96",
+    "code": "8",
+    "topic": "world",
+    "tags": [
+      "cinema",
+      "united-states"
+    ],
+    "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027"
+  },
+  {
+    "date": "2026-12-23",
+    "id": "prelate-opus-dei-christmas-greeting-2026",
+    "key": "https-opusdei-org-en-article-christmas-greeting-prelate-opus-dei-2026",
+    "title": "Prelate's Christmas Greeting: Be \"Sowers of Peace and Joy\"",
+    "code": "5",
+    "topic": "church",
+    "tags": [
+      "opus-dei",
+      "christmas"
+    ],
+    "url": "https://opusdei.org/en/article/christmas-greeting-prelate-opus-dei-2026/"
   }
 ]
