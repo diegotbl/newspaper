@@ -376,6 +376,7 @@
   label("Tomorrow: prepare today")
   if d.tomorrow_all_day.len() > 0 {
     text(font: st.body, size: 7.6pt, style: "italic", ligatures: false, d.tomorrow_all_day.join(" · "))
+    parbreak()
   }
   if d.tomorrow.len() == 0 { text(font: st.body, size: 8pt, style: "italic", ligatures: false, "Nothing that needs preparing.") }
   else { ev-table(d.tomorrow, false) }
