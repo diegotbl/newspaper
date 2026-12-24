@@ -50,6 +50,7 @@ modules:
     frequency: daily
     hourly_until_next_day: "10:00"
     daily_days: 7
+    providers: [open-meteo, met-norway]   # tried in this order; the next one is used when one fails
   agenda:
     enabled: true
     required: true

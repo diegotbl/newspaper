@@ -41,6 +41,13 @@ class EditionContext:
     def date_long(self) -> str:
         return self.date.strftime("%A, %b ") + str(self.date.day) + self.date.strftime(", %Y")   # month always short
 
+    def in_hourly_window(self, when: dt.datetime) -> bool:
+        """Hours the weather prints: the rest of today, then tomorrow from the same hour until `hourly_until`."""
+        start = self.window_start.replace(minute=0, second=0, microsecond=0)
+        if when.date() == start.date():
+            return when >= start
+        return start + dt.timedelta(days=1) <= when <= self.hourly_until   # no small hours of the night
+
     def as_dict(self) -> dict:
         return {
             "date": self.date.isoformat(),

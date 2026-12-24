@@ -233,10 +233,17 @@
     ("Today", hours.filter(h => h.date == today)),
     ("Tomorrow morning", hours.filter(h => h.date != today)),  // always shown
   ).filter(((_, hs)) => hs.len() > 0)
+  // Open-Meteo gives the chance of rain (%), MET Norway only the amount (mm).
+  let in-mm = d.hourly.any(h => h.at("precip_mm", default: none) != none)
+  let rain(h) = {
+    if h.at("precip_mm", default: none) != none { str(h.precip_mm) }
+    else if h.at("precip", default: none) != none { str(h.precip) + "%" }
+    else { "" }
+  }
   let label-w = 9mm
   let ncells = calc.max(..strips.map(((_, hs)) => hs.len()))
   let cell-w = (width - label-w) / ncells
-  // One row per strip, read left to right: hour, sky, temperature, chance of rain.
+  // One row per strip, read left to right: hour, sky, temperature, rain.
   let strip(title, hs) = {
     text(weight: "semibold", size: 6.4pt, tracking: 0.06em, upper(title))
     v(0.2mm)
@@ -248,8 +255,8 @@
       [], ..hs.map(h => text(weight: "semibold", h.time.slice(0, 2) + "h")),
       [], ..hs.map(h => wicon(h.icon, size: 3.6mm)),
       text(size: 5.8pt, fill: st.ink-soft, "°C"), ..hs.map(h => text(size: 8.2pt, weight: "semibold", str(h.temp) + "°")),
-      text(size: 5.8pt, fill: st.ink-soft, "Rain"),
-      ..hs.map(h => if h.precip != none { text(size: 6.4pt, fill: st.ink-soft, str(h.precip) + "%") } else { [] }),
+      text(size: 5.8pt, fill: st.ink-soft, if in-mm { "Rain mm" } else { "Rain" }),
+      ..hs.map(h => text(size: 6.4pt, fill: st.ink-soft, rain(h))),
     )
   }
   for (i, (title, hs)) in strips.enumerate() {
@@ -273,7 +280,10 @@
     ..d.daily.map(x => wicon(x.icon, size: 4mm)),
     ..d.daily.map(x => text(size: 6.4pt, x.condition)),
     ..d.daily.map(x => text(size: 7.6pt, weight: "semibold", str(x.tmin) + "° / " + str(x.tmax) + "°")),
-    ..d.daily.map(x => if x.precip != none { text(size: 6.4pt, fill: st.ink-soft, "Rain " + str(x.precip) + "%") } else { [] }),
+    // Only the chance of rain: the reader does not want millimetres here (MET Norway days have no rain row).
+    ..if d.daily.any(x => x.at("precip", default: none) != none) {
+      d.daily.map(x => if x.at("precip", default: none) != none { text(size: 6.4pt, fill: st.ink-soft, "Rain " + str(x.precip) + "%") } else { [] })
+    },
   )
 })
 
