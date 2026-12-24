@@ -264,5 +264,20 @@
       "quote",
       "weight"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "number": 19,
+    "pages": 2,
+    "template": "lead",
+    "errors": [
+      "Weather (HTTPError: 429 Client Error: Too Many Requests for url: http)"
+    ],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote"
+    ]
   }
 ]

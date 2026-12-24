@@ -1717,5 +1717,116 @@
       "christmas"
     ],
     "url": "https://opusdei.org/en/article/christmas-greeting-prelate-opus-dei-2026/"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "ukraine-christmas-ceasefire-begins",
+    "key": "https-www-cbsnews-com-news-russia-ukraine-kill-before-christmas-ceasefire",
+    "title": "Christmas Ceasefire Begins in Ukraine After a Day of Deadly Strikes",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "ukraine",
+      "russia",
+      "ceasefire"
+    ],
+    "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "us-china-trade-truce-extended-july-2027",
+    "key": "https-www-aljazeera-com-economy-2026-12-24-us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+    "title": "US and China Extend Trade Truce to July 10",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "china",
+      "united-states",
+      "trade"
+    ],
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "us-brazil-recognize-ambassadors",
+    "key": "https-www-pbs-org-newshour-politics-u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension",
+    "title": "US and Brazil Agree to Recognize Each Other's Ambassadors",
+    "code": "7",
+    "topic": "geopolitics",
+    "tags": [
+      "brazil",
+      "united-states",
+      "diplomacy"
+    ],
+    "url": "https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "pope-audience-wonder-child-jesus",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus-html",
+    "title": "Pope Before Christmas: Be Filled With Wonder at the Child Jesus",
+    "code": "2",
+    "topic": "church",
+    "tags": [
+      "pope-leo",
+      "christmas",
+      "vatican"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "european-gas-lng-tankers-hormuz",
+    "key": "https-oilprice-com-energy-energy-general-european-gas-prices-jump-as-two-lng-tankers-are-hit-near-hormuz-html",
+    "title": "European Gas Tops €70 After Two LNG Tankers Are Hit",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "gas",
+      "hormuz",
+      "qatar"
+    ],
+    "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "pollard-interim-un-chief",
+    "key": "https-www-aljazeera-com-news-2026-12-23-catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+    "title": "Guyana's Catherine Pollard to Be First Woman to Lead the UN",
+    "code": "8",
+    "topic": "world",
+    "tags": [
+      "united-nations",
+      "guyana"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "peru-san-gaban-landslide",
+    "key": "https-scmp-com-news-world-americas-article-3379043-least-23-killed-new-el-nino-fuelled-landslide-peru",
+    "title": "New Landslide in Southern Peru Kills at Least 23",
+    "code": "5",
+    "topic": "world",
+    "tags": [
+      "peru",
+      "el-nino",
+      "disaster"
+    ],
+    "url": "https://scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "opus-dei-art-of-waiting-magdalene",
+    "key": "https-opusdei-org-en-article-pray-with-art-advent-caravaggio-penitent-magdalene",
+    "title": "Caravaggio's Magdalene and the Art of Waiting",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "opus-dei",
+      "advent",
+      "art"
+    ],
+    "url": "https://opusdei.org/en/article/pray-with-art-advent-caravaggio-penitent-magdalene/"
   }
 ]

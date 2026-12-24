@@ -1,0 +1,62 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-24T06:48:57.615262Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "1 out of the routine today, starting 16:30 with Academia."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "16:30",
+            "end": "18:00",
+            "title": "Academia",
+            "note": "Treino + banho.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [
+          "Aniversário de Panta",
+          "Aniversário de Ivan Guilhon"
+        ],
+        "holidays": [
+          "Véspera de Natal (após às 13 horas)"
+        ],
+        "tomorrow_all_day": [
+          "Natal"
+        ],
+        "hidden_routine": 17,
+        "summary": null,
+        "plan": {
+          "headline": "Christmas Eve, with the gym in the afternoon",
+          "steps": [
+            {
+              "time": "16:30",
+              "text": "Gym: workout and shower"
+            }
+          ]
+        },
+        "observances": []
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Thursday of Advent, 24 December",
+    "liturgical_notes": []
+  }
+}

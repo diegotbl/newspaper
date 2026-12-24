@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-24T06:46:44.789681Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-13",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Afasta de ti esses pensamentos inúteis que, pelo menos, te fazem perder o tempo."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 13,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

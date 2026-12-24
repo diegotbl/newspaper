@@ -1,0 +1,235 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-24T06:48:57.108292+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "ukraine-christmas-ceasefire-begins",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Ukraine",
+   "title": "Christmas Ceasefire Begins in Ukraine After a Day of Deadly Strikes",
+   "body": {
+    "short": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect on Wednesday night, hours after Russian missiles and drones killed at least 17 people across Ukraine, according to authorities.",
+    "medium": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect on Wednesday night, hours after Russian strikes killed at least 17 people across Ukraine, according to authorities. Al Jazeera put the toll at 20 or more.\n\nIt is the first of three pauses brokered by the US; the others cover New Year and Orthodox Christmas. President Zelensky and Russia's defence ministry each promised to respond to any violation. Talks on a permanent end to the war have made no progress.",
+    "long": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect on Wednesday night, hours after Russian missiles and drones killed at least 17 people across Ukraine, according to authorities. Al Jazeera put the toll at 20 or more.\n\nThe strikes hit Kyiv, Zaporizhzhia, Dnipro and other cities. In Zaporizhzhia the dead included a mother and her daughters, aged 11 and 13. The Red Cross said a drone damaged its main offices in Kyiv. Russia's defence ministry said it had struck military, energy and port targets, and that it had shot down 852 Ukrainian drones overnight.\n\nThe truce is the first of three brokered by the US; the others cover New Year and Orthodox Christmas. President Zelensky said Ukraine would \"respond in kind if there are any violations by Russia\", and Moscow promised an \"appropriate response\" to any breach. President Trump said he hoped to build on the pauses and end the war, but talks on a permanent settlement have made no progress.\n\nPope Leo XIV spoke with Zelensky by telephone on Wednesday. The Holy See said both hoped the holiday truce might pave the way for a definitive ceasefire."
+   },
+   "relevance": 0.96,
+   "reason": "First of three US-brokered holiday truces is in force",
+   "tags": [
+    "ukraine",
+    "russia",
+    "ceasefire"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+    },
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-speaks-with-zelensky-expresses-hope-for-lasting-peace.html"
+    }
+   ],
+   "deck": "The 48-hour pause is the first of three brokered by the US; both sides promise to answer any violation."
+  },
+  {
+   "id": "us-china-trade-truce-extended-july-2027",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Trade",
+   "title": "US and China Extend Trade Truce to July 10",
+   "body": {
+    "short": "The United States and China agreed to extend their trade truce by six months, to July 10, 2027. It had been due to expire on January 10.",
+    "medium": "The United States and China agreed to extend their trade truce by six months, to July 10, 2027, US officials said on Wednesday. China's commerce ministry confirmed it on Thursday. The pause had been due to expire on January 10.\n\nThe two remain at odds over technology. Before the extension was announced, Reuters reported that Beijing was weighing new rare earth export curbs, including an outright ban, in answer to a chip bill passed by the US Congress.",
+    "long": "The United States and China agreed to extend their trade truce by six months, to July 10, 2027, US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said on Wednesday. The pause had been due to expire on January 10.\n\nChina's commerce ministry confirmed the extension on Thursday, saying it would bring \"greater certainty and stability\" to trade between the two countries and to the global economy.\n\nUnder the truce, Washington cut the tariffs announced since President Trump's return to office from 145 percent to 30 percent, and Beijing reduced its own rate from 125 percent to 10 percent. Trump and President Xi Jinping had left last week's G20 summit without agreeing on an extension.\n\nThe two remain at odds over technology. Before the extension was announced, Reuters reported, citing two people familiar with the matter, that Beijing was weighing new rare earth export curbs, including an outright ban, in answer to a chip bill passed by the US Congress. It could not determine whether any decision had been made."
+   },
+   "relevance": 0.9,
+   "reason": "Removes a January deadline for the world's two largest economies",
+   "tags": [
+    "china",
+    "united-states",
+    "trade"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "name": "OilPrice.com (Reuters)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html"
+    }
+   ]
+  },
+  {
+   "id": "us-brazil-recognize-ambassadors",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Brazil",
+   "title": "US and Brazil Agree to Recognize Each Other's Ambassadors",
+   "body": {
+    "short": "The United States and Brazil agreed to recognize each other's ambassadors after months of friction. Brasília will accredit Danny Perez, and Washington will restore Maria Luiza Ribeiro Viotti's visa.",
+    "medium": "The United States and Brazil agreed to recognize each other's ambassadors after months of friction. In a phone call on Tuesday, Secretary of State Marco Rubio and Foreign Minister Mauro Vieira settled that Brasília would accredit Danny Perez and that Washington would restore the visa of Maria Luiza Ribeiro Viotti.\n\nThe US post in Brasília has been vacant since 2023. Brazil said talks would also resume on trade, on other officials' visas and on fighting organized crime.",
+    "long": "The United States and Brazil agreed to recognize each other's ambassadors after months of friction. In a phone call on Tuesday, Secretary of State Marco Rubio and Foreign Minister Mauro Vieira settled that Brasília would accredit Danny Perez and that Washington would restore the visa of Brazil's ambassador, Maria Luiza Ribeiro Viotti, the State Department said.\n\nThe US post in Brasília has been vacant since 2023. Washington revoked Viotti's multiple-entry visa in August, calling it a reciprocal response to the delay over Perez. Brazil's government called it an attempt to influence October's election, which President Lula won against Flávio Bolsonaro.\n\nBrazil's foreign ministry said negotiations would begin on the visas of other Brazilian authorities and resume on trade and cooperation against transnational organized crime."
+   },
+   "relevance": 0.84,
+   "reason": "Eases the worst strain in Brazil-US ties",
+   "tags": [
+    "brazil",
+    "united-states",
+    "diplomacy"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension"
+    }
+   ]
+  },
+  {
+   "id": "pope-audience-wonder-child-jesus",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope Before Christmas: Be Filled With Wonder at the Child Jesus",
+   "body": {
+    "short": "At his last General Audience before Christmas, Pope Leo XIV said the feast shows a God who \"comes toward man, takes our flesh, and becomes like us\", and invited the faithful to wonder at the Child Jesus.",
+    "medium": "At his last General Audience before Christmas, Pope Leo XIV said the \"most intimate mystery\" of the feast is that \"God comes toward man, takes our flesh, and becomes like us\".\n\nHe quoted the Italian carol \"Tu scendi dalle stelle\" and recalled a phrase dear to Benedict XVI, the \"God who is near\". \"As we contemplate His poverty,\" he said, \"let us recognize the great love with which God loved us.\"",
+    "long": "At his last General Audience before Christmas, Pope Leo XIV said the \"most intimate mystery\" of the feast is that \"God comes toward man, takes our flesh, and becomes like us\".\n\nHe found that teaching in the Italian carol \"Tu scendi dalle stelle\", whose verses, he said, \"contain the very message of Christmas\": the Word divests Himself of divine glory to dwell amid human weakness and poverty.\n\nPagan philosophy, the Pope said, had left the portrayal of \"a remote God\". Christian faith proclaims instead the \"God who is near\", a phrase dear to Benedict XVI. Recalling Saint Augustine and Saint Leo the Great, he called the history of salvation \"God's unceasing and impassioned search for lost humanity\".\n\n\"Let us allow ourselves to be filled with wonder at the Child Jesus!\" he concluded. \"As we contemplate His poverty, let us recognize the great love with which God loved us.\""
+   },
+   "relevance": 0.8,
+   "reason": "The Pope's Christmas catechesis, on Christmas Eve",
+   "tags": [
+    "pope-leo",
+    "christmas",
+    "vatican"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html"
+    }
+   ]
+  },
+  {
+   "id": "european-gas-lng-tankers-hormuz",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Gas",
+   "title": "European Gas Tops €70 After Two LNG Tankers Are Hit",
+   "body": {
+    "short": "Europe's benchmark gas price rose 1.7% early on Wednesday to above 70 euros per megawatt-hour, after two LNG carriers were struck near the Strait of Hormuz on Tuesday.",
+    "medium": "Europe's benchmark gas price rose 1.7% early on Wednesday to 71.295 euros per megawatt-hour, its highest so far this week, after two LNG carriers were struck near the Strait of Hormuz on Tuesday.\n\nOne was hit by an unknown projectile off Khor Fakkan, in the UAE, and caught fire; the fire was put out. The other, the Qatar-owned Al Shamal, was damaged in the Gulf. No one was reported hurt. Europe entered winter with its lowest gas stocks in more than a decade.",
+    "long": "Europe's benchmark gas price rose 1.7% early on Wednesday to 71.295 euros per megawatt-hour, its highest so far this week, after two LNG carriers were struck near the Strait of Hormuz on Tuesday.\n\nOne was hit by an unknown projectile seven nautical miles southeast of Khor Fakkan, in the UAE, the British maritime agency UKMTO said. It caught fire, but the fire was put out and the crew was accounted for. The other, the jointly owned Al Shamal, was damaged by an unidentified object in the Gulf, said its Qatari operator, Nakilat. No crew member was injured. It was the third such incident Nakilat has reported in just over two weeks.\n\nGas flows through Hormuz have been more than 50% below pre-war levels since the Iran conflict began in late February. Prices in Europe had recently fallen on record arrivals of US LNG, but the continent entered winter with its lowest stocks in more than a decade."
+   },
+   "relevance": 0.76,
+   "reason": "Attacks on LNG carriers push up winter gas prices",
+   "tags": [
+    "gas",
+    "hormuz",
+    "qatar"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html"
+    }
+   ]
+  },
+  {
+   "id": "pollard-interim-un-chief",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "United Nations",
+   "title": "Guyana's Catherine Pollard to Be First Woman to Lead the UN",
+   "body": {
+    "short": "The General Assembly unanimously approved Catherine Pollard of Guyana as caretaker UN chief from January 1 to February 28, with the Security Council still deadlocked over a permanent successor to António Guterres.",
+    "medium": "The General Assembly unanimously approved Catherine Pollard of Guyana as caretaker UN chief from January 1 to February 28, with the Security Council still deadlocked over a permanent successor to António Guterres.\n\nPollard, who oversees the UN's finances and personnel, will be the first woman to lead the body in its 81 years. It is the first time since 1961 that the UN has failed to choose a new secretary-general, despite 11 rounds of voting since July.",
+    "long": "The General Assembly on Wednesday unanimously approved Catherine Pollard of Guyana as caretaker UN chief from January 1 to February 28, with the Security Council still deadlocked over a permanent successor to António Guterres.\n\nPollard, who joined the UN in 1989 and oversees its finances, management policies and personnel, will be the first woman to lead the body in its 81 years. She will have the full authority of the secretary-general.\n\nIt is the first time since 1961 that the UN has failed to choose a new chief. In 11 rounds of voting since July, none of the final seven candidates won the support of all five permanent members of the Council. Assembly President Khalilur Rahman called the appointment \"a one-time measure\" that \"sets no precedent\"."
+   },
+   "relevance": 0.74,
+   "reason": "First woman to head the UN, amid a deadlock",
+   "tags": [
+    "united-nations",
+    "guyana"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+    }
+   ]
+  },
+  {
+   "id": "peru-san-gaban-landslide",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Peru",
+   "title": "New Landslide in Southern Peru Kills at Least 23",
+   "body": {
+    "short": "A landslide killed at least 23 people in San Gabán, southern Peru, the government said, and blocked part of the Interoceanic Highway. Rescuers were still searching for victims.",
+    "medium": "A landslide on Monday night killed at least 23 people in San Gabán, in southern Peru, the government said on Tuesday. Rescuers were still searching for victims.\n\nHealth authorities reported 47 injured. The mayor said ten vehicles, including two buses, had been identified in the area. The slide, after heavy rains linked to El Niño, blocked 200 metres of the Interoceanic Highway. A landslide in Huancavelica the week before killed at least 25.",
+    "long": "A landslide on Monday night killed at least 23 people in San Gabán, in the Puno department of southern Peru, the government said on Tuesday. \"We are still searching for more people,\" said the agrarian development minister, Marco Vinelli Ruiz.\n\nHealth authorities reported 47 injured. Mayor Antonio Escobar said ten vehicles, including two buses and two minibuses, had been identified in the area and that more people might be trapped. \"With Christmas coming up, families have certainly been traveling,\" he said.\n\nThe slide, after heavy rains linked to El Niño, blocked 200 metres of the Interoceanic Highway between Puno and the Amazonian region of Madre de Dios. A landslide in Huancavelica the week before killed at least 25 people. Peru has declared a nationwide state of emergency."
+   },
+   "relevance": 0.7,
+   "reason": "Second deadly landslide in Peru in a week",
+   "tags": [
+    "peru",
+    "el-nino",
+    "disaster"
+   ],
+   "sources": [
+    {
+     "name": "South China Morning Post (Reuters)",
+     "url": "https://scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru"
+    },
+    {
+     "name": "The Korea Times (Reuters)",
+     "url": "https://www.koreatimes.co.kr/world/20261223/latest-landslide-in-southern-peru-kills-at-least-23-people"
+    }
+   ]
+  },
+  {
+   "id": "opus-dei-art-of-waiting-magdalene",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Opus Dei",
+   "title": "Caravaggio's Magdalene and the Art of Waiting",
+   "body": {
+    "short": "An Advent meditation on the Opus Dei website looks at Caravaggio's \"Penitent Magdalene\", whose sorrow, it says, is about to turn to joy, as a lesson in waiting for God's surprises.",
+    "medium": "An Advent meditation on the Opus Dei website looks at Caravaggio's \"Penitent Magdalene\", in Rome's Galleria Doria Pamphilj, as a lesson in waiting.\n\nMagdalene is sad, the article says, but she is waiting, and her sorrow is about to turn to joy. It recalls Saint Josemaría's words, \"I live because I am in love\", and invites readers to lay their burdens open to hope: \"God is coming to meet us, and his coming can transform even what we find hardest.\"",
+    "long": "An Advent meditation on the Opus Dei website looks at Caravaggio's \"Penitent Magdalene\", in Rome's Galleria Doria Pamphilj, as a lesson in waiting.\n\nThe painter shows her low in the frame, head bowed, before a bare wall, with her jewels let fall to the floor. He dressed her in the fashion of his own day, the article notes, so that \"you or I could be Magdalene\". She is sad, but she is waiting, and her sorrow is about to turn to joy: she will be the first to proclaim the Resurrection.\n\nThe text recalls Saint Josemaría's words, \"I live because I am in love\", and invites readers to lay their mistakes and unanswered longings open to hope. \"God is coming to meet us,\" it says, \"and his coming can transform even what we find hardest.\""
+   },
+   "relevance": 0.62,
+   "reason": "Reading for the last day of Advent",
+   "tags": [
+    "opus-dei",
+    "advent",
+    "art"
+   ],
+   "sources": [
+    {
+     "name": "Opus Dei",
+     "url": "https://opusdei.org/en/article/pray-with-art-advent-caravaggio-penitent-magdalene/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,695 @@
+{
+ "since": "2026-12-23T00:46:45.395290+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T05:21:40+00:00",
+     "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+    },
+    {
+     "title": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T04:50:47+00:00",
+     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    },
+    {
+     "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T04:06:39+00:00",
+     "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+    },
+    {
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T03:38:18+00:00",
+     "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock."
+    },
+    {
+     "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T03:20:17+00:00",
+     "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+    },
+    {
+     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T01:46:12+00:00",
+     "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+    },
+    {
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T23:54:02+00:00",
+     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+     "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+     "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T23:00:52+00:00",
+     "summary": "Japan has its version of Christmas - with lights, cake and, often, a date"
+    },
+    {
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T23:00:48+00:00",
+     "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+    },
+    {
+     "title": "The doctor taking on India's healthcare giants to save children",
+     "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T22:54:43+00:00",
+     "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies."
+    },
+    {
+     "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T19:55:03+00:00",
+     "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
+    },
+    {
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T16:56:28+00:00",
+     "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+    },
+    {
+     "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T16:54:36+00:00",
+     "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+    },
+    {
+     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T16:02:19+00:00",
+     "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    },
+    {
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T15:26:37+00:00",
+     "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Pakistan's mineral ambitions hampered by division, violence",
+     "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T14:15:00+00:00",
+     "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market."
+    },
+    {
+     "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+     "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T13:41:00+00:00",
+     "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak."
+    },
+    {
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T13:17:00+00:00",
+     "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now."
+    },
+    {
+     "title": "Can the US and China preserve their brittle truce in 2027?",
+     "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T12:09:00+00:00",
+     "summary": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power."
+    },
+    {
+     "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+     "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T07:57:00+00:00",
+     "summary": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024."
+    },
+    {
+     "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+     "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-23T04:01:00+00:00",
+     "summary": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes."
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "SpaceX offers new details on why it restricted Starlink in Ukraine",
+     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/",
+     "published": "2026-12-23T20:50:06-05:00",
+     "summary": "Elon Musk's company's statement is the latest in a series of contradictory explanations from SpaceX and the Trump administration about why Ukraine lost full access to the vital communications network."
+    },
+    {
+     "title": "Russian missiles slam Ukraine before Christmas ceasefire",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+     "published": "2026-12-23T20:21:04-05:00",
+     "summary": "Russian missile and drone strikes hit a Red Cross compound in Kyiv and other locations across Ukraine, killing at least 17 people and wounding dozens, before a Christmas ceasefire got underway."
+    },
+    {
+     "title": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
+     "url": "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/",
+     "published": "2026-12-23T19:26:29-05:00",
+     "summary": "Before the Christmas ceasefire between Russia and Ukraine began, a barrage of Russian drones and ballistic missiles killed several people across Ukraine, including a mother and her two daughters. Holly Williams reports."
+    },
+    {
+     "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
+     "url": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
+     "published": "2026-12-23T19:25:29-05:00",
+     "summary": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports."
+    },
+    {
+     "title": "12/23: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/122326-cbs-evening-news/",
+     "published": "2026-12-23T18:30:00-05:00",
+     "summary": "A deadly tornado rips through Texas and destroys homes; three people were killed in a South Texas warehouse collapse."
+    },
+    {
+     "title": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
+     "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
+     "published": "2026-12-23T17:09:00-05:00",
+     "summary": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since."
+    },
+    {
+     "title": "Afghan refugee deported from U.S. to Africa says he feels unsafe and hopeless",
+     "url": "https://www.cbsnews.com/video/afghan-refugee-deported-from-us-to-africa-says-he-feels-unsafe-and-hopeless/",
+     "published": "2026-12-23T09:37:00-05:00",
+     "summary": "Refugees deported to Africa from the U.S. told Camilo Montoya-Galvez that they feel unsafe and scared in the country they were sent to as part of the Trump administration's crackdown on illegal immigration."
+    },
+    {
+     "title": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+     "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+     "published": "2026-12-23T06:00:00-05:00",
+     "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found."
+    },
+    {
+     "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+     "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
+     "published": "2026-12-23T04:38:00-05:00",
+     "summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean."
+    },
+    {
+     "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+     "published": "2026-12-22T23:34:00-05:00",
+     "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay."
+    },
+    {
+     "title": "Eisenkot holds first face-to-face meeting with Trump",
+     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+     "published": "2026-12-22T20:14:00-05:00",
+     "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+     "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+     "published": "2026-12-23T18:50:00-05:00",
+     "summary": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital. Drones and ballistic missiles thundered across the city overnight and into Wednesday. Several other cities were targeted as well.…"
+    },
+    {
+     "title": "How elections around the globe in 2026 brought shifts in power",
+     "url": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
+     "published": "2026-12-23T18:25:45-05:00",
+     "summary": "This year brought sudden shifts in power and unexpected results from the ballot box in elections around the world. Stephanie Sy looks at what voters decided and takes us through some of the biggest elections of 2026."
+    },
+    {
+     "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+     "url": "https://www.pbs.org/newshour/world/a-beirut-christmas-tree-was-torched-as-hezbollah-supporters-block-roads",
+     "published": "2026-12-23T13:57:13-05:00",
+     "summary": "The torching of the tree spurred outrage in the country, where Christians make up around a third of the population. Many Muslim families also join in Christmas celebrations, including the annual Christmas tree lightings."
+    },
+    {
+     "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+     "url": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
+     "published": "2026-12-23T13:42:37-05:00",
+     "summary": "A company linked to the United Arab Emirates government bought a stake in World Liberty for $500 million shortly before Donald Trump's inauguration to his second presidential term in January 2025."
+    },
+    {
+     "title": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
+     "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+     "published": "2026-12-23T11:58:24-05:00",
+     "summary": "Ukrainian President Volodymyr Zelenskyy said on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday night."
+    },
+    {
+     "title": "Kenya declared Ebola-free after 42 days with no new infections",
+     "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+     "published": "2026-12-23T09:42:36-05:00",
+     "summary": "The outbreak has been concentrated in Congo, where more than 13,000 people have been infected since May and about half have died, according to Congolese government data."
+    },
+    {
+     "title": "European Union and the Netherlands push back on new U.S. chip restrictions",
+     "url": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
+     "published": "2026-12-23T09:30:57-05:00",
+     "summary": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries."
+    },
+    {
+     "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
+     "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
+     "published": "2026-12-23T09:00:15-05:00",
+     "summary": "China warned of possible countermeasures to protect its companies against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China."
+    },
+    {
+     "title": "U.S. and Brazil recognize each other's ambassadors, easing months of tension",
+     "url": "https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension",
+     "published": "2026-12-23T08:30:25-05:00",
+     "summary": "WASHINGTON (AP) — The United States and Brazil overcame a major hurdle in relations, agreeing to recognize each other's ambassadors following months of friction. In a phone call Tuesday, U.S. Secretary of State Marco Rubio and Brazilian Foreign Minister Mauro Vieira reached an understanding to…"
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+     "published": "2026-12-24T05:45:04+00:00",
+     "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'."
+    },
+    {
+     "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+     "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+     "published": "2026-12-24T05:21:14+00:00",
+     "summary": "Student movement that won October's election names Soskic its prime minister designate."
+    },
+    {
+     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+     "published": "2026-12-24T04:36:40+00:00",
+     "summary": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj."
+    },
+    {
+     "title": "Finland shoots down flying object, probes suspected airspace violation",
+     "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+     "published": "2026-12-24T03:46:57+00:00",
+     "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile."
+    },
+    {
+     "title": "Trump signs $1.4 trillion farm bill into law",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+     "published": "2026-12-24T03:43:41+00:00",
+     "summary": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law."
+    },
+    {
+     "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+     "published": "2026-12-24T03:25:47+00:00",
+     "summary": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed."
+    },
+    {
+     "title": "Can West Africa stay economically united after the Sahel split?",
+     "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+     "published": "2026-12-24T02:33:44+00:00",
+     "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners."
+    },
+    {
+     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+     "published": "2026-12-24T02:10:17+00:00",
+     "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+    },
+    {
+     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+     "published": "2026-12-24T01:12:41+00:00",
+     "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'."
+    },
+    {
+     "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+     "published": "2026-12-24T00:40:39+00:00",
+     "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general."
+    },
+    {
+     "title": "US and China extend trade truce by 6 months",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+     "published": "2026-12-24T00:30:20+00:00",
+     "summary": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027."
+    },
+    {
+     "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+     "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+     "published": "2026-12-24T00:01:20+00:00",
+     "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028."
+    },
+    {
+     "title": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+     "published": "2026-12-24T00:00:00+00:00",
+     "summary": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites."
+    },
+    {
+     "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+     "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+     "published": "2026-12-23T23:37:15+00:00",
+     "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy."
+    },
+    {
+     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+     "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+     "published": "2026-12-23T23:36:16+00:00",
+     "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-speaks-with-zelensky-expresses-hope-for-lasting-peace.html",
+     "published": "2026-12-23T18:30:00+01:00",
+     "summary": "In a telephone conversation with Ukrainian President Volodymyr Zelensky ahead of Christmas, Pope Leo XIV reiterates solidarity with the Ukrainian people and expresses hope that a truce over the festive period may pave the way for a definitive ceasefire. Read all"
+    },
+    {
+     "title": "Kenyan Religious Sisters who are legal practitioners visit women’s prison",
+     "url": "https://www.vaticannews.va/en/africa/news/2026-12/kenyan-religious-sisters-who-are-legal-practitioners-visit-women.html",
+     "published": "2026-12-23T17:09:00+01:00",
+     "summary": "Members of the Catholic Sisters in the Legal Profession (CASILEP) have visited the Thika Women’s Prison to show hope and compassion to women serving their term behind bars. This visit was held as part of the 16 days of Activism on Gender-Based Violence, and as an opportunity to remind the inmates…"
+    },
+    {
+     "title": "Vicars of Northern, Southern Arabia urge Christians to work for peace at Christmas",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/vicars-northern-southern-arabia-christmas-messages.html",
+     "published": "2026-12-23T14:38:00+01:00",
+     "summary": "In their Christmas messages, the Vicars Apostolic of Northern and Southern Arabia invite Christians in the region to pray for an \"unarmed and disarming peace\" and to share in the wonder of the shepherds at Bethlehem. Read all"
+    },
+    {
+     "title": "Cuba-US tensions: Archbishop Coakley calls for peace and dialogue",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/archbishop-coakley-usccb-appeal-peace-dialogue-cuba-us.html",
+     "published": "2026-12-23T12:27:00+01:00",
+     "summary": "As tensions between the United States and Cuba continue to rise, Archbishop Paul S. Coakley, President of the US Bishops’ Conference, appeals for peace and dialogue and for the need to prioritize humanitarian assistance for the Cuban people. Read all"
+    },
+    {
+     "title": "Papal Almoner: Christmas changes the way we see the vulnerable",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/christmas-papal-almoner-archbishop-marin-san-martin-interview.html",
+     "published": "2026-12-23T11:53:00+01:00",
+     "summary": "Ahead of Christmas, Archbishop Luis Marín de San Martín, the Papal Almoner, speaks to Vatican News and urges Christians to make room for the poor in our hearts and communities, recalling his recent visit to Ukraine and the generosity of Rome’s homeless people. Read all"
+    },
+    {
+     "title": "West Bank: Taybeh’s Christians prepare for Christmas rooted in hope",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/west-bank-taybeh-s-christians-prepare-for-christmas.html",
+     "published": "2026-12-23T11:30:00+01:00",
+     "summary": "Despite recent attacks by settlers, the residents of the Palestinian village of Taybeh are preparing to celebrate Christmas, remaining steadfast in their faith and \"planted like an olive tree,” according to Fr. Jacques-Nobel Abed, parish priest of the local Melkite Greek Catholic Church. Read all"
+    },
+    {
+     "title": "\"The Chosen\": Season six explores human dimension of the Passion",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/the-chosen-faith-compassion-and-grief-at-the-foot-of-the-cross.html",
+     "published": "2026-12-23T11:23:00+01:00",
+     "summary": "As the sixth season of The Chosen brings viewers into the final hours of Jesus’ earthly life, three members of its international cast speak to Vatican News about the challenges of portraying faith, compassion and grief in the face of the Crucifixion. Read all"
+    },
+    {
+     "title": "Pope at Audience: Let us be filled with wonder at Child Jesus",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html",
+     "published": "2026-12-23T10:40:00+01:00",
+     "summary": "Pope Leo XIV reflects on the message of Christmas in his final General Audience before this year’s celebration of the Christ’s birth. Read all"
+    },
+    {
+     "title": "Cardinal Parolin at Bambino Gesù Hospital: ‘I bring you Pope Leo’s blessing’",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/cardinal-parolin-visits-children-patients-bambino-gesu.html",
+     "published": "2026-12-23T10:02:00+01:00",
+     "summary": "Cardinal Secretary of State Pietro Parolin visits the Bambino Gesù Hospital on the Janiculum Hill in Rome, sharing the Christmas greetings of Pope Leo XIV with the young patients and medical staff. Read all"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "The Art of Waiting",
+     "url": "https://opusdei.org/en/article/pray-with-art-advent-caravaggio-penitent-magdalene/",
+     "published": "2026-12-20T18:40:38.726538+00:00",
+     "summary": "Caravaggio's Penitent Magdalene looks sad, but she is waiting, and her sorrow is about to turn to joy. This Advent, let her teach you to open your heart to God's surprises."
+    },
+    {
+     "title": "Consecration to the Holy Family",
+     "url": "https://opusdei.org/en/article/consecration-holy-family-opus-dei/",
+     "published": "2026-12-18T21:59:55.473409+00:00",
+     "summary": "The full text of this consecration, which Saint Josemaría made for the first time on 14 May 1951. Since then, the consecration has been renewed every year in Opus Dei centres. In the consecration, the Work puts the families of its members under the Holy Family's protection and prayers for their joy…"
+    },
+    {
+     "title": "🎄 Christmas Greeting from the Prelate of Opus Dei (2026)",
+     "url": "https://opusdei.org/en/article/christmas-greeting-prelate-opus-dei-2026/",
+     "published": "2026-12-18T20:11:57.197944+00:00",
+     "summary": "The Prelate of Opus Dei invites us to live these holidays with great joy and hope, reminding us that true peace is Jesus, our “God with us.”"
+    },
+    {
+     "title": "“Opus Dei is a form of catechesis for tens of thousands of people; one that is renewed day by day”",
+     "url": "https://opusdei.org/en/article/interview-exaudi-mariano-fazio-catechesis-family-holiness/",
+     "published": "2026-12-17T20:51:37.250202+00:00",
+     "summary": "Msgr. Mariano Fazio, Auxiliary Vicar of Opus Dei, talks about what St. Josemaría would be surprised by today, 100 years later, and how to live everyday holiness at work in the age of remote work and artificial intelligence. This is an excerpt from an interview originally published in Exaudi."
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "House Democrats confirm plans to push abortion bills in first 100 days",
+     "url": "https://www.ewtnnews.com/world/us/house-democrats-confirm-plans-to-push-abortion-bills-in-first-100-days",
+     "published": "2026-12-23T22:56:00+00:00",
+     "summary": "House Majority Leader-elect Katherine Clark says Democrats will “treat reproductive freedom as the urgent priority and basic human right that it is.”"
+    },
+    {
+     "title": "Hong Kong cardinal Christmas message warns security focus hurts morale",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale",
+     "published": "2026-12-23T22:16:00+00:00",
+     "summary": "Hong Kong’s government swiftly pushed back after Cardinal Stephen Chow urged “inner peace” over “external security,” a day after jailed Catholic publisher Jimmy Lai was reported hospitalized."
+    },
+    {
+     "title": "U.S. bishops’ migration committee criticizes Trump administration plan to deport 4,400 Somalis",
+     "url": "https://www.ewtnnews.com/world/us/u-s-bishop-s-migration-committee-criticizes-trump-administration-s-plan-to-deport-4-400-somalis",
+     "published": "2026-12-23T21:36:00+00:00",
+     "summary": "“Seeking to round up and deport a particular nationality of people in this way is discriminatory and morally unacceptable,” Bishop Brendan Cahill asserted."
+    },
+    {
+     "title": "Bishop of Lourdes urges caution regarding alleged visionary and her association",
+     "url": "https://www.ewtnnews.com/world/europe/bishop-of-lourdes-urges-caution-regarding-alleged-visionary-and-her-association",
+     "published": "2026-12-23T20:56:00+00:00",
+     "summary": "Bishop Jean-Marc Micas has issued a warning about the “Alliance of United Hearts” association and stated that it is currently under investigation by the Dicastery for the Doctrine of the Faith."
+    },
+    {
+     "title": "Pro-life Catholic mom confirmed as U.S. surgeon general",
+     "url": "https://www.ewtnnews.com/world/us/pro-life-catholic-mom-confirmed-as-surgeon-general",
+     "published": "2026-12-23T20:16:03+00:00",
+     "summary": "Here is a roundup of recent pro-life and abortion-related news."
+    },
+    {
+     "title": "Spiritual abuse difficult to define, psychologist says",
+     "url": "https://www.ewtnnews.com/world/europe/spiritual-abuse-difficult-to-define-psychologist-says",
+     "published": "2026-12-23T19:23:58+00:00",
+     "summary": "Miguel Perlado said the border between a healthy spirituality and an abusive one depends on the way in which authority is exercised, identifying several warning signs of spiritual abuse."
+    },
+    {
+     "title": "Pope Leo XIV speaks with Zelenskyy, voices hope for lasting ceasefire",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-speaks-with-zelenskyy-voices-hope-for-lasting-ceasefire",
+     "published": "2026-12-23T18:38:14+00:00",
+     "summary": "The pope expressed solidarity with the Ukrainian people and welcomed the humanitarian operation in Oleshky ahead of Christmas."
+    },
+    {
+     "title": "Digital missionaries gather virtually at St. Peter’s tomb for Christmas prayer",
+     "url": "https://www.ewtnnews.com/vatican/digital-missionaries-gather-virtually-at-st-peter-s-tomb-for-christmas-prayer",
+     "published": "2026-12-23T17:43:00+00:00",
+     "summary": "More than 400 digital missionaries worldwide joined Vatican officials for an encounter focused on bringing people closer to Christ through digital evangelization."
+    },
+    {
+     "title": "New York prosecutor charges 31-year-old man with hate crimes after vandalism of Catholic church",
+     "url": "https://www.ewtnnews.com/world/us/new-york-prosecutor-charges-31-year-old-man-with-hate-crimes-after-vandalism-of-catholic-church",
+     "published": "2026-12-23T17:03:00+00:00",
+     "summary": "Queens County District Attorney Melinda Katz’s office said that 31-year-old Aaron Chalas-Rodrigues had been accused of multiple acts of vandalism."
+    },
+    {
+     "title": "India’s rights commission reverses order on school Christmas celebrations",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/india-s-rights-commission-reverses-order-on-school-christmas-celebrations",
+     "published": "2026-12-23T16:23:00+00:00",
+     "summary": "The full bench said the Dec. 11 order by member Priyank Kanoongo went beyond complaints about a Sikh week of mourning. It has asked Punjab to respond within four weeks."
+    },
+    {
+     "title": "‘Do you recognize me?’: Clint Eastwood once met the pope, who may not have known who he was",
+     "url": "https://www.ewtnnews.com/world/us/do-you-recognize-me-clint-eastwood-once-met-the-pope-who-may-not-have-known-who-he-was",
+     "published": "2026-12-23T15:43:00+00:00",
+     "summary": "The legendary actor died at his home in Monterey this week at 96 after decades in the film industry."
+    },
+    {
+     "title": "Indian archbishop denies urging Christians to join political party after interview row",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row",
+     "published": "2026-12-23T15:03:00+00:00",
+     "summary": "Archbishop Mar Thomas Tharayil of Changanassery said a sentence in his Dec. 20 interview was misread. He said he regretted the controversy and had never sided with any political party."
+    },
+    {
+     "title": "‘I became in love with Christ’: Rock legend Alice Cooper shares his faith with EWTN News",
+     "url": "https://www.ewtnnews.com/world/us/i-became-in-love-with-christ-rock-legend-alice-cooper-shares-his-faith-with-ewtn-news",
+     "published": "2026-12-23T14:23:56+00:00",
+     "summary": "Rock ’n’ roll legend Alice Cooper shares his struggles with alcoholism and drug abuse, his eventual recovery and acceptance of Christ in an interview with EWTN News Nightly."
+    },
+    {
+     "title": "The origin of Mexico’s posadas: How missionaries turned a solstice celebration into a Christmas novena",
+     "url": "https://www.ewtnnews.com/world/americas/how-the-posadas-before-christmas-in-mexico-originated",
+     "published": "2026-12-23T13:00:00+00:00",
+     "summary": "In the days before Christmas, the traditional “posadas” are usually celebrated in Mexico, recalling the difficulties Joseph and Mary had in finding a place for Jesus to be born."
+    },
+    {
+     "title": "Diocese of Arlington reveals ‘building kit’ to mark 200th anniversary of St. Mary’s Basilica",
+     "url": "https://www.ewtnnews.com/world/us/diocese-of-arlington-reveals-building-kit-to-mark-200th-anniversary-of-st-mary-s-basilica",
+     "published": "2026-12-23T12:00:00+00:00",
+     "summary": "The historic church celebrates its 200th anniversary in March."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+     "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+     "published": "2026-12-23T17:00:00-06:00",
+     "summary": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping prices. In late October, the price of a ton of LNG in Asia surged past $30 per…"
+    },
+    {
+     "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+     "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+     "published": "2026-12-23T15:00:00-06:00",
+     "summary": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a…"
+    },
+    {
+     "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+     "url": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+     "published": "2026-12-23T14:00:00-06:00",
+     "summary": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains. Chinese officials are weighing several retaliatory measures, including a…"
+    },
+    {
+     "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
+     "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+     "published": "2026-12-23T13:00:00-06:00",
+     "summary": "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Limited railway operations are expected to begin in 2031, while the overall target completion date is…"
+    },
+    {
+     "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+     "published": "2026-12-23T13:00:00-06:00",
+     "summary": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of 2026 has failed to make up for falling production and a record bill for domestic fuel subsidies.…"
+    },
+    {
+     "title": "U.S. Oil Rig Count Continues to Creep Up",
+     "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+     "published": "2026-12-23T12:53:10-06:00",
+     "summary": "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday. The total rig count in the US is now 614, up 69 from this same time last year. The number of active oil rigs rose to 477…"
+    },
+    {
+     "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
+     "published": "2026-12-23T11:30:00-06:00",
+     "summary": "Following a brief reprieve earlier this year, Germany’s chemicals industry expects a more difficult 2027 amid high energy and raw material costs, which are expected to expose the structural weakness of Europe’s chemicals sector. The business climate in Germany’s chemical industry improved slightly…"
+    },
+    {
+     "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
+     "url": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
+     "published": "2026-12-23T11:05:00-06:00",
+     "summary": "Crude oil inventories in the United States saw an increase of 800,000 barrels during the week ending December 18, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 423.3 million barrels, according to…"
+    },
+    {
+     "title": "PJM Watchdog Wants Data Center Hookups Stopped Immediately",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html",
+     "published": "2026-12-23T10:30:00-06:00",
+     "summary": "The independent watchdog of PJM Interconnection is urging the biggest U.S. grid operator to stop interconnecting large data center loads when there is not capacity available to serve them reliably. The watchdog, Monitoring Analytics, appealed to PJM to stop hooking up data centers without enough…"
+    },
+    {
+     "title": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth",
+     "url": "https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html",
+     "published": "2026-12-23T10:00:00-06:00",
+     "summary": "Shell has secured a new offshore natural gas exploration and production license in Venezuela, strengthening its position in the South American country as international energy majors accelerate their return to its long-neglected hydrocarbon sector. The license covers more than 2,500 square…"
+    },
+    {
+     "title": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+     "published": "2026-12-23T09:30:00-06:00",
+     "summary": "China is weighing broad new rare earth export curbs, including an outright ban, to retaliate against U.S. chip legislation that Congress approved on Monday, two people familiar with the matter told Reuters. The discussions come 18 days before Beijing's suspension of its widest rare earth controls…"
+    },
+    {
+     "title": "Suspected Russian Drone Attack Puts Serbia’s Ties With Moscow at Risk",
+     "url": "https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Puts-Serbias-Ties-With-Moscow-at-Risk.html",
+     "published": "2026-12-23T09:00:00-06:00",
+     "summary": "Russia is suspected of having used a drone to attack a Serbian ammunition factory close to the capital, Belgrade. The ensuing explosion killed at least 20 people and injured more than 1,700. A New York Times report cites Western intelligence officials who had previously linked the incident to…"
+    },
+    {
+     "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
+     "published": "2026-12-23T08:00:00-06:00",
+     "summary": "The current stalemate of “no peace, no war” in the Middle East could escalate if Iran’s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unofficial channels not needing the Strait of Hormuz, bypassing the U.S. blockade in…"
+    },
+    {
+     "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+     "published": "2026-12-23T07:00:00-06:00",
+     "summary": "Oil exports from the Gulf countries were about 22 million barrels per day (bpd) in the middle of December despite a drop in tanker traffic through the Strait of Hormuz, according to Goldman Sachs. The mid-December estimate of oil exports from the entire Middle East region is below the estimated 25…"
+    },
+    {
+     "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+     "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
+     "published": "2026-12-23T06:00:00-06:00",
+     "summary": "Europe’s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, jumped by 1.7% to top 70 euros…"
+    }
+   ]
+  }
+ ]
+}

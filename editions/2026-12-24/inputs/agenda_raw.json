@@ -1,0 +1,318 @@
+{
+ "today_summary": {
+  "headline": "Christmas Eve, with the gym in the afternoon",
+  "steps": [
+   {
+    "time": "16:30",
+    "text": "Gym: workout and shower"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Feriados no Brasil",
+   "role": "holidays",
+   "title": "Véspera de Natal (após às 13 horas)",
+   "start": "2026-12-24",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Panta",
+   "start": "2026-12-24",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Ivan Guilhon",
+   "start": "2026-12-24",
+   "all_day": true
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[S] [prec.] Natal do Senhor",
+   "title_en": "The Nativity of the Lord",
+   "start": "2026-12-25",
+   "all_day": true
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "A - Natal",
+   "title_en": "The Nativity of the Lord",
+   "start": "2026-12-25",
+   "all_day": true
+  },
+  {
+   "calendar": "Feriados no Brasil",
+   "role": "holidays",
+   "title": "Natal",
+   "start": "2026-12-25",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-24T05:30:00-03:00",
+   "end": "2026-12-24T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-24T06:00:00-03:00",
+   "end": "2026-12-24T06:05:00-03:00",
+   "note": "Hoje: academia.\n\nCalendário da roupa: seg coloridas · ter toalhas, depois panos de prato (2 ciclos) · qua escuras · qui academia · sex e sáb nada · dom brancas + roupa de cama.\nRoupa de cama não tem lavagem própria: vai no ciclo da sua cor."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-24T06:05:00-03:00",
+   "end": "2026-12-24T06:35:00-03:00",
+   "note": "Lavar tigelas de água e comida → passeio ~15 min → limpar a pata → dar comida → encher a água."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preparar ☕",
+   "start": "2026-12-24T06:35:00-03:00",
+   "end": "2026-12-24T06:45:00-03:00",
+   "note": "Guardar a louça seca e deixar a cozinha pronta: na volta da Missa, só fazer o ovo, esquentar o pão e passar o café.",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-24T06:45:00-03:00",
+   "end": "2026-12-24T08:15:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-24T08:15:00-03:00",
+   "end": "2026-12-24T08:45:00-03:00",
+   "note": "Cardápio: pão (porção do dia, esquentar), ovos mexidos com requeijão, suco de uva, café coado."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-24T08:15:00-03:00",
+   "end": "2026-12-24T08:30:00-03:00",
+   "note": "Recolher a roupa seca do varal → estender a nova."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Ângelus",
+   "start": "2026-12-24T12:00:00-03:00",
+   "end": "2026-12-24T12:05:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas",
+   "start": "2026-12-24T13:00:00-03:00",
+   "end": "2026-12-24T13:30:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-24T13:30:00-03:00",
+   "end": "2026-12-24T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-24T16:00:00-03:00",
+   "end": "2026-12-24T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia",
+   "start": "2026-12-24T16:30:00-03:00",
+   "end": "2026-12-24T18:00:00-03:00",
+   "note": "Treino + banho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-24T18:00:00-03:00",
+   "end": "2026-12-24T19:05:00-03:00",
+   "note": "Visita ao Santíssimo + oração da tarde (30 min); terço no trajeto. Paróquia: levar o Hiro (passeio do fim da tarde)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-24T19:05:00-03:00",
+   "end": "2026-12-24T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-24T19:30:00-03:00",
+   "end": "2026-12-24T19:45:00-03:00",
+   "note": "Louça + bancada/fogão — único bloco de louça do dia."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-24T19:45:00-03:00",
+   "end": "2026-12-24T20:10:00-03:00",
+   "note": "Hoje: toalhas e panos de terça (se ainda não dobrou) + escuras de quarta.\nReset = guardar o que está fora do lugar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-24T20:10:00-03:00",
+   "end": "2026-12-24T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-24T21:00:00-03:00",
+   "end": "2026-12-24T21:30:00-03:00",
+   "note": "Exame de consciência + 3 ave-marias + Santo Anjo + água benta; depois desacelerar (leitura livre). Dormir no fim do bloco."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-25T05:30:00-03:00",
+   "end": "2026-12-25T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-25T06:05:00-03:00",
+   "end": "2026-12-25T06:35:00-03:00",
+   "note": "Lavar tigelas de água e comida → passeio ~15 min → limpar a pata → dar comida → encher a água."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-25T06:45:00-03:00",
+   "end": "2026-12-25T08:10:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Feira + ☕",
+   "start": "2026-12-25T08:10:00-03:00",
+   "end": "2026-12-25T09:15:00-03:00",
+   "note": "Perecíveis (frutas, legumes, verduras); tapioca na feira; volta de Uber."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Guardar feira",
+   "start": "2026-12-25T09:15:00-03:00",
+   "end": "2026-12-25T09:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Ângelus",
+   "start": "2026-12-25T12:00:00-03:00",
+   "end": "2026-12-25T12:05:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas",
+   "start": "2026-12-25T13:00:00-03:00",
+   "end": "2026-12-25T13:30:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-25T13:30:00-03:00",
+   "end": "2026-12-25T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-25T16:00:00-03:00",
+   "end": "2026-12-25T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Academia",
+   "start": "2026-12-25T16:30:00-03:00",
+   "end": "2026-12-25T18:00:00-03:00",
+   "note": "Treino + banho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-25T18:00:00-03:00",
+   "end": "2026-12-25T19:05:00-03:00",
+   "note": "Visita ao Santíssimo + oração da tarde (30 min); terço no trajeto. Paróquia: levar o Hiro (passeio do fim da tarde)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-25T19:05:00-03:00",
+   "end": "2026-12-25T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-25T19:30:00-03:00",
+   "end": "2026-12-25T19:45:00-03:00",
+   "note": "Louça + bancada/fogão — único bloco de louça do dia."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-25T19:45:00-03:00",
+   "end": "2026-12-25T20:00:00-03:00",
+   "note": "Hoje: academia (de quinta), recolhida na hora.\nReset = guardar o que está fora do lugar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-25T20:00:00-03:00",
+   "end": "2026-12-25T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-25T21:00:00-03:00",
+   "end": "2026-12-25T21:30:00-03:00"
+  }
+ ]
+}
