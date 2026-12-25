@@ -1,0 +1,13 @@
+{
+ "window": "last 24 hours",
+ "checked": 23,
+ "items": [
+  {
+   "from": "Bibliotecas do CCE",
+   "subject": "Lembrete: devolução em breve — Bibliotecas do CCE",
+   "action": "Return or renew the library book \"A caminho de Belém\"",
+   "due": "Sun 27",
+   "received": "2026-12-24T16:15:23-03:00"
+  }
+ ]
+}

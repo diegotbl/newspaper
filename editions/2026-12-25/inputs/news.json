@@ -1,0 +1,236 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-25T06:48:51.826021+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "kinshasa-floods-115-dead",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "DR Congo",
+   "title": "Floods Kill at Least 115 in Kinshasa After Days of Rain",
+   "body": {
+    "short": "Flooding after days of torrential rain killed at least 115 people in Kinshasa, capital of the Democratic Republic of the Congo, authorities said. Twelve people were missing and at least 5,600 households were affected.",
+    "medium": "Flooding after days of torrential rain killed at least 115 people in Kinshasa, capital of the Democratic Republic of the Congo, local authorities said. A Health Ministry report said 81 of them died between Wednesday and Thursday. Twelve people were missing and at least 5,600 households were affected.\n\nGovernor Daniel Bumba blamed \"collapsing walls, landslides and rivers overflowing\". The national weather agency expects heavy rains until at least February.",
+    "long": "Flooding after days of torrential rain killed at least 115 people in Kinshasa, capital of the Democratic Republic of the Congo, local authorities said. A Health Ministry report said 81 of them died between Wednesday and Thursday, after 34 deaths on Monday and Tuesday. Twelve people were missing and at least 5,600 households were affected.\n\nGovernor Daniel Bumba blamed \"collapsing walls, landslides and rivers overflowing\" after inspecting sites around the capital. The Ndjili River and its tributary, which run through the city, burst their banks. The floods damaged at least 10 health facilities, as well as wells and latrines, according to the report, cited by Reuters.\n\nPoor drainage and fast urban growth have left many people living along the riverbanks, exposed to flash floods. Kinshasa is home to nearly 17 million people.\n\nThe national weather agency warned that heavy rains are expected until at least February. A similar disaster killed at least 120 people in December 2022."
+   },
+   "relevance": 0.95,
+   "reason": "Highest death toll of the day, with more rain forecast",
+   "tags": [
+    "congo",
+    "floods",
+    "disaster"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+    }
+   ],
+   "deck": "Twelve people are missing and 5,600 households affected; heavy rains are expected until at least February."
+  },
+  {
+   "id": "pope-leo-christmas-night-mass",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope at Christmas Mass: \"We Are No Longer Alone\"",
+   "body": {
+    "short": "Pope Leo XIV celebrated Christmas Mass during the Night before about 6,000 people in St. Peter's Basilica, saying Christmas \"reminds us that we are no longer alone, for the Lord is with us\".",
+    "medium": "Pope Leo XIV celebrated Christmas Mass during the Night on Thursday before about 6,000 people in St. Peter's Basilica. Christmas, he said, \"reminds us that we are no longer alone, for the Lord is with us\".\n\nIn a child born \"unbeknownst to all\" in Bethlehem, he said, God answered the longing for \"joy, light, freedom, peace and life\" in every age. \"The way of life is found in charity, humility and self-giving,\" he added.",
+    "long": "Pope Leo XIV celebrated Christmas Mass during the Night on Thursday before about 6,000 people in St. Peter's Basilica. Christmas, he said, \"reminds us that we are no longer alone, for the Lord is with us\".\n\nIn his homily he reflected on the Christmas Proclamation, which places the birth of Jesus among the great events of history. In a child born \"unbeknownst to all\" in Bethlehem, he said, God answered \"the longing for joy, light, freedom, peace and life of men and women in every age and place\".\n\nWith God's help, the Pope said, \"we can take up once again the tangled threads of our present circumstances, untangle them into strands of hope\". He added that \"the way of life is found in charity, humility and self-giving\", and invited the faithful to imitate the shepherds of Bethlehem.\n\nBefore the Mass he went out to greet the thousands gathered in the Square. He ended with a prayer that \"this peace of Christmas\" may \"grow and spread throughout the world today\"."
+   },
+   "relevance": 0.92,
+   "reason": "The Pope's homily on Christmas night",
+   "tags": [
+    "pope-leo",
+    "christmas",
+    "vatican"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-christmas-truce-violations",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Ukraine",
+   "title": "Moscow and Kyiv Trade Blame, but Christmas Truce Largely Holds",
+   "body": {
+    "short": "Russia and Ukraine accused each other of violating their Christmas ceasefire on Thursday, but officials on both sides said it was largely holding. Neither side reported long-range strikes.",
+    "medium": "Russia and Ukraine accused each other of violating their Christmas ceasefire on Thursday, but officials on both sides said it was largely holding. Moscow claimed 346 Ukrainian violations; President Zelensky said Russian drones, artillery and gunfire had killed and wounded people near the front. The claims could not be verified.\n\nZelensky said Russia had launched no missiles, long-range drones or glide bombs, and proposed an unbroken truce through the holidays. The Kremlin said nothing had been decided beyond the three agreed pauses.",
+    "long": "Russia and Ukraine accused each other of violating their US-brokered Christmas ceasefire on Thursday, but officials on both sides said it was largely holding.\n\nRussia's Defence Ministry claimed 346 Ukrainian violations. President Zelensky said Russian drones, artillery and gunfire had killed and wounded people, almost all near the front line. The claims could not be independently verified. President Putin said any violations were minor and that both sides were observing the truce.\n\nZelensky said Russia had launched no missiles, long-range drones or glide bombs since the pause began on Wednesday night. He proposed an unbroken truce through all three planned holiday pauses. The Kremlin said no decisions had been made beyond those three.\n\nThe leaders of France, Germany, Italy, Poland and the UK, with the heads of the EU institutions, called for a full ceasefire from December 24 to January 8. A Ukrainian lawmaker said the US had begun monitoring the truce; the Kremlin said it was not aware of any such mechanism."
+   },
+   "relevance": 0.9,
+   "reason": "First test of the holiday truces",
+   "tags": [
+    "ukraine",
+    "russia",
+    "ceasefire"
+   ],
+   "sources": [
+    {
+     "name": "CBS News (AP)",
+     "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
+    }
+   ]
+  },
+  {
+   "id": "pakistan-khyber-funeral-bombing",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Pakistan",
+   "title": "Suicide Bomber Kills at Least 27 at Funeral in Northwest Pakistan",
+   "body": {
+    "short": "A suicide bomber killed at least 27 people and wounded dozens during funeral prayers in Pakistan's Khyber district on Thursday. Police blamed armed groups including the Pakistan Taliban, which denied responsibility.",
+    "medium": "A suicide bomber killed at least 27 people and wounded dozens during funeral prayers on Thursday in Qambar Khel, a village in Pakistan's Khyber district, near Afghanistan. Hundreds of residents were taking part.\n\nPolice said the attack bore the hallmarks of the Pakistan Taliban (TTP). The group denied responsibility and condemned it. The bombing came as Pakistan and Afghanistan traded claims of cross-border attacks.",
+    "long": "A suicide bomber killed at least 27 people and wounded dozens during funeral prayers on Thursday in Qambar Khel, a village in Pakistan's Khyber district, near the Afghan border. Hundreds of residents were taking part. The injured were taken to hospitals in Peshawar.\n\nPolice told Al Jazeera the attack bore the hallmarks of the Pakistan Taliban (TTP) and that they had \"credible evidence or information\" against the group. The TTP denied responsibility and condemned the attack.\n\nPresident Asif Ali Zardari called the targeting of a funeral an \"extremely cowardly and inhumane act\".\n\nThe bombing came amid tension with Afghanistan. Pakistan said its air raids there killed 19 TTP fighters on Wednesday; Kabul said they killed 13 civilians and that it had struck back in North Waziristan, which Islamabad denied."
+   },
+   "relevance": 0.85,
+   "reason": "Deadly attack amid Pakistan-Afghanistan tension",
+   "tags": [
+    "pakistan",
+    "afghanistan",
+    "terrorism"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+    }
+   ]
+  },
+  {
+   "id": "trump-to-sign-china-chip-bill",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "US–China",
+   "title": "Trump Says He Will Sign Chip Export Bill; China Warns of Countermeasures",
+   "body": {
+    "short": "President Trump said he would sign a bill curbing exports of advanced AI chips to China. Beijing's embassy in Washington warned of \"resolute countermeasures\", a day after the two countries extended their trade truce.",
+    "medium": "President Trump told NBC News on Thursday that he would sign a bill curbing exports of advanced AI chips to China, though he said it \"can cause lots of problems\". China's embassy in Washington urged the US to halt the law or face \"resolute countermeasures\".\n\nThe bill keeps a ban on Nvidia's Blackwell and similar chips for at least 18 months. The dispute comes just after the two countries extended their trade truce to July 10.",
+    "long": "President Trump told NBC News on Thursday that he would sign a bill curbing exports of advanced AI chips to China. \"I'm not going to do a veto,\" he said, though he added that the bill \"can cause lots of problems\".\n\nChina's embassy in Washington urged the US to halt the legislation. \"Otherwise, China will respond with resolute countermeasures,\" it told Reuters. The Foreign Ministry said the bill \"seriously undermines bilateral relations\".\n\nThe bill keeps a ban on exports of Nvidia's Blackwell chips and similar processors to China for at least 18 months, and requires safeguards to track where exported chips end up. The Senate passed it by unanimous consent and the House by 331 to 0.\n\nThe dispute comes just after the two countries extended their trade truce to July 10. China's yuan weakened against the dollar on Friday, Reuters reported."
+   },
+   "relevance": 0.82,
+   "reason": "Puts pressure on a trade truce just extended",
+   "tags": [
+    "china",
+    "united-states",
+    "trade"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    }
+   ]
+  },
+  {
+   "id": "brent-steady-christmas-eve-tankers-oman",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Brent Settles at $90.80 as Tanker Is Hit Off Oman",
+   "body": {
+    "short": "Brent crude settled 15 cents higher at $90.80 a barrel in Thursday's Christmas Eve trading, steadying after a fall of more than 3% on Wednesday. A tanker was hit off Oman.",
+    "medium": "Brent crude settled 15 cents higher at $90.80 a barrel on Thursday, steadying after a fall of more than 3% on Wednesday, when President Trump said he had no immediate plan for new action against Iran. US crude slipped 36 cents to $80.93.\n\nThe UK's maritime agency said a projectile hit a tanker north of Sohar, Oman, with several casualties reported. Trading is closed today.",
+    "long": "Brent crude settled 15 cents higher at $90.80 a barrel on Thursday, steadying after a fall of more than 3% on Wednesday, when President Trump said he had no immediate plan for new military action against Iran. US crude slipped 36 cents to $80.93.\n\nThe UK's maritime agency, UKMTO, said a projectile hit a tanker 22 nautical miles north of Sohar, Oman, with several casualties reported by local authorities. A tug attached to another tanker was also hit off Shinas.\n\nUS crude stocks rose by 828,000 barrels in the week to December 18, against the fall of 764,000 that analysts polled by Reuters had expected.\n\nBrent gained 0.9% over the short week and is heading for a rise of about 48% in 2026. Trading is closed today for Christmas."
+   },
+   "relevance": 0.78,
+   "reason": "Tanker attacks keep a floor under oil prices",
+   "tags": [
+    "oil",
+    "oman",
+    "hormuz"
+   ],
+   "sources": [
+    {
+     "name": "The Nation (Thailand)",
+     "url": "https://www.nationthailand.com/news/world/40075037"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html"
+    }
+   ]
+  },
+  {
+   "id": "trinidad-downgrades-cuba-ties",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Cuba",
+   "title": "Trinidad Downgrades Ties With Cuba as US Pressure Mounts",
+   "body": {
+    "short": "Trinidad and Tobago downgraded diplomatic relations with Cuba, which called the move \"total submission\" to US policy. Cuba's UN ambassador said his country was ready to face any US military operation.",
+    "medium": "Trinidad and Tobago downgraded diplomatic relations with Cuba \"effective immediately\", keeping consular ties. Havana called the move \"total submission\" to US policy.\n\nCuba's UN ambassador, Ernesto Soberón Guzmán, told CBS News that his country was ready for a possible US military operation but wanted dialogue on an equal footing. President Trump called Cuba a \"failed nation\" and, asked about regime change, said: \"We'll see what happens.\"",
+    "long": "Trinidad and Tobago downgraded diplomatic relations with Cuba \"effective immediately\", saying consular ties would continue. Cuba's Foreign Ministry called the move \"total submission\" to US policy.\n\nThe US Southern Command has announced military drills in the Caribbean, including near Cuba. Cuba's UN ambassador, Ernesto Soberón Guzmán, told CBS News on Thursday that his country was ready to face a US military operation, which he said would violate international law. He doubted there would be US troops on the island in 2027 and said Cuba's emphasis was on dialogue on an equal footing.\n\nPresident Trump called Cuba a \"failed nation\" and said Secretary of State Marco Rubio had been speaking to Havana \"a lot\". Asked whether regime change was a goal, he said: \"We'll see what happens with Cuba.\"\n\nUnder US sanctions, Cubans face blackouts and shortages of fuel, food and medicine."
+   },
+   "relevance": 0.74,
+   "reason": "A Caribbean neighbour sides with Washington",
+   "tags": [
+    "cuba",
+    "united-states",
+    "caribbean"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"
+    }
+   ]
+  },
+  {
+   "id": "opus-dei-consecration-holy-family",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Opus Dei",
+   "title": "The Consecration Opus Dei Renews on the Feast of the Holy Family",
+   "body": {
+    "short": "The Opus Dei website published the full text and history of the consecration to the Holy Family, which St. Josemaría first made on May 14, 1951, and which centres renew every year on the feast.",
+    "medium": "The Opus Dei website published the full text and history of the consecration to the Holy Family. St. Josemaría first made it on May 14, 1951, in an unfinished oratory at Villa Tevere, after parents of five Italian members complained to the Pope about their children's decision to join.\n\nCentres renew it every year on the feast of the Holy Family. It asks that the families of members share in the \"joy and peace\" of the Work.",
+    "long": "The Opus Dei website published the full text and history of the consecration to the Holy Family, which centres of the Work renew every year on the feast.\n\nSt. Josemaría first made it on May 14, 1951, at Villa Tevere, in an oratory still \"without walls, among scraps of lumber and nails\". He had learned that the parents of five Italian members had signed a complaint to the Pope about their children's decision to join.\n\nHe wrote that he wished to place the families under the patronage of Jesus, Mary and Joseph, so that they might share in the \"gaudium cum pace\", the joy with peace, of the Work. One signatory had already withdrawn; the others soon stopped opposing their children, the article says.\n\nSt. Josemaría used to say that members owed their parents \"ninety percent of their vocation\"."
+   },
+   "relevance": 0.7,
+   "reason": "Renewed each year on the feast of the Holy Family",
+   "tags": [
+    "opus-dei",
+    "holy-family",
+    "st-josemaria"
+   ],
+   "sources": [
+    {
+     "name": "Opus Dei",
+     "url": "https://opusdei.org/en/article/consecration-holy-family-opus-dei/"
+    }
+   ]
+  }
+ ]
+}

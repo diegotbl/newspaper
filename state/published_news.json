@@ -1828,5 +1828,117 @@
       "art"
     ],
     "url": "https://opusdei.org/en/article/pray-with-art-advent-caravaggio-penitent-magdalene/"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "kinshasa-floods-115-dead",
+    "key": "https-www-aljazeera-com-news-2026-12-25-floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+    "title": "Floods Kill at Least 115 in Kinshasa After Days of Rain",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "congo",
+      "floods",
+      "disaster"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "pope-leo-christmas-night-mass",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-christs-birth-answers-longing-of-every-age-christmas-mass-html",
+    "title": "Pope at Christmas Mass: \"We Are No Longer Alone\"",
+    "code": "6",
+    "topic": "church",
+    "tags": [
+      "pope-leo",
+      "christmas",
+      "vatican"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "ukraine-christmas-truce-violations",
+    "key": "https-www-cbsnews-com-news-us-brokered-holiday-truce-begins-ukraine-and-russia",
+    "title": "Moscow and Kyiv Trade Blame, but Christmas Truce Largely Holds",
+    "code": "7",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "russia",
+      "ceasefire"
+    ],
+    "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "pakistan-khyber-funeral-bombing",
+    "key": "https-www-aljazeera-com-news-2026-12-24-bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+    "title": "Suicide Bomber Kills at Least 27 at Funeral in Northwest Pakistan",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "pakistan",
+      "afghanistan",
+      "terrorism"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "trump-to-sign-china-chip-bill",
+    "key": "https-www-pbs-org-newshour-politics-trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+    "title": "Trump Says He Will Sign Chip Export Bill; China Warns of Countermeasures",
+    "code": "4",
+    "topic": "geopolitics",
+    "tags": [
+      "china",
+      "united-states",
+      "trade"
+    ],
+    "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "brent-steady-christmas-eve-tankers-oman",
+    "key": "https-www-nationthailand-com-news-world-40075037",
+    "title": "Brent Settles at $90.80 as Tanker Is Hit Off Oman",
+    "code": "8",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "oman",
+      "hormuz"
+    ],
+    "url": "https://www.nationthailand.com/news/world/40075037"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "trinidad-downgrades-cuba-ties",
+    "key": "https-www-cbsnews-com-news-cuba-ready-to-face-any-military-threat-from-us-ambasador-says",
+    "title": "Trinidad Downgrades Ties With Cuba as US Pressure Mounts",
+    "code": "3",
+    "topic": "geopolitics",
+    "tags": [
+      "cuba",
+      "united-states",
+      "caribbean"
+    ],
+    "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "opus-dei-consecration-holy-family",
+    "key": "https-opusdei-org-en-article-consecration-holy-family-opus-dei",
+    "title": "The Consecration Opus Dei Renews on the Feast of the Holy Family",
+    "code": "5",
+    "topic": "church",
+    "tags": [
+      "opus-dei",
+      "holy-family",
+      "st-josemaria"
+    ],
+    "url": "https://opusdei.org/en/article/consecration-holy-family-opus-dei/"
   }
 ]

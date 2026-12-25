@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-25",
+  "number": 20,
+  "built_at": "2026-12-25T06:48:53.413191+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-25/nuntius-aurorae-2026-12-25.pdf",
+  "sha256": "a48fb3fedc76e6a2f976519eeb9c84aca758016c2528ce261add6061700cf491",
+  "stories": [
+    {
+      "id": "kinshasa-floods-115-dead",
+      "key": "https-www-aljazeera-com-news-2026-12-25-floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+      "title": "Floods Kill at Least 115 in Kinshasa After Days of Rain",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "congo",
+        "floods",
+        "disaster"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+    },
+    {
+      "id": "pope-leo-christmas-night-mass",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-christs-birth-answers-longing-of-every-age-christmas-mass-html",
+      "title": "Pope at Christmas Mass: \"We Are No Longer Alone\"",
+      "code": "6",
+      "topic": "church",
+      "tags": [
+        "pope-leo",
+        "christmas",
+        "vatican"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html"
+    },
+    {
+      "id": "ukraine-christmas-truce-violations",
+      "key": "https-www-cbsnews-com-news-us-brokered-holiday-truce-begins-ukraine-and-russia",
+      "title": "Moscow and Kyiv Trade Blame, but Christmas Truce Largely Holds",
+      "code": "7",
+      "topic": "geopolitics",
+      "tags": [
+        "ukraine",
+        "russia",
+        "ceasefire"
+      ],
+      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+      "id": "pakistan-khyber-funeral-bombing",
+      "key": "https-www-aljazeera-com-news-2026-12-24-bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+      "title": "Suicide Bomber Kills at Least 27 at Funeral in Northwest Pakistan",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "pakistan",
+        "afghanistan",
+        "terrorism"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+    },
+    {
+      "id": "trump-to-sign-china-chip-bill",
+      "key": "https-www-pbs-org-newshour-politics-trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+      "title": "Trump Says He Will Sign Chip Export Bill; China Warns of Countermeasures",
+      "code": "4",
+      "topic": "geopolitics",
+      "tags": [
+        "china",
+        "united-states",
+        "trade"
+      ],
+      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+    },
+    {
+      "id": "brent-steady-christmas-eve-tankers-oman",
+      "key": "https-www-nationthailand-com-news-world-40075037",
+      "title": "Brent Settles at $90.80 as Tanker Is Hit Off Oman",
+      "code": "8",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "oman",
+        "hormuz"
+      ],
+      "url": "https://www.nationthailand.com/news/world/40075037"
+    },
+    {
+      "id": "trinidad-downgrades-cuba-ties",
+      "key": "https-www-cbsnews-com-news-cuba-ready-to-face-any-military-threat-from-us-ambasador-says",
+      "title": "Trinidad Downgrades Ties With Cuba as US Pressure Mounts",
+      "code": "3",
+      "topic": "geopolitics",
+      "tags": [
+        "cuba",
+        "united-states",
+        "caribbean"
+      ],
+      "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/"
+    },
+    {
+      "id": "opus-dei-consecration-holy-family",
+      "key": "https-opusdei-org-en-article-consecration-holy-family-opus-dei",
+      "title": "The Consecration Opus Dei Renews on the Feast of the Holy Family",
+      "code": "5",
+      "topic": "church",
+      "tags": [
+        "opus-dei",
+        "holy-family",
+        "st-josemaria"
+      ],
+      "url": "https://opusdei.org/en/article/consecration-holy-family-opus-dei/"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 14,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Kinshasa floods lead: the highest toll of the day. The Pope's Christmas night Mass and the truce follow.",
+    "Ukraine is a development of yesterday's lead: first accusations, truce largely holding.",
+    "US chip bill and Cuba are developments of earlier stories (truce extension; Cuban defences).",
+    "The Opus Dei feed's newest item repeats the Dec 23 audience already printed; the paper uses the Holy Family consecration.",
+    "US storms, Bethlehem, Myanmar truce, Belgium and the Dutch Meta ban left out for space.",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 20 — Friday, Dec 25, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "kinshasa-floods-115-dead",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pakistan-khyber-funeral-bombing",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "trinidad-downgrades-cuba-ties",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "trump-to-sign-china-chip-bill",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "opus-dei-consecration-holy-family",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "pope-leo-christmas-night-mass",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "ukraine-christmas-truce-violations",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "brent-steady-christmas-eve-tankers-oman",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-14",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 6.42263144750418,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

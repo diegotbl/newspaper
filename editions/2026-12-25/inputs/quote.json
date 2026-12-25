@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-25T06:46:49.964819Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-14",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Não percas as tuas energias e o teu tempo, que são de Deus, jogando pedras aos cachorros que te ladrem no caminho. Despreza-os."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 14,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

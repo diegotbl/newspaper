@@ -1,0 +1,96 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-25T06:48:52.389759Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "3 out of the routine today, starting 08:10 with Feira + ☕."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "08:10",
+            "end": "09:15",
+            "title": "Feira + ☕",
+            "note": "Perecíveis (frutas, legumes, verduras); tapioca na feira; volta de Uber.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "09:15",
+            "end": "09:30",
+            "title": "Guardar feira",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:30",
+            "end": "18:00",
+            "title": "Academia",
+            "note": "Treino + banho.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "16:15",
+            "end": "16:45",
+            "title": "Cfi",
+            "note": null,
+            "prep": "Prepare the agenda for the confidência",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [],
+        "holidays": [
+          "Natal"
+        ],
+        "tomorrow_all_day": [
+          "Admissão: Otávio Peres"
+        ],
+        "hidden_routine": 13,
+        "summary": null,
+        "plan": {
+          "headline": "Christmas Day, with the market and the gym",
+          "steps": [
+            {
+              "time": "08:10",
+              "text": "Street market after Mass; tapioca there, Uber home"
+            },
+            {
+              "time": "09:15",
+              "text": "Put the groceries away"
+            },
+            {
+              "time": "16:30",
+              "text": "Gym: workout and shower"
+            }
+          ]
+        },
+        "observances": [
+          "The Nativity of the Lord"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "The Nativity of the Lord (solemnity)",
+    "liturgical_notes": [
+      "The Nativity of the Lord"
+    ]
+  }
+}

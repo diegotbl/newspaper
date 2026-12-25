@@ -279,5 +279,20 @@
       "news",
       "quote"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "number": 20,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "email",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]
