@@ -1,0 +1,46 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-26T06:49:16.315577Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "2 e-mails waiting for you, first from Domus."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Domus",
+            "subject": "Domus - Inscrito e não pago: 26/DEC - Curso anual (ca-agd) ca 2 agd - São Paulo - Sítio…",
+            "action": "Pay the R$ 7,400 annual course fee; it starts today, the last day to cancel it yourself",
+            "due": null,
+            "priority": "high",
+            "received": "Fri 18:29"
+          },
+          {
+            "from": "EDP",
+            "subject": "EDP - FATURAS",
+            "action": "Pay the December electricity bill, R$ 68.54",
+            "due": "Fri, Jan 8",
+            "priority": "normal",
+            "received": "Fri 08:34"
+          }
+        ],
+        "others": 14
+      },
+      "relevance": 0.9,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

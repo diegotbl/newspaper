@@ -1,0 +1,20 @@
+{
+ "window": "last 24 hours",
+ "checked": 16,
+ "items": [
+  {
+   "from": "Domus",
+   "subject": "Domus - Inscrito e não pago: 26/DEC - Curso anual (ca-agd) ca 2 agd - São Paulo - Sítio de Ibiúna (1515)",
+   "action": "Pay the R$ 7,400 annual course fee; it starts today, the last day to cancel it yourself",
+   "priority": "high",
+   "received": "2026-12-25T18:29:03-03:00"
+  },
+  {
+   "from": "EDP",
+   "subject": "EDP - FATURAS",
+   "action": "Pay the December electricity bill, R$ 68.54",
+   "due": "Fri, Jan 8",
+   "received": "2026-12-25T08:34:05-03:00"
+  }
+ ]
+}

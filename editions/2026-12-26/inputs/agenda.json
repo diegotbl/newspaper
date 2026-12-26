@@ -1,0 +1,107 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-26T06:49:16.443440Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "5 out of the routine today, starting 13:30 with Casa -> centro."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "13:30",
+            "end": "14:00",
+            "title": "Casa -> centro",
+            "note": "Terço no trajeto.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:15",
+            "end": "16:45",
+            "title": "Cfi",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:00",
+            "end": "17:30",
+            "title": "Tertúlia",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:30",
+            "end": "18:00",
+            "title": "Meditação",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:00",
+            "end": "18:15",
+            "title": "Bênção",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [
+          "Admissão: Otávio Peres"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Eduardo Costa"
+        ],
+        "hidden_routine": 9,
+        "summary": null,
+        "plan": {
+          "headline": "Afternoon at the centre, with your cfi",
+          "steps": [
+            {
+              "time": "13:30",
+              "text": "Leave for the centre"
+            },
+            {
+              "time": "16:15",
+              "text": "Cfi; have the agenda ready"
+            },
+            {
+              "time": "17:00",
+              "text": "Tertúlia, then meditation and Benediction until 18:15"
+            },
+            {
+              "time": "19:00",
+              "text": "Home: walk Hiro and dinner, unless dining at the centre"
+            }
+          ]
+        },
+        "observances": [
+          "Christmas Time"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Saint Stephen (feast)",
+    "liturgical_notes": [
+      "Christmas Time"
+    ]
+  }
+}

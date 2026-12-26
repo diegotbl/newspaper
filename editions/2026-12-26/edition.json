@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-26",
+  "number": 21,
+  "built_at": "2026-12-26T06:49:16.941362+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-26/nuntius-aurorae-2026-12-26.pdf",
+  "sha256": "f08c4f011bdd9edee6a8adc9c05610a66473e08ab76272f871a2a510548b72d7",
+  "stories": [
+    {
+      "id": "kyiv-strikes-after-christmas-truce",
+      "key": "https-www-cbsnews-com-news-russia-ukraine-christmas-ceasefire-ends-attacks",
+      "title": "Russian Missiles Hit Kyiv an Hour After Christmas Truce Ends",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "ukraine",
+        "russia",
+        "kyiv"
+      ],
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+    },
+    {
+      "id": "porto-belo-care-home-fire",
+      "key": "https-sampi-net-br-nacional-noticias-3027651-brasil-e-mundo-2026-12-incendio-em-lar-de-idosos-deixa-14-mortos-na-noite-de-natal",
+      "title": "Christmas Night Fire Kills 14 at Care Home in Santa Catarina",
+      "code": "5",
+      "topic": "world",
+      "tags": [
+        "brazil",
+        "santa catarina",
+        "fire"
+      ],
+      "url": "https://sampi.net.br/nacional/noticias/3027651/brasil-e-mundo/2026/12/incendio-em-lar-de-idosos-deixa-14-mortos-na-noite-de-natal"
+    },
+    {
+      "id": "pope-urbi-et-orbi-christmas-2026",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-urbi-et-orbi-wake-up-christmas-humanity-peace-html",
+      "title": "Pope's Urbi et Orbi: \"Let Us Wake Up\" to What It Means to Be Human",
+      "code": "6",
+      "topic": "church",
+      "tags": [
+        "pope leo",
+        "vatican",
+        "christmas"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+    },
+    {
+      "id": "finland-downed-russian-cruise-missile",
+      "key": "https-www-pbs-org-newshour-world-finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+      "title": "Finland Says Object It Shot Down Was \"Highly Likely\" a Russian Missile",
+      "code": "2",
+      "topic": "geopolitics",
+      "tags": [
+        "finland",
+        "russia",
+        "nato"
+      ],
+      "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
+    },
+    {
+      "id": "ecuador-esmeraldas-floods-landslides",
+      "key": "https-www-aljazeera-com-news-2026-12-26-17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+      "title": "Floods and Landslides Kill 17 in Northern Ecuador",
+      "code": "3",
+      "topic": "world",
+      "tags": [
+        "ecuador",
+        "el nino",
+        "floods"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
+    },
+    {
+      "id": "calabar-christmas-charity-stampede",
+      "key": "https-www-cbsnews-com-news-nigeria-stampede-christmas-charity-event-calabar",
+      "title": "Stampede at Christmas Food Handout Kills 19 in Nigeria",
+      "code": "7",
+      "topic": "world",
+      "tags": [
+        "nigeria",
+        "africa",
+        "poverty"
+      ],
+      "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
+    },
+    {
+      "id": "japan-record-defense-budget-2027",
+      "key": "https-www-pbs-org-newshour-world-japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+      "title": "Japan Approves Record Defense Budget, Up Nearly 50%",
+      "code": "4",
+      "topic": "geopolitics",
+      "tags": [
+        "japan",
+        "china",
+        "defense"
+      ],
+      "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 15,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Kyiv leads: the truce that dominated the week ended with new strikes on the capital.",
+    "The Porto Belo fire is the main Brazilian story; survivor counts differ between outlets and the text says so.",
+    "Ecuador is a new disaster in another province, not the one printed on Dec 20.",
+    "Both items in the Opus Dei feed were already covered (Dec 23 audience, Caravaggio), so none is printed.",
+    "Oil markets were closed on Christmas Day; copper traded in Shanghai is the markets story. China on the US chip law left out: too close to yesterday's story.",
+    "layout: dropped 'Copper Gains in Shanghai as Chilean Mine Halt Is Extended' (the news fits on the front page only)",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 21 — Saturday, Dec 26, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "kyiv-strikes-after-christmas-truce",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "finland-downed-russian-cruise-missile",
+                      "size": "long",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "ecuador-esmeraldas-floods-landslides",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "japan-record-defense-budget-2027",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "porto-belo-care-home-fire",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "pope-urbi-et-orbi-christmas-2026",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "calabar-christmas-charity-stampede",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-15",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 5.071287024694252,
+    "off_front": [
+      "Copper Gains in Shanghai as Chilean Mine Halt Is Extended"
+    ],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

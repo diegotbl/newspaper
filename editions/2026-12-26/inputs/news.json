@@ -1,0 +1,228 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-26T06:49:16.206281+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "kyiv-strikes-after-christmas-truce",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Ukraine",
+   "title": "Russian Missiles Hit Kyiv an Hour After Christmas Truce Ends",
+   "body": {
+    "short": "Russia attacked Kyiv with ballistic missiles about an hour after a 48-hour Christmas truce expired. At least 11 people were injured and water supply was disrupted in much of the city, officials said.",
+    "medium": "Russia attacked Kyiv with ballistic missiles shortly after midnight on Saturday, about an hour after a 48-hour Christmas truce brokered by the United States expired. At least 11 people were injured, the city's military administration said.\n\nMayor Vitali Klitschko said an infrastructure site was hit, disrupting water supply on the left bank and in parts of the right bank. The Kremlin had rejected Ukrainian and European calls to extend the truce. Two more ceasefires are scheduled, for New Year and for Orthodox Christmas.",
+    "long": "Russia attacked Kyiv with ballistic missiles shortly after midnight on Saturday, about an hour after a 48-hour Christmas truce brokered by the United States expired. At least 11 people were injured, the city's military administration said, and a five-storey apartment building in the Desnianskyi district was damaged.\n\nMayor Vitali Klitschko said an infrastructure site was hit, disrupting water supply on the left bank and in parts of the right bank. A second round of explosions was heard at 2:15 a.m. President Volodymyr Zelensky said the strikes targeted energy, water and transport infrastructure.\n\nRussia had rejected Ukrainian and European calls to extend the truce. The Kremlin said on Friday that President Vladimir Putin had received no \"concrete proposals\" to prolong it.\n\nThe pause brought a marked drop in large-scale attacks, though each side accused the other of violations. Ukraine said Russian strikes killed two people in the Donetsk region during the truce; Russia alleged more than 3,000 Ukrainian breaches. Two more ceasefires are scheduled, for New Year and for Orthodox Christmas in January."
+   },
+   "relevance": 0.95,
+   "reason": "the truce that led recent editions ended and large strikes resumed",
+   "tags": [
+    "ukraine",
+    "russia",
+    "kyiv"
+   ],
+   "sources": [
+    {
+     "name": "CBS News (AFP)",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+    },
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    }
+   ],
+   "deck": "At least 11 people were injured and water was cut to much of the capital; Moscow had refused to extend the pause"
+  },
+  {
+   "id": "porto-belo-care-home-fire",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Brazil",
+   "title": "Christmas Night Fire Kills 14 at Care Home in Santa Catarina",
+   "body": {
+    "short": "A fire at a home for the elderly in Porto Belo, on the coast of Santa Catarina, killed at least 14 people on Christmas night. The cause is under investigation.",
+    "medium": "A fire at a home for the elderly in Porto Belo, on the northern coast of Santa Catarina, killed at least 14 people on Christmas night. Firefighters were called to the Casa de Repouso Lírio do Campo at 7:24 p.m.\n\nSome residents were bedridden or had limited mobility. Reports differ on whether seven or eight people were rescued alive. The cause is under investigation. The city government said the home's permits were up to date, and Governor Jorginho Mello declared official mourning.",
+    "long": "A fire at a home for the elderly in Porto Belo, on the northern coast of Santa Catarina, killed at least 14 people on Christmas night. Firefighters were called to the Casa de Repouso Lírio do Campo, in the Perequê neighbourhood, at 7:24 p.m.\n\nSome residents were bedridden or had limited mobility; others had left to spend Christmas with their families. Reports differ on whether seven or eight people were rescued alive and taken for medical care.\n\nThe cause is under investigation. One preliminary hypothesis, still to be confirmed by forensic examination, is that the fire began on the roof. Crews from Porto Belo, Itapema, Tijucas and Balneário Camboriú took part in the response.\n\nThe city government said the home's operating permits and licences were up to date. Governor Jorginho Mello declared official state mourning. The victims' names had not been released."
+   },
+   "relevance": 0.88,
+   "reason": "the deadliest news in Brazil on Christmas Day",
+   "tags": [
+    "brazil",
+    "santa catarina",
+    "fire"
+   ],
+   "sources": [
+    {
+     "name": "Sampi",
+     "url": "https://sampi.net.br/nacional/noticias/3027651/brasil-e-mundo/2026/12/incendio-em-lar-de-idosos-deixa-14-mortos-na-noite-de-natal"
+    },
+    {
+     "name": "Jornal de Brasília",
+     "url": "https://jornaldebrasilia.com.br/noticias/brasil/incendio-em-casa-de-repouso-deixa-ao-menos-14-mortos-em-santa-catarina/"
+    }
+   ]
+  },
+  {
+   "id": "pope-urbi-et-orbi-christmas-2026",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope's Urbi et Orbi: \"Let Us Wake Up\" to What It Means to Be Human",
+   "body": {
+    "short": "In his Christmas blessing, Pope Leo XIV called for \"a renewed awakening of conscience\" and spoke of children suffering in Ukraine, Gaza and Sudan.",
+    "medium": "Pope Leo XIV used his Christmas \"Urbi et Orbi\" message to call for \"a renewed awakening of conscience\". \"God became man for us,\" he said from the balcony of St. Peter's Basilica. \"Let us wake up, let us rise, and let us recover our awareness of what it means to be human.\"\n\nHe spoke of the darkness endured by children in Ukraine, Gaza and Sudan, and of \"grave violations of international humanitarian law\" in conflicts around the world.",
+    "long": "Pope Leo XIV used his Christmas \"Urbi et Orbi\" message to call for \"a renewed awakening of conscience\". \"God became man for us,\" he said from the balcony of St. Peter's Basilica. \"Let us wake up, let us rise, and let us recover our awareness of what it means to be human and to act with humanity!\"\n\nHe spoke of the darkness and cold endured by children in Ukraine and Gaza, and of hunger among the children of Sudan. He also condemned \"grave violations of international humanitarian law\" in conflicts around the world.\n\nThe Pope recalled orphans, abandoned children and those \"who have been denied the right to be born\", as well as the lonely and the homeless. Only God's love, he said, \"can awaken us from the slumber of reason and responsibility that lies at the root of so many tragedies\".\n\nHe closed by thanking those who work for peace and \"those who believe in the power of law and not in the law of power\"."
+   },
+   "relevance": 0.8,
+   "reason": "the Pope's main Christmas Day message",
+   "tags": [
+    "pope leo",
+    "vatican",
+    "christmas"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law"
+    }
+   ]
+  },
+  {
+   "id": "finland-downed-russian-cruise-missile",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Finland",
+   "title": "Finland Says Object It Shot Down Was \"Highly Likely\" a Russian Missile",
+   "body": {
+    "short": "President Alexander Stubb said the object shot down over Finland on Wednesday was \"highly likely\" a Russian cruise missile carrying explosives, but probably not a deliberate attack.",
+    "medium": "The object that Finnish fighter jets shot down on Wednesday was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives, President Alexander Stubb said on Friday. He said there was \"no reason to believe\" it was a deliberate act against Finland, \"at least not so far\".\n\nFinland summoned the Russian ambassador to demand an explanation. Russian officials made no immediate comment. NATO's secretary-general, Mark Rutte, called it \"yet another dangerous incident\" resulting from the war in Ukraine.",
+    "long": "The object that Finnish fighter jets shot down on Wednesday was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives, President Alexander Stubb said on Friday. He said there was \"no reason to believe\" it was a deliberate act against Finland, \"at least not so far\". The investigation continues.\n\nOfficials tracked the object as it crossed the eastern border, and jets brought it down over central Finland, where the risk to civilians was minimal, the air force said. It was believed to be the first time since World War II that Finland had fired on a hostile target within its borders.\n\nFinland summoned the Russian ambassador to demand an explanation. Russian officials made no immediate comment.\n\nNATO's secretary-general, Mark Rutte, called it \"yet another dangerous incident\" resulting from the war in Ukraine. Finland, which shares a 1,340-kilometre border with Russia, joined the alliance in 2023."
+   },
+   "relevance": 0.76,
+   "reason": "a NATO member shot down a probable Russian missile",
+   "tags": [
+    "finland",
+    "russia",
+    "nato"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
+    }
+   ]
+  },
+  {
+   "id": "ecuador-esmeraldas-floods-landslides",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Ecuador",
+   "title": "Floods and Landslides Kill 17 in Northern Ecuador",
+   "body": {
+    "short": "At least 17 people died in Ecuador's coastal province of Esmeraldas after heavy rain that began on Thursday caused floods and landslides. Troops were deployed to help.",
+    "medium": "At least 17 people died after heavy rain caused floods and landslides in Ecuador's northern coastal province of Esmeraldas, Infrastructure Minister Roberto Luque said on Friday. The deaths occurred in the cantons of Esmeraldas and Atacames.\n\nRoads were blocked and the defence ministry sent troops. Last week 19 people were killed by flash floods in two western towns. This year's El Niño is the strongest since modern records began in 1950, according to the World Meteorological Organization.",
+    "long": "At least 17 people died after heavy rain caused floods and landslides in Ecuador's northern coastal province of Esmeraldas, Infrastructure Minister Roberto Luque said on Friday. The deaths occurred in the cantons of Esmeraldas and Atacames.\n\nFallen trees and collapsed culverts blocked several roads. The defence ministry said it had sent troops to the region. Raul Ulloa, mayor-elect of Esmeraldas canton, appealed to the central government, saying the scale of the disaster \"exceeds local capacities\".\n\nLast week 19 people were killed by flash floods in the western towns of San Vicente and Manta. President Daniel Noboa declared a 90-day state of emergency earlier this month to deal with the effects of El Niño, which the World Meteorological Organization says is the strongest since modern records began in 1950."
+   },
+   "relevance": 0.66,
+   "reason": "a new, deadlier flood in a different province from the one printed on Dec 20",
+   "tags": [
+    "ecuador",
+    "el nino",
+    "floods"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
+    }
+   ]
+  },
+  {
+   "id": "calabar-christmas-charity-stampede",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Nigeria",
+   "title": "Stampede at Christmas Food Handout Kills 19 in Nigeria",
+   "body": {
+    "short": "At least 19 people were killed and 12 injured on Friday when crowds gathered to collect food at a Christmas charity event in Calabar, Nigerian police said.",
+    "medium": "At least 19 people were killed and 12 injured on Friday in a stampede in Calabar, southern Nigeria, as crowds gathered to collect food at a Christmas charity event organized by a senator, police said. The cause was not clear.\n\nAmnesty International Nigeria called it a \"chilling reminder\" that the economic crisis has worsened food insecurity among the poor. President Bola Tinubu, who is seeking re-election in January, expressed his condolences.",
+    "long": "At least 19 people were killed and 12 injured on Friday in a stampede in Calabar, southern Nigeria, as crowds gathered to collect food at a Christmas charity event organized by a senator, police said. The cause was not clear.\n\nThe event took place at the premises of the City Boy Movement, a youth group seeking the re-election of President Bola Tinubu in January. The group said it did not organize it.\n\nAmnesty International Nigeria called it a \"chilling reminder\" that the economic crisis has worsened food insecurity among the poor. Tinubu expressed his condolences.\n\nTen people died in a similar stampede at a church's Christmas handout in the capital in 2024."
+   },
+   "relevance": 0.62,
+   "reason": "a mass-casualty event on Christmas Day",
+   "tags": [
+    "nigeria",
+    "africa",
+    "poverty"
+   ],
+   "sources": [
+    {
+     "name": "CBS News (AP)",
+     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
+    }
+   ]
+  },
+  {
+   "id": "shanghai-copper-los-bronces-halt",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Copper",
+   "title": "Copper Gains in Shanghai as Chilean Mine Halt Is Extended",
+   "body": {
+    "short": "Shanghai copper traded 0.94% higher at 92,200 yuan a ton on Friday, up 1.5% for the week, after Anglo American extended the suspension of its Los Bronces mine in Chile.",
+    "medium": "The most-traded copper contract in Shanghai was up 0.94% at 92,200 yuan a metric ton in Friday morning trading, for a weekly gain of 1.5%. Anglo American said on Thursday that it would extend the suspension of its Los Bronces mine in Chile by 15 business days, after discharges into a nearby river.\n\nCopper stocks on warrant at the Shanghai exchange fell 36.5% in a week, to 8,519 tons. Aluminium fell 2.52%. The London Metal Exchange is closed until Tuesday.",
+    "long": "The most-traded copper contract in Shanghai was up 0.94% at 92,200 yuan a metric ton in Friday morning trading, for a weekly gain of 1.5%. Anglo American said on Thursday that it would extend the suspension of its Los Bronces mine in Chile by 15 business days, after discharges into a nearby river. The mine produced 164,600 tons of copper last year.\n\nNear-term supply is tight. Copper stocks on warrant at the Shanghai exchange fell 36.5% from the previous Friday, to 8,519 tons. The Yangshan premium, a gauge of Chinese appetite for imported copper, returned to its record of $500 a ton on Thursday.\n\nAluminium fell 2.52%, to 18,200 yuan a ton, and was heading for a weekly loss of more than 4%. The London Metal Exchange tightened its aluminium rules on Thursday for the fourth time in a month. It is closed for Christmas and reopens on Tuesday."
+   },
+   "relevance": 0.58,
+   "reason": "one of the few commodity markets open on Christmas Day",
+   "tags": [
+    "copper",
+    "chile",
+    "china"
+   ],
+   "sources": [
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40455286/shanghai-copper-set-to-end-week-higher-on-supply-worries"
+    }
+   ]
+  },
+  {
+   "id": "japan-record-defense-budget-2027",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Japan",
+   "title": "Japan Approves Record Defense Budget, Up Nearly 50%",
+   "body": {
+    "short": "Japan's Cabinet approved a record defense budget of more than 13.4 trillion yen ($82.8 billion), focused on drones and stealth strike weapons, in response to China's naval activity.",
+    "medium": "Japan's Cabinet on Friday approved a record defense budget of more than 13.4 trillion yen ($82.8 billion) for the fiscal year that begins in April, up nearly 50% from 2026. The draft focuses on drones and stealth strike capability, in response to China's naval activity in the Pacific.\n\nIt is the first year of a strategy that calls for 66.3 trillion yen in defense spending over five years. The budget includes no money for a nuclear-powered submarine, officials said.",
+    "long": "Japan's Cabinet on Friday approved a record defense budget of more than 13.4 trillion yen ($82.8 billion) for the fiscal year that begins in April, up nearly 50% from 9 trillion yen in 2026. The draft responds to China's naval activity in the Pacific.\n\nIt allocates 400 billion yen to develop and mass-produce drones, and creates a navy unit for uncrewed vehicles. There is also money for hypersonic weapons and for a diesel-powered submarine able to launch missiles vertically.\n\nThe budget is the first under a security strategy that calls for 66.3 trillion yen over five years. Annual spending would reach about 3% of gross domestic product in 2031, short of the 3.5% or more that Washington has requested.\n\nIt includes no money for a nuclear-powered submarine, officials said. Prime Minister Sanae Takaichi said her government would decide by March 2028 whether to develop one."
+   },
+   "relevance": 0.6,
+   "reason": "a sharp acceleration of Japanese rearmament",
+   "tags": [
+    "japan",
+    "china",
+    "defense"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities"
+    }
+   ]
+  }
+ ]
+}

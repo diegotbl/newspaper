@@ -1,0 +1,293 @@
+{
+ "today_summary": {
+  "headline": "Afternoon at the centre, with your cfi",
+  "steps": [
+   {
+    "time": "13:30",
+    "text": "Leave for the centre"
+   },
+   {
+    "time": "16:15",
+    "text": "Cfi; have the agenda ready"
+   },
+   {
+    "time": "17:00",
+    "text": "Tertúlia, then meditation and Benediction until 18:15"
+   },
+   {
+    "time": "19:00",
+    "text": "Home: walk Hiro and dinner, unless dining at the centre"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "D - Tempo de Natal",
+   "start": "2026-12-26",
+   "all_day": true,
+   "end": "2027-01-10",
+   "title_en": "Christmas Time"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[F] Santo Estevão",
+   "start": "2026-12-26",
+   "all_day": true,
+   "title_en": "Saint Stephen"
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Admissão: Otávio Peres",
+   "start": "2026-12-26",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-26T06:00:00-03:00",
+   "end": "2026-12-26T06:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-26T06:45:00-03:00",
+   "end": "2026-12-26T08:15:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro + ☕",
+   "start": "2026-12-26T08:30:00-03:00",
+   "end": "2026-12-26T09:45:00-03:00",
+   "note": "Cachorro + guardar louça + café. Ou: café com o supernumerário (carona de volta) e depois cachorro + louça."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Organizar a casa",
+   "start": "2026-12-26T11:15:00-03:00",
+   "end": "2026-12-26T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-26T11:45:00-03:00",
+   "end": "2026-12-26T12:15:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Ângelus + Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço + louça",
+   "start": "2026-12-26T12:15:00-03:00",
+   "end": "2026-12-26T13:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-26T13:15:00-03:00",
+   "end": "2026-12-26T13:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Casa -> centro",
+   "start": "2026-12-26T13:30:00-03:00",
+   "end": "2026-12-26T14:00:00-03:00",
+   "note": "Terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Cfi",
+   "start": "2026-12-26T16:15:00-03:00",
+   "end": "2026-12-26T16:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tertúlia",
+   "start": "2026-12-26T17:00:00-03:00",
+   "end": "2026-12-26T17:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Meditação",
+   "start": "2026-12-26T17:30:00-03:00",
+   "end": "2026-12-26T18:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Bênção",
+   "start": "2026-12-26T18:00:00-03:00",
+   "end": "2026-12-26T18:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Volta + Hiro + jantar",
+   "start": "2026-12-26T19:00:00-03:00",
+   "end": "2026-12-26T20:00:00-03:00",
+   "note": "Volta → passeio do Hiro → jantar + louça → reset (sem roupa para dobrar). Se jantar no centro, ignorar; normas da noite ao chegar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-26T21:00:00-03:00",
+   "end": "2026-12-26T21:30:00-03:00",
+   "note": "Exame de consciência + 3 ave-marias + Santo Anjo + água benta; depois desacelerar (leitura livre). Dormir no fim do bloco."
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[F] Sagrada Família",
+   "start": "2026-12-27",
+   "all_day": true,
+   "title_en": "The Holy Family"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[F] S. João (omitida)",
+   "start": "2026-12-27",
+   "all_day": true,
+   "title_en": "Saint John"
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "A - Sagrada Família",
+   "start": "2026-12-27",
+   "all_day": true,
+   "title_en": "The Holy Family"
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Rapazes de SR",
+   "start": "2026-12-27",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Eduardo Costa",
+   "start": "2026-12-27",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-27T06:25:00-03:00",
+   "end": "2026-12-27T07:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trocar roupa de cama + lavar roupa",
+   "start": "2026-12-27T07:05:00-03:00",
+   "end": "2026-12-27T07:15:00-03:00",
+   "note": "Hoje: brancas + roupa de cama."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-27T07:15:00-03:00",
+   "end": "2026-12-27T09:20:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-27T09:20:00-03:00",
+   "end": "2026-12-27T09:50:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-27T09:50:00-03:00",
+   "end": "2026-12-27T10:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-27T10:05:00-03:00",
+   "end": "2026-12-27T10:35:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas de meio-dia",
+   "start": "2026-12-27T11:45:00-03:00",
+   "end": "2026-12-27T12:15:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Ângelus + Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-27T18:00:00-03:00",
+   "end": "2026-12-27T19:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-27T19:05:00-03:00",
+   "end": "2026-12-27T19:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-27T19:30:00-03:00",
+   "end": "2026-12-27T19:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Reset",
+   "start": "2026-12-27T19:45:00-03:00",
+   "end": "2026-12-27T20:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Revisão semanal",
+   "start": "2026-12-27T20:00:00-03:00",
+   "end": "2026-12-27T20:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-27T20:30:00-03:00",
+   "end": "2026-12-27T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-27T21:00:00-03:00",
+   "end": "2026-12-27T21:30:00-03:00",
+   "note": "Exame de consciência + 3 ave-marias + Santo Anjo + água benta; depois desacelerar (leitura livre). Dormir no fim do bloco."
+  }
+ ]
+}

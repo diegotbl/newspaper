@@ -1,0 +1,345 @@
+{
+  "module": "weather",
+  "generated_at": "2026-12-26T06:46:34.420464Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "weather",
+      "module": "weather",
+      "kind": "weather",
+      "title": "Weather in São José dos Campos",
+      "body": {
+        "short": "Partly cloudy, 23°–35°"
+      },
+      "data": {
+        "city": "São José dos Campos",
+        "hourly": [
+          {
+            "time": "05:00",
+            "date": "2026-12-26",
+            "temp": 23,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "06:00",
+            "date": "2026-12-26",
+            "temp": 23,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "sun"
+          },
+          {
+            "time": "07:00",
+            "date": "2026-12-26",
+            "temp": 24,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Mostly clear",
+            "icon": "sun"
+          },
+          {
+            "time": "08:00",
+            "date": "2026-12-26",
+            "temp": 26,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "09:00",
+            "date": "2026-12-26",
+            "temp": 28,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "10:00",
+            "date": "2026-12-26",
+            "temp": 31,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "11:00",
+            "date": "2026-12-26",
+            "temp": 32,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "12:00",
+            "date": "2026-12-26",
+            "temp": 34,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "13:00",
+            "date": "2026-12-26",
+            "temp": 35,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "14:00",
+            "date": "2026-12-26",
+            "temp": 35,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "15:00",
+            "date": "2026-12-26",
+            "temp": 35,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "16:00",
+            "date": "2026-12-26",
+            "temp": 34,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "17:00",
+            "date": "2026-12-26",
+            "temp": 34,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Overcast",
+            "icon": "cloud"
+          },
+          {
+            "time": "18:00",
+            "date": "2026-12-26",
+            "temp": 32,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly"
+          },
+          {
+            "time": "19:00",
+            "date": "2026-12-26",
+            "temp": 30,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly-night"
+          },
+          {
+            "time": "20:00",
+            "date": "2026-12-26",
+            "temp": 29,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly-night"
+          },
+          {
+            "time": "21:00",
+            "date": "2026-12-26",
+            "temp": 27,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly-night"
+          },
+          {
+            "time": "22:00",
+            "date": "2026-12-26",
+            "temp": 26,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "moon"
+          },
+          {
+            "time": "23:00",
+            "date": "2026-12-26",
+            "temp": 26,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "moon"
+          },
+          {
+            "time": "05:00",
+            "date": "2026-12-27",
+            "temp": 22,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "sun"
+          },
+          {
+            "time": "06:00",
+            "date": "2026-12-27",
+            "temp": 22,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "sun"
+          },
+          {
+            "time": "07:00",
+            "date": "2026-12-27",
+            "temp": 24,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "sun"
+          },
+          {
+            "time": "08:00",
+            "date": "2026-12-27",
+            "temp": 26,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "sun"
+          },
+          {
+            "time": "09:00",
+            "date": "2026-12-27",
+            "temp": 29,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "sun"
+          },
+          {
+            "time": "10:00",
+            "date": "2026-12-27",
+            "temp": 32,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "sun"
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-12-26",
+            "weekday": "Sat",
+            "tmin": 23,
+            "tmax": 35,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Partly cloudy",
+            "icon": "partly",
+            "sunrise": null,
+            "sunset": null
+          },
+          {
+            "date": "2026-12-27",
+            "weekday": "Sun",
+            "tmin": 22,
+            "tmax": 35,
+            "precip": null,
+            "precip_mm": 2.1,
+            "condition": "Heavy showers",
+            "icon": "rain",
+            "sunrise": null,
+            "sunset": null
+          },
+          {
+            "date": "2026-12-28",
+            "weekday": "Mon",
+            "tmin": 23,
+            "tmax": 34,
+            "precip": null,
+            "precip_mm": 1.1,
+            "condition": "Light rain",
+            "icon": "rain",
+            "sunrise": null,
+            "sunset": null
+          },
+          {
+            "date": "2026-12-29",
+            "weekday": "Tue",
+            "tmin": 22,
+            "tmax": 34,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Overcast",
+            "icon": "cloud",
+            "sunrise": null,
+            "sunset": null
+          },
+          {
+            "date": "2026-12-30",
+            "weekday": "Wed",
+            "tmin": 22,
+            "tmax": 36,
+            "precip": null,
+            "precip_mm": 2.4,
+            "condition": "Light showers",
+            "icon": "rain",
+            "sunrise": null,
+            "sunset": null
+          },
+          {
+            "date": "2026-12-31",
+            "weekday": "Thu",
+            "tmin": 21,
+            "tmax": 36,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Clear",
+            "icon": "sun",
+            "sunrise": null,
+            "sunset": null
+          },
+          {
+            "date": "2027-01-01",
+            "weekday": "Fri",
+            "tmin": 22,
+            "tmax": 36,
+            "precip": null,
+            "precip_mm": 0.0,
+            "condition": "Mostly clear",
+            "icon": "sun",
+            "sunrise": null,
+            "sunset": null
+          }
+        ],
+        "source": "MET Norway"
+      },
+      "relevance": 1.0,
+      "reason": "required daily module; open-meteo: HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-23.1794&longitude=-45.8869&hourly=temperature_2m%2Cprecipitation_probability%2Cweather_code%2Cis_day&daily=weather_code%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Csunrise%2Csunset&timezone=America%2FSao_Paulo&start_date=2026-12-26&end_date=2027-01-02",
+      "tags": [],
+      "sources": [
+        {
+          "name": "MET Norway"
+        }
+      ],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

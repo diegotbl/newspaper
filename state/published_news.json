@@ -1940,5 +1940,103 @@
       "st-josemaria"
     ],
     "url": "https://opusdei.org/en/article/consecration-holy-family-opus-dei/"
+  },
+  {
+    "date": "2026-12-26",
+    "id": "kyiv-strikes-after-christmas-truce",
+    "key": "https-www-cbsnews-com-news-russia-ukraine-christmas-ceasefire-ends-attacks",
+    "title": "Russian Missiles Hit Kyiv an Hour After Christmas Truce Ends",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "ukraine",
+      "russia",
+      "kyiv"
+    ],
+    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+  },
+  {
+    "date": "2026-12-26",
+    "id": "porto-belo-care-home-fire",
+    "key": "https-sampi-net-br-nacional-noticias-3027651-brasil-e-mundo-2026-12-incendio-em-lar-de-idosos-deixa-14-mortos-na-noite-de-natal",
+    "title": "Christmas Night Fire Kills 14 at Care Home in Santa Catarina",
+    "code": "5",
+    "topic": "world",
+    "tags": [
+      "brazil",
+      "santa catarina",
+      "fire"
+    ],
+    "url": "https://sampi.net.br/nacional/noticias/3027651/brasil-e-mundo/2026/12/incendio-em-lar-de-idosos-deixa-14-mortos-na-noite-de-natal"
+  },
+  {
+    "date": "2026-12-26",
+    "id": "pope-urbi-et-orbi-christmas-2026",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-urbi-et-orbi-wake-up-christmas-humanity-peace-html",
+    "title": "Pope's Urbi et Orbi: \"Let Us Wake Up\" to What It Means to Be Human",
+    "code": "6",
+    "topic": "church",
+    "tags": [
+      "pope leo",
+      "vatican",
+      "christmas"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+  },
+  {
+    "date": "2026-12-26",
+    "id": "finland-downed-russian-cruise-missile",
+    "key": "https-www-pbs-org-newshour-world-finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+    "title": "Finland Says Object It Shot Down Was \"Highly Likely\" a Russian Missile",
+    "code": "2",
+    "topic": "geopolitics",
+    "tags": [
+      "finland",
+      "russia",
+      "nato"
+    ],
+    "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
+  },
+  {
+    "date": "2026-12-26",
+    "id": "ecuador-esmeraldas-floods-landslides",
+    "key": "https-www-aljazeera-com-news-2026-12-26-17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+    "title": "Floods and Landslides Kill 17 in Northern Ecuador",
+    "code": "3",
+    "topic": "world",
+    "tags": [
+      "ecuador",
+      "el nino",
+      "floods"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
+  },
+  {
+    "date": "2026-12-26",
+    "id": "calabar-christmas-charity-stampede",
+    "key": "https-www-cbsnews-com-news-nigeria-stampede-christmas-charity-event-calabar",
+    "title": "Stampede at Christmas Food Handout Kills 19 in Nigeria",
+    "code": "7",
+    "topic": "world",
+    "tags": [
+      "nigeria",
+      "africa",
+      "poverty"
+    ],
+    "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
+  },
+  {
+    "date": "2026-12-26",
+    "id": "japan-record-defense-budget-2027",
+    "key": "https-www-pbs-org-newshour-world-japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+    "title": "Japan Approves Record Defense Budget, Up Nearly 50%",
+    "code": "4",
+    "topic": "geopolitics",
+    "tags": [
+      "japan",
+      "china",
+      "defense"
+    ],
+    "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities"
   }
 ]

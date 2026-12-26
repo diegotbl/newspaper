@@ -1,0 +1,509 @@
+{
+ "since": "2026-12-25T00:46:35.594654+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T05:23:39+00:00",
+     "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
+    },
+    {
+     "title": "Japan's defence minister admits communication failures in soldier's death",
+     "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T05:10:00+00:00",
+     "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+    },
+    {
+     "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T04:59:12+00:00",
+     "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
+    },
+    {
+     "title": "Rescuers search for survivors after deadly Ecuador landslides",
+     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T03:50:18+00:00",
+     "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+    },
+    {
+     "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+     "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T02:46:24+00:00",
+     "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year."
+    },
+    {
+     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T21:15:05+00:00",
+     "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+    },
+    {
+     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+     "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T19:26:38+00:00",
+     "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+    },
+    {
+     "title": "Harry Potter fans and critics give their verdicts on new TV show",
+     "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T17:42:42+00:00",
+     "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
+    },
+    {
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T16:09:00+00:00",
+     "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+    },
+    {
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T14:55:53+00:00",
+     "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+    },
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T14:01:20+00:00",
+     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Saudi pop music is thriving — but for the right reasons?",
+     "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-25T18:30:00+00:00",
+     "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?"
+    },
+    {
+     "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+     "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-25T18:28:00+00:00",
+     "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?"
+    },
+    {
+     "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-25T13:34:00+00:00",
+     "summary": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters."
+    },
+    {
+     "title": "Iran: Victims without justice one year after protests",
+     "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-25T13:20:00+00:00",
+     "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response."
+    },
+    {
+     "title": "Georgia's surrogacy industry is booming, but at what cost?",
+     "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-25T10:51:00+00:00",
+     "summary": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry."
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Ukrainian mother determined to keep holiday spirit despite war",
+     "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+     "published": "2026-12-26T00:15:20-05:00",
+     "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children."
+    },
+    {
+     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "published": "2026-12-25T20:29:00-05:00",
+     "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported."
+    },
+    {
+     "title": "\"60 Minutes\" reports on the human towers of Catalonia, Spain",
+     "url": "https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/",
+     "published": "2026-12-25T19:53:55-05:00",
+     "summary": "This Sunday, \"60 Minutes\" reports on the soaring human towers of Catalonia, Spain, and the breakneck competition to create them."
+    },
+    {
+     "title": "12/25: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/122526-cbs-evening-news/",
+     "published": "2026-12-25T18:30:00-05:00",
+     "summary": "The world celebrates Christmas 2026; cross-country storm clears out, but Great Lakes and West Coast see new weather woes."
+    },
+    {
+     "title": "Trinidad and Tobago recalls its diplomats from Cuba",
+     "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+     "published": "2026-12-25T18:17:09-05:00",
+     "summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow."
+    },
+    {
+     "title": "Stampede at Christmas charity event in Nigeria kills at least 19",
+     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+     "published": "2026-12-25T14:51:00-05:00",
+     "summary": "Another 12 people were reported injured at the event organized by a senator in Calabar, Nigeria."
+    },
+    {
+     "title": "King Charles says tech must not eclipse humanity, compassion",
+     "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+     "published": "2026-12-25T11:40:49-05:00",
+     "summary": "It was King Charles' fifth holiday address since ascending to the throne after his mother, Queen Elizabeth II, died in September 2022."
+    },
+    {
+     "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
+     "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
+     "published": "2026-12-25T09:20:21-05:00",
+     "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life."
+    },
+    {
+     "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
+     "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
+     "published": "2026-12-25T09:19:27-05:00",
+     "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first."
+    },
+    {
+     "title": "Finnish president says downed object was likely a Russian missile",
+     "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
+     "published": "2026-12-25T08:58:50-05:00",
+     "summary": "Finnish fighter jets on Wednesday shot down what officials have determined was \"highly likely\" a Russian cruise missile carrying explosives."
+    },
+    {
+     "title": "Cuban ambassador on talks with U.S., potential military action",
+     "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
+     "published": "2026-12-24T19:59:17-05:00",
+     "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "The pilot prepared to sacrifice everything on 9/11",
+     "url": "https://www.pbs.org/newshour/video/compass-points/2026/12/582826",
+     "published": "2026-12-25T19:30:25-05:00",
+     "summary": "When called to defend the nation's capital on 9/11 with just an unarmed jet, fighter pilot Heather Penney knew immediately that she was being asked to give up everything. But she took to the skies anyway without hesitation. On a special edition of Compass Points, Nick Schifrin speaks with Penney…"
+    },
+    {
+     "title": "The pilot prepared to sacrifice everything on 9/11",
+     "url": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/the-pilot-prepared-to-sacrifice-everything-on-9-11",
+     "published": "2026-12-25T19:30:06-05:00",
+     "summary": "When called to defend the nation's capital on 9/11 with just an unarmed jet, fighter pilot Heather Penney knew immediately that she was being asked to give up everything. But she took to the skies anyway without hesitation. On a special edition of Compass Points, Nick Schifrin speaks with Penney…"
+    },
+    {
+     "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+     "url": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
+     "published": "2026-12-25T18:40:04-05:00",
+     "summary": "In Bethlehem, thousands of people gathered in Manger Square this week to celebrate the place where Christians believe Jesus was born. But for the small Christian community that lives on the West Bank, the past few years have been marked by attacks by Jewish settlers. Deema Zein and producer Karl…"
+    },
+    {
+     "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
+     "published": "2026-12-25T18:00:45-05:00",
+     "summary": "In our news wrap Friday, Finland says a projectile shot down over its airspace earlier this week appears to have been a Russian cruise missile, days of flooding in the Democratic Republic of the Congo have killed at least 115 people and Pope Leo invoked the suffering of children in war zones,…"
+    },
+    {
+     "title": "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
+     "url": "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south",
+     "published": "2026-12-25T15:50:05-05:00",
+     "summary": "The Associated Press spoke with the two defectors about why they chose such perilous routes to start new lives in South Korea."
+    },
+    {
+     "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+     "url": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
+     "published": "2026-12-25T14:47:31-05:00",
+     "summary": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention."
+    },
+    {
+     "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+     "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+     "published": "2026-12-25T14:20:03-05:00",
+     "summary": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity."
+    },
+    {
+     "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
+     "url": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
+     "published": "2026-12-25T14:08:50-05:00",
+     "summary": "The decision Wednesday comes amid funding uncertainty and planned troop withdrawals that have raised concerns about Somalia's ability to sustain its fight against al-Qaida-linked militants."
+    },
+    {
+     "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+     "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
+     "published": "2026-12-25T13:53:46-05:00",
+     "summary": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day."
+    },
+    {
+     "title": "King Charles III's Christmas speech calls for compassion in age of rapid tech advances",
+     "url": "https://www.pbs.org/newshour/world/king-charles-iiis-christmas-speech-calls-for-compassion-in-age-of-rapid-tech-advances",
+     "published": "2026-12-25T13:31:16-05:00",
+     "summary": "While he did not directly refer to artificial intelligence in his speech, Charles has made regulating AI one of his priority interests this year."
+    },
+    {
+     "title": "Pope Leo XIV's Christmas message decries suffering of children in Ukraine, Gaza and Sudan",
+     "url": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
+     "published": "2026-12-25T12:40:50-05:00",
+     "summary": "The traditional message was less a list of geopolitical crises and more a reminder of where humanity is falling short."
+    },
+    {
+     "title": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
+     "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+     "published": "2026-12-25T12:12:47-05:00",
+     "summary": "Finnish President Alexander Stubb identified the missile as a Kh-101, a weapon used in Russian attacks on Ukraine."
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+     "url": "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa",
+     "published": "2026-12-25T11:41:33-05:00",
+     "summary": "The flooding caused by heavy rainfall began on Monday and continued throughout Thursday."
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "War and inflation define uncertain future prospects for Iranians",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+     "published": "2026-12-26T06:26:45+00:00",
+     "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability."
+    },
+    {
+     "title": "17 people killed in landslides and floods in Ecuador",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+     "published": "2026-12-26T06:13:54+00:00",
+     "summary": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino."
+    },
+    {
+     "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+     "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+     "published": "2026-12-26T06:09:11+00:00",
+     "summary": "The Lebanese political system could once again be in a period of transition, analysts say."
+    },
+    {
+     "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+     "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+     "published": "2026-12-26T05:47:52+00:00",
+     "summary": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten."
+    },
+    {
+     "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+     "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+     "published": "2026-12-26T05:32:04+00:00",
+     "summary": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side."
+    },
+    {
+     "title": "US warship spotted near Cuba as military tensions escalate",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+     "published": "2026-12-26T05:16:38+00:00",
+     "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike."
+    },
+    {
+     "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+     "published": "2026-12-26T05:01:44+00:00",
+     "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie."
+    },
+    {
+     "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+     "published": "2026-12-26T04:53:51+00:00",
+     "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests."
+    },
+    {
+     "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+     "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+     "published": "2026-12-26T04:19:01+00:00",
+     "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze."
+    },
+    {
+     "title": "MahamaCares: After US aid cuts, Ghana looks within",
+     "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+     "published": "2026-12-26T03:54:11+00:00",
+     "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding."
+    },
+    {
+     "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+     "published": "2026-12-26T03:39:42+00:00",
+     "summary": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org."
+    },
+    {
+     "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+     "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+     "published": "2026-12-26T03:31:11+00:00",
+     "summary": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province."
+    },
+    {
+     "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+     "published": "2026-12-26T03:30:33+00:00",
+     "summary": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day."
+    },
+    {
+     "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+     "published": "2026-12-26T03:26:31+00:00",
+     "summary": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended."
+    },
+    {
+     "title": "Families in DR Congo grieve over Christmas after deadly floods",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+     "published": "2026-12-26T02:48:15+00:00",
+     "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Pope: Christmas awakens us from the slumber behind ‘so many tragedies’",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html",
+     "published": "2026-12-25T12:25:36+01:00",
+     "summary": "During the traditional Christmas “Urbi et Orbi” message, Pope Leo XIV urges everyone to wake up “from the slumber of reason and responsibility” that lies at the root of the many forms of darkness shrouding the world today, and urges us to “rediscover the meaning of life and the grandeur of…"
+    },
+    {
+     "title": "Pope: Wars and injustices stem from ‘failure to recognize’ the face God chose",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-war-injustices-stem-from-failure-recognize-face-god-took-on.html",
+     "published": "2026-12-25T10:45:00+01:00",
+     "summary": "Reflecting on the birth of Jesus on Christmas Day, Pope Leo XIV urges everyone to contemplate how “the divine Child reminds us that, in the face of a culture that exalts efficiency and individual success, at the center of history there remains a human face asking to be gazed upon and loved.” Read…"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "“God comes to meet man”",
+     "url": "https://opusdei.org/en/article/catechesis-pope-leo-christmas/",
+     "published": "2026-12-24T11:32:03.641380+00:00",
+     "summary": "In his 23 December general audience, Pope Leo XIV reflected on the mystery of Christmas, urging us to “be filled with wonder at the Child Jesus.”"
+    },
+    {
+     "title": "The Art of Waiting",
+     "url": "https://opusdei.org/en/article/pray-with-art-advent-caravaggio-penitent-magdalene/",
+     "published": "2026-12-20T18:40:38.726538+00:00",
+     "summary": "Caravaggio's Penitent Magdalene looks sad, but she is waiting, and her sorrow is about to turn to joy. This Advent, let her teach you to open your heart to God's surprises."
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/maldives-officials-ban-christmas-celebrations-citing-islamic-faith",
+     "published": "2026-12-25T23:56:32+00:00",
+     "summary": "Police, customs, and councils were told to halt festivities and take legal action, but several luxury resorts did not follow the order."
+    },
+    {
+     "title": "The Christmas Truce of 1914: Here’s what really happened",
+     "url": "https://www.ewtnnews.com/world/us/the-christmas-truce-of-1914-here-s-what-really-happened",
+     "published": "2026-12-25T13:00:00+00:00",
+     "summary": "On a chilly Christmas morning during World War I, soldiers from both sides of the trenches clambered over the barbed wire, arms raised, and shook hands."
+    },
+    {
+     "title": "How the beauty of Bach’s music evangelized Japan",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/how-the-beauty-of-bachs-music-evangelized-japan",
+     "published": "2026-12-25T12:00:00+00:00",
+     "summary": "A Lutheran theologian and former Japanese newspaper correspondent uncovered an unusual phenomenon in Japan."
+    },
+    {
+     "title": "Urbi et orbi: Pope Leo XIV condemns ‘grave violations of international humanitarian law’",
+     "url": "https://www.ewtnnews.com/vatican/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
+     "published": "2026-12-25T11:25:33+00:00",
+     "summary": "In his Christmas message to the world, the pope highlighted the suffering of children in Ukraine, Gaza, and Sudan and called for a renewed awakening of conscience."
+    },
+    {
+     "title": "From Nativity scenes to family gatherings: How Lebanon celebrates Christmas",
+     "url": "https://www.ewtnnews.com/world/middle-east/from-nativity-scenes-to-family-gatherings-how-lebanon-celebrates-christmas",
+     "published": "2026-12-25T11:00:00+00:00",
+     "summary": "The Christmas season in Lebanon is a celebration of faith and generations-old traditions."
+    },
+    {
+     "title": "Pope Leo XIV at Christmas: Christ is free from every ‘logic of power’",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
+     "published": "2026-12-25T09:51:49+00:00",
+     "summary": "The pontiff said during Christmas Day Mass that Christians have a responsibility to proclaim the inviolable dignity of the human person amid war, injustice, and technological advances."
+    },
+    {
+     "title": "Pope Leo XIV: Christmas ‘reminds us that we are no longer alone’",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
+     "published": "2026-12-25T02:04:57+00:00",
+     "summary": "“Let us imitate the shepherds of Bethlehem, brothers and sisters. Let us allow the ‘sign’ given to us by God on this holy night to purify our eyes and our hearts,” Leo exhorted."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "World’s Largest Wind Farm Begins Operations in North Sea",
+     "url": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+     "published": "2026-12-25T16:00:00-06:00",
+     "summary": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by Denmark’s Ørsted and Apollo-managed funds. The site covers about 269 square miles…"
+    },
+    {
+     "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+     "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+     "published": "2026-12-25T14:00:00-06:00",
+     "summary": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling operations by developing the country’s refining capacity. Meanwhile, the development…"
+    }
+   ]
+  }
+ ]
+}
