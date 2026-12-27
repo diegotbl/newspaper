@@ -63,7 +63,9 @@ Rules:
   `config/routine.yaml`. The paper only shows what differs from the routine:
   meetings with specific people, classes he gives, trips to the centre,
   one-off tasks. If an event is clearly routine but not covered by the list,
-  add `"routine": true`; if it matches the list but is clearly unusual to- Liturgical events: copy `title` exactly, rank tags (`[S]`, `[F]`, `[M]`, `[m]`,
+  add `"routine": true`; if it matches the list but is clearly unusual today
+  (e.g. a different place or person in the description), add `"routine": false`.
+- Liturgical events: copy `title` exactly, rank tags (`[S]`, `[F]`, `[M]`, `[m]`,
   `[prec.]`) and "(omitida)" included, and add `title_en`: the celebration's
   usual English name, short, **without** the tags or the rank (e.g. "Our Lady
   of Loreto", "The Immaculate Conception of the Blessed Virgin Mary",
@@ -72,8 +74,6 @@ Rules:
   solemnity > Sunday > feast > memorial > optional memorial > weekday of the
   season, which it computes itself) and puts today's other observances in the
   Agenda.
-ey print in today's column of the Agenda. Never put
-  tomorrow's celebrations there.
 - `today_summary` (top level, next to `events`): how **today** will go, in
   place of an event-by-event list, so the reader understands the day at a
   glance:
