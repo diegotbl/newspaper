@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-27T06:46:51.812420Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-16",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Perder-se na massa? Tu... da multidão?! Mas, se nasceste para líder! — Entre nós, não há lugar para os tíbios. Humilha-te, e Cristo voltará a inflamar-te com fogos de Amor."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 16,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

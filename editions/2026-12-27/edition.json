@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-27",
+  "number": 22,
+  "built_at": "2026-12-27T06:49:16.800439+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-27/nuntius-aurorae-2026-12-27.pdf",
+  "sha256": "f672e5df66b070b0e0b887befc8ba268ff215be5afa1bf43015310c935817649",
+  "stories": [
+    {
+      "id": "israel-kills-hezbollah-chief-abu-issa",
+      "key": "https-www-cbsnews-com-news-israel-strike-targets-hezbollah-chief-bilal-abu-issa",
+      "title": "Israeli Strike Near Beirut Kills Hezbollah's Military Chief",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "lebanon",
+        "israel",
+        "hezbollah"
+      ],
+      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+    },
+    {
+      "id": "yaounde-stadium-crush-tiakola",
+      "key": "https-3news-com-news-world-cameroon-tiakola-concert-crush-yaounde",
+      "title": "Crush Before Concert Kills at Least Eight in Yaoundé",
+      "code": "6",
+      "topic": "world",
+      "tags": [
+        "cameroon",
+        "nigeria",
+        "crowd crush"
+      ],
+      "url": "https://3news.com/news/world/cameroon-tiakola-concert-crush-yaounde"
+    },
+    {
+      "id": "congo-ebola-7000-deaths",
+      "key": "https-www-pbs-org-newshour-health-congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+      "title": "Ebola Deaths in Congo Pass 7,000 as Fighting Hinders Response",
+      "code": "7",
+      "topic": "world",
+      "tags": [
+        "congo",
+        "ebola",
+        "health"
+      ],
+      "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+    },
+    {
+      "id": "boko-haram-chad-56-soldiers",
+      "key": "https-www-cbsnews-com-news-boko-haram-attack-chad",
+      "title": "Boko Haram Attack Kills 56 Chadian Soldiers",
+      "code": "2",
+      "topic": "world",
+      "tags": [
+        "chad",
+        "boko haram",
+        "sahel"
+      ],
+      "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+    },
+    {
+      "id": "dominican-republic-seizes-cuba-fuel",
+      "key": "https-www-aljazeera-com-news-2026-12-27-dominican-republic-seizes-cuba-bound-fuel-shipment",
+      "title": "Dominican Republic Seizes Diesel Bound for Cuba With US Help",
+      "code": "4",
+      "topic": "geopolitics",
+      "tags": [
+        "cuba",
+        "united states",
+        "oil"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+    },
+    {
+      "id": "pope-angelus-st-stephen-2026",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-angelus-st-stephen-martyrdom-god-good-over-evil-html",
+      "title": "Pope on St. Stephen's Day: \"God Always Brings Good Out of Evil\"",
+      "code": "8",
+      "topic": "church",
+      "tags": [
+        "pope leo xiv",
+        "vatican",
+        "persecution"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html"
+    },
+    {
+      "id": "opus-dei-holy-family-stories",
+      "key": "https-opusdei-org-en-article-holy-family-feast-resources",
+      "title": "For the Holy Family, Stories of Nazareth in Ordinary Homes",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "opus dei",
+        "holy family",
+        "family"
+      ],
+      "url": "https://opusdei.org/en/article/holy-family-feast-resources/"
+    },
+    {
+      "id": "commodities-christmas-week-platinum",
+      "key": "https-edgeconsultancykw-com-weekly-commodities-summary-26-december-2026",
+      "title": "Platinum Leads the Week as Heating Oil and Cotton Slide",
+      "code": "5",
+      "topic": "commodities",
+      "tags": [
+        "commodities",
+        "platinum",
+        "coffee",
+        "oil"
+      ],
+      "url": "https://edgeconsultancykw.com/weekly-commodities-summary-26-december-2026/"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "news",
+    "quote",
+    "weather",
+    "weight"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 16,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Hezbollah's chief of staff killed near Beirut leads: confirmed overnight and a risk to the truce.",
+    "The Bauchi stampede is a paragraph in the Yaoundé story: Calabar was printed yesterday.",
+    "BBC articles were blocked, so the Yaoundé story rests on 3News and Goa Chronicle, citing CRTV, RFI and AFP; both tolls are given.",
+    "Kyiv strikes left out: printed yesterday. Serbia's vote today and the Tel Aviv protest left out for space.",
+    "Markets were closed on Friday, so the commodities story is the week's summary.",
+    "email: nothing for the reader today, omitted (omit_when_empty)",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 22 — Sunday, Dec 27, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "israel-kills-hezbollah-chief-abu-issa",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "boko-haram-chad-56-soldiers",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "opus-dei-holy-family-stories",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "dominican-republic-seizes-cuba-fuel",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "commodities-christmas-week-platinum",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "yaounde-stadium-crush-tiakola",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "congo-ebola-7000-deaths",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "pope-angelus-st-stephen-2026",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "weight",
+              "id": "weight",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-16",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 5.428928279471434,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

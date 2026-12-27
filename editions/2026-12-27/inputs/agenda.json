@@ -1,0 +1,68 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-27T06:49:03.965335Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "Nothing out of the routine today."
+      },
+      "data": {
+        "today": [],
+        "tomorrow": [
+          {
+            "time": "12:05",
+            "end": "13:00",
+            "title": "Postar computadores da Opus nos Correios",
+            "note": "Levar a caixa dos computadores até uma agência dos Correios com o código que a Opus…",
+            "prep": "Have the computer box and posting code ready; check branch hours",
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:30",
+            "end": "18:00",
+            "title": "Preceptoria: Antonio ~ Diego",
+            "note": null,
+            "prep": "Prepare the preceptoria agenda",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Rapazes de SR"
+        ],
+        "birthdays": [
+          "Aniversário de Eduardo Costa"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Alexandre José",
+          "Casamento: Flexão"
+        ],
+        "hidden_routine": 14,
+        "summary": null,
+        "plan": null,
+        "observances": [
+          "Christmas Time",
+          "The Holy Family"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "The Holy Family (feast)",
+    "liturgical_notes": [
+      "Christmas Time",
+      "The Holy Family"
+    ]
+  }
+}

@@ -2038,5 +2038,118 @@
       "defense"
     ],
     "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "israel-kills-hezbollah-chief-abu-issa",
+    "key": "https-www-cbsnews-com-news-israel-strike-targets-hezbollah-chief-bilal-abu-issa",
+    "title": "Israeli Strike Near Beirut Kills Hezbollah's Military Chief",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "lebanon",
+      "israel",
+      "hezbollah"
+    ],
+    "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "yaounde-stadium-crush-tiakola",
+    "key": "https-3news-com-news-world-cameroon-tiakola-concert-crush-yaounde",
+    "title": "Crush Before Concert Kills at Least Eight in Yaoundé",
+    "code": "6",
+    "topic": "world",
+    "tags": [
+      "cameroon",
+      "nigeria",
+      "crowd crush"
+    ],
+    "url": "https://3news.com/news/world/cameroon-tiakola-concert-crush-yaounde"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "congo-ebola-7000-deaths",
+    "key": "https-www-pbs-org-newshour-health-congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+    "title": "Ebola Deaths in Congo Pass 7,000 as Fighting Hinders Response",
+    "code": "7",
+    "topic": "world",
+    "tags": [
+      "congo",
+      "ebola",
+      "health"
+    ],
+    "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "boko-haram-chad-56-soldiers",
+    "key": "https-www-cbsnews-com-news-boko-haram-attack-chad",
+    "title": "Boko Haram Attack Kills 56 Chadian Soldiers",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "chad",
+      "boko haram",
+      "sahel"
+    ],
+    "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "dominican-republic-seizes-cuba-fuel",
+    "key": "https-www-aljazeera-com-news-2026-12-27-dominican-republic-seizes-cuba-bound-fuel-shipment",
+    "title": "Dominican Republic Seizes Diesel Bound for Cuba With US Help",
+    "code": "4",
+    "topic": "geopolitics",
+    "tags": [
+      "cuba",
+      "united states",
+      "oil"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "pope-angelus-st-stephen-2026",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-angelus-st-stephen-martyrdom-god-good-over-evil-html",
+    "title": "Pope on St. Stephen's Day: \"God Always Brings Good Out of Evil\"",
+    "code": "8",
+    "topic": "church",
+    "tags": [
+      "pope leo xiv",
+      "vatican",
+      "persecution"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "opus-dei-holy-family-stories",
+    "key": "https-opusdei-org-en-article-holy-family-feast-resources",
+    "title": "For the Holy Family, Stories of Nazareth in Ordinary Homes",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "opus dei",
+      "holy family",
+      "family"
+    ],
+    "url": "https://opusdei.org/en/article/holy-family-feast-resources/"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "commodities-christmas-week-platinum",
+    "key": "https-edgeconsultancykw-com-weekly-commodities-summary-26-december-2026",
+    "title": "Platinum Leads the Week as Heating Oil and Cotton Slide",
+    "code": "5",
+    "topic": "commodities",
+    "tags": [
+      "commodities",
+      "platinum",
+      "coffee",
+      "oil"
+    ],
+    "url": "https://edgeconsultancykw.com/weekly-commodities-summary-26-december-2026/"
   }
 ]

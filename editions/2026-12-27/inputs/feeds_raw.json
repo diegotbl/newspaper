@@ -1,0 +1,575 @@
+{
+ "since": "2026-12-26T00:46:53.488267+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T05:20:03+00:00",
+     "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say."
+    },
+    {
+     "title": "Hezbollah's top military commander killed in Israeli air strike",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T05:17:18+00:00",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T00:40:13+00:00",
+     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    },
+    {
+     "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+     "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T00:03:03+00:00",
+     "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?"
+    },
+    {
+     "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+     "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T23:06:43+00:00",
+     "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country."
+    },
+    {
+     "title": "Korean food is having a global moment - but is struggling at home",
+     "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T23:05:52+00:00",
+     "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive."
+    },
+    {
+     "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T23:03:13+00:00",
+     "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
+    },
+    {
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T20:45:16+00:00",
+     "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
+    },
+    {
+     "title": "Watch: Landslide captured on CCTV in Indonesia",
+     "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T20:33:37+00:00",
+     "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles."
+    },
+    {
+     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T19:03:59+00:00",
+     "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
+    },
+    {
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T17:10:46+00:00",
+     "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+    },
+    {
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:48:08+00:00",
+     "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+    },
+    {
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:14:23+00:00",
+     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+    },
+    {
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T15:19:58+00:00",
+     "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+    },
+    {
+     "title": "US storm continues to disrupt holiday travel",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T15:12:08+00:00",
+     "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Mada Masr case puts press freedom on trial in Egypt",
+     "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T18:59:00+00:00",
+     "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media."
+    },
+    {
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T16:03:00+00:00",
+     "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?"
+    },
+    {
+     "title": "Fact check: Did you fall for these viral fakes in 2026?",
+     "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T15:50:00+00:00",
+     "summary": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year."
+    },
+    {
+     "title": "North Korea's Kim opens ski resort in tourism drive",
+     "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T13:47:00+00:00",
+     "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow."
+    },
+    {
+     "title": "Far right in power: How Europe's parties compare to AfD",
+     "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T10:58:00+00:00",
+     "summary": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?"
+    },
+    {
+     "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+     "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T10:48:00+00:00",
+     "summary": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province."
+    },
+    {
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T10:10:00+00:00",
+     "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians."
+    },
+    {
+     "title": "Iran: Victims without justice one year after protests",
+     "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-26T07:40:00+00:00",
+     "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response."
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "published": "2026-12-26T23:50:12-05:00",
+     "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut."
+    },
+    {
+     "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "published": "2026-12-26T21:05:49-05:00",
+     "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported."
+    },
+    {
+     "title": "12/26: CBS Weekend News",
+     "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+     "published": "2026-12-26T18:30:00-05:00",
+     "summary": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather."
+    },
+    {
+     "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
+     "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
+     "published": "2026-12-26T15:01:47-05:00",
+     "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict."
+    },
+    {
+     "title": "Busy beavers protect a London tube station from floodwaters",
+     "url": "https://www.cbsnews.com/video/busy-beavers-protect-a-london-tube-station-from-floodwaters/",
+     "published": "2026-12-26T12:03:24-05:00",
+     "summary": "The Ealing Beaver Project brought beavers to London to help solve a problem at a tube station. Upstream from areas prone to flooding, the busy urban mammals mitigate the deluge by doing what they do best -- building dams."
+    },
+    {
+     "title": "20 women killed in Nigeria stampede during Christmas food distribution",
+     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+     "published": "2026-12-26T11:20:44-05:00",
+     "summary": "Nineteen people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar."
+    },
+    {
+     "title": "The biggest headlines from 2026",
+     "url": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026/",
+     "published": "2026-12-26T11:07:13-05:00",
+     "summary": "Bradley Blackburn reflects on the biggest news stories that defined 2026."
+    },
+    {
+     "title": "Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+     "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+     "published": "2026-12-26T10:50:00-05:00",
+     "summary": "President Trump says he plans to sign a bill that would further restrict China's access to advanced computer chips. This comes as the Trump administration considers possible military action in Cuba. Olivia Rinaldi has more."
+    },
+    {
+     "title": "Russia resumes strikes on Ukraine as holiday truce ends",
+     "url": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
+     "published": "2026-12-26T10:43:00-05:00",
+     "summary": "Russia attacked Kyiv soon after a brief 48-hour holiday ceasefire came to an end, Ukrainian authorities said."
+    },
+    {
+     "title": "12/26: CBS Saturday Morning",
+     "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+     "published": "2026-12-26T09:00:00-05:00",
+     "summary": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more."
+    },
+    {
+     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/",
+     "published": "2026-12-26T05:49:00-05:00",
+     "summary": "The assault happened Thursday in the Lake Chad region when the armed group stormed a military patrol."
+    },
+    {
+     "title": "Ukrainian mother determined to keep holiday spirit despite war",
+     "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+     "published": "2026-12-26T00:15:20-05:00",
+     "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children."
+    },
+    {
+     "title": "\"60 Minutes\" reports on the human towers of Catalonia, Spain",
+     "url": "https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/",
+     "published": "2026-12-25T19:53:55-05:00",
+     "summary": "This Sunday, \"60 Minutes\" reports on the soaring human towers of Catalonia, Spain, and the breakneck competition to create them."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+     "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+     "published": "2026-12-26T16:09:18-05:00",
+     "summary": "The Israeli strike comes during growing domestic unrest in Lebanon, where Hezbollah has been engaged in an escalating power struggle with the government."
+    },
+    {
+     "title": "European security body breaks leadership stalemate that threatened its monitoring role in Ukraine",
+     "url": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine",
+     "published": "2026-12-26T15:25:00-05:00",
+     "summary": "The governing council of the Organization for Security and Cooperation in Europe unanimously agreed on the countries to chair the security body for the next four years, diplomats said Saturday."
+    },
+    {
+     "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
+     "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
+     "published": "2026-12-26T15:01:29-05:00",
+     "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as an internal threat."
+    },
+    {
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+     "published": "2026-12-26T14:14:07-05:00",
+     "summary": "The 48-hour truce, the first of three planned with U.S. backing over the holidays, officially ended at 21:01 GMT on Friday. Mayor Vitali Klitschko reported the attack on Kyiv an hour later."
+    },
+    {
+     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
+     "published": "2026-12-26T12:49:14-05:00",
+     "summary": "This is the second stampede involving the distribution of Christmas food in Nigeria, after 19 people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar."
+    },
+    {
+     "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+     "url": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
+     "published": "2026-12-26T11:27:07-05:00",
+     "summary": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however."
+    },
+    {
+     "title": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+     "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+     "published": "2026-12-26T11:15:23-05:00",
+     "summary": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack."
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+     "published": "2026-12-27T06:03:04+00:00",
+     "summary": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey."
+    },
+    {
+     "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+     "published": "2026-12-27T05:06:12+00:00",
+     "summary": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’."
+    },
+    {
+     "title": "Israel releases footage of deadly airstrike in southern Syria",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+     "published": "2026-12-27T04:11:01+00:00",
+     "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria."
+    },
+    {
+     "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+     "published": "2026-12-27T03:55:34+00:00",
+     "summary": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning."
+    },
+    {
+     "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+     "published": "2026-12-27T03:44:05+00:00",
+     "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene."
+    },
+    {
+     "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+     "published": "2026-12-27T03:21:40+00:00",
+     "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce."
+    },
+    {
+     "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+     "published": "2026-12-27T03:11:59+00:00",
+     "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says."
+    },
+    {
+     "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+     "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+     "published": "2026-12-27T02:30:37+00:00",
+     "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation."
+    },
+    {
+     "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+     "published": "2026-12-27T01:53:44+00:00",
+     "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport."
+    },
+    {
+     "title": "Clashes erupt at anti-government protests in Israel",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+     "published": "2026-12-27T01:37:04+00:00",
+     "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday."
+    },
+    {
+     "title": "Arab bus driver attacked by group of yeshiva Jews",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+     "published": "2026-12-27T00:12:17+00:00",
+     "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday."
+    },
+    {
+     "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+     "published": "2026-12-27T00:00:02+00:00",
+     "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies."
+    },
+    {
+     "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+     "published": "2026-12-27T00:00:00+00:00",
+     "summary": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut."
+    },
+    {
+     "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+     "published": "2026-12-26T23:53:03+00:00",
+     "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM."
+    },
+    {
+     "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+     "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+     "published": "2026-12-26T23:26:07+00:00",
+     "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Archbishop Kulbokas: Missiles strike Kyiv as Christmas truce ends in Ukraine",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html",
+     "published": "2026-12-26T16:47:00+01:00",
+     "summary": "Archbishop Visvaldas Kulbokas, Apostolic Nuncio to Ukraine, tells Vatican News about his recent visit to Zaporizhzhia, where he spent Christmas Eve with the Latin-rite Catholic community and celebrated Christmas Day with the Greek Catholic community. Read all"
+    },
+    {
+     "title": "Pope Leo expresses gratitude for life of US Cardinal Justin Rigali",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mourns-cardinal-justin-rigali-death.html",
+     "published": "2026-12-26T13:16:00+01:00",
+     "summary": "Pope Leo XIV expresses his sadness to learn of the death of Cardinal Justin Rigali, Archbishop Emeritus of Philadelphia, who died on Christmas Day at the age of 91. Read all"
+    },
+    {
+     "title": "Cardinal Brislin echoes Pope Leo’s call to protect children",
+     "url": "https://www.vaticannews.va/en/africa/news/2026-12/cardinal-brislin-echoes-pope-leo-s-call-to-protect-children.html",
+     "published": "2026-12-26T13:12:00+01:00",
+     "summary": "In his homily on Christmas Day in Johannesburg, the South African Cardinal called for prayers for children affected by war, violence and exploitation, echoing Pope Leo XIV’s appeal for humanity to awaken to its responsibility towards the most vulnerable. Read all"
+    },
+    {
+     "title": "Pope prays for perseverance for Christians facing persecution, hostility",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-prays-christians-facing-persecution.html",
+     "published": "2026-12-26T12:21:00+01:00",
+     "summary": "Pope Leo XIV invites Christians facing persecution and hostility to look to the example of the first martyr, St. Stephen, praying that we may all spread peace in the world. Read all"
+    },
+    {
+     "title": "Pope: St. Stephen’s martyrdom shows ‘God always brings good out of evil’",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html",
+     "published": "2026-12-26T12:14:00+01:00",
+     "summary": "On the feast day of the Church's first martyr, Pope Leo XIV says St. Stephen’s death highlights how Christmas offers us a renewal, “which, through the power of Christ’s love, overcomes violence and death.” Read all"
+    },
+    {
+     "title": "Lord's Day Reflection: Filled with wisdom!",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-holy-family-sunday.html",
+     "published": "2026-12-26T10:00:00+01:00",
+     "summary": "As the Church celebrates the Feast of the Holy Family of Jesus, Mary, and Joseph, Fr. Edmund Power reflects on the theme: “Filled with wisdom!\" Read all"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Resources for the Feast of the Holy Family",
+     "url": "https://opusdei.org/en/article/holy-family-feast-resources/",
+     "published": "2026-12-26T19:20:36.835940+00:00",
+     "summary": "In the home at Nazareth, God shared the daily life of a family, with its work, its worries and its quiet joys. He wishes to be close to ours too."
+    },
+    {
+     "title": "“God comes to meet man”",
+     "url": "https://opusdei.org/en/article/catechesis-pope-leo-christmas/",
+     "published": "2026-12-24T11:32:03.641380+00:00",
+     "summary": "In his 23 December general audience, Pope Leo XIV reflected on the mystery of Christmas, urging us to “be filled with wonder at the Child Jesus.”"
+    },
+    {
+     "title": "The Art of Waiting",
+     "url": "https://opusdei.org/en/article/pray-with-art-advent-caravaggio-penitent-magdalene/",
+     "published": "2026-12-20T18:40:38.726538+00:00",
+     "summary": "Caravaggio's Penitent Magdalene looks sad, but she is waiting, and her sorrow is about to turn to joy. This Advent, let her teach you to open your heart to God's surprises."
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Maldives says Christmas ban was issued without required approval",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/maldives-says-christmas-ban-was-issued-without-required-approval",
+     "published": "2026-12-26T23:04:25+00:00",
+     "summary": "The ministry of Islamic affairs blamed ministerial transition, but the statement does not say the Dec. 21 circular calling for a crackdown on Christmas was withdrawn."
+    },
+    {
+     "title": "Mobs attack Christians celebrating Christmas in India’s West Bengal",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/mobs-attack-christians-celebrating-christmas-in-india-s-west-bengal",
+     "published": "2026-12-26T22:26:41+00:00",
+     "summary": "Pastor Nitai Pandit says police did not formally accept his complaint after masked men stormed his house church. Christian groups count three Christmas Day attacks."
+    },
+    {
+     "title": "Catholic bioethicists critical of organ donation procedure",
+     "url": "https://www.ewtnnews.com/world/us/public-comment-closes-dec-28-on-new-rules-for-controversial-organ-procurment-method",
+     "published": "2026-12-26T14:00:00+00:00",
+     "summary": "The technique restarts the heart to preserve organs for donation, but deliberately prevents blood flow to the brain."
+    },
+    {
+     "title": "Pope Leo mourns Cardinal Rigali, Philadelphia archbishop who gave ‘years of service’ to Church",
+     "url": "https://www.ewtnnews.com/world/us/pope-leo-mourns-cardinal-rigali-philadelphia-archbishop-who-gave-years-of-service-to-church",
+     "published": "2026-12-26T13:38:51+00:00",
+     "summary": "The long-serving prelate died on Christmas Day at 91."
+    },
+    {
+     "title": "Silent nights in Lebanon’s mountains: The Monastery of the Divine Nativity",
+     "url": "https://www.ewtnnews.com/world/middle-east/a-place-of-silence-in-lebanon-s-mountains-the-monastery-of-the-divine-nativity",
+     "published": "2026-12-26T13:00:00+00:00",
+     "summary": "The monastery bears a message in its name that reaches beyond its location: The mystery of the Incarnation remains a renewed proclamation of God’s closeness to humanity."
+    },
+    {
+     "title": "When does Christmas actually end? Here are the different views",
+     "url": "https://www.ewtnnews.com/world/us/when-does-christmas-actually-end-here-are-the-different-views",
+     "published": "2026-12-26T12:00:00+00:00",
+     "summary": "Just how many days is Christmas? When should you take the tree down and remove the decorations?"
+    },
+    {
+     "title": "Pope Leo XIV: Martyrs shine as a light of hope and conversion",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion",
+     "published": "2026-12-26T11:33:55+00:00",
+     "summary": "At the Angelus on the feast of St. Stephen, the pope denounced the hypocrisy of those who call for peace but prefer war and urged Christians to persevere in their faith."
+    },
+    {
+     "title": "New Catholic dating app Zelie puts prayer at center of dating experience",
+     "url": "https://www.ewtnnews.com/world/us/new-catholic-dating-app-zelie-puts-prayer-at-center-of-dating-experience",
+     "published": "2026-12-26T11:00:00+00:00",
+     "summary": "A new Catholic dating app called Zelie puts prayer at the center of dating, helping singles build relationships rooted in faith and discernment."
+    },
+    {
+     "title": "St. Stephen: Visiting the spot where the first martyr died",
+     "url": "https://www.ewtnnews.com/world/europe/st-stephen-visiting-the-spot-where-the-first-martyr-died",
+     "published": "2026-12-26T09:00:00+00:00",
+     "summary": "A chapel of one form or another memorializing Stephen’s martyrdom has existed at the site since at least the fifth century."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+     "published": "2026-12-26T18:00:00-06:00",
+     "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon and West Qurna 2…"
+    },
+    {
+     "title": "The Hidden Cost of the World’s Nuclear Revival",
+     "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+     "published": "2026-12-26T14:00:00-06:00",
+     "summary": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for several decades, with greater reliability than renewable energy. However,…"
+    },
+    {
+     "title": "7 Commodities That Could Choke the Clean Energy Boom",
+     "url": "https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html",
+     "published": "2026-12-26T10:00:00-06:00",
+     "summary": "We all know that lithium is absolutely critical to the clean energy transition, but it’s far from the only make-or-break critical mineral increasingly upholding the global energy sector. A wide range of obscure metals are now cash cows with increasing sway in the global economy. “The transition…"
+    }
+   ]
+  }
+ ]
+}

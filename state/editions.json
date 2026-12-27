@@ -309,5 +309,20 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "number": 22,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote",
+      "weather",
+      "weight"
+    ]
   }
 ]

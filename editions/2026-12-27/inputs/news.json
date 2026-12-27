@@ -1,0 +1,241 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-27T06:49:03.491110+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "israel-kills-hezbollah-chief-abu-issa",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Lebanon",
+   "title": "Israeli Strike Near Beirut Kills Hezbollah's Military Chief",
+   "deck": "Bilal Abu Issa is the first senior Hezbollah figure hit since Prime Minister Eisenkot took office.",
+   "body": {
+    "short": "Hezbollah confirmed on Sunday that an Israeli strike south of Beirut had killed its chief of staff, Bilal Abu Issa. Israel said it was on alert for retaliation.",
+    "medium": "Hezbollah confirmed early Sunday that an Israeli airstrike had killed its military chief of staff, Bilal Abu Issa. Saturday's strike hit an apartment building in Dohet al-Hoss, south of Beirut, the closest attack to the Lebanese capital in months.\n\nIsrael said Abu Issa was behind efforts to rebuild the group's military capabilities. It had notified the United States in advance, a military official said, and was on alert for retaliation from Hezbollah, Iran or allied militias.",
+    "long": "Hezbollah confirmed early Sunday that an Israeli airstrike had killed its military chief of staff, Bilal Abu Issa. Saturday's strike hit an apartment building in Dohet al-Hoss, south of Beirut, the closest attack to the Lebanese capital in months.\n\nThe Israeli military said it acted \"to remove an immediate threat\" and accused Abu Issa of driving efforts to rebuild Hezbollah's military capabilities. A military official said the United States had been notified in advance and that Israel was on alert for retaliation from Hezbollah, Iran or allied militias. Abu Issa had held the post for about a year, since an Israeli strike killed his predecessor, Haytham Ali Tabatabai.\n\nIt was the first strike on a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office on December 10. A U.S.-brokered deal reached in June ties an Israeli withdrawal from southern Lebanon to Hezbollah's disarmament. Neither has happened.\n\nThe attack came as Hezbollah resumed protests against the Lebanese government after a pause for Christmas. Supporters blocked the roads to Beirut's airport on Saturday, and authorities suspended all flights there from 6 a.m. until noon on Sunday. The group later called off the sit-in."
+   },
+   "relevance": 0.95,
+   "reason": "Killing of Hezbollah's top commander puts the Lebanon truce at risk",
+   "tags": [
+    "lebanon",
+    "israel",
+    "hezbollah"
+   ],
+   "sources": [
+    {
+     "name": "CBS News (AFP)",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months"
+    }
+   ]
+  },
+  {
+   "id": "yaounde-stadium-crush-tiakola",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Cameroon",
+   "title": "Crush Before Concert Kills at Least Eight in Yaoundé",
+   "body": {
+    "short": "A crowd crush at the entrance to a stadium in Yaoundé, Cameroon, killed at least eight people on Saturday before a concert by the rapper Tiakola. State television put the toll at nine.",
+    "medium": "A crowd crush outside the military stadium in Yaoundé, Cameroon, killed at least eight people on Saturday evening before a concert by the French rapper Tiakola. State broadcaster CRTV, citing a forensic pathologist, reported nine dead, all young women; Radio France Internationale counted at least eight.\n\nTerritorial Administration Minister Paul Atanga Nji spoke of a \"crush at the entrance\" but gave no toll. Tiakola did not go on stage.",
+    "long": "A crowd crush outside the military stadium in the Ngoa-Ekellé district of Yaoundé, Cameroon, killed at least eight people on Saturday evening before a concert by the French rapper Tiakola.\n\nReports of the toll differ. State broadcaster CRTV, citing a forensic pathologist at the city's Central Hospital, reported nine dead, all young women. Radio France Internationale counted at least eight, citing a defence ministry source. Territorial Administration Minister Paul Atanga Nji spoke of a \"crush at the entrance\" but gave no figure.\n\nAbout 15,000 people were expected, but the crowd appeared larger. Some fans blamed gates that opened late or a venue that was too small. Tiakola did not go on stage.\n\nIn neighbouring Nigeria, a crush at a Christmas food handout in Bauchi state left at least 20 women dead, officials said on Saturday, a day after 19 people died at a similar event in Calabar."
+   },
+   "relevance": 0.8,
+   "reason": "Deadly crowd disaster overnight",
+   "tags": [
+    "cameroon",
+    "nigeria",
+    "crowd crush"
+   ],
+   "sources": [
+    {
+     "name": "3News",
+     "url": "https://3news.com/news/world/cameroon-tiakola-concert-crush-yaounde"
+    },
+    {
+     "name": "Goa Chronicle",
+     "url": "https://goachronicle.com/at-least-nine-killed-in-crowd-crush-before-french-rapper-tiakolas-concert-in-cameroon/"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution"
+    }
+   ]
+  },
+  {
+   "id": "boko-haram-chad-56-soldiers",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Chad",
+   "title": "Boko Haram Attack Kills 56 Chadian Soldiers",
+   "body": {
+    "short": "Boko Haram fighters killed 56 Chadian soldiers and wounded 145 in an attack on a patrol near Lake Chad on Thursday, the army said. It claimed to have killed more than 200 attackers.",
+    "medium": "Boko Haram killed 56 Chadian soldiers and wounded 145 when it stormed a military patrol in the Lake Chad region on Thursday, an army spokesman said late on Friday. It was one of the deadliest attacks on the country's military.\n\nThe army said it killed more than 200 of the fighters, including four senior officers. In October 2024 a similar attack on a base in the region killed at least 40 soldiers.",
+    "long": "Boko Haram killed 56 Chadian soldiers and wounded 145 when it stormed a military patrol in the Lake Chad region on Thursday, an army spokesman said late on Friday. Three of the wounded are in critical condition. It was one of the deadliest attacks on the country's military.\n\nThe army said more than 200 of the fighters were killed, including four senior officers, and dozens were wounded.\n\nLake Chad is shared by Chad, Nigeria, Cameroon and Niger, which formed a joint force in 2015 to fight armed groups based in Nigeria. Niger announced last year that it was leaving. In October 2024 a similar attack on a base in the region killed at least 40 Chadian soldiers."
+   },
+   "relevance": 0.7,
+   "reason": "One of the deadliest attacks on Chad's army",
+   "tags": [
+    "chad",
+    "boko haram",
+    "sahel"
+   ],
+   "sources": [
+    {
+     "name": "CBS News (AP)",
+     "url": "https://www.cbsnews.com/news/boko-haram-attack-chad/"
+    }
+   ]
+  },
+  {
+   "id": "congo-ebola-7000-deaths",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "DR Congo",
+   "title": "Ebola Deaths in Congo Pass 7,000 as Fighting Hinders Response",
+   "body": {
+    "short": "Congo's Ebola outbreak has killed 7,021 people out of 13,946 confirmed cases, the Health Ministry said on Saturday. Violence in the east is hampering efforts to contain it.",
+    "medium": "The Ebola outbreak in the Democratic Republic of Congo has killed 7,021 people out of 13,946 confirmed cases, government data showed on Saturday, up from 6,635 deaths on December 15.\n\nMore than 130 attacks on health facilities have been reported since May. North Kivu now accounts for most new infections. The rare Bundibugyo virus behind the outbreak has no approved vaccine or specific treatment, though trials are under way.",
+    "long": "The Ebola outbreak in the Democratic Republic of Congo has killed 7,021 people out of 13,946 confirmed cases, government data showed on Saturday, up from 6,635 deaths on December 15. It is the second-deadliest outbreak on record, after the one that killed more than 11,000 people in West Africa between 2014 and 2016.\n\nFighting between government forces and rebels in the east has hampered the response. More than 130 attacks on health facilities have been reported since the outbreak was declared in May. The head of the World Health Organization visited the region last weekend and called for a ceasefire.\n\nNorth Kivu now accounts for most new infections, and in some areas more than 60% of patients die. Four of the eight affected provinces have gone 42 days without a new confirmed case.\n\nThe outbreak is caused by the rare Bundibugyo virus, which has no approved vaccine or specific treatment. Trials are under way."
+   },
+   "relevance": 0.72,
+   "reason": "Second-deadliest Ebola outbreak on record passes a new mark",
+   "tags": [
+    "congo",
+    "ebola",
+    "health"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7000/a-80297642"
+    }
+   ]
+  },
+  {
+   "id": "dominican-republic-seizes-cuba-fuel",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Cuba",
+   "title": "Dominican Republic Seizes Diesel Bound for Cuba With US Help",
+   "body": {
+    "short": "Dominican authorities, helped by two U.S. agencies, seized 265,740 litres of diesel bound for Cuba. President Díaz-Canel said Cuba would not surrender to U.S. pressure.",
+    "medium": "The Dominican Republic seized 10 containers holding 265,740 litres of diesel from a ship that listed Cuba as its destination, the trade ministry said on Saturday. Two U.S. agencies helped in the operation at the port of Haina.\n\nCuban President Miguel Díaz-Canel said there would be \"no surrender\" and that the country had been preparing for a possible attack. President Trump said on Thursday he would decide within weeks whether military action was necessary.",
+    "long": "The Dominican Republic seized 10 containers holding 265,740 litres of diesel from the Comoros-flagged MV Grace, which listed Cuba as its destination, the trade ministry said on Saturday. Homeland Security Investigations and U.S. Customs and Border Protection helped in the operation at the port of Haina.\n\nCuba faces severe fuel shortages and prolonged blackouts. Washington has blocked nearly all oil imports to the island since January.\n\nPresident Miguel Díaz-Canel said on Saturday that there would be \"no surrender\" and that Cuba had been preparing for a possible U.S. attack, according to the state newspaper Granma.\n\nPresident Trump said on Thursday that he would decide in the \"next couple of weeks\" whether military action was necessary. U.S. forces began exercises near their base at Guantánamo Bay on Tuesday."
+   },
+   "relevance": 0.68,
+   "reason": "US pressure on Cuba widens to its neighbours",
+   "tags": [
+    "cuba",
+    "united states",
+    "oil"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+    }
+   ]
+  },
+  {
+   "id": "pope-angelus-st-stephen-2026",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope on St. Stephen's Day: \"God Always Brings Good Out of Evil\"",
+   "body": {
+    "short": "At the Angelus on St. Stephen's Day, Pope Leo XIV prayed for persecuted Christians and lamented how often \"peace is called for, yet war is preferred.\"",
+    "medium": "Pope Leo XIV prayed on Saturday for Christians who live the Gospel \"in situations of persecution and hostility.\" He was speaking at the Angelus on the feast of St. Stephen, the first martyr.\n\n\"How often is peace called for, yet war is preferred!\" he said. The memory of Stephen, who prayed for his killers, \"teaches us that God always brings good out of evil and overcomes sin through forgiveness.\"",
+    "long": "Pope Leo XIV prayed on Saturday for Christians who strive to live the Gospel \"in situations of persecution and hostility.\" He was speaking at the Angelus in St. Peter's Square on the feast of St. Stephen, the first martyr.\n\n\"How often is peace called for, yet war is preferred! How often is the common good promised, yet the interests of the few are served!\" he said. Those who oppose this in Jesus' name meet hatred and slander, he added, but through that trial \"the holiness of the martyrs shines forth as a light of hope and conversion.\"\n\nThe Pope recalled that Stephen prayed for his killers as he was stoned, while Saul, the future St. Paul, stood by. \"His memory teaches us that God always brings good out of evil and overcomes sin through forgiveness,\" he said."
+   },
+   "relevance": 0.66,
+   "reason": "The Pope's words on the feast of the first martyr",
+   "tags": [
+    "pope leo xiv",
+    "vatican",
+    "persecution"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion"
+    }
+   ]
+  },
+  {
+   "id": "opus-dei-holy-family-stories",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Opus Dei",
+   "title": "For the Holy Family, Stories of Nazareth in Ordinary Homes",
+   "body": {
+    "short": "For today's feast, Opus Dei gathered stories of family life, from a baker in Sydney who offers each loaf for his family to parents in Spain who welcomed a gravely ill son.",
+    "medium": "For today's Feast of the Holy Family, the Opus Dei website gathered stories of faith lived at home. Linoy, a baker in Sydney who was baptized as a young man in India, offers each loaf he unloads for his wife, sons and relatives.\n\nIn Spain, Javier and Elia refused an abortion after learning that their son would be born without eyes. Iago lived about eight and a half years. \"God chose me to be his mother,\" Elia said.",
+    "long": "For today's Feast of the Holy Family, the Opus Dei website gathered stories of faith lived at home. Linoy, raised a Hindu in Kerala, was baptized after moving to New Delhi for work. Now a baker in Sydney, he offers each loaf he unloads for his wife, his sons and his relatives.\n\nThomas, in Singapore, married at 44 and was soon a father. \"God gave me children to save me from my selfishness,\" he said.\n\nIn Spain, Javier and Elia refused an abortion after learning that their son would be born without eyes. Iago arrived in 2014 and lived about eight and a half years. \"God chose me to be his mother,\" Elia said.\n\nThe article suggests stopping beside the crib at home and entering the scene as one more character, as Saint Josemaría advised."
+   },
+   "relevance": 0.6,
+   "reason": "Today is the Feast of the Holy Family",
+   "tags": [
+    "opus dei",
+    "holy family",
+    "family"
+   ],
+   "sources": [
+    {
+     "name": "Opus Dei",
+     "url": "https://opusdei.org/en/article/holy-family-feast-resources/"
+    }
+   ]
+  },
+  {
+   "id": "commodities-christmas-week-platinum",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Commodities",
+   "title": "Platinum Leads the Week as Heating Oil and Cotton Slide",
+   "body": {
+    "short": "Platinum rose 4.38% to $1,378.40 an ounce in the shortened Christmas week, while heating oil fell 5.15%. Coffee gained 2.39% and Brent ended at $90.80.",
+    "medium": "Platinum rose 4.38% to $1,378.40 an ounce in the week to Thursday, the largest gain among the main commodities. Heating oil had the largest fall, 5.15%, to $3.16 a gallon.\n\nCoffee gained 2.39% and cocoa 2.10%, while cotton lost 3.95% and sugar 1.41%. Copper rose 1.17% and gold slipped 0.85% to $3,646.70 an ounce. Brent crude edged up 0.87% to $90.80 a barrel. Markets were closed on Friday for Christmas.",
+    "long": "Platinum rose 4.38% to $1,378.40 an ounce in the week to Thursday, the largest gain among the main commodities. Heating oil had the largest fall, 5.15%, to $3.16 a gallon. Markets were closed on Friday for Christmas.\n\nAmong farm goods, coffee gained 2.39% and cocoa 2.10%, while cotton lost 3.95% and sugar 1.41%. Wheat was roughly flat.\n\nCopper rose 1.17%. Gold slipped 0.85% to $3,646.70 an ounce, and silver fell 0.89%.\n\nBrent crude edged up 0.87% to $90.80 a barrel and U.S. crude 0.3% to $80.93, while natural gas fell 3.56%. U.S. commercial crude stocks rose by 0.8 million barrels in the week to December 18, to 423.3 million."
+   },
+   "relevance": 0.55,
+   "reason": "How commodity markets closed the Christmas week",
+   "tags": [
+    "commodities",
+    "platinum",
+    "coffee",
+    "oil"
+   ],
+   "sources": [
+    {
+     "name": "Edge Consultancy",
+     "url": "https://edgeconsultancykw.com/weekly-commodities-summary-26-december-2026/"
+    }
+   ]
+  }
+ ]
+}
