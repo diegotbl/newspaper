@@ -1,0 +1,232 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-28T06:48:42.422975+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "serbia-saicic-wins-presidency",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Serbia",
+   "title": "Students' Candidate Sweeps Serbia's Presidential Election",
+   "deck": "Chemistry professor Radomir Saicic completes the movement's rise two months after it toppled Vucic.",
+   "body": {
+    "short": "Serbia's student movement declared victory for its candidate, chemistry professor Radomir Saicic, in Sunday's presidential election. An early official count gave him about 82%, on a low turnout.",
+    "medium": "Serbia's student movement declared a sweeping victory on Sunday for its presidential candidate, Radomir Saicic, a 65-year-old chemistry professor. The movement gave him 86.6% of the vote, and an early official count about 82%. Final results were still pending.\n\nThe vote came two months after the students ousted Aleksandar Vucic's party in a parliamentary election. That party boycotted Sunday's ballot, and the pollster Crta put turnout at a record low of 33.2%.",
+    "long": "Serbia's student movement declared a sweeping victory on Sunday for its presidential candidate, Radomir Saicic, a 65-year-old chemistry professor at the University of Belgrade. The movement gave him 86.6% of the vote and the pollster Crta 83.7%. An official count of fewer than half of the polling stations showed him with about 82%.\n\nThe vote came two months after the students ousted the party of former president Aleksandar Vucic in a parliamentary election. That party boycotted Sunday's ballot, citing detentions and corruption investigations. Crta put turnout at a record low of 33.2%, against 69% in October.\n\nThe presidency is largely ceremonial, though its holder commands the army and has a say in foreign policy. Saicic, a conservative, supports the reforms needed to join the European Union but opposes sanctions on Russia. \"We will make our decisions independently,\" he said.\n\nA new government is not expected before mid-January. It will have to deal with the December 12 blasts at an explosives factory in Baric, which killed 20 people. U.S. and allied intelligence agencies suspect Russian sabotage, two people told the Associated Press. Moscow denies any role."
+   },
+   "relevance": 0.95,
+   "reason": "Completes the change of power in Serbia",
+   "tags": [
+    "serbia",
+    "election",
+    "europe"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/serbias-student-movement-declares-victory-in-presidential-election/a-80299723"
+    }
+   ]
+  },
+  {
+   "id": "vance-proposes-direct-iran-talks",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Iran",
+   "title": "Vance Proposed Direct Talks, Iranian Official Says",
+   "body": {
+    "short": "U.S. Vice President JD Vance proposed direct talks with Iran earlier this month, a senior Iranian official told Reuters. Tehran had not replied, and its foreign minister said there was no serious negotiating track.",
+    "medium": "U.S. Vice President JD Vance proposed direct talks with Iran earlier this month to break the diplomatic stalemate, a senior Iranian official told Reuters. Tehran had not yet responded. The White House did not answer a request for comment.\n\nIran says it will not return to talks until seven conditions are met, among them an end to the U.S. naval blockade and to sanctions on its oil. Foreign Minister Abbas Araghchi said there was no serious negotiating track with Washington.",
+    "long": "U.S. Vice President JD Vance proposed direct talks with Iran earlier this month to break the diplomatic stalemate and avert renewed fighting, a senior Iranian official told Reuters. Tehran had not yet responded.\n\nThe message was sent about three weeks ago and was also signed by Treasury Secretary Scott Bessent, according to Axios. It said Washington had a plan that it would present to Iranian negotiators without intermediaries. The White House, Vance's office and the Treasury did not answer requests for comment.\n\nIran says it will not resume talks or lift its restrictions in the Strait of Hormuz until seven conditions are met. They include an end to hostilities on all fronts, the lifting of the U.S. naval blockade, relief from oil sanctions and the release of frozen assets. Foreign Minister Abbas Araghchi said there was \"no serious negotiating track\" with the United States.\n\nPresident Trump has said he has no immediate plans for further strikes and will decide on next steps in the new year."
+   },
+   "relevance": 0.9,
+   "reason": "First sign of a direct US channel to Tehran in the stalemate",
+   "tags": [
+    "iran",
+    "united states",
+    "diplomacy"
+   ],
+   "sources": [
+    {
+     "name": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
+    }
+   ]
+  },
+  {
+   "id": "trump-refuses-to-sign-chip-bill",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Technology",
+   "title": "Trump Reverses Course and Refuses to Sign Chip Export Bill",
+   "body": {
+    "short": "President Trump said on Sunday he would not sign the bill limiting AI chip exports to China, days after saying he would. He will not block it, and it is expected to become law in early January.",
+    "medium": "President Trump said on Sunday that he would not sign the bill tightening limits on AI chip exports to China, days after telling reporters \"I'll sign it.\" He called the measure \"bad and dangerous\" but said he would let it move forward. Without a signature or a veto, it is expected to become law in early January.\n\nTrump said the bill had ruined relations with Beijing and ended a large Chinese purchase of U.S. farm goods. China has warned it would retaliate.",
+    "long": "President Trump said on Sunday that he would not sign the bill tightening limits on AI chip exports to China, days after telling reporters \"I'll sign it.\" He called the measure \"bad and dangerous\" but said he would let it move forward.\n\nWithout a signature or a veto, the Export Controls Modernization Act is expected to become law in early January. It passed the Senate by unanimous consent and the House by 331 to zero.\n\nThe bill would require some products to carry a mechanism showing whether they were diverted illegally, and would raise certain fines from $300,000 to $1.2 million.\n\nTrump said the bill had damaged relations with Beijing and ended a planned Chinese purchase of soybeans, wheat, corn and pork. China had asked Washington not to implement the measure and warned that it would respond."
+   },
+   "relevance": 0.88,
+   "reason": "Reversal on a bill the paper reported he would sign",
+   "tags": [
+    "china",
+    "united states",
+    "chips"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    }
+   ]
+  },
+  {
+   "id": "russian-attacks-kill-12-ukraine-ballistic",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Ukraine",
+   "title": "Russian Attacks Kill 12 as Kyiv Fires Its Own Ballistic Missiles",
+   "body": {
+    "short": "Russian attacks killed 12 people across Ukraine, officials said on Sunday. President Zelenskyy said Ukraine had struck a factory in Russia using only home-made missiles, ballistic ones among them, for the first time.",
+    "medium": "Russian attacks killed 12 people across Ukraine, officials said on Sunday, including four in the Donetsk region, four in Kharkiv and one in Kyiv. A pregnant woman was killed in Mykolaiv.\n\nPresident Zelenskyy said Ukrainian forces had hit an electronics plant in Russia's Bryansk region, the first such strike to rely only on domestic ballistic missile capabilities. The regional governor said four people were wounded and that homes and schools were damaged.",
+    "long": "Russian attacks killed 12 people across Ukraine, officials said on Sunday, including four in the Donetsk region, four in Kharkiv and one in Kyiv, where a drone hit an apartment block. A pregnant woman was killed in Mykolaiv, its mayor said.\n\nPresident Zelenskyy said Ukrainian forces had hit the Elektrodetal plant in Russia's Bryansk region, the first such strike to rely only on domestic ballistic missile capabilities. The regional governor said four people were wounded and that homes, schools and kindergartens were damaged.\n\nMoldova said three drones had violated its airspace and one had crashed in a northern village. Poland said a drone that fell in its southeast was probably Russian and had been sent off course by Ukraine's military.\n\nTwo more pauses in the fighting are planned, from December 31 to January 2 and from January 6 to 8."
+   },
+   "relevance": 0.85,
+   "reason": "First use of Ukrainian ballistic missiles on Russian territory",
+   "tags": [
+    "ukraine",
+    "russia",
+    "missiles"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+    }
+   ]
+  },
+  {
+   "id": "yaounde-crush-toll-21",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Cameroon",
+   "title": "Toll in Yaoundé Concert Crush Rises to 21",
+   "body": {
+    "short": "The crush before Tiakola's concert in Yaoundé killed at least 21 people and injured 31, Cameroon's government said. In Nigeria, a third holiday stampede in two days killed at least 12.",
+    "medium": "The crush outside a stadium in Yaoundé on Saturday killed at least 21 people and injured 31, Cameroon's government said, up from the eight or nine first reported. Most of the victims were young. The French rapper Tiakola cancelled the rest of his African tour.\n\nIn Nigeria, at least 12 people died on Saturday in Ebonyi State as a crowd gathered to welcome a local dignitary. It was the country's third deadly stampede in two days.",
+    "long": "The crush outside a stadium in Yaoundé on Saturday killed at least 21 people and injured 31, Cameroon's government said, up from the eight or nine first reported. Most of the victims were young. The French rapper Tiakola, who was to perform there, cancelled the rest of his African tour.\n\nThe government was preparing a statement on the exact circumstances. A concert by Tiakola in Abidjan last week was also disrupted by what Ivory Coast's culture minister called a stampede, with no deaths reported.\n\nIn Nigeria, at least 12 people died on Saturday in Ebonyi State as a crowd gathered to welcome a local dignitary. It was the country's third deadly stampede in two days, after at least 19 deaths on Friday in the south and at least 20 in Bauchi State. President Bola Tinubu ordered investigations into the first two."
+   },
+   "relevance": 0.7,
+   "reason": "Corrects yesterday's early toll",
+   "tags": [
+    "cameroon",
+    "nigeria",
+    "crowd crush"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12"
+    }
+   ]
+  },
+  {
+   "id": "pope-angelus-holy-family-homes",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope: Our Homes Are \"Privileged Places of God's Presence\"",
+   "body": {
+    "short": "At Sunday's Angelus, on the feast of the Holy Family, Pope Leo XIV called homes \"privileged places of God's presence\" and asked adults to give the young solid models of life.",
+    "medium": "At Sunday's Angelus, on the feast of the Holy Family, Pope Leo XIV called homes \"privileged places of God's presence\" and asked the faithful to reflect on living the faith in their families.\n\nReflecting on the Presentation of Jesus in the Temple, he said Christ's identity was revealed \"through a family and an encounter between generations.\" He reminded adults of their duty to offer the young \"reliable, solid and enduring models of life.\"",
+    "long": "At Sunday's Angelus, on the feast of the Holy Family, Pope Leo XIV called homes \"privileged places of God's presence\" and asked the faithful to reflect on living the faith in their families.\n\nThe Gospel of the day told of the Presentation of Jesus in the Temple, which the Pope called \"an ordinary scene from everyday life\" in which \"a message of salvation unfolds.\" Christ's identity, he said, was revealed \"through a family and an encounter between generations,\" with the elderly Simeon and Anna recognizing the Messiah.\n\nThe passage, he said, invites families to pray and celebrate the sacraments, to protect children, to walk with young people and to listen to parents and the elderly. It also reminds adults of their duty to offer the young \"reliable, solid and enduring models of life.\""
+   },
+   "relevance": 0.75,
+   "reason": "The Pope's last Angelus of the year",
+   "tags": [
+    "pope leo",
+    "vatican",
+    "family"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-families-to-live-out-their-faith"
+    }
+   ]
+  },
+  {
+   "id": "vietnam-bishops-online-worship-law",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vietnam",
+   "title": "Vietnam Invites Pope Leo as It Regulates Online Worship",
+   "body": {
+    "short": "Vietnam's leader told the country's bishops that he had invited Pope Leo XIV to visit. From January 1, a new law will put online worship under state control.",
+    "medium": "Vietnam's leader, To Lam, told the country's Catholic bishops on December 22 that the state had invited Pope Leo XIV to visit. The Pope replied that he hoped to come soon, UCA News reported.\n\nFrom January 1, a new law requires religious groups to notify the state or seek approval for activities online, and telecom operators to block unlawful content on request. Archbishop Joseph Nguyen Nang told To Lam that people's consciences \"must be listened to and fully respected.\"",
+    "long": "Vietnam's leader, To Lam, told the country's Catholic bishops on December 22 that the state had invited Pope Leo XIV to visit. The Pope replied that he hoped to come soon, UCA News reported. A priest from Hue said it was the first direct meeting between a Vietnamese head of state and the bishops.\n\nFrom January 1, a new law requires religious groups to notify the state, register or seek approval for activities online. Telecom operators must block unlawful content when authorities ask. Archbishop Joseph Nguyen Nang, president of the bishops' conference, told To Lam that people's consciences \"must be listened to and fully respected.\"\n\nThe U.S. Commission on International Religious Freedom has said the law will deepen restrictions. Vietnam and the Holy See have had no formal diplomatic relations since 1975, but said this month that they would discuss moving toward them. The country has more than 7.5 million Catholics."
+   },
+   "relevance": 0.68,
+   "reason": "New limits on worship take effect on January 1",
+   "tags": [
+    "vietnam",
+    "pope leo",
+    "religious freedom"
+   ],
+   "sources": [
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control"
+    }
+   ]
+  },
+  {
+   "id": "oil-steady-iran-talks-overture",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Holds Near $91 on Report of US Overture to Iran",
+   "body": {
+    "short": "Brent crude traded at $90.75 a barrel on Monday, little changed after the report of a U.S. offer of direct talks with Iran. It is set for its biggest yearly gain since 2021.",
+    "medium": "Oil prices were little changed on Monday after the report that Washington had offered Iran direct talks. Brent crude traded at $90.75 a barrel, down 0.06%, and West Texas Intermediate at $81.05, up 0.15%.\n\nBrent is on course to end 2026 about 40% higher than it began, its biggest yearly gain since 2021. Attacks on ships in the Persian Gulf and on Saudi Arabia continue to support prices.",
+    "long": "Oil prices were little changed on Monday after the report that Washington had offered Iran direct talks. Brent crude traded at $90.75 a barrel, down 0.06%, and West Texas Intermediate at $81.05, up 0.15%.\n\nBrent is on course to end 2026 about 40% higher than it began, according to Reuters. Bloomberg said it would be the biggest yearly gain since 2021.\n\nPrices had eased after President Trump said he had no immediate plans to resume hostilities against Iran. Attacks on ships in the Persian Gulf and on Saudi Arabia continue to support the market, as does Iran's refusal to soften its demands for reopening the Strait of Hormuz."
+   },
+   "relevance": 0.65,
+   "reason": "First trading after the Christmas weekend",
+   "tags": [
+    "oil",
+    "iran",
+    "markets"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
+    }
+   ]
+  }
+ ]
+}

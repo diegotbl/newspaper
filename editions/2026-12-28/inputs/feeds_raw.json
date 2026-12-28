@@ -1,0 +1,503 @@
+{
+ "since": "2026-12-27T00:46:40.701438+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T04:52:41+00:00",
+     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+    },
+    {
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T03:37:58+00:00",
+     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+    },
+    {
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T03:10:33+00:00",
+     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+    },
+    {
+     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T01:13:42+00:00",
+     "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+    },
+    {
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T23:05:52+00:00",
+     "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+    },
+    {
+     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T22:37:54+00:00",
+     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+    },
+    {
+     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+     "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T19:07:14+00:00",
+     "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
+    },
+    {
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T17:51:10+00:00",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+     "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T16:40:24+00:00",
+     "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut."
+    },
+    {
+     "title": "Historic Paris BHV department store closes after 170 years",
+     "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T16:09:39+00:00",
+     "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids."
+    },
+    {
+     "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T13:34:38+00:00",
+     "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+    },
+    {
+     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T12:01:12+00:00",
+     "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
+    },
+    {
+     "title": "Beirut flights to resume after street protests stopped air travel",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T09:18:03+00:00",
+     "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
+    },
+    {
+     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T09:13:58+00:00",
+     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    },
+    {
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T08:33:11+00:00",
+     "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Serbia's student movement declares victory in presidential election",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-27T20:31:00+00:00",
+     "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
+    },
+    {
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-27T10:53:00+00:00",
+     "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut."
+    },
+    {
+     "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-27T08:44:00+00:00",
+     "summary": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies."
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "A secret look at Italy's iconic Trevi Fountain",
+     "url": "https://www.cbsnews.com/video/secret-look-italys-iconic-trevi-fountain/",
+     "published": "2026-12-27T19:21:47-05:00",
+     "summary": "Rome's Trevi Fountain, one of the Italian capital's most iconic symbols, started charging admission this year to help control crowds. Chris Livesay goes inside a place tourists have never seen before."
+    },
+    {
+     "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+     "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+     "published": "2026-12-27T19:13:18-05:00",
+     "summary": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10."
+    },
+    {
+     "title": "Eisenkot faces trouble in Israel amid more violent protests",
+     "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
+     "published": "2026-12-27T19:11:00-05:00",
+     "summary": "Israeli Prime Minister Gadi Eisenkot promised \"firm action\" after another weekend of violent protests against his government. Israel also continued its military action abroad, saying it killed a top Hezbollah commander in Lebanon. Leigh Kiniry reports."
+    },
+    {
+     "title": "Lawmakers warn Trump against military action in Cuba",
+     "url": "https://www.cbsnews.com/video/lawmakers-warn-trump-against-military-action-cuba/",
+     "published": "2026-12-27T19:10:00-05:00",
+     "summary": "A U.S. warship has been spotted off Cuba's coast, one of several recent military moves by U.S. forces. Many lawmakers are warning President Trump against military intervention on the island nation. Olivia Rinaldi reports."
+    },
+    {
+     "title": "12/27/2026: Electric Shock; Human Towers",
+     "url": "https://www.cbsnews.com/video/60minutes-2026-12-27/",
+     "published": "2026-12-27T19:00:00-05:00",
+     "summary": "First, inside BYD: The Chinese EV company making cars you can't buy in America. Then, a look at the Catalan tradition of building human towers."
+    },
+    {
+     "title": "12/27: CBS Weekend News",
+     "url": "https://www.cbsnews.com/video/122726-cbs-weekend-news/",
+     "published": "2026-12-27T18:30:00-05:00",
+     "summary": "Big storms threaten holiday travel home; Cuba is in the crosshairs of the Trump administration."
+    },
+    {
+     "title": "At least 21 dead in stampede ahead of French rapper's concert",
+     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+     "published": "2026-12-27T15:43:18-05:00",
+     "summary": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday."
+    },
+    {
+     "title": "Russian attacks kill 10 in Ukraine",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+     "published": "2026-12-27T10:43:21-05:00",
+     "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week."
+    },
+    {
+     "title": "12/27: Face The Nation",
+     "url": "https://www.cbsnews.com/video/122726-face-the-nation/",
+     "published": "2026-12-27T10:30:00-05:00",
+     "summary": "This week on \"Face the Nation with Margaret Brennan,\" it's the last broadcast of 2026, so our CBS News correspondents will discuss the major news stories of the year and give their predictions for 2027. Plus, our national security contributors discuss the real threats amid the AI race."
+    },
+    {
+     "title": "Look Back at 2026: Photos of the year",
+     "url": "https://www.cbsnews.com/video/look-back-at-2026-photos-of-the-year/",
+     "published": "2026-12-27T10:26:00-05:00",
+     "summary": "\"Sunday Morning\" looks back at some of the most memorable news images of the past year."
+    },
+    {
+     "title": "Top news headlines of 2026 month-by-month",
+     "url": "https://www.cbsnews.com/news/top-news-headlines-of-2026-month-by-month/",
+     "published": "2026-12-27T09:24:43-05:00",
+     "summary": "From the global repercussions of war, to the largest blue wave in half a century, \"Sunday Morning\" host Jane Pauley looks back at key events of the past year."
+    },
+    {
+     "title": "Look Back at 2026: Top headlines month-by-month",
+     "url": "https://www.cbsnews.com/video/look-back-at-2026-top-headlines-month-by-month/",
+     "published": "2026-12-27T09:23:17-05:00",
+     "summary": "From the global repercussions of war, to the largest blue wave in half a century, \"Sunday Morning\" host Jane Pauley looks back at key events of the past year."
+    },
+    {
+     "title": "Almanac: December 27",
+     "url": "https://www.cbsnews.com/video/almanac-december-27-2026/",
+     "published": "2026-12-27T09:18:03-05:00",
+     "summary": "\"Sunday Morning\" looks back at historical events on this date."
+    },
+    {
+     "title": "12/27: Sunday Morning",
+     "url": "https://www.cbsnews.com/video/122726-sunday-morning/",
+     "published": "2026-12-27T09:00:00-05:00",
+     "summary": "Hosted by Jane Pauley. Featured: \"Hail and Farewell\" remembers those we lost in 2026; the year's biggest news stories; how the Trump administration is changing rules governing our public lands; Josh Seftel's mom Pat; and Faith Salie rounds up the year in slang."
+    },
+    {
+     "title": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "published": "2026-12-26T23:50:12-05:00",
+     "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Niño",
+     "url": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino",
+     "published": "2026-12-27T16:07:27-05:00",
+     "summary": "The El Niño weather pattern has unleashed heavy rains in Ecuador and Peru in December that have led to landslides and floods in several cities."
+    },
+    {
+     "title": "Trump targets Somali remittances in new national security move",
+     "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+     "published": "2026-12-27T15:01:16-05:00",
+     "summary": "Trump's announcement comes a week after his administration moved to deport more than 4,000 Somali refugees, an action temporarily halted by a judge."
+    },
+    {
+     "title": "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+     "published": "2026-12-27T14:29:30-05:00",
+     "summary": "Here is the latest news from the Middle East on Sunday."
+    },
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "published": "2026-12-27T14:08:05-05:00",
+     "summary": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway."
+    },
+    {
+     "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+     "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
+     "published": "2026-12-27T12:19:05-05:00",
+     "summary": "In a statement, the trade bloc known as CARICOM said its leadership was willing to act as an \"interlocutor\" to facilitate a \"constructive diplomatic process\" that would seek to de-escalate tensions."
+    },
+    {
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "published": "2026-12-27T11:42:46-05:00",
+     "summary": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front line has stagnated."
+    },
+    {
+     "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+     "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+     "published": "2026-12-27T11:22:19-05:00",
+     "summary": "The stampede happened late Saturday evening as thousands of fans headed for the Ngoa-Ekelle Military Stadium for the concert, part of Tiakola's African tour to promote his latest album."
+    },
+    {
+     "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+     "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+     "published": "2026-12-27T11:10:01-05:00",
+     "summary": "Official results are yet to be released, but an early official tally of votes counted at fewer than half of the polling stations also gave Saicic an unsurmountable lead of around 82%."
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Red rebellion: Fans protest as United climb off bottom of table",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+     "published": "2026-12-28T05:19:36+00:00",
+     "summary": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club."
+    },
+    {
+     "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+     "published": "2026-12-28T03:55:21+00:00",
+     "summary": "The US president resumes attacks on the central bank, demanding lower interest rates."
+    },
+    {
+     "title": "Japan executes two death-row inmates",
+     "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+     "published": "2026-12-28T03:41:31+00:00",
+     "summary": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home."
+    },
+    {
+     "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+     "published": "2026-12-28T03:36:30+00:00",
+     "summary": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal."
+    },
+    {
+     "title": "Three explosions in Beirut’s southern suburbs",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+     "published": "2026-12-28T02:16:37+00:00",
+     "summary": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold."
+    },
+    {
+     "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+     "published": "2026-12-28T02:04:35+00:00",
+     "summary": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism."
+    },
+    {
+     "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+     "published": "2026-12-28T02:00:39+00:00",
+     "summary": "Authorities say the ousted PM, who faces death sentence, will be immediately arrested if she returns."
+    },
+    {
+     "title": "Three blasts rock Lebanon’s Beirut suburbs",
+     "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+     "published": "2026-12-28T01:52:16+00:00",
+     "summary": "Lebanese lawmaker says explosions caused by accident at a shoe factory, and there are no deaths or injuries."
+    },
+    {
+     "title": "Third Christmas stampede in Nigeria kills 12",
+     "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+     "published": "2026-12-28T01:29:16+00:00",
+     "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period."
+    },
+    {
+     "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+     "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+     "published": "2026-12-28T00:52:59+00:00",
+     "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability."
+    },
+    {
+     "title": "Serbia’s Saicic set to win presidential vote",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+     "published": "2026-12-28T00:37:14+00:00",
+     "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory."
+    },
+    {
+     "title": "After France, who will shape the Sahel?",
+     "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+     "published": "2026-12-28T00:33:07+00:00",
+     "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers."
+    },
+    {
+     "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+     "published": "2026-12-28T00:17:14+00:00",
+     "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history."
+    },
+    {
+     "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+     "published": "2026-12-28T00:09:28+00:00",
+     "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China."
+    },
+    {
+     "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+     "published": "2026-12-28T00:00:00+00:00",
+     "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Pope encourages Taizé youth to be witnesses to hope and peace",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-taize-youth-may-european-meeting-foster-peace.html",
+     "published": "2026-12-27T13:02:00+01:00",
+     "summary": "Ahead of Taizé’s 49th European Youth Meeting in Łódź, Poland, Pope Leo XIV invites the faithful to pray for the participants and, in a message, encourages young people to bear witness to Christ in their everyday lives. Read all"
+    },
+    {
+     "title": "Pope at Angelus: ‘Our homes are privileged places of God’s presence'",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html",
+     "published": "2026-12-27T12:10:00+01:00",
+     "summary": "On the feast of the Holy Family, Pope Leo XIV urges all of us to “reflect on the importance of living our faith within our families, and on the responsibility this entails for each of us.” Read all"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Resources for the Feast of the Holy Family",
+     "url": "https://opusdei.org/en/article/holy-family-feast-resources/",
+     "published": "2026-12-26T19:20:36.835940+00:00",
+     "summary": "In the home at Nazareth, God shared the daily life of a family, with its work, its worries and its quiet joys. He wishes to be close to ours too."
+    },
+    {
+     "title": "“God comes to meet man”",
+     "url": "https://opusdei.org/en/article/catechesis-pope-leo-christmas/",
+     "published": "2026-12-24T11:32:03.641380+00:00",
+     "summary": "In his 23 December general audience, Pope Leo XIV reflected on the mystery of Christmas, urging us to “be filled with wonder at the Child Jesus.”"
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Vietnam invites Pope Leo while bringing online worship under state control",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control",
+     "published": "2026-12-27T22:45:15+00:00",
+     "summary": "From Jan. 1, churches must notify or get state approval for online services and give five working days’ notice to shift worship online, while telecoms must block content on state orders."
+    },
+    {
+     "title": "Faces of Mary and Jesus torn off statue outside church in France",
+     "url": "https://www.ewtnnews.com/world/europe/faces-of-mary-and-jesus-torn-off-statue-outside-church-in-france",
+     "published": "2026-12-27T22:11:50+00:00",
+     "summary": "A police source said the statue looked “as if it had been chiseled with a hammer.” The attack follows statue beheadings in Lourdes and Brussels after 843 anti-Christian acts in France in 2025."
+    },
+    {
+     "title": "The Christmas Day baptism that changed the course of French history",
+     "url": "https://www.ewtnnews.com/world/europe/the-christmas-day-baptism-that-changed-the-course-of-french-history",
+     "published": "2026-12-27T21:00:00+00:00",
+     "summary": "Dec. 25 marked the baptismal anniversary of France’s first king, Clovis I, king of the Franks, who converted to the Catholic faith after marring his Burgundian wife."
+    },
+    {
+     "title": "Pope Leo XIV urges families to live out their faith",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-families-to-live-out-their-faith",
+     "published": "2026-12-27T15:21:20+00:00",
+     "summary": "“Our homes are privileged places of God’s presence,” the pope said during his final Angelus of the year."
+    },
+    {
+     "title": "How far did the Holy Family travel to escape Herod? An expert traces their journey",
+     "url": "https://www.ewtnnews.com/world/europe/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey",
+     "published": "2026-12-27T12:00:00+00:00",
+     "summary": "“Coptic Christians have identified some 25 places where they believe Mary, Joseph, and Jesus stayed during their sojourn in Egypt,” an expert explained."
+    },
+    {
+     "title": "Carmelites in Singapore close double jubilee for St. John of the Cross",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross",
+     "published": "2026-12-27T11:00:00+00:00",
+     "summary": "A priest formed in Singapore’s Carmelite community said the Spanish mystic-saint has a lesson for Catholics in affluent Singapore and Asia: Wealth must not hold the heart."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+     "published": "2026-12-27T23:55:00-06:00",
+     "summary": "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks. At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%, while West Texas…"
+    }
+   ]
+  }
+ ]
+}

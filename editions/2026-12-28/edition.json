@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-28",
+  "number": 23,
+  "built_at": "2026-12-28T06:48:44.761321+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-28/nuntius-aurorae-2026-12-28.pdf",
+  "sha256": "73c8d741a09b71d72ace40572f42ef5938d33a8c30d26ba415e6d97e05854a1b",
+  "stories": [
+    {
+      "id": "serbia-saicic-wins-presidency",
+      "key": "https-www-pbs-org-newshour-world-serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+      "title": "Students' Candidate Sweeps Serbia's Presidential Election",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "serbia",
+        "election",
+        "europe"
+      ],
+      "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+    },
+    {
+      "id": "vance-proposes-direct-iran-talks",
+      "key": "https-www-al-monitor-com-originals-2026-12-us-asked-iran-direct-talks-says-senior-iranian-official",
+      "title": "Vance Proposed Direct Talks, Iranian Official Says",
+      "code": "6",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "united states",
+        "diplomacy"
+      ],
+      "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official"
+    },
+    {
+      "id": "trump-refuses-to-sign-chip-bill",
+      "key": "https-www-aljazeera-com-news-2026-12-28-trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "title": "Trump Reverses Course and Refuses to Sign Chip Export Bill",
+      "code": "7",
+      "topic": "geopolitics",
+      "tags": [
+        "china",
+        "united states",
+        "chips"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    },
+    {
+      "id": "russian-attacks-kill-12-ukraine-ballistic",
+      "key": "https-www-pbs-org-newshour-world-russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+      "title": "Russian Attacks Kill 12 as Kyiv Fires Its Own Ballistic Missiles",
+      "code": "2",
+      "topic": "geopolitics",
+      "tags": [
+        "ukraine",
+        "russia",
+        "missiles"
+      ],
+      "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+    },
+    {
+      "id": "pope-angelus-holy-family-homes",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-at-angelus-our-homes-are-privileged-places-gods-presence-html",
+      "title": "Pope: Our Homes Are \"Privileged Places of God's Presence\"",
+      "code": "4",
+      "topic": "church",
+      "tags": [
+        "pope leo",
+        "vatican",
+        "family"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html"
+    },
+    {
+      "id": "yaounde-crush-toll-21",
+      "key": "https-www-cbsnews-com-news-ngoa-ekelle-military-stadium-stampede-tiakola-concert",
+      "title": "Toll in Yaoundé Concert Crush Rises to 21",
+      "code": "8",
+      "topic": "world",
+      "tags": [
+        "cameroon",
+        "nigeria",
+        "crowd crush"
+      ],
+      "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
+    },
+    {
+      "id": "vietnam-bishops-online-worship-law",
+      "key": "https-www-ewtnnews-com-world-asia-pacific-vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control",
+      "title": "Vietnam Invites Pope Leo as It Regulates Online Worship",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "vietnam",
+        "pope leo",
+        "religious freedom"
+      ],
+      "url": "https://www.ewtnnews.com/world/asia-pacific/vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control"
+    },
+    {
+      "id": "oil-steady-iran-talks-overture",
+      "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-hold-steady-as-us-pushes-for-direct-talks-with-iran-html",
+      "title": "Oil Holds Near $91 on Report of US Overture to Iran",
+      "code": "5",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iran",
+        "markets"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "fx",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 17,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Serbia leads: a change of power completed overnight.",
+    "The chip bill and the Yaoundé crush return because of new developments: Trump's reversal and the toll rising from 8 to 21.",
+    "The Opus Dei feed had nothing new: both items were already covered.",
+    "BBC articles were blocked. Riyadh missile debris deaths, the Tel Aviv protest, Bolivia's heatwave and the Himalayan storms were left out for space.",
+    "Al-Monitor's Reuters text was read through a web tool that returned a summary; no direct quotes were taken from it.",
+    "email: nothing for the reader today, omitted (omit_when_empty)",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 23 — Monday, Dec 28, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "serbia-saicic-wins-presidency",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "russian-attacks-kill-12-ukraine-ballistic",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "vietnam-bishops-online-worship-law",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pope-angelus-holy-family-homes",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    },
+                    {
+                      "kind": "story",
+                      "id": "oil-steady-iran-talks-overture",
+                      "size": "short",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "vance-proposes-direct-iran-talks",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "trump-refuses-to-sign-chip-bill",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "yaounde-crush-toll-21",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "fx",
+              "id": "fx",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-17",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 6.116684035997354,
+    "off_front": [],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

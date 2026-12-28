@@ -2151,5 +2151,117 @@
       "oil"
     ],
     "url": "https://edgeconsultancykw.com/weekly-commodities-summary-26-december-2026/"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "serbia-saicic-wins-presidency",
+    "key": "https-www-pbs-org-newshour-world-serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+    "title": "Students' Candidate Sweeps Serbia's Presidential Election",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "serbia",
+      "election",
+      "europe"
+    ],
+    "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "vance-proposes-direct-iran-talks",
+    "key": "https-www-al-monitor-com-originals-2026-12-us-asked-iran-direct-talks-says-senior-iranian-official",
+    "title": "Vance Proposed Direct Talks, Iranian Official Says",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "united states",
+      "diplomacy"
+    ],
+    "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "trump-refuses-to-sign-chip-bill",
+    "key": "https-www-aljazeera-com-news-2026-12-28-trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+    "title": "Trump Reverses Course and Refuses to Sign Chip Export Bill",
+    "code": "7",
+    "topic": "geopolitics",
+    "tags": [
+      "china",
+      "united states",
+      "chips"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "russian-attacks-kill-12-ukraine-ballistic",
+    "key": "https-www-pbs-org-newshour-world-russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+    "title": "Russian Attacks Kill 12 as Kyiv Fires Its Own Ballistic Missiles",
+    "code": "2",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "russia",
+      "missiles"
+    ],
+    "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "pope-angelus-holy-family-homes",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-at-angelus-our-homes-are-privileged-places-gods-presence-html",
+    "title": "Pope: Our Homes Are \"Privileged Places of God's Presence\"",
+    "code": "4",
+    "topic": "church",
+    "tags": [
+      "pope leo",
+      "vatican",
+      "family"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "yaounde-crush-toll-21",
+    "key": "https-www-cbsnews-com-news-ngoa-ekelle-military-stadium-stampede-tiakola-concert",
+    "title": "Toll in Yaoundé Concert Crush Rises to 21",
+    "code": "8",
+    "topic": "world",
+    "tags": [
+      "cameroon",
+      "nigeria",
+      "crowd crush"
+    ],
+    "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "vietnam-bishops-online-worship-law",
+    "key": "https-www-ewtnnews-com-world-asia-pacific-vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control",
+    "title": "Vietnam Invites Pope Leo as It Regulates Online Worship",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "vietnam",
+      "pope leo",
+      "religious freedom"
+    ],
+    "url": "https://www.ewtnnews.com/world/asia-pacific/vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "oil-steady-iran-talks-overture",
+    "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-hold-steady-as-us-pushes-for-direct-talks-with-iran-html",
+    "title": "Oil Holds Near $91 on Report of US Overture to Iran",
+    "code": "5",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iran",
+      "markets"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
   }
 ]

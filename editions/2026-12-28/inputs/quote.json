@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-28T06:47:07.351542Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-17",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Não caias nessa doença do caráter que tem por sintomas a falta de firmeza para tudo, a leviandade no agir e no dizer, o estouvamento..., a frivolidade, numa palavra.\n\nEssa frivolidade, que — não o esqueças — torna os teus planos de cada dia tão vazios (“tão cheios de vazio”), se não reages a tempo — não amanhã; agora! —, fará da tua vida um boneco de trapos morto e inútil."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 17,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

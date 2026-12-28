@@ -324,5 +324,20 @@
       "weather",
       "weight"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "number": 23,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "fx",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]

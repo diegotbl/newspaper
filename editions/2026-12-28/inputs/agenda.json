@@ -1,0 +1,166 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-28T06:48:42.933176Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "11 out of the routine today, starting 09:30 with Pedir água entre 28-30/12."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "09:30",
+            "end": "10:00",
+            "title": "Pedir água entre 28-30/12",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:00",
+            "end": "10:15",
+            "title": "Comprar ração do Hiro",
+            "note": "Ração gastrointestinal do Hiro, que está acabando. Ele vai junto para Ibiúna (31/12 a…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:05",
+            "end": "13:00",
+            "title": "Postar computadores da Opus nos Correios",
+            "note": "P0 (~45 min com o Uber). Levar a caixa dos computadores até uma agência dos Correios com…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:00",
+            "end": "15:00",
+            "title": "Terminar análise da planilha compartilhada",
+            "note": "P1 (~1h). Terminar a análise da planilha compartilhada (orçamento 2027 para a comissão).…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:30",
+            "end": "18:00",
+            "title": "Preceptoria: Antonio ~ Diego",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "17:40",
+            "end": "18:15",
+            "title": "Casa -> centro",
+            "note": "Terço no trajeto. De Uber, sair ~18h.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:15",
+            "end": "19:00",
+            "title": "Confissão + Oração + Visita",
+            "note": "Confissão no centro + visita ao Santíssimo + oração da tarde (30 min).",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:00",
+            "end": "19:35",
+            "title": "Círculo",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:45",
+            "end": "20:15",
+            "title": "Centro -> casa",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [],
+        "all_day": [],
+        "intentions": [
+          "Aborto"
+        ],
+        "birthdays": [
+          "Aniversário de Alexandre José",
+          "Casamento: Flexão"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Elber"
+        ],
+        "hidden_routine": 17,
+        "summary": null,
+        "plan": {
+          "headline": "Computers to the post office, then the centre",
+          "steps": [
+            {
+              "time": "09:30",
+              "text": "Order water; at 10:00, buy Hiro's food before Ibiúna"
+            },
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up; FORDW & RM at 15:00"
+            },
+            {
+              "time": "12:05",
+              "text": "Post the Opus computers; keep the receipt, send tracking"
+            },
+            {
+              "time": "14:00",
+              "text": "Finish the 2027 budget spreadsheet (due Dec 31)"
+            },
+            {
+              "time": "17:30",
+              "text": "Preceptoria with Antonio; review and record the notes afterwards"
+            },
+            {
+              "time": "18:00",
+              "text": "Uber to the centre: confession, prayer, circle at 19:00"
+            }
+          ]
+        },
+        "observances": [
+          "Christmas Time"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "The Holy Innocents (feast)",
+    "liturgical_notes": [
+      "Christmas Time"
+    ]
+  }
+}
