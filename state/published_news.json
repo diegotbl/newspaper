@@ -2263,5 +2263,89 @@
       "markets"
     ],
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "us-strikes-cuba-havana-shipyard",
+    "key": "https-www-cbsnews-com-news-cuba-us-strike-respond-forcefully-further-strikes",
+    "title": "US Strikes Havana Shipyard; Cuba Declares Diplomatic Ties Ruptured",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "cuba",
+      "united states",
+      "trump"
+    ],
+    "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "mozambique-niassa-church-attack",
+    "key": "https-www-ewtnnews-com-world-africa-mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church",
+    "title": "34 Men Taken From Mozambique Church Found Beheaded",
+    "code": "4",
+    "topic": "church",
+    "tags": [
+      "mozambique",
+      "persecuted christians",
+      "africa"
+    ],
+    "url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "bishops-cuba-us-appeal-peace",
+    "key": "https-www-vaticannews-va-en-church-news-2026-12-cuba-united-states-bishops-appeal-peace-after-us-strike-html",
+    "title": "Bishops of Cuba and US Appeal for Dialogue After Strike",
+    "code": "5",
+    "topic": "church",
+    "tags": [
+      "cuba",
+      "pope leo",
+      "peace"
+    ],
+    "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "putin-admits-missile-finland",
+    "key": "https-www-pbs-org-newshour-world-putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
+    "title": "Putin Admits Russian Missile Crossed Into Finland",
+    "code": "2",
+    "topic": "geopolitics",
+    "tags": [
+      "russia",
+      "finland",
+      "nato"
+    ],
+    "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "sudan-ethiopia-aggressor-gadarif",
+    "key": "https-www-aljazeera-com-news-2026-12-29-thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+    "title": "Sudan Calls Ethiopia an \"Aggressor State\" as Thousands Flee Border",
+    "code": "3",
+    "topic": "geopolitics",
+    "tags": [
+      "sudan",
+      "ethiopia",
+      "africa"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+  },
+  {
+    "date": "2026-12-29",
+    "id": "oil-rises-hormuz-tanker-attacks-dec-29",
+    "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-rise-as-fresh-tanker-attacks-rock-the-strait-of-hormuz-html",
+    "title": "Oil Rises After Two More Tanker Attacks Near Hormuz",
+    "code": "6",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iran",
+      "markets"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
   }
 ]

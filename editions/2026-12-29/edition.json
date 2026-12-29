@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-29",
+  "number": 24,
+  "built_at": "2026-12-29T06:48:43.099031+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-29/nuntius-aurorae-2026-12-29.pdf",
+  "sha256": "9c2e095f2d128a8a2f09003da2dda540721b94bdeb8ca286da7f8fd21f228b13",
+  "stories": [
+    {
+      "id": "us-strikes-cuba-havana-shipyard",
+      "key": "https-www-cbsnews-com-news-cuba-us-strike-respond-forcefully-further-strikes",
+      "title": "US Strikes Havana Shipyard; Cuba Declares Diplomatic Ties Ruptured",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "cuba",
+        "united states",
+        "trump"
+      ],
+      "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
+    },
+    {
+      "id": "mozambique-niassa-church-attack",
+      "key": "https-www-ewtnnews-com-world-africa-mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church",
+      "title": "34 Men Taken From Mozambique Church Found Beheaded",
+      "code": "4",
+      "topic": "church",
+      "tags": [
+        "mozambique",
+        "persecuted christians",
+        "africa"
+      ],
+      "url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church"
+    },
+    {
+      "id": "bishops-cuba-us-appeal-peace",
+      "key": "https-www-vaticannews-va-en-church-news-2026-12-cuba-united-states-bishops-appeal-peace-after-us-strike-html",
+      "title": "Bishops of Cuba and US Appeal for Dialogue After Strike",
+      "code": "5",
+      "topic": "church",
+      "tags": [
+        "cuba",
+        "pope leo",
+        "peace"
+      ],
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html"
+    },
+    {
+      "id": "putin-admits-missile-finland",
+      "key": "https-www-pbs-org-newshour-world-putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
+      "title": "Putin Admits Russian Missile Crossed Into Finland",
+      "code": "2",
+      "topic": "geopolitics",
+      "tags": [
+        "russia",
+        "finland",
+        "nato"
+      ],
+      "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident"
+    },
+    {
+      "id": "sudan-ethiopia-aggressor-gadarif",
+      "key": "https-www-aljazeera-com-news-2026-12-29-thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+      "title": "Sudan Calls Ethiopia an \"Aggressor State\" as Thousands Flee Border",
+      "code": "3",
+      "topic": "geopolitics",
+      "tags": [
+        "sudan",
+        "ethiopia",
+        "africa"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    },
+    {
+      "id": "oil-rises-hormuz-tanker-attacks-dec-29",
+      "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-rise-as-fresh-tanker-attacks-rock-the-strait-of-hormuz-html",
+      "title": "Oil Rises After Two More Tanker Attacks Near Hormuz",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iran",
+        "markets"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 18,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "The US strike on Cuba leads: the first direct US strike on the island in decades.",
+    "The Finland missile returns because Putin has now admitted it was Russian.",
+    "The Opus Dei feed had nothing new: the Holy Family resources were already covered and the other item repeats the Pope's December 23 audience.",
+    "BBC articles were blocked and The Guardian's feed was refused. Left out for space: new strikes on Ukraine, the chip export law (covered yesterday), the Leverkusen building collapse, the US East Coast storm and the arrest of a California priest.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: dropped 'Gaza Death Toll Reaches 75,000, Health Ministry Says' (the news fits on the front page only)",
+    "layout: dropped 'US Emergency Oil Reserve Falls to Lowest Level Since 1982' (the news fits on the front page only)",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 24 — Tuesday, Dec 29, 2026"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "us-strikes-cuba-havana-shipyard",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "putin-admits-missile-finland",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "sudan-ethiopia-aggressor-gadarif",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "mozambique-niassa-church-attack",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "bishops-cuba-us-appeal-peace",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "oil-rises-hormuz-tanker-attacks-dec-29",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-18",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.329078070233674,
+    "off_front": [
+      "Gaza Death Toll Reaches 75,000, Health Ministry Says",
+      "US Emergency Oil Reserve Falls to Lowest Level Since 1982"
+    ],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

@@ -1,0 +1,707 @@
+{
+ "since": "2026-12-28T00:46:36.191890+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Why has the US struck Cuba and what do we know so far?",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T05:18:53+00:00",
+     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+    },
+    {
+     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T05:11:42+00:00",
+     "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
+    },
+    {
+     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T02:49:28+00:00",
+     "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+    },
+    {
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T01:41:10+00:00",
+     "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+    },
+    {
+     "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+     "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T01:01:47+00:00",
+     "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
+    },
+    {
+     "title": "How Canada is turning its cultural hits into a soft power play",
+     "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T00:08:40+00:00",
+     "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty."
+    },
+    {
+     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T00:02:30+00:00",
+     "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+    },
+    {
+     "title": "Putin admits Russian cruise missile entered Finnish airspace",
+     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T20:03:17+00:00",
+     "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+    },
+    {
+     "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+     "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T19:00:14+00:00",
+     "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
+    },
+    {
+     "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+     "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T14:47:15+00:00",
+     "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared."
+    },
+    {
+     "title": "Why has the US launched an attack on Cuba?",
+     "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T14:19:07+00:00",
+     "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next."
+    },
+    {
+     "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+     "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T12:07:00+00:00",
+     "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country."
+    },
+    {
+     "title": "Japan executes man who stabbed 19 people to death in a care home",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T07:15:27+00:00",
+     "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
+    },
+    {
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T03:10:33+00:00",
+     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+    },
+    {
+     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T01:13:42+00:00",
+     "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Why South Korea's students have lost faith in another leader",
+     "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-28T17:38:00+00:00",
+     "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?"
+    },
+    {
+     "title": "Why Cuba's economy is collapsing",
+     "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-28T16:33:00+00:00",
+     "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages."
+    },
+    {
+     "title": "Can Africa build its own humanoid robots?",
+     "url": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-28T14:09:00+00:00",
+     "summary": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simply import these intelligent machines or develop and control its own?"
+    },
+    {
+     "title": "Are Kurdish gains unraveling across the Middle East?",
+     "url": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-28T10:14:00+00:00",
+     "summary": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges."
+    },
+    {
+     "title": "Egypt: Mada Masr case highlights press freedom crackdown",
+     "url": "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-28T10:07:00+00:00",
+     "summary": "Egyptian authorities are stepping up their clampdown on independent media, with journalist Lina Attalah facing prison and her news outlet Mada Masr threatened with closure."
+    },
+    {
+     "title": "Mukbang: The psychology of watching strangers eat",
+     "url": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-28T09:24:00+00:00",
+     "summary": "From companionship and sensory satisfaction to sexual arousal, DW looks at the science behind one of the internet's most popular food phenomena."
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+     "published": "2026-12-28T22:03:56-05:00",
+     "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard."
+    },
+    {
+     "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+     "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+     "published": "2026-12-28T19:26:25-05:00",
+     "summary": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program."
+    },
+    {
+     "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+     "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+     "published": "2026-12-28T19:25:11-05:00",
+     "summary": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack"
+    },
+    {
+     "title": "Timeline leading to U.S. strikes on Cuba",
+     "url": "https://www.cbsnews.com/video/timeline-leading-us-strikes-on-cuba/",
+     "published": "2026-12-28T19:24:42-05:00",
+     "summary": "For nearly 70 years, Cuba has been at the center of a political tug-of-war between countries around the world. Mark Strassmann has more."
+    },
+    {
+     "title": "History of U.S.-Cuba relations driven by fear of foreign influence",
+     "url": "https://www.cbsnews.com/news/u-s-cuba-relations/",
+     "published": "2026-12-28T19:24:25-05:00",
+     "summary": "The U.S. strikes against Cuba marked the first direct U.S. military operation against the island in decades, but they followed more than a century of strain between the two Cold War-era adversaries."
+    },
+    {
+     "title": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+     "url": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/",
+     "published": "2026-12-28T19:20:37-05:00",
+     "summary": "The U.S. conducted its first-ever direct strike on Cuba's communist government, just 90 miles off the coast of Florida. It was the most significant confrontation there since the U.S.-backed Bay of Pigs invasion in 1961. President Trump called it \"phase one\" in an effort to force change. Ed O'Keefe…"
+    },
+    {
+     "title": "12/28: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/122826-cbs-evening-news/",
+     "published": "2026-12-28T18:30:00-05:00",
+     "summary": "Trump calls Cuba's suspected weapons a \"direct threat\" to the U.S.; U.S. strikes Cuba, targeting a suspected drone and missile site."
+    },
+    {
+     "title": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+     "url": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
+     "published": "2026-12-28T16:27:42-05:00",
+     "summary": "Amijail Sanchez Gonzalez and five other men have been detained in Cuban custody since February. Cuban authorities have accused them of conducting \"an infiltration for terrorist purposes.\""
+    },
+    {
+     "title": "Japan executes mass killer who murdered 19 disabled people",
+     "url": "https://www.cbsnews.com/news/japan-executes-mass-killer-care-home-19-murders/",
+     "published": "2026-12-28T10:23:00-05:00",
+     "summary": "Japan executed two death row inmates, including a man convicted of killing 19 disabled people in a knife attack at a care home in 2016."
+    },
+    {
+     "title": "Vance sent Iran fresh proposal for talks \"within days,\" reports say",
+     "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
+     "published": "2026-12-28T09:14:08-05:00",
+     "summary": "The Vice President and Treasury Secretary wrote a letter to Iran proposing talks \"to avoid escalation\" in early December, but have not heard back."
+    },
+    {
+     "title": "How King Charles helped one of Hollywood's favorites become an actor",
+     "url": "https://www.cbsnews.com/video/how-king-charles-helped-one-of-hollywoods-favorites-become-an-actor/",
+     "published": "2026-12-28T09:05:23-05:00",
+     "summary": "A new documentary is showing the emotional impact of the charity King Charles set up in 1976. Leigh Kiniry reports."
+    },
+    {
+     "title": "U.S. strikes Cuba after weeks of anticipation",
+     "url": "https://www.cbsnews.com/video/us-strikes-cuba-after-weeks-of-anticipation/",
+     "published": "2026-12-28T08:36:38-05:00",
+     "summary": "The U.S. military launched airstrikes on Cuba early Monday morning after weeks of anticipated action by the Trump administration. President Trump said on social media that a military facility and naval shipyard were destroyed. Ed O'Keefe, Charlie D'Agata and Aaron MacLean report."
+    },
+    {
+     "title": "Over 1 ton of cocaine found floating in the Pacific Ocean",
+     "url": "https://www.cbsnews.com/news/cocaine-found-floating-pacific-ocean-mexico-navy-says/",
+     "published": "2026-12-28T06:27:10-05:00",
+     "summary": "The drugs were packed in around 40 bundles that were tied together and floating in water about 340 nautical miles from a port in Chiapas, officials said."
+    },
+    {
+     "title": "U.S. launches strikes against Cuba, Trump announces",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+     "published": "2026-12-28T02:17:00-05:00",
+     "summary": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones."
+    },
+    {
+     "title": "Megaspeed charged with alleged illegal transfers of Nvidia AI chips",
+     "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
+     "published": "2026-12-28T01:47:00-05:00",
+     "summary": "Singapore has become the first country to charge Megaspeed, the company at the center of a U.S. investigation into the alleged transfer of AI chips."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+     "url": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat",
+     "published": "2026-12-28T18:55:12-05:00",
+     "summary": "President Trump ordered airstrikes on military facilities in Cuba to destroy what he called a \"direct threat\" to U.S. national security. The president said the Cuban government was stockpiling offensive drones and torpedoes, but offered little evidence of the alleged threat. Special correspondent…"
+    },
+    {
+     "title": "Cuba experts weigh in on U.S. strikes and island's future",
+     "url": "https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future",
+     "published": "2026-12-28T18:50:27-05:00",
+     "summary": "To discuss America's strike on Cuba, William Brangham spoke with Ricardo Zúñiga and Orlando Gutiérrez-Boronat. Zúñiga had a 30-year career in the State Department and is a founding partner at Dinámica Americas. Gutiérrez-Boronat was born in Cuba and is co-founder and spokesperson for the Cuban…"
+    },
+    {
+     "title": "Two years after Assad's fall, the push to rebuild Syria and bring people home",
+     "url": "https://www.pbs.org/newshour/show/two-years-after-assads-fall-the-push-to-rebuild-syria-and-bring-people-home",
+     "published": "2026-12-28T18:40:54-05:00",
+     "summary": "Two years after his ouster, Syrian dictator Bashar al-Assad now lives in exile in Russia. Millions of Syrians have also returned home after the nearly decade-and-a-half-long civil war. Amna Nawaz spoke recently with Kevin Allen, a top UN official there who's trying to help their return."
+    },
+    {
+     "title": "What to know about how new U.S. chip export controls may affect China and the world",
+     "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+     "published": "2026-12-28T17:56:48-05:00",
+     "summary": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though President Donald Trump did not sign the legislation."
+    },
+    {
+     "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+     "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+     "published": "2026-12-28T17:04:33-05:00",
+     "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
+    },
+    {
+     "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
+     "url": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+     "published": "2026-12-28T15:59:03-05:00",
+     "summary": "The solar eclipse will traverse 10 countries, while the asteroid will pass close to — but harmlessly by — Earth."
+    },
+    {
+     "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+     "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+     "published": "2026-12-28T15:36:21-05:00",
+     "summary": "Early official results on Monday confirmed a sweeping victory of chemistry academic Radomir Saicic in a weekend presidential election in Serbia, reasserting the dominance of a student movement, two months after it toppled the government of former strongman Aleksandar Vucic."
+    },
+    {
+     "title": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate",
+     "url": "https://www.pbs.org/newshour/politics/watch-after-u-s-strikes-on-cuba-trump-tells-regime-it-would-be-foolish-to-retaliate",
+     "published": "2026-12-28T14:56:42-05:00",
+     "summary": "Trump sought to justify the strikes, claiming at a press conference that Cuba had drones that could reach the United States \"in a matter of minutes\" and posed a \"direct threat\" to the U.S. homeland. He did not provide evidence."
+    },
+    {
+     "title": "Flight disruptions ripple across Americas after U.S. attack on Cuba",
+     "url": "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
+     "published": "2026-12-28T14:36:12-05:00",
+     "summary": "Flight cancellations and delays have piled up in Cuba and at major U.S. gateways to the island Monday, including Miami."
+    },
+    {
+     "title": "What we know about the U.S. military strike on Cuba",
+     "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+     "published": "2026-12-28T13:36:25-05:00",
+     "summary": "President Donald Trump and senior members of his administration said Monday an early morning attack by the U.S. military on a naval shipyard in Cuba was in response to a \"direct threat\" posed by the island nation's large accumulation of highly sophisticated weapons."
+    },
+    {
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
+     "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+     "published": "2026-12-28T13:30:25-05:00",
+     "summary": "The attacks come days before a second temporary truce for the holiday season is due to take effect."
+    },
+    {
+     "title": "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
+     "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
+     "published": "2026-12-28T13:22:33-05:00",
+     "summary": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident."
+    },
+    {
+     "title": "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next",
+     "url": "https://www.pbs.org/newshour/world/awoken-by-the-sounds-of-explosions-of-u-s-attack-cubans-fear-what-will-come-next",
+     "published": "2026-12-28T12:27:49-05:00",
+     "summary": "Some Cubans were defiant in the face of the attacks, while others hoped they might lead to change."
+    },
+    {
+     "title": "Here's why experts say the U.S. attack on Cuba violates international law",
+     "url": "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law",
+     "published": "2026-12-28T10:51:17-05:00",
+     "summary": "Critics argue the attack lacks legal justification, as international law permits force only with U.N. approval or in self-defense."
+    },
+    {
+     "title": "Revelers flood Miami's Little Havana neighborhood to celebrate U.S. strikes on Cuba",
+     "url": "https://www.pbs.org/newshour/nation/revelers-flood-miamis-little-havana-neighborhood-to-celebrate-u-s-strikes-on-cuba",
+     "published": "2026-12-28T10:15:45-05:00",
+     "summary": "Many of those celebrating effusively in the Miami streets expressed hope that this U.S. military intervention might mark the beginning of regime change on the island."
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+     "published": "2026-12-29T06:31:25+00:00",
+     "summary": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba."
+    },
+    {
+     "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+     "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+     "published": "2026-12-29T06:25:22+00:00",
+     "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report."
+    },
+    {
+     "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+     "published": "2026-12-29T05:45:00+00:00",
+     "summary": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace."
+    },
+    {
+     "title": "Thousands march in Havana to condemn US military strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+     "published": "2026-12-29T05:22:18+00:00",
+     "summary": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country."
+    },
+    {
+     "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+     "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+     "published": "2026-12-29T04:38:17+00:00",
+     "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York."
+    },
+    {
+     "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+     "published": "2026-12-29T03:57:13+00:00",
+     "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services."
+    },
+    {
+     "title": "At least two dead, several missing in western Germany building collapse",
+     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+     "published": "2026-12-29T03:20:50+00:00",
+     "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday."
+    },
+    {
+     "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+     "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+     "published": "2026-12-29T02:30:44+00:00",
+     "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks."
+    },
+    {
+     "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+     "published": "2026-12-29T02:11:39+00:00",
+     "summary": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities."
+    },
+    {
+     "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+     "published": "2026-12-29T01:57:06+00:00",
+     "summary": "Eastern Libya’s new military commander Saddam Haftar takes oath"
+    },
+    {
+     "title": "What does the US stand to gain from attacking Cuba?",
+     "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+     "published": "2026-12-29T01:54:56+00:00",
+     "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba."
+    },
+    {
+     "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+     "published": "2026-12-29T00:56:13+00:00",
+     "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk."
+    },
+    {
+     "title": "Trump blames Cuba for funding Black Lives Matter protests",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+     "published": "2026-12-29T00:18:06+00:00",
+     "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota."
+    },
+    {
+     "title": "Morocco’s Israel ties face public opposition over Gaza war",
+     "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+     "published": "2026-12-29T00:11:14+00:00",
+     "summary": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war."
+    },
+    {
+     "title": "Why did the US attack Cuba?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+     "published": "2026-12-29T00:09:28+00:00",
+     "summary": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Cuban and US Bishops appeal for peace and dialogue following US strike",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html",
+     "published": "2026-12-28T18:45:00+01:00",
+     "summary": "The Bishops of Cuba and the United States urge their governments to pursue dialogue and safeguard the welfare of the Cuban people, as the Cuban Bishops recall Pope Leo XIV’s appeal to avoid violence and further suffering. Read all"
+    },
+    {
+     "title": "US raid targets military facility and naval shipyard in Cuba",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/us-military-attack-targets-shipyard-havana-cuba.html",
+     "published": "2026-12-28T14:31:00+01:00",
+     "summary": "The United States launches a strike on a military facility and naval shipyard in the port of Havana, targeting what Washington describes as Cuba’s offensive drone and missile program. The Holy See is closely following the situation in Cuba. Read all"
+    },
+    {
+     "title": "John Paul II Foundation honors Vilnius hospice for care of the sick",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ohn-paul-ii-vatican-foundation-honors-vilnius-hospice-for-its.html",
+     "published": "2026-12-28T13:16:00+01:00",
+     "summary": "The John Paul II Vatican Foundation announces that the Blessed Father Michał Sopoćko Hospice in Vilnius, the only hospice center in Lithuania, established and run by Sr. Michaela Rak ZSJM, has been named the recipient of the 2026 Pope John Paul II Vatican Award. Read all"
+    },
+    {
+     "title": "Zimbabwe: Families in Binga reflect on how to deal with drugs and substance abuse among young people",
+     "url": "https://www.vaticannews.va/en/africa/news/2026-12/zimbabwe-families-in-binga-reflect-on-how-to-deal-with-drugs-an.html",
+     "published": "2026-12-28T12:14:00+01:00",
+     "summary": "As the Catholic Church celebrated the Feast of the Holy Family of Nazareth, married couples reflected on the thorny issue of drug and substance abuse in families, but especially among young people. This was the case in Binga, Hwange Diocese, Zimbabwe, when some families took time, after Holy Mass,…"
+    },
+    {
+     "title": "Lesotho: Sister turns beekeeping into source of hope, livelihood, care for creation",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/sisters-project-202-lesotho-beekeeping-hope-livelihoods.html",
+     "published": "2026-12-28T10:41:00+01:00",
+     "summary": "Through JMM Beekeeping, Sr. Julia ‘Masina Mafike, a member of the Handmaids of Christ the Priest (HCP), is empowering women and young people, creating livelihood opportunities and promoting environmental protection through beekeeping. What began as an initiative to support fellow sisters has grown…"
+    },
+    {
+     "title": "Taizé European Youth Meeting begins in Łódź with focus on peace",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/taize-european-youth-meeting-starts-lodz-poland-peace.html",
+     "published": "2026-12-28T10:29:00+01:00",
+     "summary": "Around 9,000 young people from across Europe gather in the Polish city of Łódź for the 49th Taizé European Youth Meeting, which includes five days of prayer, dialogue, and fraternity, with a special focus on peace. Read all"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Resources for the Feast of the Holy Family",
+     "url": "https://opusdei.org/en/article/holy-family-feast-resources/",
+     "published": "2026-12-26T19:20:36.835940+00:00",
+     "summary": "In the home at Nazareth, God shared the daily life of a family, with its work, its worries and its quiet joys. He wishes to be close to ours too."
+    },
+    {
+     "title": "“God comes to meet man”",
+     "url": "https://opusdei.org/en/article/catechesis-pope-leo-christmas/",
+     "published": "2026-12-24T11:32:03.641380+00:00",
+     "summary": "In his 23 December general audience, Pope Leo XIV reflected on the mystery of Christmas, urging us to “be filled with wonder at the Child Jesus.”"
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "California priest arrested, appears to be caught in online sexual predator sting",
+     "url": "https://www.ewtnnews.com/world/us/california-priest-arrested-appears-to-be-caught-in-online-sexual-predator-sting",
+     "published": "2026-12-28T23:10:16+00:00",
+     "summary": "Father Edward Becker is accused of trying to meet a minor for sexual purposes. An online content creator has taken credit for conducting an alleged sting operation that landed the priest in jail."
+    },
+    {
+     "title": "Bishop Barron calls Irish president’s speech ‘grimly woke’; bishop reacts",
+     "url": "https://www.ewtnnews.com/world/europe/bishop-barron-calls-irish-president-s-speech-grimly-woke-bishop-reacts",
+     "published": "2026-12-28T22:22:02+00:00",
+     "summary": "Bishop Alan McGuckian called the address “very moving and truly elegant” and said its words on climate, war, and inequality could have come from Pope Francis’ Laudato Si’."
+    },
+    {
+     "title": "Mozambique: 34 kidnapped Christians found beheaded following attack on church",
+     "url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church",
+     "published": "2026-12-28T21:30:00+00:00",
+     "summary": "At least 34 Christians were found beheaded in northern Mozambique following a jihadist attack. The bishop of Lichinga condemned the killings and called for protection for the population."
+    },
+    {
+     "title": "Cuba’s Christian Liberation Movement accuses dictatorship of using island’s people ‘as a shield’",
+     "url": "https://www.ewtnnews.com/world/americas/cuba-s-christian-liberation-movement-accuses-cuban-dictatorship-of-using-the-people-as-a-shield",
+     "published": "2026-12-28T20:50:00+00:00",
+     "summary": "The organization co-founded by Catholic dissident Oswaldo Payá called on democratic governments worldwide to withdraw their diplomatic missions and demand the removal of Cuba’s current rulers."
+    },
+    {
+     "title": "Exiled Nicaraguan bishop, priests celebrate Christmas in Rome",
+     "url": "https://www.ewtnnews.com/world/americas/exiled-nicaraguan-bishop-priests-celebrate-christmas-in-rome",
+     "published": "2026-12-28T20:10:24+00:00",
+     "summary": "Exiled bishops and priests \"find ourselves outside our homeland because of the religious persecution taking place in Nicaragua under the Ortega-Murillo dictatorship.\""
+    },
+    {
+     "title": "Catholic bishops of Cuba, U.S. call for prioritizing the well-being of the Cuban people",
+     "url": "https://www.ewtnnews.com/world/americas/bishops-of-cuba-and-the-u-s-call-for-prioritizing-the-well-being-of-the-cuban-people-following",
+     "published": "2026-12-28T18:51:16+00:00",
+     "summary": "Following the attack on Havana, the bishops conferences of both countries called for prayers for peace and expressed their concern for the situation of the most vulnerable."
+    },
+    {
+     "title": "Pope Leo XIV ‘closely following’ situation in Cuba after U.S. strike",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-closely-following-situation-in-cuba-after-u-s-strike",
+     "published": "2026-12-28T16:42:16+00:00",
+     "summary": "The Vatican said the pope is closely monitoring developments in Cuba, while the Cuban government warned it would respond to any aggression."
+    },
+    {
+     "title": "Priest in Cuba near site of U.S. attack: ‘The first bomb sounded like thunder’",
+     "url": "https://www.ewtnnews.com/world/americas/priest-in-cuba-after-u-s-attack-the-first-bomb-sounded-like-thunder",
+     "published": "2026-12-28T14:19:18+00:00",
+     "summary": "The explosions, Father Yosvany Carvajal indicated, \"were heard very close here, and the detonations followed one after another with more force.”"
+    },
+    {
+     "title": "Does the pope have a dog? Meet Max, the chow chow living in the Apostolic Palace",
+     "url": "https://www.ewtnnews.com/vatican/meet-max-the-white-lion-of-the-apostolic-palace",
+     "published": "2026-12-28T13:35:55+00:00",
+     "summary": "A chow chow puppy has become Pope Leo XIV’s new four-legged friend and the latest resident of the Apostolic Palace."
+    },
+    {
+     "title": "Thousands of Catholics to gather in San Antonio and Columbus, Ohio, for SEEK 2027",
+     "url": "https://www.ewtnnews.com/world/us/thousands-of-catholics-to-gather-in-san-antonio-and-columbus-ohio-for-seek-2027",
+     "published": "2026-12-28T12:00:00+00:00",
+     "summary": "The conference comes as conversions to Catholicism, especially among young men, continue to rise."
+    },
+    {
+     "title": "Nashville Catholic school spearheads student farm in the spirit of Laudato Si’",
+     "url": "https://www.ewtnnews.com/world/us/nashville-catholic-school-spearheads-student-farm-in-the-spirit-of-laudato-si",
+     "published": "2026-12-28T11:00:00+00:00",
+     "summary": "“We’re called to cultivate and care for living things and each other. Not simply for our own benefit, but for the benefit of generations down the line.”"
+    },
+    {
+     "title": "Meet the Holy Innocents: The ‘infant martyrs’ who died for baby Jesus",
+     "url": "https://www.ewtnnews.com/world/us/holy-innocents-feast-day-baby-jesus",
+     "published": "2026-12-28T09:00:00+00:00",
+     "summary": "The Holy Innocents did not know Jesus, but they died in his place. Dec. 28 marks the feast of these baby boys who are, today, recognized as the first martyrs and pro-life patron saints."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+     "published": "2026-12-29T00:30:00-06:00",
+     "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of writing, Brent crude was trading at $91.21 per barrel, and West…"
+    },
+    {
+     "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
+     "url": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
+     "published": "2026-12-28T18:00:00-06:00",
+     "summary": "At a time when the commercial attractiveness of developing Europe’s own natural gas resources is at its highest in years, one of the continent’s most ambitious offshore exploration campaigns appears to be losing the interest of international oil majors. On December 24, Greece’s Helleniq Energy…"
+    },
+    {
+     "title": "Why Iraq Won't Leave OPEC in 2027",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+     "published": "2026-12-28T17:00:00-06:00",
+     "summary": "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied. Baghdad is bluffing, however. It pumped 280,000 barrels per day over its limit in…"
+    },
+    {
+     "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+     "published": "2026-12-28T16:00:00-06:00",
+     "summary": "The last two cargoes of liquefied natural gas from Novatek’s Yamal LNG facility have left Russia and are en route to the European Union in what would be the last deliveries of Russian LNG to the bloc before a ban enters into effect on Friday. The timing could not have been worse. According to…"
+    },
+    {
+     "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+     "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+     "published": "2026-12-28T14:00:00-06:00",
+     "summary": "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastructure, too. At the end of November, Argentina’s YPF, Italy’s Eni, and Abu…"
+    },
+    {
+     "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+     "published": "2026-12-28T13:30:00-06:00",
+     "summary": "The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers. The gap between the goods the U.S. imports and those it exports widened by $13 billion from October, according to…"
+    },
+    {
+     "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
+     "url": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
+     "published": "2026-12-28T13:00:00-06:00",
+     "summary": "For retail investors, the past two years have been dominated by a global bet on America’s mega-cap technology stocks. But leading fund managers have a different message for 2027. The AI boom may continue, but the era of easy money is over. Rather than chasing overvalued hyperscalers and tech…"
+    },
+    {
+     "title": "India Adds Record Renewable Energy Capacity in 2026",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
+     "published": "2026-12-28T12:30:00-06:00",
+     "summary": "India has installed a record-high renewable energy capacity in 2026, led by solar power additions, the Indian Ministry of New and Renewable Energy said in its Year-End Review 2026. India added 51.69 gigawatts (GW) of renewable energy between January and November, up from 44.58 GW renewable power…"
+    },
+    {
+     "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+     "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+     "published": "2026-12-28T12:00:00-06:00",
+     "summary": "With liquefied natural gas (LNG) having become the world’s top emergency energy supply after Russia invaded Ukraine on 24 February 2022 and U.S. President Donald Trump looking to expedite the rollout of his Abraham Accords-based foreign policy in the Middle East, it makes perfect sense for…"
+    },
+    {
+     "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
+     "published": "2026-12-28T11:30:00-06:00",
+     "summary": "Delays to connecting to the grid are stifling the UK’s push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government to give truck and bus fleet operators priority status on par with other energy-intensive industries.…"
+    },
+    {
+     "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+     "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+     "published": "2026-12-28T11:00:00-06:00",
+     "summary": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation. Tehran still does not officially recognize the Taliban government, which retook power in August 2021, but its…"
+    },
+    {
+     "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+     "published": "2026-12-28T10:30:00-06:00",
+     "summary": "The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion. NNPC of Nigeria and Algeria’s Sonatrach are pushing ahead with early construction work, while Niger, whose…"
+    },
+    {
+     "title": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+     "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
+     "published": "2026-12-28T10:00:00-06:00",
+     "summary": "Shares of Western miners are moving higher in premarket trading in New York after President Trump signaled Sunday that he would allow the Export Controls Modernization Act (ECMA), otherwise known as the Nvidia chip bill, to become law without signing it. The White House began posturing on several…"
+    },
+    {
+     "title": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
+     "published": "2026-12-28T09:30:00-06:00",
+     "summary": "The U.S. has drained its emergency oil reserve to the lowest level in more than four decades, and the companies that borrowed the crude may not have to return most of it until 2028 or later. The Strategic Petroleum Reserve (SPR) held 255.7 million barrels as of December 25, according to the…"
+    },
+    {
+     "title": "The 10 Biggest Energy Stories of 2026",
+     "url": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
+     "published": "2026-12-28T09:00:00-06:00",
+     "summary": "Few years have demonstrated the complexities of the global energy system quite like 2026. In January, the U.S. Energy Information Administration (EIA) forecast that Brent crude oil would average $56 per barrel this year. By December, that estimate had increased to $96 per barrel, reflecting one of…"
+    }
+   ]
+  }
+ ]
+}

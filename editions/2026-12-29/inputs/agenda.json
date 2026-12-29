@@ -1,0 +1,121 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-29T06:48:42.264893Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "5 out of the routine today, starting 10:30 with Semantic Model Catch-up."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "15:00",
+            "end": "15:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "16:30",
+            "end": "18:00",
+            "title": "Academia",
+            "note": "Treino + banho.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:05",
+            "end": "20:35",
+            "title": "Geladeira + pedido do mercado",
+            "note": "Limpar a geladeira → conferir a despensa → fazer o pedido online com entrega na quarta…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:35",
+            "end": "21:00",
+            "title": "Carta ao pároco",
+            "note": "Escrever e enviar a carta ao pároco da Igreja Nossa Senhora da Boa Viagem sobre o abuso…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "19:30",
+            "end": "20:30",
+            "title": "Terminar análise da planilha compartilhada",
+            "note": "P1 (~1h). Terminar a análise da planilha compartilhada (orçamento 2027 para a comissão),…",
+            "prep": "Ask the committee the open 2027 budget questions (due Dec 31)",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [],
+        "birthdays": [
+          "Aniversário de Elber"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Aniversário de Mateus Medeiros Rios"
+        ],
+        "hidden_routine": 20,
+        "summary": null,
+        "plan": {
+          "headline": "Market order and a letter tonight",
+          "steps": [
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up"
+            },
+            {
+              "time": "15:00",
+              "text": "FORDW & RM catch-up"
+            },
+            {
+              "time": "16:30",
+              "text": "Gym"
+            },
+            {
+              "time": "20:05",
+              "text": "Clean the fridge, check the pantry, order the groceries"
+            },
+            {
+              "time": "20:35",
+              "text": "Write and send the letter to the parish priest"
+            }
+          ]
+        },
+        "observances": [
+          "Christmas Time"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Fifth Day within the Octave of Christmas",
+    "liturgical_commemoration": "Saint Thomas Becket",
+    "liturgical_notes": [
+      "Christmas Time"
+    ]
+  }
+}

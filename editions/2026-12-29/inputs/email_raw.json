@@ -1,0 +1,18 @@
+{
+ "window": "last 24 hours",
+ "checked": 34,
+ "items": [
+  {
+   "from": "Bibliotecas do CCE",
+   "subject": "Devolução em atraso — Bibliotecas do CCE",
+   "action": "Return or renew \"A caminho de Belém\", overdue since Sunday, Dec 27",
+   "received": "2026-12-28T19:59:37-03:00"
+  },
+  {
+   "from": "Equipe Contabilizei",
+   "subject": "Recebemos seu pedido de recálculo",
+   "action": "Pay the recalculated tax slip by hand once it arrives (up to 3 business days)",
+   "received": "2026-12-28T13:35:13-03:00"
+  }
+ ]
+}

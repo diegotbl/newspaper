@@ -1,0 +1,228 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-29T06:48:42.116044+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "us-strikes-cuba-havana-shipyard",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Cuba",
+   "title": "US Strikes Havana Shipyard; Cuba Declares Diplomatic Ties Ruptured",
+   "body": {
+    "short": "U.S. F-35s hit a naval shipyard in Havana before dawn on Monday. President Trump said it built attack drones that threatened the United States. Cuba denied it, reported one person injured and said diplomatic relations were ruptured.",
+    "medium": "U.S. warplanes struck a naval shipyard in the port of Havana early on Monday. President Trump said the site had been building and testing attack drones and called it \"a direct threat to our homeland.\" Cuban President Miguel Díaz-Canel said the claim was \"totally slanderous and false\" and that one person had been injured.\n\nCuba's foreign minister said diplomatic relations had been ruptured and that U.S. diplomats would be given a deadline to leave. Democrats said they would advance a resolution to halt hostilities when they take control of Congress next week.",
+    "long": "U.S. warplanes struck a naval shipyard in the port of Havana early on Monday, in what PBS News called the most significant U.S. military action against Cuba since the failed Bay of Pigs invasion of 1961. Defense Secretary Pete Hegseth said F-35 jets had destroyed air and sea attack drones. Officials told CBS News that four warehouse units were hit and that no further strikes were planned.\n\nPresident Trump called the weapons \"a direct threat to our homeland.\" He warned Havana not to retaliate and said that if events did not go to Washington's satisfaction, \"we're not finished.\" Some weapons experts questioned the threat. One said a drone in the photos Trump released appeared to be a modified commercial Chinese model with a range of 37 to 80 miles.\n\nCuban President Miguel Díaz-Canel called the U.S. reasoning \"totally slanderous and false\" and said Cuba would \"respond with force to any aggression.\" He said one person was injured. Foreign Minister Bruno Rodríguez said diplomatic relations had been ruptured and that U.S. diplomats would be given a strict deadline to leave.\n\nThe outgoing UN secretary-general called the strikes a \"violation of international law.\" In Washington, Republican leaders backed the operation. Democrats, who take control of Congress next week, said they would advance a war powers resolution to stop further hostilities. The Federal Aviation Administration barred U.S. carriers from Cuban airspace until Tuesday morning."
+   },
+   "relevance": 0.98,
+   "reason": "first direct US strike on Cuba in decades",
+   "tags": [
+    "cuba",
+    "united states",
+    "trump"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+    },
+    {
+     "name": "CBS News live updates",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    }
+   ],
+   "deck": "Trump cites a drone threat; Havana calls the claim false and promises to answer any new attack with force"
+  },
+  {
+   "id": "bishops-cuba-us-appeal-peace",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Cuba",
+   "title": "Bishops of Cuba and US Appeal for Dialogue After Strike",
+   "body": {
+    "short": "The Catholic bishops of Cuba and the United States urged their leaders to seek dialogue after Monday's strike. The Vatican said Pope Leo XIV was \"closely following\" the situation.",
+    "medium": "The Catholic bishops of Cuba and the United States appealed for dialogue after Monday's strike on Havana. The Cuban bishops asked the leaders of both countries \"to place the welfare of the Cuban people above all other considerations.\"\n\nThe Holy See Press Office said Pope Leo XIV was \"closely following\" the situation. The U.S. bishops' conference urged \"meaningful diplomatic engagement\" and help for the most vulnerable.",
+    "long": "The Catholic bishops of Cuba and the United States appealed for dialogue after Monday's U.S. strike on the port of Havana. The Cuban bishops asked the leaders of both countries \"to place the welfare of the Cuban people above all other considerations\" and to avoid words and actions that fuel war.\n\n\"Cuba needs change, and that change is increasingly urgent, but it certainly does not need any more anguish or pain,\" they said, repeating a message from January.\n\nThe U.S. bishops' conference urged President Trump and Cuban leaders \"to pursue meaningful diplomatic engagement\" and to address the needs of the most vulnerable. It invited Catholics to pray for a peaceful resolution.\n\nThe Holy See Press Office said Pope Leo XIV was \"closely following\" the situation, without giving further details. In February the Pope had called for \"a sincere and effective dialogue\" between the two countries."
+   },
+   "relevance": 0.8,
+   "reason": "the Church's response to the day's main event",
+   "tags": [
+    "cuba",
+    "pope leo",
+    "peace"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-closely-following-situation-in-cuba-after-u-s-strike"
+    }
+   ]
+  },
+  {
+   "id": "mozambique-niassa-church-attack",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Mozambique",
+   "title": "34 Men Taken From Mozambique Church Found Beheaded",
+   "body": {
+    "short": "At least 34 men kidnapped in a jihadist attack on a church in northern Mozambique on December 20 have been found beheaded, local Church leaders told Aid to the Church in Need.",
+    "medium": "At least 34 Christian men kidnapped from a church in Niassa province, northern Mozambique, have been found beheaded, local Church leaders told the foundation Aid to the Church in Need.\n\nJihadists attacked the church on December 20 while the community was praying. Archbishop-designate António Juliasse said they killed two people, released the women and took about 50 men. The fate of the others is unknown.",
+    "long": "At least 34 Christian men kidnapped from a church in Niassa province, northern Mozambique, have been found beheaded, local Church leaders told the pontifical foundation Aid to the Church in Need (ACN).\n\nJihadists entered the church on December 20 while the community was praying. \"They closed the doors and killed two people in front of the entire community. Then they took about 50 men and released the women,\" said Archbishop-designate António Juliasse of Beira. The fate of the other men is unknown.\n\nBishop Atanásio Canira of Lichinga condemned the \"inhumane and cruel attacks\" and called on the authorities to protect the population. \"No one should be persecuted, kidnapped, or killed because of their faith,\" he said.\n\nThe insurgents pledge allegiance to the Islamic State. Their campaign in the north began in 2017 and has left more than 6,600 dead and about 1.2 million displaced."
+   },
+   "relevance": 0.82,
+   "reason": "a massacre of Christians",
+   "tags": [
+    "mozambique",
+    "persecuted christians",
+    "africa"
+   ],
+   "sources": [
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/world/africa/mozambique-34-kidnapped-christians-found-beheaded-during-attack-on-church"
+    }
+   ]
+  },
+  {
+   "id": "putin-admits-missile-finland",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Finland",
+   "title": "Putin Admits Russian Missile Crossed Into Finland",
+   "body": {
+    "short": "Vladimir Putin confirmed that the missile Finland shot down last week was Russian and blamed a \"technical malfunction.\" Finland's president called the incident \"dangerous\" and said further measures would follow.",
+    "medium": "President Vladimir Putin confirmed on Monday that the cruise missile shot down over Finland last week was Russian. He called the incident \"unintentional,\" blamed a \"technical malfunction\" and promised an investigation.\n\nHe spoke after a call with Finnish President Alexander Stubb, who said the incident was \"dangerous\" and that Finland would shortly decide on further measures, alone and with its EU and NATO partners.",
+    "long": "President Vladimir Putin confirmed on Monday that the cruise missile shot down over Finland last week was Russian. He called the incident \"unintentional,\" blamed a \"technical malfunction\" and promised an investigation.\n\nPutin spoke after a phone call with Finnish President Alexander Stubb, which Stubb's office said the Russian leader had initiated. Stubb said the incident was \"dangerous,\" that Russia was responsible and that Finland would \"shortly decide on further measures,\" alone and with its EU and NATO partners.\n\nPutin agreed that the weapon was a Kh-101, a type much used against Ukrainian cities, which can carry a 450-kilogram warhead. Stubb said Russian forces had tried and failed to shoot it down over Lake Ladoga.\n\nPutin also admitted that a Russian An-124 plane had entered Finnish airspace for three minutes last week. He rejected accusations that a Russian drone had entered Poland."
+   },
+   "relevance": 0.72,
+   "reason": "rare Russian admission about a NATO airspace breach",
+   "tags": [
+    "russia",
+    "finland",
+    "nato"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident"
+    }
+   ]
+  },
+  {
+   "id": "sudan-ethiopia-aggressor-gadarif",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Sudan",
+   "title": "Sudan Calls Ethiopia an \"Aggressor State\" as Thousands Flee Border",
+   "body": {
+    "short": "Sudan's military-led council declared Ethiopia an \"aggressor state,\" accusing it of backing the paramilitary RSF. Another 3,550 people fled fighting near the border in two days, the UN migration agency said.",
+    "medium": "Sudan's Security and Defence Council declared Ethiopia an \"aggressor state\" on Sunday, accusing it of backing the paramilitary Rapid Support Forces (RSF). Ethiopia said it was committed to keeping its territory from being used for attacks.\n\nAnother 3,550 people fled fighting in the border state of Gadarif in two days, the International Organization for Migration said. The UN secretary-general warned that a wider conflict would have \"devastating consequences for civilians.\"",
+    "long": "Sudan's Security and Defence Council, chaired by army chief Abdel Fattah al-Burhan, declared Ethiopia an \"aggressor state\" on Sunday. It said it had evidence that its neighbour was backing the paramilitary Rapid Support Forces (RSF) and asked the UN Security Council and the African Union to act.\n\nEthiopia said it was committed to ensuring that no warring party used its territory for attacks. An adviser to its prime minister told Al Jazeera that Friday's RSF attack on the border town of Gallabat had not been launched from Ethiopia, though he acknowledged the group's past presence there.\n\nAnother 3,550 people fled towns and villages in Gadarif state in two days, the International Organization for Migration said. The army said it had repelled the attack near Gallabat; the RSF claimed to have seized the area.\n\nUN Secretary-General António Guterres called for \"an immediate cessation of hostilities and cross-border attacks.\""
+   },
+   "relevance": 0.66,
+   "reason": "risk of a wider war in the Horn of Africa",
+   "tags": [
+    "sudan",
+    "ethiopia",
+    "africa"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    }
+   ]
+  },
+  {
+   "id": "gaza-death-toll-75000",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Gaza",
+   "title": "Gaza Death Toll Reaches 75,000, Health Ministry Says",
+   "body": {
+    "short": "The Palestinian death toll in the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said, including 1,850 killed since the ceasefire of October 2025.",
+    "medium": "The Palestinian death toll in the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said on Monday. It said 1,850 of them had been killed since the ceasefire of October 2025.\n\nThe ministry is part of the Hamas-led government, but UN agencies and independent experts consider its records generally reliable. Israel says it targets militants and responds to ceasefire violations.",
+    "long": "The Palestinian death toll in the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said on Monday. It said 1,850 of them had been killed since the ceasefire of October 2025. Five Israeli soldiers have been killed in the same period.\n\nThe ministry is part of the Hamas-led government, but UN agencies and independent experts consider its records generally reliable. It does not distinguish between civilians and militants. The war began with the Hamas-led attack of October 7, 2023, which killed about 1,200 people in Israel.\n\nIsrael says it targets militants and responds to ceasefire violations. Prime Minister Gadi Eisenkot, in office since December 10, has said Hamas must be disarmed within 18 months and that Israeli forces will stay in Gaza until then.\n\nAbout two million Palestinians live in the roughly 40% of the territory outside Israeli control, most of them in tents or damaged buildings."
+   },
+   "relevance": 0.62,
+   "reason": "a grim milestone",
+   "tags": [
+    "gaza",
+    "israel",
+    "middle east"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+    }
+   ]
+  },
+  {
+   "id": "oil-rises-hormuz-tanker-attacks-dec-29",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Rises After Two More Tanker Attacks Near Hormuz",
+   "body": {
+    "short": "Brent crude traded at $91.21 a barrel on Tuesday after two more tankers were attacked off Oman. At least nine vessels have come under attack in the region since December 24.",
+    "medium": "Oil prices rose on Tuesday, with Brent crude at $91.21 a barrel, after two more tankers were attacked off Oman on Monday. At least nine vessels have come under attack in the region since December 24.\n\nIran's Revolutionary Guard said three ships had struck mines in the Strait of Hormuz and caught fire. Tehran repeated that it would not negotiate until Washington lifted its naval blockade and oil sanctions.",
+    "long": "Oil prices rose on Tuesday, with Brent crude at $91.21 a barrel and West Texas Intermediate at $80.88. Both are set to end the year with double-digit gains.\n\nTwo tankers were attacked off Oman on Monday, according to UK Maritime Trade Operations. At least nine vessels have come under attack in the Persian Gulf, the Strait of Hormuz and the Gulf of Oman since December 24. Iran's Revolutionary Guard said three more ships had struck mines in the strait and caught fire. U.S. forces were reported to have destroyed an Iranian naval drone suspected of trying to lay mines.\n\nTehran repeated that it would not negotiate until Washington lifted its naval blockade and all sanctions on Iranian oil. \"This is not diplomacy,\" Foreign Ministry spokesman Esmaeil Baghaei said of the U.S. proposal for direct talks."
+   },
+   "relevance": 0.64,
+   "reason": "moves the oil price",
+   "tags": [
+    "oil",
+    "iran",
+    "markets"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+    }
+   ]
+  },
+  {
+   "id": "us-strategic-oil-reserve-lowest-1982",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil reserve",
+   "title": "US Emergency Oil Reserve Falls to Lowest Level Since 1982",
+   "body": {
+    "short": "The U.S. Strategic Petroleum Reserve held 255.7 million barrels on December 25, the lowest in weekly records dating back to 1982. It has lost 38% of its crude since the Iran war began in late February.",
+    "medium": "The U.S. Strategic Petroleum Reserve held 255.7 million barrels on December 25, the lowest in weekly records dating back to 1982. It has lost 38% of its crude since the Iran war began in late February.\n\nAnother draw like last week's would take it below 252.4 million barrels, the level under which federal law bars limited drawdowns. Full emergency releases would remain legal.",
+    "long": "The U.S. Strategic Petroleum Reserve held 255.7 million barrels on December 25, the lowest in weekly records dating back to 1982. It has lost 38% of its crude since the Iran war began in late February.\n\nAnother draw like last week's, about 3.7 million barrels, would take it below 252.4 million, the level under which federal law bars limited drawdowns. Full emergency releases would remain legal, as would the loans now draining the reserve.\n\nThose loans are Washington's share of the release that the International Energy Agency coordinated in March. The Energy Department says it is owed more than 216 million barrels, with returns starting early next year; the last are not due before October 2028. The Energy Information Administration expects the reserve to bottom out at about 241 million barrels in the first half of 2027."
+   },
+   "relevance": 0.5,
+   "reason": "thin safety margin in the oil market",
+   "tags": [
+    "oil",
+    "united states",
+    "markets"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html"
+    }
+   ]
+  }
+ ]
+}
