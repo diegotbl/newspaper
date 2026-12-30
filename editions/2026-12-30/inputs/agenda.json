@@ -1,0 +1,110 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-30T06:49:28.072258Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "4 out of the routine today, starting 10:30 with Semantic Model Catch-up."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "10:30",
+            "end": "11:00",
+            "title": "Semantic Model Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "11:00",
+            "end": "11:45",
+            "title": "FORDW & RM Catch-up",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:15",
+            "end": "14:30",
+            "title": "Guardar mercado",
+            "note": "Marcador; na prática, pausa de 15 min quando a entrega chegar.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:30",
+            "end": "20:30",
+            "title": "Terminar análise da planilha compartilhada",
+            "note": "P1 (~1h). Terminar a análise da planilha compartilhada (orçamento 2027 para a comissão),…",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": null,
+            "end": null,
+            "title": "ca Ibiúna",
+            "note": null,
+            "prep": "Pack for Ibiúna (Dec 31 to Jan 3)",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [],
+        "intentions": [
+          "Dia de Guarda"
+        ],
+        "birthdays": [
+          "Aniversário de Mateus Medeiros Rios"
+        ],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Véspera de Ano Novo (após às 13 horas)"
+        ],
+        "hidden_routine": 19,
+        "summary": null,
+        "plan": {
+          "headline": "Finish the 2027 budget tonight",
+          "steps": [
+            {
+              "time": "10:30",
+              "text": "Semantic Model catch-up"
+            },
+            {
+              "time": "11:00",
+              "text": "FORDW & RM catch-up"
+            },
+            {
+              "time": "14:15",
+              "text": "Put the groceries away when the delivery arrives"
+            },
+            {
+              "time": "19:30",
+              "text": "Finish the 2027 budget spreadsheet, due tomorrow"
+            }
+          ]
+        },
+        "observances": [
+          "Christmas Time"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Sixth Day within the Octave of Christmas",
+    "liturgical_notes": [
+      "Christmas Time"
+    ]
+  }
+}

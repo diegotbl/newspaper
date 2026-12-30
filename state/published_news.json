@@ -2347,5 +2347,90 @@
       "markets"
     ],
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "un-condemns-cuba-strikes-rubio-talks",
+    "key": "https-www-cbsnews-com-live-updates-cuba-us-strikes-trump-un-world-response",
+    "title": "UN Chief Condemns Cuba Strikes; Havana Denies Trump’s Claim of Talks",
+    "code": "1",
+    "topic": "world",
+    "tags": [
+      "cuba",
+      "united states",
+      "trump",
+      "united nations"
+    ],
+    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "cardinal-julian-herranz-dies",
+    "key": "https-opusdei-org-en-article-vatican-news-cardinal-julian-herranz",
+    "title": "Cardinal Julián Herranz, Jurist and Opus Dei Member, Dies at 96",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "opus dei",
+      "pope leo",
+      "vatican"
+    ],
+    "url": "https://opusdei.org/en/article/vatican-news-cardinal-julian-herranz/"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "houthis-saudi-ports-mocha-strike",
+    "key": "https-www-aljazeera-com-news-2026-12-30-yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+    "title": "Houthis Tell Ships to Leave Saudi Red Sea Ports After Mocha Strike",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "yemen",
+      "saudi arabia",
+      "red sea"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "russia-ukraine-swap-700-new-year-truce",
+    "key": "https-www-pbs-org-newshour-world-russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+    "title": "Russia and Ukraine to Swap 700 Prisoners Each Before New Year Truce",
+    "code": "4",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "russia",
+      "prisoners"
+    ],
+    "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "kim-vows-expand-nuclear-arsenal-cuba",
+    "key": "https-www-pbs-org-newshour-world-north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+    "title": "Kim Condemns Cuba Strikes and Vows a Larger Nuclear Arsenal",
+    "code": "6",
+    "topic": "geopolitics",
+    "tags": [
+      "north korea",
+      "nuclear",
+      "united states"
+    ],
+    "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "oil-slips-us-crude-build-dec-30",
+    "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-slip-as-massive-us-crude-build-overshadows-houthi-attacks-html",
+    "title": "Oil Slips as US Crude Stocks Jump by 8.5 Million Barrels",
+    "code": "2",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "brent",
+      "saudi arabia"
+    ],
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
   }
 ]

@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-30",
+  "number": 25,
+  "built_at": "2026-12-30T06:49:28.755659+00:00",
+  "style": "classic",
+  "template": "trio",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2026-12-30/nuntius-aurorae-2026-12-30.pdf",
+  "sha256": "9a5b69c3c4e1ebdf5983cade8d4ff5cf85c9e6d0faf719f466d1e9bf45585e3d",
+  "stories": [
+    {
+      "id": "un-condemns-cuba-strikes-rubio-talks",
+      "key": "https-www-cbsnews-com-live-updates-cuba-us-strikes-trump-un-world-response",
+      "title": "UN Chief Condemns Cuba Strikes; Havana Denies Trump’s Claim of Talks",
+      "code": "1",
+      "topic": "world",
+      "tags": [
+        "cuba",
+        "united states",
+        "trump",
+        "united nations"
+      ],
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+      "id": "cardinal-julian-herranz-dies",
+      "key": "https-opusdei-org-en-article-vatican-news-cardinal-julian-herranz",
+      "title": "Cardinal Julián Herranz, Jurist and Opus Dei Member, Dies at 96",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "opus dei",
+        "pope leo",
+        "vatican"
+      ],
+      "url": "https://opusdei.org/en/article/vatican-news-cardinal-julian-herranz/"
+    },
+    {
+      "id": "houthis-saudi-ports-mocha-strike",
+      "key": "https-www-aljazeera-com-news-2026-12-30-yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+      "title": "Houthis Tell Ships to Leave Saudi Red Sea Ports After Mocha Strike",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "yemen",
+        "saudi arabia",
+        "red sea"
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+      "id": "russia-ukraine-swap-700-new-year-truce",
+      "key": "https-www-pbs-org-newshour-world-russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+      "title": "Russia and Ukraine to Swap 700 Prisoners Each Before New Year Truce",
+      "code": "4",
+      "topic": "geopolitics",
+      "tags": [
+        "ukraine",
+        "russia",
+        "prisoners"
+      ],
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
+    },
+    {
+      "id": "kim-vows-expand-nuclear-arsenal-cuba",
+      "key": "https-www-pbs-org-newshour-world-north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+      "title": "Kim Condemns Cuba Strikes and Vows a Larger Nuclear Arsenal",
+      "code": "6",
+      "topic": "geopolitics",
+      "tags": [
+        "north korea",
+        "nuclear",
+        "united states"
+      ],
+      "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+    },
+    {
+      "id": "oil-slips-us-crude-build-dec-30",
+      "key": "https-oilprice-com-latest-energy-news-world-news-oil-prices-slip-as-massive-us-crude-build-overshadows-houthi-attacks-html",
+      "title": "Oil Slips as US Crude Stocks Jump by 8.5 Million Barrels",
+      "code": "2",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "brent",
+        "saudi arabia"
+      ],
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "news",
+    "quote",
+    "weather",
+    "weight"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 19,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "The UN meeting and the disputed talks are the substantial development in the Cuba story, so it leads again.",
+    "Cardinal Herranz comes from the Opus Dei feed; his funeral is today.",
+    "The Mocha death toll comes only from the Houthis and is reported as unverified.",
+    "BBC articles were blocked and The Guardian's feed was refused. Left out for space: Mozambique's archbishop on persecution, Taiwan's reply to Trump, the storms in the US northeast, North Korean crypto thefts.",
+    "email: nothing for the reader today, omitted (omit_when_empty)",
+    "layout: dropped 'Google Says Hackers Stole Code From Two Gemini AI Models' (the news fits on the front page only)",
+    "layout: dropped 'Overloaded Truck Crashes in Nigeria, Killing at Least 41' (the news fits on the front page only)",
+    "layout: template 'trio', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 25 — Wednesday, Dec 30, 2026"
+  },
+  "plan": {
+    "template": "trio",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "un-condemns-cuba-strikes-rubio-talks",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "oil-slips-us-crude-build-dec-30",
+                    "size": "short",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "cardinal-julian-herranz-dies",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "russia-ukraine-swap-700-new-year-truce",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "houthis-saudi-ports-mocha-strike",
+                    "size": "long",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "kim-vows-expand-nuclear-arsenal-cuba",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "col",
+              "col",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "weight",
+              "id": "weight",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-19",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.894400242769556,
+    "off_front": [
+      "Google Says Hackers Stole Code From Two Gemini AI Models",
+      "Overloaded Truck Crashes in Nigeria, Killing at Least 41"
+    ],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

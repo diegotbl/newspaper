@@ -1,0 +1,288 @@
+{
+ "today_summary": {
+  "headline": "Finish the 2027 budget tonight",
+  "steps": [
+   {
+    "time": "10:30",
+    "text": "Semantic Model catch-up"
+   },
+   {
+    "time": "11:00",
+    "text": "FORDW & RM catch-up"
+   },
+   {
+    "time": "14:15",
+    "text": "Put the groceries away when the delivery arrives"
+   },
+   {
+    "time": "19:30",
+    "text": "Finish the 2027 budget spreadsheet, due tomorrow"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "D - Tempo de Natal",
+   "start": "2026-12-26",
+   "all_day": true,
+   "end": "2027-01-10",
+   "title_en": "Christmas Time"
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Dia de Guarda",
+   "start": "2026-12-30",
+   "all_day": true
+  },
+  {
+   "calendar": "Aniversários",
+   "role": "birthdays",
+   "title": "Aniversário de Mateus Medeiros Rios",
+   "start": "2026-12-30",
+   "all_day": true
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "Vigília",
+   "start": "2026-12-31",
+   "all_day": true,
+   "title_en": "Vigil"
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "Te Deum",
+   "start": "2026-12-31",
+   "all_day": true,
+   "title_en": "Te Deum"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] S. Silvestre I",
+   "start": "2026-12-31",
+   "all_day": true,
+   "title_en": "Saint Sylvester I"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "IP - Te Deum",
+   "start": "2026-12-31",
+   "all_day": true,
+   "title_en": "Plenary Indulgence: Te Deum"
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Agradecimento por esse ano",
+   "start": "2026-12-31",
+   "all_day": true
+  },
+  {
+   "calendar": "Feriados no Brasil",
+   "role": "holidays",
+   "title": "Véspera de Ano Novo (após às 13 horas)",
+   "start": "2026-12-31",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "ca Ibiúna",
+   "start": "2026-12-31",
+   "all_day": true,
+   "end": "2027-01-04",
+   "city": "Ibiúna, São Paulo",
+   "prep": "Pack for Ibiúna (Dec 31 to Jan 3)"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☀️",
+   "start": "2026-12-30T05:30:00-03:00",
+   "end": "2026-12-30T06:05:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lavar roupa",
+   "start": "2026-12-30T06:00:00-03:00",
+   "end": "2026-12-30T06:05:00-03:00",
+   "note": "Hoje: escuras."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Hiro",
+   "start": "2026-12-30T06:05:00-03:00",
+   "end": "2026-12-30T06:35:00-03:00",
+   "note": "Lavar tigelas de água e comida → passeio ~15 min → limpar a pata → dar comida → encher a água."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Preparar ☕",
+   "start": "2026-12-30T06:35:00-03:00",
+   "end": "2026-12-30T06:45:00-03:00",
+   "note": "Guardar a louça seca e deixar a cozinha pronta: na volta da Missa, só fazer o ovo, esquentar o pão e passar o café.",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Missa",
+   "start": "2026-12-30T06:45:00-03:00",
+   "end": "2026-12-30T08:15:00-03:00",
+   "note": "Oração da manhã + Santa Missa na paróquia; parte do terço no trajeto."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "☕",
+   "start": "2026-12-30T08:15:00-03:00",
+   "end": "2026-12-30T08:45:00-03:00",
+   "note": "Cardápio: pão (porção do dia, esquentar), ovos mexidos com requeijão, suco de uva, café coado."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Estender roupa",
+   "start": "2026-12-30T08:15:00-03:00",
+   "end": "2026-12-30T08:30:00-03:00",
+   "note": "Recolher a roupa seca do varal → estender a nova."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-30T08:45:00-03:00",
+   "end": "2026-12-30T13:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Semantic Model Catch-up",
+   "start": "2026-12-30T10:30:00-03:00",
+   "end": "2026-12-30T11:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "FORDW & RM Catch-up",
+   "start": "2026-12-30T11:00:00-03:00",
+   "end": "2026-12-30T11:45:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Ângelus",
+   "start": "2026-12-30T12:00:00-03:00",
+   "end": "2026-12-30T12:05:00-03:00",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Leituras + normas",
+   "start": "2026-12-30T13:00:00-03:00",
+   "end": "2026-12-30T13:30:00-03:00",
+   "note": "Leitura espiritual (10 min) + Evangelho (5 min) → Preces + Lembrai-vos + Novena do trabalho."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Almoço",
+   "start": "2026-12-30T13:30:00-03:00",
+   "end": "2026-12-30T14:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Trabalho",
+   "start": "2026-12-30T14:00:00-03:00",
+   "end": "2026-12-30T17:30:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Guardar mercado",
+   "start": "2026-12-30T14:15:00-03:00",
+   "end": "2026-12-30T14:30:00-03:00",
+   "note": "Marcador; na prática, pausa de 15 min quando a entrega chegar."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Lanche",
+   "start": "2026-12-30T16:00:00-03:00",
+   "end": "2026-12-30T16:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Oração + Visita",
+   "start": "2026-12-30T17:30:00-03:00",
+   "end": "2026-12-30T18:35:00-03:00",
+   "note": "Visita ao Santíssimo + oração da tarde (30 min); terço no trajeto. Paróquia: levar o Hiro (passeio do fim da tarde)."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Jantar",
+   "start": "2026-12-30T18:35:00-03:00",
+   "end": "2026-12-30T19:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Louça",
+   "start": "2026-12-30T19:00:00-03:00",
+   "end": "2026-12-30T19:15:00-03:00",
+   "note": "Louça + bancada/fogão — único bloco de louça do dia."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Dobrar roupa + reset",
+   "start": "2026-12-30T19:15:00-03:00",
+   "end": "2026-12-30T19:30:00-03:00",
+   "note": "Hoje: toalhas e panos de terça.\nReset = guardar o que está fora do lugar.",
+   "routine": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Tempo livre",
+   "start": "2026-12-30T19:30:00-03:00",
+   "end": "2026-12-30T21:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Terminar análise da planilha compartilhada",
+   "start": "2026-12-30T19:30:00-03:00",
+   "end": "2026-12-30T20:30:00-03:00",
+   "note": "P1 (~1h). Terminar a análise da planilha compartilhada (orçamento 2027 para a comissão), no projeto Orçamento do Claude. Falta a etapa 6: contribuição aos labores e saldo inicial. Pendências para perguntar à comissão: onde lançar os custos da PJ, os gastos do Hiro e a sapatilha de bouldering. Prazo do orçamento: 31/12."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "🌙",
+   "start": "2026-12-30T21:00:00-03:00",
+   "end": "2026-12-30T21:30:00-03:00",
+   "note": "Exame de consciência + 3 ave-marias + Santo Anjo + água benta; depois desacelerar (leitura livre). Dormir no fim do bloco."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "FORDW & RM Catch-up",
+   "start": "2026-12-31T11:00:00-03:00",
+   "end": "2026-12-31T11:45:00-03:00"
+  }
+ ]
+}

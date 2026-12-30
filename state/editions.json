@@ -354,5 +354,20 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "number": 25,
+    "pages": 2,
+    "template": "trio",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote",
+      "weather",
+      "weight"
+    ]
   }
 ]

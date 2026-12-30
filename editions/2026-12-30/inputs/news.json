@@ -1,0 +1,240 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-30T06:49:27.815851+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "un-condemns-cuba-strikes-rubio-talks",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Cuba",
+   "title": "UN Chief Condemns Cuba Strikes; Havana Denies Trump’s Claim of Talks",
+   "body": {
+    "short": "UN Secretary-General António Guterres condemned the U.S. strikes on Havana as a violation of international law. President Trump said Secretary of State Marco Rubio was in \"extremely good talks\" with Cuba. Havana’s UN envoy said there had been none.",
+    "medium": "UN Secretary-General António Guterres said on Tuesday that the U.S. strikes on Havana violated international law, as the Security Council held an emergency meeting. U.S. Ambassador Mike Waltz said President Trump \"did his duty.\" Cuba’s envoy, Ernesto Soberón Guzmán, said his country posed no threat.\n\nTrump said Secretary of State Marco Rubio was in \"extremely good talks\" with Cuba and had been sent \"to deliver our terms.\" Soberón said there had been no talks since the attack.",
+    "long": "UN Secretary-General António Guterres condemned the U.S. strikes on Havana \"as a violation of international law\" on Tuesday, as the Security Council held an emergency meeting. U.S. Ambassador Mike Waltz said President Trump \"did his duty\" and that Cuba’s drone program endangered shipping lanes and Florida’s nuclear plants. Cuba’s envoy, Ernesto Soberón Guzmán, said his country \"does not pose any type of threat whatsoever.\"\n\nTrump said Secretary of State Marco Rubio was in \"extremely good talks\" with Cuba and had been sent \"to deliver our terms.\" Rubio declined to say what the terms were or whom he was speaking to. Soberón said there had been no talks since the attack.\n\nBritish Prime Minister Andy Burnham said his government had not seen evidence to justify the action, and French President Emmanuel Macron said it broke international law. Colombia’s president backed the strikes; Mexico and Brazil opposed them.\n\nThe chairman of the Joint Chiefs, Gen. Dan Caine, said four F-35s dropped 32 small bombs on four warehouses in the port. Waltz said there were no Cuban casualties, but President Miguel Díaz-Canel has said one person was injured. The AP reported that Trump had given no evidence of weapons at the shipyard. More than a dozen Senate Democrats asked him for written answers by January 4."
+   },
+   "relevance": 0.97,
+   "reason": "fallout from the first US strike on Cuba in decades",
+   "tags": [
+    "cuba",
+    "united states",
+    "trump",
+    "united nations"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+    },
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/in-havana-neighborhood-doors-are-pocked-by-shrapnel-after-u-s-strike"
+    }
+   ],
+   "deck": "Washington defends the attack at an emergency Security Council meeting; Britain and France object"
+  },
+  {
+   "id": "cardinal-julian-herranz-dies",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Cardinal Julián Herranz, Jurist and Opus Dei Member, Dies at 96",
+   "body": {
+    "short": "Cardinal Julián Herranz, who worked with St. Josemaría in Rome and later led the Vatican’s office for legislative texts, died on Tuesday at 96. Pope Leo XIV will preside at his funeral in St. Peter’s today.",
+    "medium": "Cardinal Julián Herranz, a canon lawyer who served the Holy See from 1960, died on Tuesday at 96. Pope Leo XIV praised \"his profound love for the Church\" and will preside at the funeral today at 4 p.m. in St. Peter’s Basilica.\n\nA member of Opus Dei since 1949, he lived in Rome alongside St. Josemaría from 1953 to 1975. The Prelate, Msgr. Fernando Ocáriz, remembered him as \"a sower of peace and unity.\"",
+    "long": "Cardinal Julián Herranz, a Spanish canon lawyer who served the Holy See from 1960, died on Tuesday at 96. Pope Leo XIV will preside at his funeral today at 4 p.m. at the Altar of the Chair in St. Peter’s Basilica.\n\nIn a telegram to the cardinal’s brothers, the Pope wrote that his ministry showed \"great dedication to the service of the Gospel\" and \"his profound love for the Church.\"\n\nBorn in Baena, Spain, in 1930, Herranz trained as a doctor specializing in psychiatry. He joined Opus Dei in 1949, was ordained a priest in 1955 and lived in Rome alongside St. Josemaría from 1953 to 1975. He took part in the work of the Second Vatican Council and in drafting the 1983 Code of Canon Law. He led the Pontifical Council for Legislative Texts from 1994 to 2007 and was made a cardinal in 2003.\n\nThe Prelate of Opus Dei, Msgr. Fernando Ocáriz, called him \"a sower of peace and unity\" who \"placed all his talents at the service of the Church and the Holy Father.\""
+   },
+   "relevance": 0.88,
+   "reason": "a cardinal of Opus Dei who lived with St. Josemaría; funeral today",
+   "tags": [
+    "opus dei",
+    "pope leo",
+    "vatican"
+   ],
+   "sources": [
+    {
+     "name": "Opus Dei (Vatican News)",
+     "url": "https://opusdei.org/en/article/vatican-news-cardinal-julian-herranz/"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/spanish-cardinal-julian-herranz-longtime-vatican-jurist-dies-at-96"
+    }
+   ]
+  },
+  {
+   "id": "houthis-saudi-ports-mocha-strike",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Yemen",
+   "title": "Houthis Tell Ships to Leave Saudi Red Sea Ports After Mocha Strike",
+   "body": {
+    "short": "Yemen’s Houthis claimed four attacks on Saudi Arabia and called for the evacuation of its Red Sea ports. They say a Saudi strike on Mocha killed at least 35 people on Monday, a toll not independently verified.",
+    "medium": "Yemen’s Houthis said on Tuesday that they had attacked energy sites in Najran and Jazan, a pumping station near Yanbu and Abha airport. Saudi authorities did not immediately confirm it. The group called for the \"immediate evacuation\" of Saudi Red Sea ports, including Jeddah.\n\nThe Houthis say a Saudi strike on the port of Mocha killed at least 35 people on Monday evening. The toll could not be verified. Yemen’s Saudi-backed government said only armed Houthis were hit.",
+    "long": "Yemen’s Houthis said late on Tuesday that they had carried out four attacks on Saudi Arabia: on energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu, and Abha airport. Saudi authorities did not immediately confirm the claims.\n\nThe group then called for \"the immediate evacuation of all Saudi ports on the Red Sea,\" naming Jeddah and Yanbu among seven, and said ships that ignored the warning could be targeted. Early today the British maritime agency UKMTO said a tanker had been struck by an unknown projectile at the Jazan refinery. The crew was safe.\n\nThe Houthi health ministry says Saudi airstrikes on the port of Mocha killed at least 35 people and wounded 12 on Monday evening. The toll has not been independently verified. Yemen’s Saudi-backed government said only \"groups of armed Houthis\" were attacked.\n\nThe Saudi-led coalition said its jets had destroyed Houthi workshops for missile and drone parts and that it takes all necessary measures to avoid civilian targets."
+   },
+   "relevance": 0.86,
+   "reason": "threat to the main Saudi oil outlet on the Red Sea",
+   "tags": [
+    "yemen",
+    "saudi arabia",
+    "red sea"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+     "name": "OilPrice.com (ZeroHedge)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html"
+    },
+    {
+     "name": "Antiwar.com",
+     "url": "https://news.antiwar.com/2026/12/29/saudi-airstrikes-on-yemens-red-sea-port-of-mocha-kill-35-people-health-ministry/"
+    }
+   ]
+  },
+  {
+   "id": "russia-ukraine-swap-700-new-year-truce",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Ukraine",
+   "title": "Russia and Ukraine to Swap 700 Prisoners Each Before New Year Truce",
+   "body": {
+    "short": "Russia and Ukraine were due to begin exchanging 700 prisoners from each side today in Belarus. A second holiday ceasefire is planned from Thursday to January 2.",
+    "medium": "Russia and Ukraine were due to begin exchanging 700 prisoners from each side today, officials in both countries said. President Trump said the swap would take place in Belarus over two days. It would bring the month’s total to just over 3,400.\n\nA new ceasefire is planned from Thursday to January 2, and another for Orthodox Christmas. On Tuesday, two Russian attacks on Zaporizhzhia killed three people, regional authorities said.",
+    "long": "Russia and Ukraine were due to begin exchanging 700 prisoners from each side today. Davyd Arakhamia, a senior Ukrainian lawmaker, announced the figure, and Russia’s chief negotiator, Vladimir Medinsky, confirmed the swap and said it would stretch over two days. President Trump said it would take place in Belarus.\n\nJust over 3,400 prisoners are being swapped this month, in the largest exchange of the war.\n\nA new ceasefire is planned from Thursday to January 2, and another from January 6 to 8 for Orthodox Christmas. Each side accused the other of violating last week’s truce.\n\nPresident Volodymyr Zelenskyy said on Monday that Ukrainian intelligence showed Russia was preparing \"a new massive strike\" this week. On Tuesday, two Russian attacks on Zaporizhzhia killed three people, regional authorities said. Poland’s prime minister, Donald Tusk, said a drone that crashed in his country over the weekend was Russian and carried a warhead."
+   },
+   "relevance": 0.82,
+   "reason": "second stage of the largest swap of the war, before a new truce",
+   "tags": [
+    "ukraine",
+    "russia",
+    "prisoners"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
+    }
+   ]
+  },
+  {
+   "id": "kim-vows-expand-nuclear-arsenal-cuba",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "North Korea",
+   "title": "Kim Condemns Cuba Strikes and Vows a Larger Nuclear Arsenal",
+   "body": {
+    "short": "North Korean leader Kim Jong Un vowed to expand his nuclear forces and called the U.S. a \"rogue state\" over its strikes on Cuba, state media reported. Two new missile units go on alert in January.",
+    "medium": "North Korean leader Kim Jong Un vowed to expand his nuclear forces and \"permanently cement\" the country’s status as a nuclear state, state media reported. He called the U.S. strikes on Cuba \"tyrannical and outrageous.\"\n\nHe said two new units with mobile intercontinental missiles would go on combat alert in January. He still professed \"good feelings\" toward President Trump, who has said he plans to meet him next year.",
+    "long": "North Korean leader Kim Jong Un vowed to expand his nuclear forces and \"permanently cement\" his country’s status as a nuclear weapons state, state media reported. In a speech to parliament in Pyongyang, he called the U.S. strikes on Cuba \"tyrannical and outrageous\" and the United States a \"rogue state.\"\n\nHe said two new strategic units with mobile intercontinental ballistic missiles would go on \"combat alert status\" in January.\n\nKim said he still had \"good feelings\" toward President Trump, whom he met three times in Trump’s first term, but repeated that Washington must drop its demand for denuclearization before talks can resume. Trump said on December 18 that he planned to meet Kim next year.\n\nKim named China and Russia as his priority partners and said he wanted to \"physically and permanently sever\" all connections with South Korea."
+   },
+   "relevance": 0.74,
+   "reason": "nuclear escalation tied to the Cuba strikes",
+   "tags": [
+    "north korea",
+    "nuclear",
+    "united states"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+    }
+   ]
+  },
+  {
+   "id": "oil-slips-us-crude-build-dec-30",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Slips as US Crude Stocks Jump by 8.5 Million Barrels",
+   "body": {
+    "short": "Brent slipped to $88.50 a barrel and WTI to about $78 after an industry estimate showed U.S. crude stocks rose by 8.5 million barrels. The build outweighed new Houthi attacks on Saudi energy sites.",
+    "medium": "Oil prices slipped after the American Petroleum Institute estimated that U.S. crude stocks rose by 8.5 million barrels in the week to December 25. Brent traded at $88.50 a barrel and West Texas Intermediate at $78.11.\n\nThe build outweighed new Houthi claims of attacks on Saudi energy sites, including a pumping station near Yanbu, a major outlet for Saudi crude. Most analysts still expect a surplus next year.",
+    "long": "Oil prices slipped after the American Petroleum Institute estimated that U.S. crude stocks rose by 8.5 million barrels in the week to December 25. Brent traded at $88.50 a barrel and West Texas Intermediate at $78.11.\n\nThe build outweighed new Houthi claims of attacks on Saudi energy sites, including a pumping station near the Red Sea port of Yanbu, which has become a major outlet for Saudi crude since the start of the war with Iran.\n\nPriyanka Sachdeva, an analyst at Phillip Nova, told Reuters that geopolitics made it \"difficult for traders to confidently bet against oil.\"\n\nMost analysts still expect the market to move into surplus next year. RBC Capital Markets sees prices staying elevated, with no peace deal in sight."
+   },
+   "relevance": 0.72,
+   "reason": "the day’s main move in commodities",
+   "tags": [
+    "oil",
+    "brent",
+    "saudi arabia"
+   ],
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
+    },
+    {
+     "name": "OilPrice.com (API data)",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html"
+    }
+   ]
+  },
+  {
+   "id": "google-gemini-code-stolen",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Technology",
+   "title": "Google Says Hackers Stole Code From Two Gemini AI Models",
+   "body": {
+    "short": "Google said hackers stole code from two of its newest Gemini AI models by exploiting an employee’s credentials. It found no sign that customer data was accessed. Experts asked whether the model weights were taken.",
+    "medium": "Google said on Tuesday that hackers had stolen code from two of its newest AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, through a vulnerability involving an employee’s credentials.\n\nThe company said it saw no tampering with the models and no unauthorized access to customer data. Outside experts asked it to say whether the model weights, the parameters that shape a model’s answers, were also taken.",
+    "long": "Google said on Tuesday that hackers had stolen code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, both released in November. The attacker exploited a vulnerability involving an employee’s credentials.\n\nThe company said it saw no sign that the models had been tampered with and no unauthorized access to customer, user or training data. It has contacted law enforcement.\n\nExperts asked Google to say whether the model weights, the numerical parameters that shape a model’s predictions, were also stolen. Helen Toner, a former OpenAI board member, called the incident \"very bad news.\" Bill Howe of the University of Washington said the code alone was \"probably not all that special\" but that stolen weights would be more concerning."
+   },
+   "relevance": 0.7,
+   "reason": "major breach at a leading AI company",
+   "tags": [
+    "ai",
+    "google",
+    "cybersecurity"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-overloaded-truck-crash",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Nigeria",
+   "title": "Overloaded Truck Crashes in Nigeria, Killing at Least 41",
+   "body": {
+    "short": "A truck carrying 112 passengers, livestock and goods crashed in northern Nigeria on Monday, killing at least 41 people and injuring 71. The road safety agency said the driver was speeding.",
+    "medium": "An overloaded truck crashed in northern Nigeria on Monday, killing at least 41 people and injuring 71. It was carrying 112 passengers along with livestock, farm produce and motorcycles from Katsina State to Lagos.\n\nThe Federal Road Safety Corps said the driver was speeding and lost control. Its head, Shehu Mohammed, called the crash \"heartbreaking, avoidable and unacceptable.\"",
+    "long": "An overloaded truck crashed in northern Nigeria on Monday, killing at least 41 people and injuring 71, authorities said. It was carrying 112 passengers along with livestock, farm produce and motorcycles.\n\nThe Federal Road Safety Corps said the driver was speeding and lost control near Old Gawu, close to the border between Niger State and the federal capital. Preliminary reports indicated that the truck was travelling by night from Katsina State to Lagos State. Investigators were checking whether the driver was tired.\n\nThe agency’s head, Shehu Mohammed, condemned the practice of moving people in goods trucks and called the crash \"heartbreaking, avoidable and unacceptable.\" Nigeria recorded 5,421 road deaths in 2024, according to the agency."
+   },
+   "relevance": 0.6,
+   "reason": "high death toll",
+   "tags": [
+    "nigeria",
+    "accident"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/an-overloaded-truck-crashes-in-nigeria-killing-at-least-41"
+    }
+   ]
+  }
+ ]
+}
