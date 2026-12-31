@@ -1,0 +1,162 @@
+{
+ "today_summary": {
+  "headline": "Drive to Ibiúna this morning",
+  "steps": [
+   {
+    "time": "06:30",
+    "text": "Pick up the car"
+   },
+   {
+    "time": "07:30",
+    "text": "Mass"
+   },
+   {
+    "time": "08:15",
+    "text": "Toiletries, suit, charger, food and Hiro's things"
+   },
+   {
+    "time": "08:20",
+    "text": "Walk Hiro, load the car, take the trash out"
+   },
+   {
+    "time": "08:40",
+    "text": "Leave for Ibiúna, arriving in time for lunch"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "D - Tempo de Natal",
+   "start": "2026-12-26",
+   "end": "2027-01-10",
+   "all_day": true,
+   "title_en": "Christmas Time"
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "Vigília",
+   "start": "2026-12-31",
+   "all_day": true,
+   "title_en": "Vigil"
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "Te Deum",
+   "start": "2026-12-31",
+   "all_day": true,
+   "title_en": "Te Deum"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[m] S. Silvestre I",
+   "start": "2026-12-31",
+   "all_day": true,
+   "title_en": "Saint Sylvester I"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "IP - Te Deum",
+   "start": "2026-12-31",
+   "all_day": true,
+   "title_en": "Plenary Indulgence: Te Deum"
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "A - Santa Maria, Mãe de Deus",
+   "start": "2027-01-01",
+   "all_day": true,
+   "title_en": "Mary, the Holy Mother of God"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[S] [prec.] S. Maria, Mãe de Deus",
+   "start": "2027-01-01",
+   "all_day": true,
+   "title_en": "Mary, the Holy Mother of God"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "IP - Veni Creator",
+   "start": "2027-01-01",
+   "all_day": true,
+   "title_en": "Plenary Indulgence: Veni Creator"
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Agradecimento por esse ano",
+   "start": "2026-12-31",
+   "all_day": true
+  },
+  {
+   "calendar": "Feriados no Brasil",
+   "role": "holidays",
+   "title": "Véspera de Ano Novo (após às 13 horas)",
+   "start": "2026-12-31",
+   "all_day": true
+  },
+  {
+   "calendar": "Feriados no Brasil",
+   "role": "holidays",
+   "title": "Ano Novo",
+   "start": "2027-01-01",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "ca Ibiúna",
+   "start": "2026-12-31",
+   "end": "2027-01-04",
+   "all_day": true,
+   "city": "Ibiúna, São Paulo"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Buscar carro",
+   "start": "2026-12-31T06:30:00-03:00",
+   "end": "2026-12-31T07:00:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Missa",
+   "start": "2026-12-31T07:30:00-03:00",
+   "end": "2026-12-31T08:15:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Passear com o Hiro e colocar as coisas no carro",
+   "start": "2026-12-31T08:15:00-03:00",
+   "end": "2026-12-31T08:40:00-03:00"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Fechar a necessaire e pegar o resto",
+   "start": "2026-12-31T08:15:00-03:00",
+   "end": "2026-12-31T08:20:00-03:00",
+   "note": "Necessaire: água benta, placa ortodôntica, barbeador elétrico, desodorante, escova de dente, pasta de dente.\nPegar também: coisas do Hiro já separadas, potes de ração e de água dele, terno, carregador do celular, saco com as coisas para comer.\nLevar o lixo para fora ao sair."
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "SJC -> Ibiúna",
+   "start": "2026-12-31T08:40:00-03:00",
+   "end": "2026-12-31T12:00:00-03:00",
+   "note": "Sair de casa com tudo pronto. Chegar para o almoço.",
+   "city": "Ibiúna, São Paulo"
+  }
+ ]
+}

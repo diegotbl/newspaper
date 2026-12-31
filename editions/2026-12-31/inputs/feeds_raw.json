@@ -1,0 +1,713 @@
+{
+ "since": "2026-12-30T00:46:43.179918+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T06:32:41+00:00",
+     "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+    },
+    {
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T05:26:06+00:00",
+     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+    },
+    {
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T02:19:56+00:00",
+     "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
+    },
+    {
+     "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T01:52:39+00:00",
+     "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+    },
+    {
+     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T01:16:09+00:00",
+     "summary": "The latest attacks have drawn condemnation from countries around the world."
+    },
+    {
+     "title": "The 'quiet' Indian films that made a mark in 2026",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T23:17:53+00:00",
+     "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year."
+    },
+    {
+     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T21:03:27+00:00",
+     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+    },
+    {
+     "title": "Watch: On the ground in Cuba after US strikes",
+     "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T19:59:03+00:00",
+     "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
+    },
+    {
+     "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T19:17:46+00:00",
+     "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience."
+    },
+    {
+     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T18:49:24+00:00",
+     "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
+    },
+    {
+     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T18:02:06+00:00",
+     "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
+    },
+    {
+     "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T17:50:01+00:00",
+     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+    },
+    {
+     "title": "Car leaves path of destruction in Colorado craft store crash",
+     "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T17:22:24+00:00",
+     "summary": "Local police released footage showing the vehicle inside the damaged store."
+    },
+    {
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T16:27:31+00:00",
+     "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+    },
+    {
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T16:12:12+00:00",
+     "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Emirati business women hit new record in 2026 ― despite gender bias",
+     "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-30T16:04:00+00:00",
+     "summary": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?"
+    },
+    {
+     "title": "India's astrologers losing customers to AI apps",
+     "url": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-30T15:14:00+00:00",
+     "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?"
+    },
+    {
+     "title": "African states condemn US strikes on Cuba",
+     "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-30T13:29:00+00:00",
+     "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
+    },
+    {
+     "title": "Pakistan's music finds listeners beyond political borders",
+     "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-30T12:51:00+00:00",
+     "summary": "India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming platforms."
+    },
+    {
+     "title": "How has 20 years in the EU changed Bulgaria and Romania?",
+     "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-30T08:28:00+00:00",
+     "summary": "January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU membership brought?"
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+     "published": "2026-12-30T23:44:31-05:00",
+     "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family."
+    },
+    {
+     "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "published": "2026-12-30T23:03:39-05:00",
+     "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack."
+    },
+    {
+     "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "published": "2026-12-30T19:56:20-05:00",
+     "summary": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine."
+    },
+    {
+     "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+     "published": "2026-12-30T19:36:15-05:00",
+     "summary": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports."
+    },
+    {
+     "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+     "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
+     "published": "2026-12-30T19:23:53-05:00",
+     "summary": "Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations."
+    },
+    {
+     "title": "Pope calls for talks between Cuba and U.S.",
+     "url": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
+     "published": "2026-12-30T19:01:35-05:00",
+     "summary": "\"The welfare of the Cuban people must be at the center of all considerations and must guide every decision,\" Pope Leo XIV said."
+    },
+    {
+     "title": "12/30: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/123026-cbs-evening-news/",
+     "published": "2026-12-30T18:30:00-05:00",
+     "summary": "Historic rain, treacherous snow hammers West; Informal talks between U.S., Cuba."
+    },
+    {
+     "title": "American detained by Israel, suspected of being member of terror group",
+     "url": "https://www.cbsnews.com/news/us-citizen-hatem-mohtaseb-detained-israel-suspected-member-terror-group/",
+     "published": "2026-12-30T12:39:00-05:00",
+     "summary": "Several prominent Democrats have called for the release of Hatem Mohtaseb."
+    },
+    {
+     "title": "Soccer star killed in boating accident along with mother and infant son",
+     "url": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/",
+     "published": "2026-12-30T11:06:29-05:00",
+     "summary": "Santos is captained by Brazilian star Neymar, who had earlier expressed his hope that his teammate would be found alive."
+    },
+    {
+     "title": "World leaders condemn Trump's strike on Cuba",
+     "url": "https://www.cbsnews.com/video/world-leaders-condemn-trumps-strike-on-cuba/",
+     "published": "2026-12-30T09:09:28-05:00",
+     "summary": "President Trump claims Cuba's drone program posed a threat to the U.S., despite others saying there's no proof. Ed O'Keefe reports."
+    },
+    {
+     "title": "Fidel Castro’s daughter says Cuba “needs help from the outside”",
+     "url": "https://www.cbsnews.com/video/fidel-castros-daughter-says-cuba-needs-help-from-the-outside/",
+     "published": "2026-12-30T09:01:37-05:00",
+     "summary": "Alina Fernández is the exiled daughter of Cuba’s late revolutionary leader Fidel Castro and a longtime critic of communism. She shared her reaction to the U.S. strikes on Cuba."
+    },
+    {
+     "title": "Mozambique government responds after beheadings of 34 Christians",
+     "url": "https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/",
+     "published": "2026-12-30T08:09:17-05:00",
+     "summary": "Mozambique's authorities confirmed recent jihadist-linked attacks but did not comment on reports that more than 40 people were killed."
+    },
+    {
+     "title": "New twist after horror novelist accused of inspiring woman's murder",
+     "url": "https://www.cbsnews.com/news/horror-novelist-accused-inspiring-murder-charges-dropped/",
+     "published": "2026-12-30T07:12:33-05:00",
+     "summary": "A Mexican author said \"a lesson has to be learned\" after he was detained over allegations his vampire novel resulted in a real-life murder of a woman."
+    },
+    {
+     "title": "Netanyahu refusing to leave prime minister's residence, citing security",
+     "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+     "published": "2026-12-30T05:58:15-05:00",
+     "summary": "Israeli Prime Minister Gadi Eisenkot is staying in a Jerusalem hotel as Benjamin Netanyahu remains in the prime minister's residence."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+     "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+     "published": "2026-12-30T18:50:45-05:00",
+     "summary": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military facilities and again warned of a threat from…"
+    },
+    {
+     "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+     "url": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+     "published": "2026-12-30T18:45:54-05:00",
+     "summary": "For a closer look at what's happening in Cuba in the days after the American airstrikes, William Brangham spoke with Cristiana Mesquita in Havana. She's The Associated Press's regional editor for Cuba and the Caribbean."
+    },
+    {
+     "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+     "published": "2026-12-30T18:40:09-05:00",
+     "summary": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for…"
+    },
+    {
+     "title": "António Guterres reflects on decade leading UN and global challenges that remain",
+     "url": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
+     "published": "2026-12-30T18:35:57-05:00",
+     "summary": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham."
+    },
+    {
+     "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+     "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+     "published": "2026-12-30T15:48:30-05:00",
+     "summary": "Children under 15 in Greece will no longer be able to hold social media accounts as of Jan. 1, with the country set to become the European Union's first to implement a nationwide social media ban for kids."
+    },
+    {
+     "title": "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
+     "url": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown",
+     "published": "2026-12-30T14:52:28-05:00",
+     "summary": "Government crackdowns are common in moments of political turmoil in Cuba, but the tactics have fueled concern about a possible wider wave of detentions as the threat of further U.S. action hangs over the communist-led nation."
+    },
+    {
+     "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+     "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers",
+     "published": "2026-12-30T14:40:00-05:00",
+     "summary": "The United Nations rumbles into 2027 navigating unexplored waters, led by a caretaker secretary-general for the first time in 65 years because of the deadlock of major powers whose deepening divisions have raised serious questions about the global organization's future."
+    },
+    {
+     "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+     "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
+     "published": "2026-12-30T09:45:41-05:00",
+     "summary": "An annual Pentagon assessment says China's military increased its pace of operations around Taiwan and enhanced its combat ability in 2025."
+    },
+    {
+     "title": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+     "published": "2026-12-30T09:15:59-05:00",
+     "summary": "Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, officials said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire."
+    },
+    {
+     "title": "Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty",
+     "url": "https://www.pbs.org/newshour/world/pope-calls-for-urgent-u-s-cuba-talks-and-respect-for-cuban-sovereignty",
+     "published": "2026-12-30T08:40:28-05:00",
+     "summary": "Pope Leo XIV demands that the good of the Cuban people be central to any negotiations and that the island's national sovereignty be respected."
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Cuba is no Venezuela",
+     "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+     "published": "2026-12-31T06:28:33+00:00",
+     "summary": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana."
+    },
+    {
+     "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+     "published": "2026-12-31T06:24:18+00:00",
+     "summary": "Brazil’s president dismisses US claims about Cuba’s drone programme"
+    },
+    {
+     "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+     "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+     "published": "2026-12-31T06:01:34+00:00",
+     "summary": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity."
+    },
+    {
+     "title": "AI in 2027: What experts and investment banks predict",
+     "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+     "published": "2026-12-31T05:52:50+00:00",
+     "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats."
+    },
+    {
+     "title": "Brazilian footballer Diogenes dies in speedboat accident",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
+     "published": "2026-12-31T05:17:32+00:00",
+     "summary": "Brazilian goalkeeper Diogenes Vinicius has died after a speedboat accident, along with his mother and 11-month-old baby."
+    },
+    {
+     "title": "Inside the US exit from UNESCO and the $757m left unpaid",
+     "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+     "published": "2026-12-31T05:07:34+00:00",
+     "summary": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence."
+    },
+    {
+     "title": "Antonio Guterres bids farewell as the UN Secretary-General",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
+     "published": "2026-12-31T04:54:22+00:00",
+     "summary": "Antonio Guterres bids farewell as the UN Secretary-General"
+    },
+    {
+     "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+     "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+     "published": "2026-12-31T04:28:35+00:00",
+     "summary": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict."
+    },
+    {
+     "title": "Israeli president condemns racist attacks against Arab minority",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+     "published": "2026-12-31T03:05:58+00:00",
+     "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel."
+    },
+    {
+     "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+     "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+     "published": "2026-12-31T03:03:33+00:00",
+     "summary": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027."
+    },
+    {
+     "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+     "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+     "published": "2026-12-31T02:33:12+00:00",
+     "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule."
+    },
+    {
+     "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+     "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+     "published": "2026-12-31T02:27:02+00:00",
+     "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law."
+    },
+    {
+     "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+     "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+     "published": "2026-12-31T02:26:07+00:00",
+     "summary": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny."
+    },
+    {
+     "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+     "published": "2026-12-31T02:25:41+00:00",
+     "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap"
+    },
+    {
+     "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+     "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+     "published": "2026-12-31T01:25:51+00:00",
+     "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Pope remembers Cardinal Herranz as a humble and faithful servant of the Church",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-remembers-cardinal-herranz-as-a-humble-and-faithful-servant.html",
+     "published": "2026-12-30T17:17:00+01:00",
+     "summary": "At the funeral Mass of Cardinal Julián Herranz Casado in St Peter’s Basilica, Pope Leo XIV pays tribute to the late Cardinal’s lifelong service to the Church, highlighting his humility, dedication and unwavering faith. The Cardinal died in Rome on 29 December at the age of 96. Read all"
+    },
+    {
+     "title": "Fides: 21 missionaries killed in 2026",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/fides-21-missionaries-killed-in-2026.html",
+     "published": "2026-12-30T16:34:00+01:00",
+     "summary": "In its annual report, Fides News Agency reveals that 21 Catholic missionaries and pastoral workers were killed in 2026, including a bishop, nine priests, a religious sister and ten laypeople. Africa and the Americas remain the worst-affected continents. Read all"
+    },
+    {
+     "title": "Winter storms deepen humanitarian crisis in Gaza",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/winter-storms-deepen-humanitarian-crisis-in-gaza.html",
+     "published": "2026-12-30T15:32:00+01:00",
+     "summary": "Heavy rain and fierce winds leave thousands of displaced Palestinians without adequate shelter, as flooding, freezing temperatures and the risk of buildings collapsing compound the suffering of Gaza’s population. Read all"
+    },
+    {
+     "title": "Pope Leo remembers Cardinal Arizmendi Esquivel as a “father” to indigenous peoples",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/pope-leo-remembers-cardinal-arizmendi-esquivel.html",
+     "published": "2026-12-30T14:04:00+01:00",
+     "summary": "In a telegram of condolence following the death of Cardinal Felipe Arizmendi Esquivel, Bishop Emeritus of San Cristóbal de Las Casas, Pope Leo XIV recalls his lifelong dedication to the service of God and the Church, as well as his special paternal affection for indigenous communities. Read all"
+    },
+    {
+     "title": "Climate emergency: Damage exceeds $136 billion",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/climate-emergency-damage-exceeds-136-billion-dollars-2026.html",
+     "published": "2026-12-30T13:32:00+01:00",
+     "summary": "A report by Christian Aid highlights the ten costliest extreme weather events of the year, as El Niño nears its peak, floods and heatwaves exacerbate emergencies across South America. Read all"
+    },
+    {
+     "title": "Archbishop Dorado succeeds Cardinal López Romero as Archbishop of Rabat",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-archdiocese-rabat-morocco-cardinal-lopez-romero-dorado.html",
+     "published": "2026-12-30T12:49:00+01:00",
+     "summary": "The Pope accepts the resignation from pastoral care of the Cardinal. He is succeeded by Archbishop Mario León Dorado, who until now had served as Coadjutor Archbishop and Apostolic Administrator sede plena. Read all"
+    },
+    {
+     "title": "Taizé in Łódź: Young people gather for peace and encounter",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/taize-lodz-poland-young-adults-meeting.html",
+     "published": "2026-12-30T12:07:00+01:00",
+     "summary": "Some 9,000 young people from across the world are gathered in Łódź, Poland, for the 49th European Meeting of Young Adults organised by the Taizé Community. Through prayer, dialogue and hospitality, they are sharing their faith and seeking unity, reconciliation and peace. Read all"
+    },
+    {
+     "title": "Pope Leo calls Cuba and US to dialogue for the good of the Cuban people",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-cuba-us-attack-peace-population-dialogue.html",
+     "published": "2026-12-30T10:54:00+01:00",
+     "summary": "During the Wednesday General Audience, Pope Leo XIV calls for Cuba and the United States to engage in “sincere and constructive dialogue” and to place the needs of the population at the center, as tensions continue between the two countries. Read all"
+    },
+    {
+     "title": "Pope at Audience: Priests must approach contemporary world with wisdom",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-general-audience-priests-ministry-mission-vatican-ii.html",
+     "published": "2026-12-30T10:20:00+01:00",
+     "summary": "During the Wednesday General Audience, Pope Leo XIV continues his catechesis on the documents of the Second Vatican Council and focuses on the “identity, mission and spirituality” of priests and their service to the world. Read all"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "2026: a year to give thanks",
+     "url": "https://opusdei.org/en/article/rewind-2026-thank-you/",
+     "published": "2026-12-30T21:07:36.346597+00:00",
+     "summary": "The year is ending, and we can’t close it without saying a few thank-yous."
+    },
+    {
+     "title": "Cardinal Herranz, a life of \"profound love for the Church\"",
+     "url": "https://opusdei.org/en/article/vatican-news-cardinal-julian-herranz/",
+     "published": "2026-12-29T16:23:12.211344+00:00",
+     "summary": "The following is a Vatican News report, published on the Holy See's official news site, containing Pope Leo XIV's words on the death of Cardinal Julián Herranz. The Prelate of Opus Dei remembers the cardinal as \"a sower of peace and unity.\""
+    },
+    {
+     "title": "Resources for the Feast of the Holy Family",
+     "url": "https://opusdei.org/en/article/holy-family-feast-resources/",
+     "published": "2026-12-26T19:20:36.835940+00:00",
+     "summary": "In the home at Nazareth, God shared the daily life of a family, with its work, its worries and its quiet joys. He wishes to be close to ours too."
+    },
+    {
+     "title": "“God comes to meet man”",
+     "url": "https://opusdei.org/en/article/catechesis-pope-leo-christmas/",
+     "published": "2026-12-24T11:32:03.641380+00:00",
+     "summary": "In his 23 December general audience, Pope Leo XIV reflected on the mystery of Christmas, urging us to “be filled with wonder at the Child Jesus.”"
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war",
+     "url": "https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war",
+     "published": "2026-12-30T22:46:33+00:00",
+     "summary": "In a new parish crisis guide, priests are told how to respond if an emergency interrupts Mass, while church basements may be used as temporary shelters for civilians."
+    },
+    {
+     "title": "Lyon, France, church fire: 2 suspects sought after blaze damages Catholic parish",
+     "url": "https://www.ewtnnews.com/world/europe/lyon-france-church-fire-2-suspects-sought-after-blaze-damages-catholic-parish",
+     "published": "2026-12-30T21:50:13+00:00",
+     "summary": "Parishioners gathered for Mass the morning after the fire with questions about what happened, and their priest has since been receiving many messages of support."
+    },
+    {
+     "title": "Laid to rest in Philadelphia, Cardinal Rigali hailed as ‘genuine Churchman’ fully devoted to Christ",
+     "url": "https://www.ewtnnews.com/world/us/in-philadelphia-cardinal-rigali-is-laid-to-rest",
+     "published": "2026-12-30T20:42:35+00:00",
+     "summary": "The late cardinal “now shares fully into the incorporation of the paschal mystery of Jesus,” Cardinal Timothy Dolan said at his funeral Mass on Dec. 30."
+    },
+    {
+     "title": "Mexican Cardinal Arizmendi dies at 86",
+     "url": "https://www.ewtnnews.com/world/americas/mexican-cardinal-felipe-arizmendi-esquivel-defender-of-indigenous-peoples-dies",
+     "published": "2026-12-30T20:01:04+00:00",
+     "summary": "Cardinal Felipe Arizmendi, bishop emeritus of San Cristóbal de las Casas, Mexico, died following several weeks of hospitalization."
+    },
+    {
+     "title": "Pope Leo XIV praises Cardinal Herranz’s service ‘away from the limelight’",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-praises-cardinal-herranz-s-service-away-from-the-limelight",
+     "published": "2026-12-30T19:20:00+00:00",
+     "summary": "At the Spanish cardinal’s funeral Mass, Leo XIV recalled his dedication to serving seven popes, beginning with St. John XXIII."
+    },
+    {
+     "title": "Archbishop of Mozambique: ‘Christians have been an explicit target of attacks’",
+     "url": "https://www.ewtnnews.com/world/africa/archbishop-of-mozambique-christians-have-been-an-explicit-target-of-attacks",
+     "published": "2026-12-30T18:40:00+00:00",
+     "summary": "Archbishop Inácio Saúre denounced that Christians are targets of jihadist attacks in northern Mozambique."
+    },
+    {
+     "title": "State Department condemns ‘devastating murder’ of more than 30 Christians in Mozambique",
+     "url": "https://www.ewtnnews.com/world/us/state-department-condemns-devastating-murder-of-more-than-30-christians-in-mozambique",
+     "published": "2026-12-30T18:00:00+00:00",
+     "summary": "The brutal attack occurred on Dec. 20 in Niassa province in the northern region of the country."
+    },
+    {
+     "title": "Leopards, parrots, and elephants: The surprising history of papal animals",
+     "url": "https://www.ewtnnews.com/vatican/leopards-parrots-and-elephants-the-surprising-history-of-papal-animals",
+     "published": "2026-12-30T17:20:00+00:00",
+     "summary": "From symbols of authority to sources of companionship, animals have played a remarkable role in the history of the papacy, according to Italian historian Agostino Paravicini Bagliani."
+    },
+    {
+     "title": "How to obtain a plenary indulgence for the end of 2026 and the beginning of 2027",
+     "url": "https://www.ewtnnews.com/vatican/how-to-obtain-a-plenary-indulgence-for-the-end-of-2026-and-the-beginning-of-2027",
+     "published": "2026-12-30T16:40:00+00:00",
+     "summary": "The Catholic Church offers special graces at both the close of a year and the beginning of a new year."
+    },
+    {
+     "title": "Top 10 pro-life moments of 2026",
+     "url": "https://www.ewtnnews.com/world/us/top-10-pro-life-moments-of-2026",
+     "published": "2026-12-30T16:00:00+00:00",
+     "summary": "The past year was a year of hope, courage, and everyday miracles."
+    },
+    {
+     "title": "Pope Leo XIV accepts Morocco cardinal’s resignation amid abuse investigation",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-accepts-morocco-cardinal-s-resignation-amid-abuse-investigation",
+     "published": "2026-12-30T15:20:00+00:00",
+     "summary": "Cardinal Cristóbal López Romero stepped away from public ministry in July following allegations of inappropriate behavior toward adult women."
+    },
+    {
+     "title": "Gunman flees after shooting Catholic priest in Goa, India, during power outage",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/gunman-flees-after-shooting-catholic-priest-in-goa-india-during-power-outage",
+     "published": "2026-12-30T14:40:00+00:00",
+     "summary": "Father Pradeep Correia has worked with people battling addiction for more than 15 years; police have yet to establish why anyone targeted the Claretian priest."
+    },
+    {
+     "title": "Texas Catholic schools must allow conscience objections to vaccines or lose state funds, law says",
+     "url": "https://www.ewtnnews.com/world/us/texas-catholic-schools-must-allow-for-conscience-objections-to-vaccines-texas-law-says",
+     "published": "2026-12-30T14:00:00+00:00",
+     "summary": "Texas’ Catholic bishops said they will fight a new rule requiring diocesan schools to allow conscience-based vaccine exemptions or risk losing state funding."
+    },
+    {
+     "title": "Shows, movies, and podcasts: 8 faith-based favorites among Catholics in 2026",
+     "url": "https://www.ewtnnews.com/world/us/shows-movies-and-podcasts-8-faith-based-favorites-among-catholics-in-2026",
+     "published": "2026-12-30T13:15:00+00:00",
+     "summary": "From biblical dramas to Catholic podcasts, here are some of the faith-based projects that captured audiences’ attention in 2026."
+    },
+    {
+     "title": "Pope recalls biblical basis for all-male priesthood",
+     "url": "https://www.ewtnnews.com/vatican/pope-recalls-biblical-basis-for-all-male-priesthood",
+     "published": "2026-12-30T12:45:37+00:00",
+     "summary": "The pontiff also recalled that the Second Vatican Council emphasized that priestly celibacy enables priests to adhere more readily to God “with an undivided heart.”"
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+     "url": "https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html",
+     "published": "2026-12-30T18:00:00-06:00",
+     "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon and West Qurna 2…"
+    },
+    {
+     "title": "China’s Diesel Exports Set for 40% Jump in January",
+     "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
+     "published": "2026-12-30T14:00:00-06:00",
+     "summary": "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and industry analysts have told Reuters. Supportive export margins for diesel are set to hike China’s…"
+    },
+    {
+     "title": "China Challenges U.S. AI Dominance With New Global Organization",
+     "url": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
+     "published": "2026-12-30T13:00:00-06:00",
+     "summary": "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development. The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this past July, held its first plenary meeting on December 19 in Shanghai, bringing…"
+    },
+    {
+     "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+     "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+     "published": "2026-12-30T12:00:00-06:00",
+     "summary": "Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the week to December 27, down from six in the same week last year, and none had been recorded since,…"
+    },
+    {
+     "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+     "published": "2026-12-30T11:30:00-06:00",
+     "summary": "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records. Mero, the country's third-largest field after Búzios and Tupi, reached 804,600 barrels a day on Monday, the…"
+    },
+    {
+     "title": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
+     "url": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
+     "published": "2026-12-30T11:00:00-06:00",
+     "summary": "UK jobs are being “devoured” by artificial intelligence as more sectors are being affected than previously expected, the boss of the country’s biggest recruitment firm has warned. Speaking to the BBC’s Today Programme on Tuesday, chief executive and chairman of Reed, James Reed, said the rapid…"
+    },
+    {
+     "title": "Germany Faces Daily Attacks on Its Grids",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
+     "published": "2026-12-30T10:30:00-06:00",
+     "summary": "German grid operators face attempts at cyber and physical attacks on their assets every day, which has become the new normal, the top executive of the biggest grid operator in Germany told the Financial Times, amid growing threats to the power and financial systems in many European countries.…"
+    },
+    {
+     "title": "US Petroleum Inventories See Major Growth As Year Ends",
+     "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+     "published": "2026-12-30T09:56:00-06:00",
+     "summary": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 428.3 million barrels, according to…"
+    },
+    {
+     "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+     "published": "2026-12-30T09:30:00-06:00",
+     "summary": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its one-year performance overview. Nigerian oil production hit its highest daily…"
+    },
+    {
+     "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+     "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+     "published": "2026-12-30T09:00:00-06:00",
+     "summary": "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place. Five people, including a…"
+    },
+    {
+     "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
+     "published": "2026-12-30T07:30:00-06:00",
+     "summary": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to ease supply concerns. The front-month price at the Dutch Title…"
+    },
+    {
+     "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+     "published": "2026-12-30T04:45:00-06:00",
+     "summary": "The Iran-backed Houthis in Yemen have claimed attacks on energy facilities in Saudi Arabia and warned that all Saudi ports on the Red Sea could become a “theatre of military operations”, amid ongoing hostilities and threats to the Middle East’s oil supply. The Houthis have attacked two energy…"
+    },
+    {
+     "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+     "published": "2026-12-30T03:30:00-06:00",
+     "summary": "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said. One of the tankers exploded near Oman’s Musandam Peninsula east of the Strait of Hormuz, while the…"
+    },
+    {
+     "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+     "published": "2026-12-30T02:15:00-06:00",
+     "summary": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the United States’ attack on Cuba on Monday, with President Trump citing security…"
+    },
+    {
+     "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
+     "published": "2026-12-30T01:15:00-06:00",
+     "summary": "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter. The move, according to the report, aims to reduce dollar draws from the…"
+    }
+   ]
+  }
+ ]
+}

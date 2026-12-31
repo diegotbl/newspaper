@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2026-12-31T06:47:15.315003Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from BTG Investimentos."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "BTG Investimentos",
+            "subject": "BTG Pactual - Dados Cadastrais",
+            "action": "Review your registration data in the BTG app or the account may be blocked",
+            "due": "Feb 13",
+            "priority": "normal",
+            "received": "Wed 09:33"
+          }
+        ],
+        "others": 22
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

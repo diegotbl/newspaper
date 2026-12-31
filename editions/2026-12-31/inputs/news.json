@@ -1,0 +1,252 @@
+{
+ "module": "news",
+ "generated_at": "2026-12-31T06:49:53.008837+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "riyadh-missile-majdoul-tower",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Saudi Arabia",
+   "title": "Missile Intercepted Over Riyadh After Houthis Threaten Tower",
+   "body": {
+    "short": "The Saudi-led coalition said it shot down a ballistic missile fired at Riyadh early on Thursday, after Yemen’s Houthis told people to evacuate the 54-storey Majdoul Tower. No major damage was visible.",
+    "medium": "The Saudi-led coalition said it destroyed a ballistic missile fired at Riyadh early on Thursday. Yemen’s Houthis had told people to leave the 54-storey Majdoul Tower, calling it a \"legitimate target.\"\n\nAn AFP journalist about six kilometres away heard an explosion but saw no smoke or major damage. Residents received phone alerts about a \"hostile aerial threat\"; the all-clear came about 10 minutes later. On Saturday, debris from a missile shot down over the city killed two women.",
+    "long": "The Saudi-led coalition said it destroyed a ballistic missile fired at Riyadh early on Thursday, after Yemen’s Iran-backed Houthis told people to leave the 54-storey Majdoul Tower in the capital. The group said the building had become a \"legitimate target.\"\n\nResidents received phone alerts about a \"hostile aerial threat\" and were told to stay indoors, away from windows. Saudi Civil Defense gave the all-clear about 10 minutes later. An AFP journalist about six kilometres from the tower heard an explosion but saw no smoke or major damage.\n\nThe Houthis and Saudi Arabia, which backs Yemen’s internationally recognised government, have traded strikes since a four-year truce collapsed in July. A missile hit Riyadh’s Kingdom Tower on December 8, injuring 13 people. On Saturday, debris from a missile shot down over the city killed two women and injured 24 people.\n\nOn Wednesday the Houthis claimed four more attacks: on a Riyadh power station, the ports of Jeddah and Jazan, and Abha airport. The coalition said a projectile landed in the Jazan region, and that it shot down two cruise missiles and two drones. A tanker was hit at Jazan’s oil refinery; its crew is safe. The Houthis say they are answering Saudi air strikes in Yemen."
+   },
+   "relevance": 0.95,
+   "reason": "The Houthi-Saudi conflict reached the capital again overnight",
+   "tags": [
+    "yemen",
+    "saudi arabia",
+    "houthis"
+   ],
+   "sources": [
+    {
+     "name": "Malay Mail (AFP)",
+     "url": "https://www.malaymail.com/news/world/2026/12/31/explosion-heard-in-saudi-capital-after-houthis-threaten-iconic-tower/249019"
+    },
+    {
+     "name": "3News",
+     "url": "https://3news.com/news/world/riyadh-explosion-al-majdoul-tower-houthi-missile"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-warning-for-riyadh-amid-houthi-threat-to-strike-commercial-tower/4176349"
+    }
+   ],
+   "deck": "The all-clear came about 10 minutes after residents were told to stay away from windows."
+  },
+  {
+   "id": "cuba-diaz-canel-will-not-kneel",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Cuba",
+   "title": "Cuba Will Not “Kneel,” Díaz-Canel Says as Pope Urges Talks",
+   "body": {
+    "short": "President Miguel Díaz-Canel said Cuba would never \"kneel before the empire.\" U.S. officials told CBS News that the CIA had assessed Cuban-made drones could not reach the United States.",
+    "medium": "President Miguel Díaz-Canel said on Wednesday that Cuba would never \"surrender and kneel before the empire\" after Monday’s U.S. strikes on Havana. Two U.S. officials told CBS News that the CIA had assessed that Cuban-made drones could not reach the United States. President Trump has called them a \"deadly threat.\"\n\nPope Leo XIV said it was \"more urgent than ever\" that both governments engage in \"sincere and constructive dialogue.\" A Cuban deputy foreign minister acknowledged communication with Washington but \"no negotiation.\"",
+    "long": "President Miguel Díaz-Canel said on Wednesday that Cuba was not prepared \"to surrender and kneel before the empire,\" two days after U.S. strikes on four warehouses in the port of Havana.\n\nPresident Trump told Congress the strikes answered threats from Cuba’s \"unmanned weapons systems.\" But two U.S. officials told CBS News that the CIA had assessed that Cuban-made drones were not capable of reaching the United States.\n\nCBS News also reported that Secretary of State Marco Rubio spoke by phone on Monday with Raúl Guillermo Rodríguez Castro, grandson of former leader Raúl Castro. Deputy Foreign Minister Carlos Fernández de Cossío said there had been communication, but \"no negotiation or structured dialogue.\"\n\nPope Leo XIV said on Wednesday it was \"more urgent than ever\" that the two governments engage in \"sincere and constructive dialogue,\" with full respect for human dignity, civil liberties and national sovereignty. Rights groups reported new detentions of dissidents; the opposition leader Manuel Cuesta Morúa has been held incommunicado since Monday, his organisation said."
+   },
+   "relevance": 0.93,
+   "reason": "New: the CIA assessment, the Rubio call and the Pope’s appeal",
+   "tags": [
+    "cuba",
+    "united states",
+    "trump",
+    "pope leo"
+   ],
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
+    },
+    {
+     "name": "CBS live updates",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-cuba-us-attack-peace-population-dialogue.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
+    }
+   ],
+   "deck": "The CIA had assessed that Cuban-made drones could not reach the United States, two officials said."
+  },
+  {
+   "id": "ukraine-russia-new-year-truce-begins",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Ukraine",
+   "title": "New Year Truce Begins in Ukraine After Deadly Strikes",
+   "body": {
+    "short": "A New Year ceasefire between Russia and Ukraine took effect on Wednesday, hours after both sides launched deadly or damaging strikes and exchanged 350 prisoners each.",
+    "medium": "A New Year ceasefire between Russia and Ukraine took effect on Wednesday and is due to last until the evening of January 1. Hours earlier each side had freed 350 prisoners in Belarus, with more swaps expected today.\n\nRussia had fired around 350 drones and some 55 missiles overnight, leaving more than 420,000 households without light, President Volodymyr Zelenskyy said. A Ukrainian attack killed 10 people in Lgov, in Russia’s Kursk region, its governor said.",
+    "long": "A New Year ceasefire between Russia and Ukraine took effect on Wednesday and is due to last until the evening of January 1. Another is planned for Orthodox Christmas, from January 6 to 8.\n\nHours earlier the two countries had each freed 350 prisoners in Belarus, in a swap helped by the United States and the United Arab Emirates. More exchanges were expected today. A Ukrainian parliamentary leader said another 500 from each side would be freed around January 7; Russia did not confirm it.\n\nBefore the truce, Russia fired around 350 drones and some 55 missiles at energy, heating and water infrastructure, leaving more than 420,000 households without light, President Volodymyr Zelenskyy said. A Ukrainian air attack killed 10 people and wounded 27 in Lgov, in Russia’s Kursk region, its governor said.\n\nPresident Trump said after a call with Vladimir Putin that he had \"the strong feeling\" the Russian leader wanted to end the war. The two sides accused each other of violating last week’s Christmas truce."
+   },
+   "relevance": 0.88,
+   "reason": "The second holiday truce is in force today",
+   "tags": [
+    "ukraine",
+    "russia",
+    "prisoners"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+    },
+    {
+     "name": "CBS News (AP)",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    }
+   ]
+  },
+  {
+   "id": "copper-tariff-refined-15-percent",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Copper",
+   "title": "Copper Surges as Trump Sets 15% Tariff on Refined Imports",
+   "body": {
+    "short": "Copper jumped by as much as 9% in London and Shanghai after President Trump imposed a 15% tariff on refined copper imports from January 1, rising to 30% in 2028.",
+    "medium": "President Trump imposed a 15% tariff on refined copper imports from January 1, rising to 30% a year later. London copper rose by more than 9% at one point and stood 8.05% higher at $12,972 a ton early on Thursday. Shanghai’s main contract briefly hit its 9% daily limit.\n\nChile supplies 46% of U.S. refined copper imports. Craig Lang, an analyst at CRU, expects it and other suppliers to seek exemptions, and copper to become scarcer outside the United States.",
+    "long": "President Trump signed a proclamation on Wednesday imposing a 15% tariff on refined copper imports from January 1, rising to 30% on January 1, 2028. Prices jumped at once.\n\nThree-month copper in London rose by more than 9% at one point and stood 8.05% higher at $12,972 a ton early on Thursday. Shanghai’s most-traded contract hit its 9% daily limit before ending the morning up 7.98%. The rally wiped out London copper’s loss for the year.\n\nThe United States imports about half of its copper. Chile supplies 46% of its refined imports, followed by Canada, Congo, Peru and Mexico. Craig Lang, principal analyst at CRU, expects Chile and others to seek exemptions.\n\nHe said the higher 2028 rate would probably keep copper flowing to the United States during 2027, tightening supply elsewhere. The country already holds about 1.7 million tons, roughly a year of its consumption, he said."
+   },
+   "relevance": 0.86,
+   "reason": "The largest commodity move of the day",
+   "tags": [
+    "copper",
+    "tariffs",
+    "chile",
+    "trump"
+   ],
+   "sources": [
+    {
+     "name": "Investing.com (Reuters)",
+     "url": "https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879"
+    },
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40456145/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses"
+    }
+   ]
+  },
+  {
+   "id": "fides-21-missionaries-killed-2026",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Missions",
+   "title": "Twenty-One Catholic Missionaries Killed in 2026, Fides Reports",
+   "body": {
+    "short": "Twenty-one Catholic missionaries and pastoral workers were killed in 2026, up from 17 last year, the Fides news agency reported. Nine died in Africa.",
+    "medium": "Twenty-one Catholic missionaries and pastoral workers were killed around the world in 2026, up from 17 in 2025, the Fides news agency said in its annual report. They were one bishop, nine priests, one religious sister and ten laypeople.\n\nNine died in Africa, six in the Americas and four in Asia. Among them were Bishop Osório Citora Afonso of Quelimane, Mozambique, and Sister Nadia Gavanski, 82, who was murdered in her convent in Brazil.",
+    "long": "Twenty-one Catholic missionaries and pastoral workers were killed around the world in 2026, the Fides news agency said on Wednesday. The number rose from 17 in 2025 and 13 in 2024.\n\nThe victims were one bishop, nine priests, one religious sister and ten laypeople, including a permanent deacon and three catechists. Nine died in Africa, six in the Americas and four in Asia; one priest was killed in Poland and another in Papua New Guinea.\n\nBishop Osório Citora Afonso of Quelimane, Mozambique, was murdered in his residence on June 6. In Sudan, Father Youhanna Al-Amin, a parish priest in the Nuba Mountains for more than 30 years, was killed on June 19 after speaking out against the theft of medicines.\n\nIn Brazil, Sister Nadia Gavanski, 82, was murdered in the convent where she lived, after 55 years of religious life. Fides counts 647 missionaries and pastoral workers killed since the beginning of the century."
+   },
+   "relevance": 0.8,
+   "reason": "Annual report on those who died serving the Church",
+   "tags": [
+    "vatican",
+    "missionaries",
+    "mozambique",
+    "brazil"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/fides-21-missionaries-killed-in-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "opus-dei-2026-year-of-thanks",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Opus Dei",
+   "title": "Opus Dei Closes the Year With a List of Thank-Yous",
+   "body": {
+    "short": "Opus Dei’s website ended 2026 by giving thanks for the Pope’s encyclical on artificial intelligence, 18 new priests, and the many who did their work well \"when no one was watching.\"",
+    "medium": "Opus Dei’s website closed 2026 with a list of thank-yous, following the Father’s wish to prepare for the centenary with \"a grateful reflection on the past.\" It thanked Pope Leo XIV for his encyclical Magnifica humanitas and for receiving the Prelate in February.\n\nIt also thanked the 18 priests ordained on May 23, the 15 deacons ordained on November 21, and the nearly 2,500 people who went to Rome for UNIV. It ended with a question: \"Who would you like to thank this year?\"",
+    "long": "Opus Dei’s website closed 2026 with a list of thank-yous. It took its cue from the Father’s message of March 19, which asked that the centenary be lived with hope and \"a grateful reflection on the past, accompanied by a humble examination of conscience.\"\n\nThe first went to Pope Leo XIV, for his encyclical Magnifica humanitas, on safeguarding the human person in the time of artificial intelligence, and for receiving the Prelate in February. \"No machine can replace the love we put into\" work, the article said.\n\nIt thanked the 18 priests ordained on May 23, the 15 deacons ordained on November 21, and the nearly 2,500 people from 26 countries who spent Holy Week in Rome for UNIV. Guatemala, Honduras, El Salvador and Uruguay were thanked for welcoming the Father.\n\nThe last thanks were for ordinary days: \"For doing your work well when no one was watching. For the prayer squeezed into a crowded commute.\" It closed by asking readers: \"Who would you like to thank this year?\""
+   },
+   "relevance": 0.82,
+   "reason": "Official Opus Dei news, fitting for a day of thanksgiving",
+   "tags": [
+    "opus dei",
+    "pope leo",
+    "thanksgiving"
+   ],
+   "sources": [
+    {
+     "name": "Opus Dei",
+     "url": "https://opusdei.org/en/article/rewind-2026-thank-you/"
+    }
+   ]
+  },
+  {
+   "id": "oil-biggest-annual-gain-since-2021",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Oil Ends Volatile Year Near Its Biggest Gain Since 2021",
+   "body": {
+    "short": "Brent settled 2.6% lower at $87.03 on Wednesday after a surprise rise in U.S. stocks, then rose more than 3% on Thursday after the Houthi threat to Riyadh.",
+    "medium": "Brent crude settled 2.6% lower at $87.03 a barrel on Wednesday, after U.S. crude stocks unexpectedly rose by 5 million barrels. Analysts had expected a fall of 2.1 million.\n\nPrices rose more than 3% early on Thursday, the last trading day of the year, after the Houthi threat to a tower in Riyadh. Brent was heading for an annual gain of about 44% and U.S. crude for about 34%, the biggest since 2021.",
+    "long": "Brent crude settled $2.34 lower at $87.03 a barrel on Wednesday, and West Texas Intermediate fell $2.57 to $76.36. Official data showed that U.S. crude stocks rose by 5 million barrels last week, while analysts polled by Reuters had expected a fall of 2.1 million.\n\nPrices recovered more than 3% early on Thursday, the last trading day of the year, after Yemen’s Houthis threatened a tower in Riyadh and claimed new attacks on Saudi Arabia.\n\nBrent was on track for an annual gain of about 44% and U.S. crude for about 34%, the biggest since 2021, after the U.S.-Israeli war on Iran restricted shipments through key waterways.\n\nAnalysts at MUFG said rising U.S. stocks and expectations of \"a substantial global supply surplus in 2027\" were increasingly pushing prices down."
+   },
+   "relevance": 0.7,
+   "reason": "Closing picture of the oil market in 2026",
+   "tags": [
+    "oil",
+    "brent",
+    "saudi arabia"
+   ],
+   "sources": [
+    {
+     "name": "The Korea Times (Reuters)",
+     "url": "https://www.koreatimes.co.kr/world/20261231/oil-down-more-than-2-as-us-inventories-rise-prices-still-up-sharply-for-year"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
+    }
+   ]
+  },
+  {
+   "id": "moraes-denies-bolsonaro-sentence-cut",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Brazil",
+   "title": "Moraes Refuses to Shorten Bolsonaro’s 27-Year Sentence",
+   "body": {
+    "short": "Justice Alexandre de Moraes denied former President Jair Bolsonaro’s request to cut his 27-year sentence to 22 years, ruling that he did not meet the requirements of the Dosimetry Law.",
+    "medium": "Justice Alexandre de Moraes denied a request by former President Jair Bolsonaro to have his 27-year prison sentence reduced to 22 years under the new Dosimetry Law. \"The legal requirements have not been met,\" he wrote in a ruling reported on Wednesday.\n\nMoraes found that Bolsonaro did not qualify in part because he led the coup attempt. Bolsonaro, 71, denies wrongdoing and is serving the sentence under house arrest.",
+    "long": "Supreme Court Justice Alexandre de Moraes denied a request by former President Jair Bolsonaro to have his 27-year prison sentence reduced to 22 years. \"Because the legal requirements have not been met, I am upholding the sentence,\" he wrote in a ruling reported on Wednesday.\n\nBolsonaro had relied on the Dosimetry Law, which lets courts combine the penalties for related crimes against democracy instead of adding them together. The Supreme Court upheld the law weeks ago, and Moraes said then that it would be applied case by case.\n\nThe law has shortened sentences for about one-third of the 1,500 people sentenced over the riot of January 8, 2023. Moraes found that Bolsonaro did not qualify, in part because he led the coup attempt.\n\nA Supreme Court panel convicted Bolsonaro in September 2025 of trying to stay in power after losing the 2022 election. The former president, 71, is serving his sentence under house arrest. He denies wrongdoing and calls the conviction politically motivated."
+   },
+   "relevance": 0.76,
+   "reason": "Major ruling in Brazil on the eve of the new year",
+   "tags": [
+    "brazil",
+    "bolsonaro",
+    "supreme court"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
+    }
+   ]
+  }
+ ]
+}

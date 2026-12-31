@@ -1,0 +1,129 @@
+{
+  "module": "agenda",
+  "generated_at": "2026-12-31T06:47:49.765667Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "5 out of the routine today, starting 06:30 with Buscar carro."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "06:30",
+            "end": "07:00",
+            "title": "Buscar carro",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "07:30",
+            "end": "08:15",
+            "title": "Missa",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "08:15",
+            "end": "08:40",
+            "title": "Passear com o Hiro e colocar as coisas no carro",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "08:15",
+            "end": "08:20",
+            "title": "Fechar a necessaire e pegar o resto",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "08:40",
+            "end": "12:00",
+            "title": "SJC -> Ibiúna",
+            "note": "Sair de casa com tudo pronto. Chegar para o almoço.",
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [],
+        "all_day": [
+          {
+            "time": null,
+            "end": null,
+            "title": "ca Ibiúna",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "intentions": [
+          "Agradecimento por esse ano"
+        ],
+        "birthdays": [],
+        "holidays": [
+          "Véspera de Ano Novo (após às 13 horas)"
+        ],
+        "tomorrow_all_day": [
+          "Ano Novo"
+        ],
+        "hidden_routine": 0,
+        "summary": null,
+        "plan": {
+          "headline": "Drive to Ibiúna this morning",
+          "steps": [
+            {
+              "time": "06:30",
+              "text": "Pick up the car"
+            },
+            {
+              "time": "07:30",
+              "text": "Mass"
+            },
+            {
+              "time": "08:15",
+              "text": "Toiletries, suit, charger, food and Hiro's things"
+            },
+            {
+              "time": "08:20",
+              "text": "Walk Hiro, load the car, take the trash out"
+            },
+            {
+              "time": "08:40",
+              "text": "Leave for Ibiúna, arriving in time for lunch"
+            }
+          ]
+        },
+        "observances": [
+          "Christmas Time",
+          "Vigil",
+          "Te Deum",
+          "Plenary Indulgence: Te Deum"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Seventh Day within the Octave of Christmas",
+    "liturgical_commemoration": "Saint Sylvester I",
+    "liturgical_notes": [
+      "Christmas Time",
+      "Vigil",
+      "Te Deum",
+      "Plenary Indulgence: Te Deum"
+    ]
+  }
+}

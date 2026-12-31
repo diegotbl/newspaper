@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2026-12-31T06:46:42.643390Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-20",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Chocas com o caráter deste ou daquele... Tem de ser assim necessariamente; não és moeda de ouro que a todos agrade.\n\nAlém disso, sem esses choques que se produzem ao lidar com o próximo, como havias de perder as pontas, as arestas e saliências — imperfeições, defeitos — do teu temperamento, para adquirires a forma cinzelada, polida e energicamente suave da caridade, da perfeição?\n\nSe o teu caráter e o caráter dos que convivem contigo fossem adocicados e moles como gelatina, não te santificarias."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 20,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

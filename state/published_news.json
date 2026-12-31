@@ -2432,5 +2432,91 @@
       "saudi arabia"
     ],
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "riyadh-missile-majdoul-tower",
+    "key": "https-www-malaymail-com-news-world-2026-12-31-explosion-heard-in-saudi-capital-after-houthis-threaten-iconic-tower-249019",
+    "title": "Missile Intercepted Over Riyadh After Houthis Threaten Tower",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "yemen",
+      "saudi arabia",
+      "houthis"
+    ],
+    "url": "https://www.malaymail.com/news/world/2026/12/31/explosion-heard-in-saudi-capital-after-houthis-threaten-iconic-tower/249019"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "cuba-diaz-canel-will-not-kneel",
+    "key": "https-www-cbsnews-com-news-rubio-raul-guillermo-rodriguez-castro-call",
+    "title": "Cuba Will Not “Kneel,” Díaz-Canel Says as Pope Urges Talks",
+    "code": "3",
+    "topic": "world",
+    "tags": [
+      "cuba",
+      "united states",
+      "trump",
+      "pope leo"
+    ],
+    "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "ukraine-russia-new-year-truce-begins",
+    "key": "https-www-pbs-org-newshour-world-russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+    "title": "New Year Truce Begins in Ukraine After Deadly Strikes",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "russia",
+      "prisoners"
+    ],
+    "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "copper-tariff-refined-15-percent",
+    "key": "https-ca-investing-com-news-forex-news-trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879",
+    "title": "Copper Surges as Trump Sets 15% Tariff on Refined Imports",
+    "code": "6",
+    "topic": "commodities",
+    "tags": [
+      "copper",
+      "tariffs",
+      "chile",
+      "trump"
+    ],
+    "url": "https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "opus-dei-2026-year-of-thanks",
+    "key": "https-opusdei-org-en-article-rewind-2026-thank-you",
+    "title": "Opus Dei Closes the Year With a List of Thank-Yous",
+    "code": "4",
+    "topic": "church",
+    "tags": [
+      "opus dei",
+      "pope leo",
+      "thanksgiving"
+    ],
+    "url": "https://opusdei.org/en/article/rewind-2026-thank-you/"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "moraes-denies-bolsonaro-sentence-cut",
+    "key": "https-www-aljazeera-com-news-2026-12-31-brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request",
+    "title": "Moraes Refuses to Shorten Bolsonaro’s 27-Year Sentence",
+    "code": "2",
+    "topic": "world",
+    "tags": [
+      "brazil",
+      "bolsonaro",
+      "supreme court"
+    ],
+    "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
   }
 ]
