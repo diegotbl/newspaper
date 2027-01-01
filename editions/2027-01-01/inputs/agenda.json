@@ -1,0 +1,74 @@
+{
+  "module": "agenda",
+  "generated_at": "2027-01-01T06:49:53.983424Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "Nothing out of the routine today."
+      },
+      "data": {
+        "today": [],
+        "tomorrow": [
+          {
+            "time": "08:30",
+            "end": "09:15",
+            "title": "Cfi Franzoni",
+            "note": null,
+            "prep": "Prepare the agenda for Franzoni's cfi, if it stands while you are in Ibiúna",
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "all_day": [
+          {
+            "time": null,
+            "end": null,
+            "title": "ca Ibiúna",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "intentions": [],
+        "birthdays": [],
+        "holidays": [
+          "Ano Novo"
+        ],
+        "tomorrow_all_day": [],
+        "hidden_routine": 0,
+        "summary": null,
+        "plan": {
+          "headline": "New Year's Day in Ibiúna",
+          "steps": [
+            {
+              "time": null,
+              "text": "In Ibiúna all day; the stay runs through Sunday"
+            }
+          ]
+        },
+        "observances": [
+          "Christmas Time",
+          "Mary, the Holy Mother of God",
+          "Plenary Indulgence: Veni Creator"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Mary, the Holy Mother of God (solemnity)",
+    "liturgical_notes": [
+      "Christmas Time",
+      "Mary, the Holy Mother of God",
+      "Plenary Indulgence: Veni Creator"
+    ]
+  }
+}

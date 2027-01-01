@@ -1,0 +1,253 @@
+{
+ "module": "news",
+ "generated_at": "2027-01-01T06:50:00.772467+00:00",
+ "status": "ok",
+ "candidates": [
+  {
+   "id": "iran-strikes-not-imminent-trump",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Iran",
+   "title": "Trump Says Strikes on Iran Are Not Imminent as Tehran Warns It Is Ready",
+   "body": {
+    "short": "President Trump said \"nothing imminent\" was planned against Iran, a day after discussing new strikes with his advisers. Iran said it was \"ready for war.\" Blasts were reported in the country’s south; U.S. officials denied any attack.",
+    "medium": "President Donald Trump told reporters at Mar-a-Lago on New Year’s Eve that no attack on Iran was imminent, \"but Iran is misbehaving.\" On Wednesday he had met his national security team to discuss new major strikes. Foreign Minister Abbas Araghchi said Iran was \"ready for war, more ready than any time before.\"\n\nIranian state media reported explosions in Bandar Abbas and on Qeshm Island early on Friday. A U.S. official called reports of an American attack \"fake news.\" The cause was not known.",
+    "long": "President Donald Trump told reporters before a New Year’s Eve event at Mar-a-Lago that there was \"nothing imminent, but Iran is misbehaving.\" He would not say whether strikes could come in the following days. On Wednesday he had met his national security team to discuss options for major new strikes, The New York Times and Axios reported. The Times said his advisers were divided on whether a few days of combat would push Iran to negotiate.\n\nForeign Minister Abbas Araghchi answered from the school in Minab that Iranian authorities and UN investigators say was hit by a U.S. missile on February 28, the first day of the war. \"Do not threaten us. We are ready for war, more ready than any time before,\" he said. \"The whole region should be careful.\"\n\nEarly on Friday, Iranian state media reported several explosions in Bandar Abbas and on Qeshm Island, by the Strait of Hormuz. A U.S. official told The Times of Israel: \"Fake news. No US strikes.\" Local authorities said the Bandar Abbas airport had not been hit. No cause, damage or casualties were confirmed.\n\nDiplomacy continued. Trump and the emir of Qatar spoke by phone on Thursday about de-escalation, Qatar said. Axios reported that the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday. Iran wants the U.S. naval blockade and sanctions lifted."
+   },
+   "relevance": 0.96,
+   "reason": "A return to full war is being weighed; unexplained blasts overnight",
+   "tags": [
+    "iran",
+    "united states",
+    "middle east"
+   ],
+   "sources": [
+    {
+     "name": "BBC News, via The Star",
+     "url": "https://www.the-star.co.ke/news/world/2026-12-31-iran-warns-it-is-locked-and-loaded-as-trump-reportedly-weighs-major-us-strikes"
+    },
+    {
+     "name": "Al Jazeera (Reuters)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+    },
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-january-1-2027/"
+    },
+    {
+     "name": "The Daily Jagran",
+     "url": "https://www.thedailyjagran.com/world/news/us-iran-war-donald-trump-signals-no-immediate-strikes-against-misbehaving-tehran-threatens-decisive-response-10342086"
+    }
+   ],
+   "deck": "Explosions were reported in southern Iran overnight; U.S. officials denied any attack."
+  },
+  {
+   "id": "kashmir-gurez-avalanche",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Kashmir",
+   "title": "Avalanche Buries Kashmir Village, Killing at Least 65",
+   "body": {
+    "short": "An avalanche buried a remote village in the Gurez valley, in Indian-administered Kashmir, on Thursday morning, killing at least 65 people. Bad weather slowed the search and grounded rescue helicopters.",
+    "medium": "An avalanche buried a remote village in the Gurez valley, in Indian-administered Kashmir, on Thursday morning. \"More than 65 lives have been lost, and the recovery of the bodies is proving difficult,\" Union Minister Jitendra Singh said.\n\nThe army and the national disaster force were sent to the area, but bad weather suspended the aerial rescue. A former village head said at least 20 people had survived. More snow is forecast from January 2 to 4.",
+    "long": "An avalanche buried a remote village in the Gurez valley, in Indian-administered Kashmir, on Thursday morning. \"More than 65 lives have been lost, and the recovery of the bodies is proving difficult,\" Union Minister Jitendra Singh said. The toll could rise, because people may still be buried.\n\nThe army and the National Disaster Response Force were sent to the area. The Indian Air Force evacuated at least 36 people by helicopter before bad weather halted flights. A former village head said at least 20 people had survived. Residents, who live near the line dividing Indian and Pakistani Kashmir, protested at what they called a slow response.\n\nWinter storms have battered the region for a week, cutting power, blocking highways and stranding thousands of people. At least 21 others died in avalanches in north Kashmir and neighbouring Ladakh over that week, Reuters reported. Forecasters warned of more snow from January 2 to 4."
+   },
+   "relevance": 0.92,
+   "reason": "Deadliest disaster of the day",
+   "tags": [
+    "india",
+    "kashmir",
+    "disaster"
+   ],
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+    }
+   ]
+  },
+  {
+   "id": "trump-cuba-communist-control-act",
+   "module": "news",
+   "kind": "story",
+   "topic": "geopolitics",
+   "kicker": "Cuba",
+   "title": "Trump Turns to 1954 Anti-Communist Law Over Ties to Cuba",
+   "body": {
+    "short": "President Trump ordered a review of whether the Communist Control Act of 1954 can be used against people and groups involved with Cuba’s government. He also said Washington was working to bring home Americans stranded on the island.",
+    "medium": "President Donald Trump ordered his attorney general to determine whether the Communist Control Act of 1954 can be used against \"persons and organizations involved with the Communist Cuban regime.\" The memo, released on Thursday, names no targets. The law has rarely been enforced.\n\nTrump also told NBC News that the United States was working to get out Americans stranded in Cuba since Monday’s strikes. He gave no details. Cuban President Miguel Díaz-Canel called for \"respectful, serious and responsible dialogue.\"",
+    "long": "President Donald Trump ordered his attorney general to determine whether the Communist Control Act of 1954 can be used against \"persons and organizations involved with the Communist Cuban regime.\" The memo, released by the White House on Thursday, names no targets. The law outlawed the Communist Party of the United States; it has rarely been enforced and has faced challenges over free speech.\n\nIn an interview with NBC News, Trump said Washington was working to get out Americans stranded in Cuba since Monday’s strikes, without giving details. He confirmed that he had been briefed on Israeli intelligence suggesting Cuban drones could target his Mar-a-Lago estate. \"It’s not dangerous as long as we know about it,\" he said. Former Israeli Prime Minister Benjamin Netanyahu denied knowledge of the threat.\n\nTwo U.S. officials told CBS News that a CIA assessment found Cuban-made drones could not reach the U.S. mainland. Cuba denies seeking offensive weapons against the United States. President Miguel Díaz-Canel accused Washington of \"lies and slander\" and called for \"respectful, serious and responsible dialogue.\""
+   },
+   "relevance": 0.88,
+   "reason": "New step in the crisis that led recent editions",
+   "tags": [
+    "cuba",
+    "united states"
+   ],
+   "sources": [
+    {
+     "name": "BBC News, via Yahoo",
+     "url": "https://ca.news.yahoo.com/trump-says-us-working-stranded-214631626.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+    }
+   ]
+  },
+  {
+   "id": "us-canada-auto-tariff-35",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Trade",
+   "title": "U.S. to Raise Tariffs on Canadian Cars to 35%",
+   "body": {
+    "short": "President Trump announced that tariffs on Canadian cars and key parts would rise from 25% to 35%, less than the 50% he threatened in August. Prime Minister Mark Carney called them \"entirely unjustified.\"",
+    "medium": "President Donald Trump announced on Thursday that tariffs on Canadian cars and key auto parts would rise from 25% to 35%. He had threatened 50% in August. The new rate takes effect a week after an official notice is published. For goods that qualify under the North American trade pact, it applies only to non-U.S. content.\n\nPrime Minister Mark Carney called the tariffs \"entirely unjustified\" and said Canada would \"not hesitate\" to protect its workers and businesses.",
+    "long": "President Donald Trump announced on Thursday that tariffs on Canadian cars and key auto parts would rise from 25% to 35%. In August he had threatened a 50% rate from January 1 unless the two countries reached a broader trade deal. Talks at the G20 summit in Florida in December made little progress.\n\nThe new rate takes effect one week after the Commerce Department publishes a notice. For goods that qualify for duty-free treatment under the North American trade pact, it applies only to non-U.S. content.\n\nPrime Minister Mark Carney called the tariffs \"entirely unjustified\" and a violation of the pact, and said Canada would \"not hesitate\" to protect its workers and businesses. Ontario Premier Doug Ford urged Ottawa to match the 35% on U.S. vehicles. Trump says the United States loses $90 billion a year in trade with Canada, a figure Carney disputes."
+   },
+   "relevance": 0.79,
+   "reason": "Escalates the trade war between two of the largest trading partners",
+   "tags": [
+    "canada",
+    "united states",
+    "tariffs"
+   ],
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://www.businesstoday.in/world/canada/story/canada-will-fight-back-mark-carney-warns-trump-over-auto-tariffs-cars-may-get-costlier-in-us-576723-2027-01-01"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/"
+    }
+   ]
+  },
+  {
+   "id": "brent-90-year-end-2026",
+   "module": "news",
+   "kind": "story",
+   "topic": "commodities",
+   "kicker": "Oil",
+   "title": "Brent Jumps 7% to End 2026 Above $90",
+   "body": {
+    "short": "Brent crude settled at $90.33 a barrel on Thursday, up 7.1%, on reports that the United States was weighing new strikes on Iran. It rose 48% in 2026, its biggest annual gain since 2021.",
+    "medium": "Brent crude for March settled 7.1% higher at $90.33 a barrel on Thursday, the last trading day of 2026, on reports that Washington was weighing new strikes on Iran. U.S. crude rose 5.9% to $80.87. Over the year Brent gained 48% and U.S. crude 41%, their biggest annual gains since 2021.\n\nAnalysts polled in December expect Brent to average $82.33 in 2027, with supply exceeding demand by about 2.5 million barrels a day.",
+    "long": "Brent crude for March settled 7.1% higher at $90.33 a barrel on Thursday, the last trading day of 2026, on reports that Washington was weighing new strikes on Iran. U.S. crude rose 5.9% to $80.87. Over the year Brent gained 48% and U.S. crude 41%, their biggest annual gains since 2021.\n\nHouthi attacks on Saudi Arabia added to the pressure. Iranian state media quoted the army as saying seven tankers caught fire after hitting mines in the Strait of Hormuz, which Reuters could not verify. Priyanka Sachdeva of Phillip Nova expects oil to carry \"a geopolitical premium\" through at least the first half of 2027.\n\nThe outlook for the year is softer. A December poll of 29 analysts put average Brent at $82.33 in 2027, with supply exceeding demand by about 2.5 million barrels a day as Gulf exporters restore shipments. U.S. crude stocks rose by 5 million barrels in the week to December 25, when analysts had expected a fall."
+   },
+   "relevance": 0.82,
+   "reason": "Largest daily move in weeks, driven by Iran",
+   "tags": [
+    "oil",
+    "iran",
+    "markets"
+   ],
+   "sources": [
+    {
+     "name": "The Circuitry",
+     "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+    },
+    {
+     "name": "EnergyNow (Reuters)",
+     "url": "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
+    }
+   ]
+  },
+  {
+   "id": "pope-te-deum-education-2026",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Vatican",
+   "title": "Pope Closes the Year Calling for New Effort in Education",
+   "body": {
+    "short": "Pope Leo XIV closed 2026 with First Vespers and the Te Deum in St. Peter’s Basilica. He held up Mary’s faith as a model and urged a renewed commitment to educating children and young people.",
+    "medium": "Pope Leo XIV presided over First Vespers of Mary, Mother of God, and the Te Deum in St. Peter’s Basilica on Thursday. \"With Mary’s faith, we can become weavers of hope in our city,\" he told the Diocese of Rome.\n\nHe urged families, parishes, schools and civil institutions to work together for \"the education of children, adolescents, and young people.\" He called the Magnificat \"a school of faith and hope\" and entrusted the family of nations to Mary for the new year.",
+    "long": "Pope Leo XIV presided over First Vespers of the Solemnity of Mary, Mother of God, and the Te Deum of thanksgiving for the year in St. Peter’s Basilica on Thursday. Mary, he said, teaches \"an attitude of grateful remembrance.\" \"With Mary’s faith, we can become weavers of hope in our city,\" he told the Diocese of Rome.\n\nCiting his encyclical Magnifica humanitas, he asked the faithful to invest with new enthusiasm in \"the education of children, adolescents, and young people,\" with families, parishes, schools, associations and civil institutions working together. He called the Magnificat \"a school of faith and hope.\"\n\nThe world favours the powerful and wealthy, he said, while the Church is called to follow the logic of the poor Christ. He entrusted the family of nations to Mary, so that it may advance toward justice, fraternity and peace. Afterwards he prayed at the nativity scene in St. Peter’s Square."
+   },
+   "relevance": 0.83,
+   "reason": "Today is the solemnity of Mary, Mother of God",
+   "tags": [
+    "pope",
+    "vatican",
+    "mary"
+   ],
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-first-vespers-te-deum-virgin-mary-education-thanks.html"
+    },
+    {
+     "name": "EWTN News",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-on-new-year-s-eve-mary-teaches-us-an-attitude-of-grateful-remembrance"
+    }
+   ]
+  },
+  {
+   "id": "opus-dei-january-vigil-2027",
+   "module": "news",
+   "kind": "story",
+   "topic": "church",
+   "kicker": "Opus Dei",
+   "title": "A January Prayer Guide for Starting the Year With Jesus",
+   "body": {
+    "short": "Opus Dei’s website published a guide for Eucharistic adoration on the first Friday of January. It invites the reader to stop making plans \"for someone who isn’t much like me\" and begin praying now.",
+    "medium": "Opus Dei’s website published a guide for prayer before the Blessed Sacrament, written for the vigil of the first Friday of January. It warns against making plans \"for someone who isn’t much like me: someone who never gets distracted,\" and says to Jesus: \"You’re waiting for me.\"\n\nThe text follows the month’s feasts, from Mary, Mother of God, to the conversion of Saint Paul on January 25, and includes the Week of Prayer for Christian Unity, from January 18 to 25.",
+    "long": "Opus Dei’s website published a guide for prayer before the Blessed Sacrament, written for the vigil of the first Friday of January and for any quiet moment in the month. It warns against making plans \"for someone who isn’t much like me: someone who never gets distracted,\" and thanks Jesus for not waiting for that imaginary person.\n\nThe text recalls that Pope Leo XIV asks for prayer this month to discover prayer as a personal encounter with Christ. \"I can start right now, with whatever words I’ve got,\" it says. Of Mary, whose solemnity opens the year, it notes that she \"didn’t know what all the days after it would bring.\"\n\nIt also follows the Week of Prayer for Christian Unity, from January 18 to 25, and the conversion of Saint Paul, who had to be led by the hand to Damascus. It proposes one question: whom could you reach out to this month?"
+   },
+   "relevance": 0.87,
+   "reason": "Opus Dei feed; today is the first Friday of the month",
+   "tags": [
+    "opus dei",
+    "prayer"
+   ],
+   "sources": [
+    {
+     "name": "Opus Dei",
+     "url": "https://opusdei.org/en/article/eucharistic-adoration-vigil-january/"
+    }
+   ]
+  },
+  {
+   "id": "pakistan-balochistan-noshki-clashes",
+   "module": "news",
+   "kind": "story",
+   "topic": "world",
+   "kicker": "Pakistan",
+   "title": "Clashes in Western Pakistan Kill 23 Soldiers and 45 Militants",
+   "body": {
+    "short": "Pakistan’s military said 23 soldiers and 45 militants were killed in clashes in two provinces bordering Afghanistan. Most of the soldiers died in Balochistan, where separatists said they attacked two military positions.",
+    "medium": "Pakistan’s military said on Thursday that 23 soldiers and 45 militants had been killed in clashes in two provinces that border Afghanistan. Eighteen of the soldiers died in and around Noshki, in Balochistan, where the separatist Baloch Liberation Army said it had attacked two military positions.\n\nThe other five died in raids over three days in Khyber Pakhtunkhwa. The government said on Wednesday that its forces had killed 4,813 \"terrorists\" in 2026, 85% more than in 2025.",
+    "long": "Pakistan’s military said on Thursday that 23 soldiers and 45 militants had been killed in clashes in two provinces that border Afghanistan. Eighteen of the soldiers and 23 militants died in and around Noshki, in Balochistan. The separatist Baloch Liberation Army said it had attacked two military positions there.\n\nIn Khyber Pakhtunkhwa, in the northwest, five soldiers and 22 militants were killed in raids over three days, the military said.\n\nBalochistan holds some of the world’s largest untapped copper reserves, and much of the violence has been directed at mining projects. Separatists oppose what they see as the exploitation of that wealth by Islamabad and foreign investors. Pakistan accuses them of using Afghan territory and receiving Indian backing, which both countries deny. The government said on Wednesday that its forces had killed 4,813 \"terrorists\" in 2026, 85% more than in 2025."
+   },
+   "relevance": 0.76,
+   "reason": "Rising insurgency in a mineral-rich province",
+   "tags": [
+    "pakistan",
+    "conflict"
+   ],
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "since": "2026-12-31T00:46:46.253917+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T04:10:27+00:00",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+    },
+    {
+     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T02:52:11+00:00",
+     "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+    },
+    {
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T02:43:08+00:00",
+     "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+    },
+    {
+     "title": "At least 60 dead after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T01:43:18+00:00",
+     "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+    },
+    {
+     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T01:08:55+00:00",
+     "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
+    },
+    {
+     "title": "South Africans turn to drones to help tackle sky-high crime rate",
+     "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T00:38:44+00:00",
+     "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it."
+    },
+    {
+     "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+     "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T22:01:34+00:00",
+     "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027."
+    },
+    {
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T21:46:27+00:00",
+     "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+    },
+    {
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T21:12:28+00:00",
+     "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+    },
+    {
+     "title": "'The toughest year for Cubans' - BBC reports from Havana",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T21:09:02+00:00",
+     "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+    },
+    {
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T20:15:31+00:00",
+     "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+    },
+    {
+     "title": "'This is no way to live': Cubans call for change after US strikes",
+     "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T17:51:20+00:00",
+     "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country."
+    },
+    {
+     "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T17:09:13+00:00",
+     "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
+    },
+    {
+     "title": "Why has the US banned Chinese cars?",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T15:16:36+00:00",
+     "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+    },
+    {
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T12:33:17+00:00",
+     "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+     "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf",
+     "published": "2027-01-01T06:00:00+00:00",
+     "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance."
+    },
+    {
+     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-31T21:01:00+00:00",
+     "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan."
+    },
+    {
+     "title": "India's space start-ups struggle to lift off commercially",
+     "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-31T18:22:00+00:00",
+     "summary": "A growing start-up sector and rising investment have yet to make India a major force in the global space market."
+    },
+    {
+     "title": "After US airstrikes, an uneasy calm in Havana",
+     "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-31T15:46:00+00:00",
+     "summary": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?"
+    },
+    {
+     "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
+     "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-31T09:48:00+00:00",
+     "summary": "Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees."
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+     "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+     "published": "2027-01-01T00:32:58-05:00",
+     "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display."
+    },
+    {
+     "title": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
+     "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/",
+     "published": "2026-12-31T19:35:10-05:00",
+     "summary": "For Cuba's ruling elite, Dec. 31 is a night to celebrate the revolution that ended 68 years ago. But for the large majority of the island, there are more meager and humble observances for surviving another year under a communist dictatorship. BBC correspondent Will Grant reports from the island…"
+    },
+    {
+     "title": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
+     "url": "https://www.cbsnews.com/video/between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges/",
+     "published": "2026-12-31T19:32:42-05:00",
+     "summary": "As the year ends, President Trump is focused on multiple foreign policy challenges. The war in Ukraine rages on, Iran warns it is ready for fresh attacks and Cuba put on a notable display of military presence. Ed O'Keefe has more."
+    },
+    {
+     "title": "12/31: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/123126-cbs-evening-news/",
+     "published": "2026-12-31T18:30:00-05:00",
+     "summary": "California storms bring record rain and heavy snow; high-stakes security efforts are in Times Square on New Year's Eve."
+    },
+    {
+     "title": "Drug kingpin vanishes after court error forces release from prison",
+     "url": "https://www.cbsnews.com/news/drug-trafficker-on-the-run-court-blunder-prison-release-france/",
+     "published": "2026-12-31T13:41:33-05:00",
+     "summary": "Mouez Kattoursi, 47, had been serving a 12-year prison sentence for drug trafficking."
+    },
+    {
+     "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+     "published": "2026-12-31T10:02:57-05:00",
+     "summary": "A second short truce between Russia and Ukraine has come into effect for New Year's, and the two sides have carried out another large-scale prisoner exchange."
+    },
+    {
+     "title": "Military plane crashes into building in Ecuador, killing 2 airmen",
+     "url": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/",
+     "published": "2026-12-31T09:55:24-05:00",
+     "summary": "Security footage shows the plane veering off the runway, crashing through the perimeter wall and striking a business zone."
+    },
+    {
+     "title": "Russia and Ukraine swap more prisoners as New Year's ceasefire starts",
+     "url": "https://www.cbsnews.com/video/russia-and-ukraine-swap-more-prisoners-as-new-years-ceasefire-starts/",
+     "published": "2026-12-31T09:34:13-05:00",
+     "summary": "Russia and Ukraine swapped hundreds of prisoners on Wednesday as a 48-hour New Year's ceasefire began. Imtiaz Tyab reports."
+    },
+    {
+     "title": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
+     "url": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/",
+     "published": "2026-12-31T09:15:06-05:00",
+     "summary": "The CIA assessed Cuba's drone capabilities and determined they were not a threat to the U.S., two officials told CBS News, disputing President Trump's claim that they were a direct threat. Ed O'Keefe reports."
+    },
+    {
+     "title": "Some flights will take off in 2027 and \"literally travel back in time\"",
+     "url": "https://www.cbsnews.com/news/flights-taking-off-2027-landing-2026-literally-travel-back-in-time/",
+     "published": "2026-12-31T06:57:44-05:00",
+     "summary": "At least 37 flights are scheduled to take off in 2027 and land in 2026, an annual quirk as the world rings in the New Year, according to AirNav Radar."
+    },
+    {
+     "title": "Avalanche kills at least 65 people in India's Kashmir region",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "published": "2026-12-31T06:28:51-05:00",
+     "summary": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing an avalanche that has buried a village, killing dozens of people."
+    },
+    {
+     "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+     "published": "2026-12-30T23:44:31-05:00",
+     "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family."
+    },
+    {
+     "title": "Cuban leader says country will not \"surrender and kneel\" to U.S.",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "published": "2026-12-30T23:03:00-05:00",
+     "summary": "Cuba's leader vowed the small Caribbean nation will not \"surrender and kneel\" to the U.S., after President Trump said Cuban weapons presented a \"new and deadly threat.\""
+    },
+    {
+     "title": "Ukraine, Russia begin New Year's ceasefire after deadly strikes",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "published": "2026-12-30T19:56:00-05:00",
+     "summary": "A New Year's ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
+     "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
+     "published": "2026-12-31T20:37:12-05:00",
+     "summary": "French President Emmanuel Macron said on Thursday that \"history will judge\" his 10 years in office and that it was \"the greatest honor\" of his life to serve France as he delivered his last New Year's Eve address to the nation as president."
+    },
+    {
+     "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+     "published": "2026-12-31T19:22:07-05:00",
+     "summary": "The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite occasional compromises."
+    },
+    {
+     "title": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
+     "url": "https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest",
+     "published": "2026-12-31T19:11:59-05:00",
+     "summary": "Manuel Cuesta Morúa was one of seven activists and religious leaders who civil society groups said were detained by Cuban authorities following the U.S. strike on a Cuban military base on Monday."
+    },
+    {
+     "title": "Xi calls on more people in Taiwan to join 'reunification' cause in New Year message",
+     "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message",
+     "published": "2026-12-31T19:06:35-05:00",
+     "summary": "Chinese President Xi Jinping did not elaborate on a timeline or his plans for Taiwan, a self-ruled island Beijing claims as its own."
+    },
+    {
+     "title": "The influential people we lost in 2026",
+     "url": "https://www.pbs.org/newshour/nation/the-influential-people-we-lost-in-2026",
+     "published": "2026-12-31T18:10:16-05:00",
+     "summary": "Here is a roll call of some of the most famous and significant figures who died this year."
+    },
+    {
+     "title": "Avalanche hits Himalayan village in Kashmir after heavy snowfall, killing at least 65 people",
+     "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+     "published": "2026-12-31T17:01:17-05:00",
+     "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+    },
+    {
+     "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+     "published": "2026-12-31T12:46:35-05:00",
+     "summary": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December."
+    },
+    {
+     "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
+     "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+     "published": "2026-12-31T10:54:38-05:00",
+     "summary": "Auckland in New Zealand and Sydney in Australia became the first major cities in the world to welcome 2027, setting the stage for New Year celebrations across the globe."
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+     "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+     "published": "2027-01-01T06:02:08+00:00",
+     "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division."
+    },
+    {
+     "title": "Putin hails war effort as Russians wish for peace",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+     "published": "2027-01-01T06:01:15+00:00",
+     "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory."
+    },
+    {
+     "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+     "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+     "published": "2027-01-01T05:59:38+00:00",
+     "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks."
+    },
+    {
+     "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+     "published": "2027-01-01T05:54:42+00:00",
+     "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion."
+    },
+    {
+     "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+     "published": "2027-01-01T05:17:12+00:00",
+     "summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses."
+    },
+    {
+     "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+     "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+     "published": "2027-01-01T05:00:35+00:00",
+     "summary": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch."
+    },
+    {
+     "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+     "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+     "published": "2027-01-01T04:47:57+00:00",
+     "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners."
+    },
+    {
+     "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+     "published": "2027-01-01T02:47:11+00:00",
+     "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities."
+    },
+    {
+     "title": "Gaza families live in dire conditions as world ushers in New Year",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+     "published": "2027-01-01T02:45:44+00:00",
+     "summary": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions."
+    },
+    {
+     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+     "published": "2027-01-01T02:18:25+00:00",
+     "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act."
+    },
+    {
+     "title": "Trump announces 15 percent tariff on copper imports to US",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+     "published": "2027-01-01T01:41:26+00:00",
+     "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028."
+    },
+    {
+     "title": "Nigeria recalls UN ambassador over Cuba remarks",
+     "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+     "published": "2027-01-01T01:34:18+00:00",
+     "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba."
+    },
+    {
+     "title": "European leaders address war, economic challenges in New Year messages",
+     "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+     "published": "2027-01-01T01:05:39+00:00",
+     "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households."
+    },
+    {
+     "title": "Betting on the Cuba strike: What we know",
+     "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+     "published": "2027-01-01T00:58:06+00:00",
+     "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack."
+    },
+    {
+     "title": "Kenya aid cuts deepen refugee hunger",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+     "published": "2027-01-01T00:32:37+00:00",
+     "summary": "More than 625,000 refugees risk losing food assistance as funding runs short."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Pope: Let us renew our commitment to educating young people",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-first-vespers-te-deum-virgin-mary-education-thanks.html",
+     "published": "2026-12-31T17:35:00+01:00",
+     "summary": "As he presides over the last liturgy of the year, Pope Leo XIV points to the Virgin Mary as an example to follow in order to see God’s presence in our lives and stresses the importance of focusing on education to form the younger generations. Read all"
+    },
+    {
+     "title": "Christmas in Kyiv celebrated with faith, despite attacks",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/christmas-in-kyiv-celebrated-with-faith-despite-attacks.html",
+     "published": "2026-12-31T14:12:00+01:00",
+     "summary": "Bishop Vitalii Kryvytskyi, the Ordinary of the Latin Diocese of Kyiv-Zhytomyr, speaks about the hardships facing the Ukrainian people in their daily lives, marked by exhaustion and deprivation. Read all"
+    },
+    {
+     "title": "The path of dialogue, despite everything",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/editorial-tornielli-pope-leo-xiv-year-2026.html",
+     "published": "2026-12-31T13:05:00+01:00",
+     "summary": "Our Editorial Director takes a look back at the year drawing to a close through the words of Pope Leo XIV. Read all"
+    },
+    {
+     "title": "Mozambique: Church comes to aid of 1,800 people fleeing violence in Nipepe",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-church-comes-to-aid-of-1-800-people-fleeing-violence.html",
+     "published": "2026-12-31T12:59:00+01:00",
+     "summary": "As around 1,800 people flee armed attacks in northern Mozambique’s Niassa Province, the Archbishop of Nampula, Inácio Saúre, mobilises the archdiocesan Caritas to assist displaced families seeking refuge in the neighbouring province. Read all"
+    },
+    {
+     "title": "Haiti marks holidays amid humanitarian crisis and gang violence",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/haiti-marks-christmas-amid-humanitarian-crisis-gang-violence.html",
+     "published": "2026-12-31T12:16:00+01:00",
+     "summary": "As Haiti continues to grapple with widespread violence and a prolonged humanitarian crisis, Annalisa Costanzo, AVSI’s Country Representative in Haiti, reflects on the challenges facing displaced families and the solidarity shown by local communities during the Christmas season. Read all"
+    },
+    {
+     "title": "Pope Leo XIV’s 2026: A voice for peace and unity in a wounded world",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-2026-year-in-review-unity-peace.html",
+     "published": "2026-12-31T11:24:00+01:00",
+     "summary": "During 2026, Pope Leo XIV travelled across three continents, published his first encyclical, underwent surgery on his lung, and consolidated his mission as a messenger of unity and peace in a wounded world. Read all"
+    },
+    {
+     "title": "Archbishop Gallagher: Benedict XVI still has much to teach us",
+     "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/archbishop-gallagher-benedict-xvi-still-has-much-to-teach-us.html",
+     "published": "2026-12-31T11:09:00+01:00",
+     "summary": "Archbishop Paul Richard Gallagher, Secretary for Relations with States and International Organizations within the Secretariat of State, presides at the Eucharistic Celebration for the fourth anniversary of the death of Pope Benedict XVI. Read all"
+    },
+    {
+     "title": "Gaza: Fr. Romanelli says peace is possible, but concrete steps are needed",
+     "url": "https://www.vaticannews.va/en/church/news/2026-12/gaza-fr-romanelli-says-peace-is-possible-but-concrete-steps.html",
+     "published": "2026-12-31T09:45:00+01:00",
+     "summary": "As continued bombardments, harsh winter conditions and insufficient humanitarian aid compound the suffering of Palestinians in Gaza, Father Gabriel Romanelli, parish priest of the Holy Family Church, speaks to Vatican News about the need for concrete steps towards peace, justice and reconciliation.…"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Pause to Pray in January",
+     "url": "https://opusdei.org/en/article/pause-january-recollection-divine-filiation/",
+     "published": "2026-12-31T20:34:31.454053+00:00",
+     "summary": "Take some time to stop and think, to be alone with Jesus, to look at your life a little more honestly. Let’s start the year with a truth you probably know by heart but sometimes forget to live by: you are a child of God."
+    },
+    {
+     "title": "January Vigil: A Whole New Year",
+     "url": "https://opusdei.org/en/article/eucharistic-adoration-vigil-january/",
+     "published": "2026-12-31T19:48:31.326401+00:00",
+     "summary": "A guide for personal prayer before the Blessed Sacrament this January. Written for a vigil of Eucharistic adoration, an extended time of prayer spent in His presence on the first Friday of the month, it can also be used for any quiet moment with Jesus this January, as we begin a new year."
+    },
+    {
+     "title": "2026: a year to give thanks",
+     "url": "https://opusdei.org/en/article/rewind-2026-thank-you/",
+     "published": "2026-12-30T21:07:36.346597+00:00",
+     "summary": "The year is ending, and we can’t close it without saying a few thank-yous."
+    },
+    {
+     "title": "Cardinal Herranz, a life of \"profound love for the Church\"",
+     "url": "https://opusdei.org/en/article/vatican-news-cardinal-julian-herranz/",
+     "published": "2026-12-29T16:23:12.211344+00:00",
+     "summary": "The following is a Vatican News report, published on the Holy See's official news site, containing Pope Leo XIV's words on the death of Cardinal Julián Herranz. The Prelate of Opus Dei remembers the cardinal as \"a sower of peace and unity.\""
+    },
+    {
+     "title": "Resources for the Feast of the Holy Family",
+     "url": "https://opusdei.org/en/article/holy-family-feast-resources/",
+     "published": "2026-12-26T19:20:36.835940+00:00",
+     "summary": "In the home at Nazareth, God shared the daily life of a family, with its work, its worries and its quiet joys. He wishes to be close to ours too."
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Panic in France: ‘Allah Akbar’ shouts force evacuation of Strasbourg Cathedral",
+     "url": "https://www.ewtnnews.com/world/europe/panic-in-france-allah-akbar-shouts-force-evacuation-of-strasbourg-cathedral",
+     "published": "2027-01-01T00:20:00+00:00",
+     "summary": "Police arrested two men as officials ruled out terrorism and cited psychiatric hospitalizations, rattling a city scarred by a 2018 jihadist attack amid rising French church attacks."
+    },
+    {
+     "title": "Singapore’s Cardinal Goh: ‘Protect at all costs’ the lives of innocent babies and children",
+     "url": "https://www.ewtnnews.com/world/asia-pacific/feast-of-the-holy-innocents-cardinal-goh-decries-abortion-child-victims-of-war",
+     "published": "2026-12-31T23:40:00+00:00",
+     "summary": "Cardinal William Goh called on the faithful to confess their sins and defend the innocent lives of children, born and unborn."
+    },
+    {
+     "title": "21 missionaries and pastoral agents were murdered worldwide in 2026",
+     "url": "https://www.ewtnnews.com/world/africa/21-missionaries-and-pastoral-agents-were-murdered-in-2026-6-of-them-in-the-americas",
+     "published": "2026-12-31T23:00:03+00:00",
+     "summary": "Africa is the continent with the most murders of missionaries and pastoral agents recorded in 2026."
+    },
+    {
+     "title": "Mozambique Ministry of National Defense condemns ‘religious persecution’ after 34 Catholics beheaded",
+     "url": "https://www.ewtnnews.com/world/africa/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-catholics",
+     "published": "2026-12-31T22:14:47+00:00",
+     "summary": "Mozambique, the U.S., and the U.N. have condemned the terrorist attack. Religious freedom advocates warn of the rising Islamist insurgency in the northern part of the country."
+    },
+    {
+     "title": "Pope Leo XIV on New Year’s Eve: Mary teaches us an ‘attitude of grateful remembrance’",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-on-new-year-s-eve-mary-teaches-us-an-attitude-of-grateful-remembrance",
+     "published": "2026-12-31T19:24:59+00:00",
+     "summary": "Pope Leo XIV presided over first vespers (evening prayer) at the Vatican on Thursday in anticipation of the Jan. 1 solemnity of Mary, Mother of God."
+    },
+    {
+     "title": "Texas bishops sue to block state rule that would allow more vaccine exemptions at Catholic schools",
+     "url": "https://www.ewtnnews.com/world/us/texas-bishops-sue-to-block-state-rule-that-would-mandate-vaccine-exemptions-at-catholic-schools",
+     "published": "2026-12-31T16:23:49+00:00",
+     "summary": "The Lone Star State’s new rule threatens the ability of thousands of students to access state education accounts, the bishops said in the lawsuit."
+    },
+    {
+     "title": "Pope Benedict XVI’s 1934 Christmas letter to go on display in 2027",
+     "url": "https://www.ewtnnews.com/world/europe/pope-benedict-xvi-s-1934-christmas-letter-to-go-on-display-in-2027",
+     "published": "2026-12-31T15:00:00+00:00",
+     "summary": "Remembering the passing of the Bavarian pope this week on New Year’s Eve, a new exhibit will feature the young Ratzinger’s writings just in time for his 100th birthday in 2027."
+    },
+    {
+     "title": "Rest in peace: A look back at notable Catholics who passed away in 2026",
+     "url": "https://www.ewtnnews.com/world/us/a-look-back-at-notable-catholics-who-passed-away-in-2026",
+     "published": "2026-12-31T14:00:00+00:00",
+     "summary": "Many prominent Catholics died in 2026 — among them journalists, scholars, Church leaders, sports figures, and politicians."
+    },
+    {
+     "title": "Year in review: Top 10 Catholic stories of 2026",
+     "url": "https://www.ewtnnews.com/world/us/year-in-review-top-10-catholic-stories-of-2026",
+     "published": "2026-12-31T13:00:00+00:00",
+     "summary": "2026 was filled with impactful moments. Here are some of the top Catholic stories of the year."
+    },
+    {
+     "title": "Remembering Pope Benedict XVI’s visit to the United States",
+     "url": "https://www.ewtnnews.com/world/us/remembering-pope-benedict-xvi-s-visit-to-the-united-states",
+     "published": "2026-12-31T12:00:00+00:00",
+     "summary": "Pope Benedict XVI, who died four years ago on Dec. 31, visited the United States only once, but he left a lasting impression."
+    },
+    {
+     "title": "10 of Pope Leo XIV’s most memorable moments in 2026",
+     "url": "https://www.ewtnnews.com/vatican/10-of-pope-leo-xiv-s-most-memorable-moments-in-2026",
+     "published": "2026-12-31T11:00:00+00:00",
+     "summary": "After closing the Jubilee of Hope, the pontiff drew record crowds across four continents during his first full calendar year."
+    },
+    {
+     "title": "Some California dioceses are dispensing with Jan. 1 Mass obligation",
+     "url": "https://www.ewtnnews.com/world/us/in-these-dioceses-of-california-there-is-a-dispensation-from-the-obligation-to-attend-mass-on",
+     "published": "2026-12-31T10:00:00+00:00",
+     "summary": "Several bishops in California have dispensed their faithful from the obligation to attend Mass on Jan. 1, 2027, the solemnity of Mary, Mother of God."
+    },
+    {
+     "title": "‘We still have much to learn from Joseph Ratzinger’",
+     "url": "https://www.ewtnnews.com/vatican/gallagher-pope-benedict-still-has-much-to-teach-us",
+     "published": "2026-12-31T09:14:57+00:00",
+     "summary": "Archbishop Paul Richard Gallagher reflects on Pope Benedict XVI’s enduring teachings and personal virtues at a Mass marking the fourth anniversary of his death."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+     "published": "2026-12-31T18:00:00-06:00",
+     "summary": "With Africa’s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent’s most promising frontiers for oil and gas exploration. The February licensing round (launched in early 2025, the first one in 17 years), was a qualified success. Dozens of eligible…"
+    },
+    {
+     "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+     "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+     "published": "2026-12-31T16:00:00-06:00",
+     "summary": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC. Trump threatened in August to double import duties on Canadian vehicles, auto…"
+    },
+    {
+     "title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
+     "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
+     "published": "2026-12-31T10:00:00-06:00",
+     "summary": "Uzbekistan’s growing international profile stands in contrast to the economic hardships many of its citizens face at home.Throughout 2026, state television and social media feeds were saturated with images of President Shavkat Mirziyoev and his eldest daughter, Saida Mirziyoeva, courting global…"
+    },
+    {
+     "title": "Oil’s War Premium Returns With a Vengeance",
+     "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+     "published": "2026-12-31T05:12:00-06:00",
+     "summary": "Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis claimed new strikes on Saudi energy…"
+    },
+    {
+     "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+     "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+     "published": "2026-12-31T04:36:51-06:00",
+     "summary": "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia’s invasion of the…"
+    },
+    {
+     "title": "U.S. Rig Count Posts First Annual Gain Since 2022",
+     "url": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
+     "published": "2026-12-31T03:30:00-06:00",
+     "summary": "The number of active drilling rigs for oil and gas in the United States remained the same during the latest reporting period, according to data that Baker Hughes published Wednesday in its final report of the year. The total rig count in the US held at 614, though it is up 68 from this same time…"
+    },
+    {
+     "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+     "published": "2026-12-31T03:28:00-06:00",
+     "summary": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 a barrel, while West Texas Intermediate gained $4.38, or 5.74%, to $80.74. The…"
+    }
+   ]
+  }
+ ]
+}

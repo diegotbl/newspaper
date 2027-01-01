@@ -2518,5 +2518,87 @@
       "supreme court"
     ],
     "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "iran-strikes-not-imminent-trump",
+    "key": "https-www-the-star-co-ke-news-world-2026-12-31-iran-warns-it-is-locked-and-loaded-as-trump-reportedly-weighs-major-us-strikes",
+    "title": "Trump Says Strikes on Iran Are Not Imminent as Tehran Warns It Is Ready",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "united states",
+      "middle east"
+    ],
+    "url": "https://www.the-star.co.ke/news/world/2026-12-31-iran-warns-it-is-locked-and-loaded-as-trump-reportedly-weighs-major-us-strikes"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "kashmir-gurez-avalanche",
+    "key": "https-www-pbs-org-newshour-world-avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+    "title": "Avalanche Buries Kashmir Village, Killing at Least 65",
+    "code": "4",
+    "topic": "world",
+    "tags": [
+      "india",
+      "kashmir",
+      "disaster"
+    ],
+    "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "trump-cuba-communist-control-act",
+    "key": "https-ca-news-yahoo-com-trump-says-us-working-stranded-214631626-html",
+    "title": "Trump Turns to 1954 Anti-Communist Law Over Ties to Cuba",
+    "code": "5",
+    "topic": "geopolitics",
+    "tags": [
+      "cuba",
+      "united states"
+    ],
+    "url": "https://ca.news.yahoo.com/trump-says-us-working-stranded-214631626.html"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "opus-dei-january-vigil-2027",
+    "key": "https-opusdei-org-en-article-eucharistic-adoration-vigil-january",
+    "title": "A January Prayer Guide for Starting the Year With Jesus",
+    "code": "2",
+    "topic": "church",
+    "tags": [
+      "opus dei",
+      "prayer"
+    ],
+    "url": "https://opusdei.org/en/article/eucharistic-adoration-vigil-january/"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "pope-te-deum-education-2026",
+    "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-first-vespers-te-deum-virgin-mary-education-thanks-html",
+    "title": "Pope Closes the Year Calling for New Effort in Education",
+    "code": "3",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "vatican",
+      "mary"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-first-vespers-te-deum-virgin-mary-education-thanks.html"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "brent-90-year-end-2026",
+    "key": "https-thecircuitry-to-article-brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo",
+    "title": "Brent Jumps 7% to End 2026 Above $90",
+    "code": "6",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iran",
+      "markets"
+    ],
+    "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
   }
 ]

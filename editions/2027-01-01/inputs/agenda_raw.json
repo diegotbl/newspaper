@@ -1,0 +1,84 @@
+{
+ "today_summary": {
+  "headline": "New Year's Day in Ibiúna",
+  "steps": [
+   {
+    "text": "In Ibiúna all day; the stay runs through Sunday"
+   }
+  ]
+ },
+ "events": [
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "D - Tempo de Natal",
+   "start": "2026-12-26",
+   "all_day": true,
+   "end": "2027-01-10",
+   "title_en": "Christmas Time"
+  },
+  {
+   "calendar": "Opus Dei",
+   "role": "liturgical",
+   "title": "A - Santa Maria, Mãe de Deus",
+   "start": "2027-01-01",
+   "all_day": true,
+   "title_en": "Mary, the Holy Mother of God"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[S] [prec.] S. Maria, Mãe de Deus",
+   "start": "2027-01-01",
+   "all_day": true,
+   "title_en": "Mary, the Holy Mother of God"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "IP - Veni Creator",
+   "start": "2027-01-01",
+   "all_day": true,
+   "title_en": "Plenary Indulgence: Veni Creator"
+  },
+  {
+   "calendar": "Calendário Litúrgico",
+   "role": "liturgical",
+   "title": "[M] S. Basílio Magno e S. Gregório Nazianzeno",
+   "start": "2027-01-02",
+   "all_day": true,
+   "title_en": "Saints Basil the Great and Gregory Nazianzen"
+  },
+  {
+   "calendar": "Intenções de oração",
+   "role": "intentions",
+   "title": "Amigos",
+   "start": "2027-01-02",
+   "all_day": true
+  },
+  {
+   "calendar": "Feriados no Brasil",
+   "role": "holidays",
+   "title": "Ano Novo",
+   "start": "2027-01-01",
+   "all_day": true
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "ca Ibiúna",
+   "start": "2026-12-31",
+   "all_day": true,
+   "end": "2027-01-04",
+   "city": "Ibiúna, São Paulo"
+  },
+  {
+   "calendar": "diegotblima@gmail.com",
+   "role": "events",
+   "title": "Cfi Franzoni",
+   "start": "2027-01-02T08:30:00-03:00",
+   "end": "2027-01-02T09:15:00-03:00",
+   "prep": "Prepare the agenda for Franzoni's cfi, if it stands while you are in Ibiúna"
+  }
+ ]
+}

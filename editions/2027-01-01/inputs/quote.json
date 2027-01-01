@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2027-01-01T06:46:46.069896Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-21",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Pretextos. — Nunca te faltarão para deixares de cumprir os teus deveres. Que fartura de razões... sem razão!\n\nNão pares a considerá-las. — Repele-as e cumpre a tua obrigação."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 21,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

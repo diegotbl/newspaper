@@ -384,5 +384,19 @@
       "quote",
       "weather"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "number": 27,
+    "pages": 2,
+    "template": "lead",
+    "errors": [],
+    "sent": true,
+    "modules": [
+      "agenda",
+      "news",
+      "quote",
+      "weather"
+    ]
   }
 ]

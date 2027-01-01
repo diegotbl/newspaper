@@ -1,0 +1,245 @@
+{
+  "date": "2027-01-01",
+  "number": 27,
+  "built_at": "2027-01-01T06:50:01.545058+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2027-01-01/nuntius-aurorae-2027-01-01.pdf",
+  "sha256": "4025d300b11d7a45890ec01587399369ce51de532c41510980a1972600c56557",
+  "stories": [
+    {
+      "id": "iran-strikes-not-imminent-trump",
+      "key": "https-www-the-star-co-ke-news-world-2026-12-31-iran-warns-it-is-locked-and-loaded-as-trump-reportedly-weighs-major-us-strikes",
+      "title": "Trump Says Strikes on Iran Are Not Imminent as Tehran Warns It Is Ready",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "united states",
+        "middle east"
+      ],
+      "url": "https://www.the-star.co.ke/news/world/2026-12-31-iran-warns-it-is-locked-and-loaded-as-trump-reportedly-weighs-major-us-strikes"
+    },
+    {
+      "id": "kashmir-gurez-avalanche",
+      "key": "https-www-pbs-org-newshour-world-avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people",
+      "title": "Avalanche Buries Kashmir Village, Killing at Least 65",
+      "code": "4",
+      "topic": "world",
+      "tags": [
+        "india",
+        "kashmir",
+        "disaster"
+      ],
+      "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
+    },
+    {
+      "id": "trump-cuba-communist-control-act",
+      "key": "https-ca-news-yahoo-com-trump-says-us-working-stranded-214631626-html",
+      "title": "Trump Turns to 1954 Anti-Communist Law Over Ties to Cuba",
+      "code": "5",
+      "topic": "geopolitics",
+      "tags": [
+        "cuba",
+        "united states"
+      ],
+      "url": "https://ca.news.yahoo.com/trump-says-us-working-stranded-214631626.html"
+    },
+    {
+      "id": "opus-dei-january-vigil-2027",
+      "key": "https-opusdei-org-en-article-eucharistic-adoration-vigil-january",
+      "title": "A January Prayer Guide for Starting the Year With Jesus",
+      "code": "2",
+      "topic": "church",
+      "tags": [
+        "opus dei",
+        "prayer"
+      ],
+      "url": "https://opusdei.org/en/article/eucharistic-adoration-vigil-january/"
+    },
+    {
+      "id": "pope-te-deum-education-2026",
+      "key": "https-www-vaticannews-va-en-pope-news-2026-12-pope-leo-xiv-first-vespers-te-deum-virgin-mary-education-thanks-html",
+      "title": "Pope Closes the Year Calling for New Effort in Education",
+      "code": "3",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "vatican",
+        "mary"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-first-vespers-te-deum-virgin-mary-education-thanks.html"
+    },
+    {
+      "id": "brent-90-year-end-2026",
+      "key": "https-thecircuitry-to-article-brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo",
+      "title": "Brent Jumps 7% to End 2026 Above $90",
+      "code": "6",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iran",
+        "markets"
+      ],
+      "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 21,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Iran leads: new strikes are being weighed and unexplained blasts were reported overnight. The cause was unknown at press time.",
+    "Left out for space: the Ukraine truce and second prisoner swap (the truce ran yesterday), the US ban on Chinese cars, Macron's last New Year address, the California storms.",
+    "BBC articles were read through syndicated copies because bbc.co.uk is blocked; The Guardian's feed was refused.",
+    "email: nothing for the reader today, omitted (omit_when_empty)",
+    "layout: dropped 'U.S. to Raise Tariffs on Canadian Cars to 35%' (the news fits on the front page only)",
+    "layout: dropped 'Clashes in Western Pakistan Kill 23 Soldiers and 45 Militants' (the news fits on the front page only)",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 27 — Friday, Jan 1, 2027"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "brief",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "iran-strikes-not-imminent-trump",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "opus-dei-january-vigil-2027",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pope-te-deum-education-2026",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "kashmir-gurez-avalanche",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "trump-cuba-communist-control-act",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "brent-90-year-end-2026",
+                    "size": "short",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-21",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 5.009476577409835,
+    "off_front": [
+      "U.S. to Raise Tariffs on Canadian Cars to 35%",
+      "Clashes in Western Pakistan Kill 23 Soldiers and 45 Militants"
+    ],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}
