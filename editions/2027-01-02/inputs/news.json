@@ -1,0 +1,231 @@
+{
+  "module": "news",
+  "generated_at": "2027-01-02T06:48:32.331800+00:00",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "us-israel-strikes-iran-january-2027",
+      "module": "news",
+      "kind": "story",
+      "topic": "geopolitics",
+      "kicker": "Iran",
+      "title": "US and Israel Launch Major New Strikes on Iran, Targeting Its Supreme Leader",
+      "deck": "Mojtaba Khamenei's fate is unconfirmed; Tehran fires missiles at Israel and Gulf states",
+      "body": {
+        "short": "The United States and Israel resumed large-scale strikes on Iran, targeting Supreme Leader Mojtaba Khamenei, whose fate was unconfirmed. Iran confirmed the death of Saeed Jalili and fired missiles at Israel and Gulf states.",
+        "medium": "The United States and Israel resumed large-scale strikes on Iran, ending a lull of months in the war that began on February 28. Supreme Leader Mojtaba Khamenei was a target, CBS News reported. His fate was unconfirmed; President Trump put the chance that he was killed at \"50-50, maybe 70-30.\" Iranian state TV confirmed the death of Saeed Jalili, a former nuclear negotiator.\n\nIran fired missiles at Israel and at Gulf states. Saudi Arabia said it intercepted five ballistic missiles, and falling debris killed one person in Dubai.",
+        "long": "The United States and Israel resumed large-scale strikes on Iran, ending a lull of months in the war that began on February 28. Supreme Leader Mojtaba Khamenei was a target, CBS News reported. His fate was unconfirmed. President Trump told The New York Times the chance that he was killed was \"50-50, maybe 70-30,\" and said he was not looking for a deal.\n\nIranian state TV confirmed the death of Saeed Jalili, Khamenei's representative on the Supreme National Security Council and a former nuclear negotiator. Iran's Atomic Energy Organization said the Fordo nuclear site was hit, with no risk of contamination. The head of the Iranian Red Crescent said more than 27 provinces appeared to have been targeted, residential areas included. The US military said it dropped its \"mother of all bombs\" on an island used by the Revolutionary Guard.\n\nIran fired missiles at Israel, where the ambulance service said it treated 40 people. The Guard claimed to have destroyed Israel's Defense Ministry; the sources consulted gave no confirmation. Saudi Arabia said it intercepted five ballistic missiles, and Bahrain condemned attacks on five Gulf states. In Dubai, debris from an interception killed an Indian national and injured two people.\n\nIsraeli Prime Minister Gadi Eisenkot warned that the campaign could be prolonged. Iran asked for an emergency meeting of the UN Security Council."
+      },
+      "relevance": 0.98,
+      "reason": "The war has returned to major operations, with the fate of the supreme leader unknown",
+      "tags": [
+        "iran",
+        "united states",
+        "israel",
+        "gulf"
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up"
+        }
+      ]
+    },
+    {
+      "id": "democrats-congress-iran-war-push",
+      "module": "news",
+      "kind": "story",
+      "topic": "world",
+      "kicker": "Washington",
+      "title": "Democrats Vow to Use New Majority to Halt Iran War",
+      "body": {
+        "short": "Democrats, who take control of the US Congress on Sunday, promised to use its power over funding to stop the war in Iran. Two representatives said they would introduce articles of impeachment against President Trump.",
+        "medium": "Democrats, who take control of the US Congress on Sunday, promised to use its power over funding to force an end to the renewed war in Iran. Hakeem Jeffries said the House would advance binding legislation early next week.\n\nRepresentatives Ro Khanna and Angela Gonzales-Torres plan to introduce articles of impeachment against President Trump on Sunday. The White House said newly declassified intelligence, including alleged Iranian plans to assassinate US officials, showed that he had a duty to act.",
+        "long": "Democrats, who take control of the US Congress on Sunday, promised to use its power over funding to force an end to the renewed war in Iran. Senate leader Chuck Schumer called it \"a disastrous war\" that \"must end immediately\" and said his party would \"use every constitutional tool\" to rein in President Trump.\n\nHakeem Jeffries said the House would advance binding legislation to end the war early next week. Representatives Ro Khanna and Angela Gonzales-Torres plan to introduce articles of impeachment on Sunday, when new members are sworn in.\n\nThe White House said newly declassified intelligence, including alleged Iranian plans to assassinate US officials, showed the \"grave threat\" from Tehran and the president's duty to act. CBS News reported that the document it released relied mainly on open sources and did not allege any specific future plot against the United States."
+      },
+      "relevance": 0.74,
+      "reason": "Congress changes hands tomorrow, in the middle of a renewed war",
+      "tags": [
+        "united states",
+        "congress",
+        "iran"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        }
+      ]
+    },
+    {
+      "id": "oil-expected-jump-monday-iran-strikes",
+      "module": "news",
+      "kind": "story",
+      "topic": "commodities",
+      "kicker": "Oil",
+      "title": "Analysts Expect Oil to Jump on Monday After Iran Strikes",
+      "body": {
+        "short": "Oil is expected to rally when markets open on Monday, analysts told The National. Brent ended 2026 at $90.33, and one strategist said it could approach $95 in the coming days.",
+        "medium": "Oil is expected to rally when markets open on Monday after the new strikes on Iran, analysts told The National. Brent settled at $90.33 a barrel on Thursday, up about 48% in 2026, its biggest annual gain in five years.\n\nEnergy strategist Umud Shokri said Brent could approach $95 in the coming days and that a move above $100 depends mainly on Iran's retaliation. Flows through Hormuz had averaged 10.9 million barrels a day in late December, about two-thirds of the pre-war level.",
+        "long": "Oil is expected to rally when markets open on Monday after the new strikes on Iran, analysts told The National. Brent settled at $90.33 a barrel on Thursday, the last trading day of the year. It gained about 48% in 2026, its biggest annual rise in five years, after passing $126 in April.\n\nVandana Hari of Vanda Insights said crude had begun to price in an escalation in late December. Energy strategist Umud Shokri said Brent could approach $95 in the coming days and that a move above $100 depends mainly on how Iran retaliates.\n\nFlows through the Strait of Hormuz averaged 10.9 million barrels a day in the week to December 29, about two-thirds of the pre-war level, according to Kpler. Shokri said prices could stay above $100 for longer if fighting disrupts exports from Fujairah, in the Emirates, or Yanbu, in Saudi Arabia, the two ports that bypass the strait."
+      },
+      "relevance": 0.8,
+      "reason": "The first trading after the strikes comes on Monday",
+      "tags": [
+        "oil",
+        "iran",
+        "hormuz"
+      ],
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+        }
+      ]
+    },
+    {
+      "id": "trump-canada-auto-tariff-35",
+      "module": "news",
+      "kind": "story",
+      "topic": "commodities",
+      "kicker": "Trade",
+      "title": "Trump Raises Tariff on Canadian Cars to 35%",
+      "body": {
+        "short": "President Trump raised the tariff on cars and parts from Canada to 35% from 25%. Prime Minister Mark Carney called the move unjustified and said Canada was prepared to retaliate.",
+        "medium": "President Trump raised the tariff on cars and car parts from Canada to 35% from 25%. For goods that qualify under the US-Mexico-Canada trade agreement, it applies only to non-US content. It takes effect a week after a formal notice is published.\n\nPrime Minister Mark Carney called the tariff unjustified and a direct violation of the trade agreement, and said Canada would not hesitate to respond. Trump said the two countries would \"probably make a deal.\"",
+        "long": "President Trump raised the tariff on cars and car parts from Canada to 35% from 25% on Thursday. For goods that qualify under the US-Mexico-Canada trade agreement, it applies only to non-US content. It takes effect a week after the Commerce Department publishes a formal notice.\n\nPrime Minister Mark Carney called the tariff unjustified and a direct violation of the trade agreement. \"If they are implemented, we will not hesitate to take appropriate actions to protect Canadian workers and businesses,\" he said. Ontario Premier Doug Ford asked for a matching 35% tariff on US vehicles.\n\nTrump said Canada had taken advantage of the United States for decades, but added that the two would \"probably make a deal.\" US-Canada trade in new vehicles and parts came to nearly $80 billion in the first ten months of 2026. Democrats, who take control of Congress this weekend, have vowed to overturn his tariffs."
+      },
+      "relevance": 0.57,
+      "reason": "A new round in the trade war between two large partners",
+      "tags": [
+        "canada",
+        "united states",
+        "tariffs"
+      ],
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-new-year-truce-violations",
+      "module": "news",
+      "kind": "story",
+      "topic": "geopolitics",
+      "kicker": "Ukraine",
+      "title": "Kyiv Says Russian Attacks Killed Six During New Year Truce",
+      "body": {
+        "short": "Ukraine said Russian attacks killed six people and wounded 15 after the New Year truce began. Each side accused the other of breaking the ceasefire thousands of times.",
+        "medium": "Ukraine's General Staff said Russian attacks killed six people and wounded 15 after the start of the US-brokered New Year truce. It counted more than 5,700 Russian violations, most of them by drones near the front line.\n\nRussia's Defense Ministry said Ukrainian troops had broken the truce more than 4,000 times. A third holiday truce is scheduled from January 6 to 8, for Orthodox Christmas.",
+        "long": "Ukraine's General Staff said on Friday that Russian attacks killed six people and wounded 15 after the start of the US-brokered New Year truce. It counted more than 5,700 Russian violations, most of them by drones near the front line. Russia's Defense Ministry said Ukrainian troops had broken the truce more than 4,000 times.\n\nAn earlier truce, around Christmas, also brought accusations from both sides, and attacks resumed when it expired. A third is scheduled from January 6 to 8, for Orthodox Christmas. The two countries returned some 1,400 prisoners of war on Wednesday and Thursday.\n\nUkraine's Defense Ministry said its forces recovered more than 1,200 square kilometers in 2026. Deep State, a Ukrainian military blog, said Russia still gained 846 square kilometers over the year, about a fifth of its gains in 2025. CBS News could not verify the blog's figures."
+      },
+      "relevance": 0.66,
+      "reason": "The truce expires and a third one is due next week",
+      "tags": [
+        "ukraine",
+        "russia",
+        "ceasefire"
+      ],
+      "sources": [
+        {
+          "name": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+        }
+      ]
+    },
+    {
+      "id": "pope-mozambique-appeal-new-year",
+      "module": "news",
+      "kind": "story",
+      "topic": "church",
+      "kicker": "Vatican",
+      "title": "Pope Appeals for Christians Under Attack in Mozambique",
+      "body": {
+        "short": "After the New Year's Day Angelus, Pope Leo XIV expressed \"deep sorrow\" at the attacks on Christians in northern Mozambique and asked the authorities to protect life and religious freedom.",
+        "medium": "After the Angelus on New Year's Day, Pope Leo XIV expressed \"deep sorrow\" at the attacks on Christian communities in northern Mozambique. He prayed for the dead and for captives, and asked the authorities \"to safeguard everyone's right to life and religious freedom.\"\n\nAt Mass that morning, for the Solemnity of Mary, Mother of God, he said that neither \"the worship of power\" nor technological progress can guarantee salvation, and that Jesus Christ is the answer to this need.",
+        "long": "After the Angelus on New Year's Day, Pope Leo XIV expressed \"deep sorrow\" at the attacks on Christian communities in northern Mozambique. He prayed for those who died and for the release of captives, and made \"an earnest appeal to the authorities to safeguard everyone's right to life and religious freedom.\"\n\nThe bishops of Mozambique, in a message dated December 31, recalled the attack on the community of Manlia, in Niassa Province, on December 20, and others in Cabo Delgado. They said thousands of people were displaced and called for \"an immediate end to this war.\"\n\nAt Mass that morning, for the Solemnity of Mary, Mother of God, the Pope said the world feels \"a profound need for salvation, which neither the worship of power nor the acceleration of technological progress can in any way guarantee.\" January 1 was also the 60th World Day of Peace, and he asked: \"Is not every new year a call to begin again from this hope?\""
+      },
+      "relevance": 0.7,
+      "reason": "The Pope opens the year with an appeal for persecuted Christians",
+      "tags": [
+        "pope",
+        "mozambique",
+        "peace"
+      ],
+      "sources": [
+        {
+          "name": "Vatican News",
+          "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html"
+        }
+      ]
+    },
+    {
+      "id": "opus-dei-pause-pray-january",
+      "module": "news",
+      "kind": "story",
+      "topic": "church",
+      "kicker": "Opus Dei",
+      "title": "A January Pause to Remember We Are Children of God",
+      "body": {
+        "short": "Opus Dei published a worksheet for a monthly pause of prayer. January's theme is divine filiation: a truth \"you probably know by heart but sometimes forget to live by.\"",
+        "medium": "Opus Dei published on its website a worksheet for a monthly pause of prayer. The theme for January is divine filiation: \"you are a child of God,\" a truth, the text says, \"you probably know by heart but sometimes forget to live by.\"\n\nThe worksheet can be used in a recollection or at another time set aside for prayer. The advice is to slow down when something strikes the reader, and to skip what is not needed.",
+        "long": "Opus Dei published on its website a worksheet for a monthly pause of prayer. The theme for January is divine filiation: \"you are a child of God,\" a truth, the text says, \"you probably know by heart but sometimes forget to live by.\"\n\nThe article recalls that centres of the Work set aside time once a month for more relaxed prayer, with a meditation, a short practical talk, spiritual reading, examination of conscience and silence.\n\nThe worksheet can be used during that pause or at another time set aside for prayer. The advice is to take all the time needed, to slow down when something strikes the reader and to skip what is not needed. \"If you learn to pause with our Lord,\" it says, \"you'll also learn how to hit play the rest of the month.\""
+      },
+      "relevance": 0.64,
+      "reason": "The Prelature's prayer material for the month",
+      "tags": [
+        "opus dei",
+        "prayer"
+      ],
+      "sources": [
+        {
+          "name": "Opus Dei",
+          "url": "https://opusdei.org/en/article/pause-january-recollection-divine-filiation/"
+        }
+      ]
+    },
+    {
+      "id": "gaza-new-year-strikes",
+      "module": "news",
+      "kind": "story",
+      "topic": "world",
+      "kicker": "Gaza",
+      "title": "Israeli Strikes Kill at Least 14 in Gaza on New Year's Day",
+      "body": {
+        "short": "Israeli strikes killed at least 14 people in Gaza on Friday, including seven members of one family, health officials said. Israel's military said it targeted Hamas militants.",
+        "medium": "Israeli strikes killed at least 14 people across Gaza on Friday, including seven members of one family in Gaza City, health officials said. The BBC later reported 20 dead, citing medics and witnesses. Israel's military said it targeted Hamas militants but did not elaborate.\n\nAt least 100 Palestinians have been killed since Prime Minister Gadi Eisenkot took office on December 10. He has said \"targeted operations\" will continue until Hamas is fully disarmed.",
+        "long": "Israeli strikes killed at least 14 people across Gaza on Friday, health officials said. The BBC later reported 20 dead, citing medics and witnesses. Israel's military said it targeted Hamas militants but did not elaborate.\n\nSeven members of the Al-Khalili family, including a 4-year-old boy and his mother, died just after midnight when artillery fire hit an apartment in Gaza City, according to Shifa Hospital. Another strike killed the son of the mayor of Deir al-Balah while he was driving, medics said.\n\nAt least 100 Palestinians have been killed since Prime Minister Gadi Eisenkot took office on December 10, and more than 1,800 since a US-backed ceasefire took effect in October 2025. Eisenkot has said he will follow the ceasefire plan, but that \"targeted operations\" will continue until Hamas is fully disarmed."
+      },
+      "relevance": 0.58,
+      "reason": "One of the deadliest days since the new Israeli government took office",
+      "tags": [
+        "gaza",
+        "israel"
+      ],
+      "sources": [
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "module": "email",
+  "generated_at": "2027-01-02T06:48:15.741766Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "email",
+      "module": "email",
+      "kind": "email",
+      "title": "E-mail",
+      "body": {
+        "short": "1 e-mail waiting for you, first from Contabilizei Contabilidade…."
+      },
+      "data": {
+        "window": "last 24 hours",
+        "items": [
+          {
+            "from": "Contabilizei Contabilidade…",
+            "subject": "Recálculo de imposto disponível",
+            "action": "Pay the recalculated DARF Unificado (Impostos > Impostos a pagar)",
+            "due": "Wed 6",
+            "priority": "normal",
+            "received": "Fri 12:40"
+          }
+        ],
+        "others": 17
+      },
+      "relevance": 0.7,
+      "reason": "messages that ask for an action",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

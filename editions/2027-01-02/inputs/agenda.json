@@ -1,0 +1,157 @@
+{
+  "module": "agenda",
+  "generated_at": "2027-01-02T06:48:32.451148Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "agenda",
+      "module": "agenda",
+      "kind": "agenda",
+      "title": "Agenda",
+      "body": {
+        "short": "9 out of the routine today, starting 07:30 with Meditação, Santa Missa e café."
+      },
+      "data": {
+        "today": [
+          {
+            "time": "07:30",
+            "end": "09:30",
+            "title": "Meditação, Santa Missa e café",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "09:30",
+            "end": "10:15",
+            "title": "Aula",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "10:15",
+            "end": "12:55",
+            "title": "Tempo livre e esporte",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "12:55",
+            "end": "14:10",
+            "title": "Preces, almoço, visita e tertúlia",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "14:10",
+            "end": "14:30",
+            "title": "Terço",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "18:25",
+            "end": "19:25",
+            "title": "Palestra ou sessão de trabalho",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "19:25",
+            "end": "20:00",
+            "title": "Bênção",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "20:00",
+            "end": "21:10",
+            "title": "Jantar e tertúlia",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          },
+          {
+            "time": "21:10",
+            "end": "21:30",
+            "title": "Fim da tertúlia e exame",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "tomorrow": [],
+        "all_day": [
+          {
+            "time": null,
+            "end": null,
+            "title": "ca Ibiúna",
+            "note": null,
+            "prep": null,
+            "calendar": "diegotblima@gmail.com"
+          }
+        ],
+        "intentions": [
+          "Amigos"
+        ],
+        "birthdays": [],
+        "holidays": [],
+        "tomorrow_all_day": [
+          "Pedido de Admissão: João Bosco",
+          "Aniversário de Gil Teixeira"
+        ],
+        "hidden_routine": 0,
+        "summary": null,
+        "plan": {
+          "headline": "A full day in Ibiúna",
+          "steps": [
+            {
+              "time": "07:30",
+              "text": "Meditation, Holy Mass and breakfast"
+            },
+            {
+              "time": "09:30",
+              "text": "Class, then free time and sport from 10:15"
+            },
+            {
+              "time": "12:55",
+              "text": "Prayers, lunch, visit and get-together; rosary at 14:10"
+            },
+            {
+              "time": "18:25",
+              "text": "Talk or work session"
+            },
+            {
+              "time": "19:25",
+              "text": "Benediction"
+            },
+            {
+              "time": "20:00",
+              "text": "Dinner and get-together; examination of conscience to close"
+            }
+          ]
+        },
+        "observances": [
+          "Christmas Time"
+        ]
+      },
+      "relevance": 1.0,
+      "reason": "required daily module",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_day": "Saints Basil the Great and Gregory Nazianzen (memorial)",
+    "liturgical_notes": [
+      "Christmas Time"
+    ]
+  }
+}

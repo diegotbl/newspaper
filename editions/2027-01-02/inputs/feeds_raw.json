@@ -1,0 +1,593 @@
+{
+ "since": "2027-01-01T00:46:39.770148+00:00",
+ "feeds": [
+  {
+   "name": "BBC News",
+   "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-02T06:21:36+00:00",
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+    },
+    {
+     "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+     "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-02T06:01:22+00:00",
+     "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
+    },
+    {
+     "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-02T03:28:53+00:00",
+     "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+    },
+    {
+     "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-02T02:33:52+00:00",
+     "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
+    },
+    {
+     "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+     "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-02T01:47:25+00:00",
+     "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
+    },
+    {
+     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T22:20:53+00:00",
+     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    },
+    {
+     "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T21:48:47+00:00",
+     "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+    },
+    {
+     "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+     "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T19:52:32+00:00",
+     "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
+    },
+    {
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T18:18:02+00:00",
+     "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+    },
+    {
+     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T17:37:50+00:00",
+     "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+    },
+    {
+     "title": "Inside Havana shipyard targeted by US strikes",
+     "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T17:12:38+00:00",
+     "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+    },
+    {
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T15:21:46+00:00",
+     "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+    },
+    {
+     "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+     "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T14:39:55+00:00",
+     "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
+    },
+    {
+     "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T12:16:53+00:00",
+     "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+    },
+    {
+     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T01:08:55+00:00",
+     "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
+    }
+   ]
+  },
+  {
+   "name": "The Guardian",
+   "feed": "https://www.theguardian.com/world/rss",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
+   "items": []
+  },
+  {
+   "name": "DW",
+   "feed": "https://rss.dw.com/rdf/rss-en-world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Murder of 9-year-old Roma girl shocks Hungary",
+     "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf",
+     "published": "2027-01-01T20:03:00+00:00",
+     "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism."
+    },
+    {
+     "title": "Europe's crucial elections: What to expect in 2027",
+     "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
+     "published": "2027-01-01T16:14:00+00:00",
+     "summary": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?"
+    },
+    {
+     "title": "Can Japan break China's grip on rare earths?",
+     "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
+     "published": "2027-01-01T12:00:00+00:00",
+     "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry."
+    },
+    {
+     "title": "US raises tariffs on Canadian vehicles, auto parts",
+     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+     "published": "2027-01-01T08:37:00+00:00",
+     "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
+    },
+    {
+     "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+     "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf",
+     "published": "2027-01-01T06:00:00+00:00",
+     "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance."
+    }
+   ]
+  },
+  {
+   "name": "CBS News (AP)",
+   "feed": "https://www.cbsnews.com/latest/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "published": "2027-01-02T01:23:13-05:00",
+     "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action."
+    },
+    {
+     "title": "U.S. releases report on Iran's \"efforts to target US officials\"",
+     "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+     "published": "2027-01-02T00:52:24-05:00",
+     "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the U.S."
+    },
+    {
+     "title": "1/1: CBS Evening News",
+     "url": "https://www.cbsnews.com/video/010127-cbs-evening-news/",
+     "published": "2027-01-01T18:30:00-05:00",
+     "summary": "U.S., Israel launch new strikes on Iran; JetBlue flight's emergency landing in Florida."
+    },
+    {
+     "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
+     "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+     "published": "2027-01-01T17:01:18-05:00",
+     "summary": "China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies."
+    },
+    {
+     "title": "Cuba says drones at military site bombed by U.S. were defensive",
+     "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
+     "published": "2027-01-01T13:11:32-05:00",
+     "summary": "A military official who showed journalists around shrapnel-shredded buildings rejected President Trump's claim they housed weapons posing a threat to the U.S."
+    },
+    {
+     "title": "Mourners mark 1 year since deadly Swiss nightclub fire killed 41 people",
+     "url": "https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
+     "published": "2027-01-01T12:22:30-05:00",
+     "summary": "Seventeen people are under investigation​ in the deadly inferno, but no charges have been filed."
+    },
+    {
+     "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "published": "2027-01-01T11:45:03-05:00",
+     "summary": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches."
+    },
+    {
+     "title": "Pope in New Year's message condemns recent slaughter of Christians",
+     "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
+     "published": "2027-01-01T09:07:00-05:00",
+     "summary": "Dozens of people were beheaded in Mozambique after Islamic jihadists stormed a Catholic church in the northern part of the country last month."
+    },
+    {
+     "title": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+     "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
+     "published": "2027-01-01T07:30:23-05:00",
+     "summary": "The White House also released a statement claiming Cuba had become a base for \"foreign adversaries.\""
+    },
+    {
+     "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+     "published": "2027-01-01T07:26:21-05:00",
+     "summary": "Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times."
+    },
+    {
+     "title": "Journalist shot dead while eating outside his home with family",
+     "url": "https://www.cbsnews.com/news/journalist-killed-outside-home-with-family-honduras/",
+     "published": "2027-01-01T06:39:40-05:00",
+     "summary": "Joel Vega, a 37-year-old lawyer by training, died in a hospital after being attacked at his residence, police said."
+    },
+    {
+     "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+     "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+     "published": "2027-01-01T03:22:17-05:00",
+     "summary": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security."
+    }
+   ]
+  },
+  {
+   "name": "PBS NewsHour (AP)",
+   "feed": "https://www.pbs.org/newshour/feeds/rss/world",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+     "published": "2027-01-01T21:25:34-05:00",
+     "summary": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict."
+    },
+    {
+     "title": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
+     "url": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+     "published": "2027-01-01T19:30:24-05:00",
+     "summary": "It has been 20 years since Saddam Hussein was brought to justice, and the legal case was largely built by a single FBI investigator. On a special edition of Compass Points, Nick Schifrin gets an intimate look at the motivations, mindset and perceived madness of Saddam Hussein with…"
+    },
+    {
+     "title": "Inside the mind of Saddam Hussein: An FBI interrogator's account",
+     "url": "https://www.pbs.org/newshour/video/compass-points/2027/01/inside-the-mind-of-saddam-hussein-an-fbi-interrogators-account",
+     "published": "2027-01-01T19:30:23-05:00",
+     "summary": "It has been 20 years since Saddam Hussein was brought to justice, and the legal case was largely built by a single FBI investigator. On a special edition of Compass Points, Nick Schifrin gets an intimate look at the motivations, mindset and perceived madness of Saddam Hussein with…"
+    },
+    {
+     "title": "Live updates: U.S., Israel launch new strikes against Iran",
+     "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+     "published": "2027-01-01T19:00:21-05:00",
+     "summary": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Here's the latest."
+    },
+    {
+     "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+     "url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+     "published": "2027-01-01T18:56:36-05:00",
+     "summary": "President Trump said the U.S. launched a new \"missile, aerial and drone attack\" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports indicated there were several explosions heard in central Tehran. William Brangham discussed the latest…"
+    },
+    {
+     "title": "News Wrap: Intelligence agencies stop short of calling Cuba threat imminent",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-intelligence-agencies-stop-short-of-calling-cuba-threat-imminent",
+     "published": "2027-01-01T18:50:08-05:00",
+     "summary": "In our news wrap Friday, U.S. intelligence agencies told Congress that Cuba has been increasing its drone capabilities but stopped short of calling that threat imminent, a new smoking ban went into effect in the U.K. that is meant to prevent future generations from picking up the habit and health…"
+    },
+    {
+     "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+     "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+     "published": "2027-01-01T18:16:01-05:00",
+     "summary": "The strikes mark a return to major operations after a monthslong lull in the 10-month-old conflict."
+    },
+    {
+     "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+     "url": "https://www.pbs.org/newshour/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+     "published": "2027-01-01T16:42:50-05:00",
+     "summary": "A landmark law bans the sale of tobacco to anyone born after Dec. 31, 2008. That means that anyone who is under 18 on New Year's Day will face a lifetime ban on buying cigarettes — even after they turn 18."
+    },
+    {
+     "title": "Where things stand as U.S.-Iran tensions rise again",
+     "url": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+     "published": "2027-01-01T15:15:39-05:00",
+     "summary": "The new, Democrat-controlled U.S. Congress takes office on Sunday. The Israeli leader who pressed Trump into launching the war is out of office. And Iran's neighbors are more outspoken about regional security, with several foreign ministers invited to meet on Sunday in Tehran."
+    },
+    {
+     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
+     "published": "2027-01-01T12:15:55-05:00",
+     "summary": "Russian attacks across Ukraine killed six people and wounded 15 despite a U.S.-brokered ceasefire to mark the New Year holiday, Ukraine's military said Friday."
+    },
+    {
+     "title": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+     "url": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
+     "published": "2027-01-01T10:34:26-05:00",
+     "summary": "The total was the lowest since 2020, when figures were distorted by the COVID-19 pandemic."
+    },
+    {
+     "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+     "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+     "published": "2027-01-01T10:22:52-05:00",
+     "summary": "The proposed Chinese law calls on AI companies, including those providing AI services in China, to be responsible for AI systems to prevent them from posing \"extreme AI risks\" such as loss of control, including autonomous escape and manipulation of humans."
+    },
+    {
+     "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
+     "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
+     "published": "2027-01-01T10:07:11-05:00",
+     "summary": "Israeli strikes killed more than a dozen people across Gaza on Friday, including seven members of the same family, health officials said"
+    },
+    {
+     "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+     "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+     "published": "2027-01-01T09:23:29-05:00",
+     "summary": "President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States' largest export markets."
+    },
+    {
+     "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+     "url": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+     "published": "2027-01-01T09:05:55-05:00",
+     "summary": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío on Thursday said \"there's the possibility of a structured, serious and responsible dialogue,\" days after U.S. President Donald Trump ordered strikes on the island."
+    }
+   ]
+  },
+  {
+   "name": "Al Jazeera",
+   "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+   "for": [
+    "world",
+    "geopolitics"
+   ],
+   "items": [
+    {
+     "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+     "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+     "published": "2027-01-02T06:01:19+00:00",
+     "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding."
+    },
+    {
+     "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+     "published": "2027-01-02T05:59:33+00:00",
+     "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar."
+    },
+    {
+     "title": "Why did Trump attack Iran now?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+     "published": "2027-01-02T05:47:36+00:00",
+     "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran"
+    },
+    {
+     "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+     "published": "2027-01-02T05:37:43+00:00",
+     "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season."
+    },
+    {
+     "title": "US and Israel attack Iran again: What we know so far",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+     "published": "2027-01-02T04:35:53+00:00",
+     "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks."
+    },
+    {
+     "title": "Eyewitness captures moment US-Israel strike hits Iran",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+     "published": "2027-01-02T04:03:12+00:00",
+     "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran."
+    },
+    {
+     "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+     "published": "2027-01-02T03:52:07+00:00",
+     "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack."
+    },
+    {
+     "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+     "published": "2027-01-02T02:47:19+00:00",
+     "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone"
+    },
+    {
+     "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+     "published": "2027-01-02T02:43:38+00:00",
+     "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid."
+    },
+    {
+     "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+     "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+     "published": "2027-01-02T02:06:00+00:00",
+     "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country."
+    },
+    {
+     "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+     "published": "2027-01-02T01:30:16+00:00",
+     "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader."
+    },
+    {
+     "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+     "published": "2027-01-02T01:29:08+00:00",
+     "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran."
+    },
+    {
+     "title": "California hit by flash floods on New Year’s Day",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+     "published": "2027-01-02T01:07:09+00:00",
+     "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides."
+    },
+    {
+     "title": "Uganda’s Mount Elgon families fight to keep their land",
+     "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+     "published": "2027-01-02T00:55:24+00:00",
+     "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew."
+    },
+    {
+     "title": "Explosions reported in Tel Aviv and Jerusalem",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+     "published": "2027-01-02T00:24:43+00:00",
+     "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran."
+    }
+   ]
+  },
+  {
+   "name": "Vatican News",
+   "feed": "https://www.vaticannews.va/en.rss.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Ghana: Diocese of Donkorkrom celebrates Holy Childhood Day",
+     "url": "https://www.vaticannews.va/en/africa/news/2027-01/ghana-diocese-of-donkorkrom-celebrates-holy-childhood-day.html",
+     "published": "2027-01-01T14:13:00+01:00",
+     "summary": "Bishop John Alphonse Asiedu, SVD, Bishop of the Catholic Diocese of Donkorkrom in Ghana’s eastern region, recently celebrated the annual missionary day for children in the diocese. Over 400 children from the various parishes within the Diocese of Donkorkrom gathered for Holy Mass, talks on…"
+    },
+    {
+     "title": "53 dialogue processes seek to restore peace around the world",
+     "url": "https://www.vaticannews.va/en/world/news/2027-01/53-dialogue-processes-seek-to-restore-peace-around-world.html",
+     "published": "2027-01-01T13:00:00+01:00",
+     "summary": "A research centre in Catalonia, Spain, studies the causes of armed conflicts that shake communities in so many countries, with the aim of strengthening efforts not only to bring hostilities to an end but also to prevent renewed fighting or new outbreaks of violence. Read all"
+    },
+    {
+     "title": "Pope appeals for safeguarding of Christian communities in northern Mozambique",
+     "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html",
+     "published": "2027-01-01T12:53:00+01:00",
+     "summary": "Following the Angelus prayer on New Year’s Day, Pope Leo XIV expresses his sorrow over recent attacks against Christian communities in northern Mozambique and appeals to authorities to protect the right to life and religious freedom. Meanwhile, the country’s bishops call for an immediate end to the…"
+    },
+    {
+     "title": "Pope at Angelus: With Mary, let us say ‘yes’ to God’s gift of peace",
+     "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-at-angelus-with-mary-let-us-say-yes-to-god-s-gift.html",
+     "published": "2027-01-01T12:10:00+01:00",
+     "summary": "On the Solemnity of Mary, Mother of God, and the 60th World Day of Peace, Pope Leo XIV recalls that peace is already God’s gift to humanity and invites the faithful to bear witness in their everyday lives to the new story that began with Christ. Read all"
+    },
+    {
+     "title": "Pope at Mass: Winds of change deepen our desire for peace and freedom",
+     "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html",
+     "published": "2027-01-01T10:35:00+01:00",
+     "summary": "Pope Leo XIV celebrates Mass on the Solemnity of Mary, Mother of God, and the World Day of Peace, and underlines how Christ is the only one that can bring peace to our hearts and in our world and heal divisions. Read all"
+    }
+   ]
+  },
+  {
+   "name": "Opus Dei",
+   "feed": "https://opusdei.org/en/lastarticles.xml",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "Pause to Pray in January",
+     "url": "https://opusdei.org/en/article/pause-january-recollection-divine-filiation/",
+     "published": "2026-12-31T20:34:31.454053+00:00",
+     "summary": "Take some time to stop and think, to be alone with Jesus, to look at your life a little more honestly. Let’s start the year with a truth you probably know by heart but sometimes forget to live by: you are a child of God."
+    },
+    {
+     "title": "January Vigil: A Whole New Year",
+     "url": "https://opusdei.org/en/article/eucharistic-adoration-vigil-january/",
+     "published": "2026-12-31T19:48:31.326401+00:00",
+     "summary": "A guide for personal prayer before the Blessed Sacrament this January. Written for a vigil of Eucharistic adoration, an extended time of prayer spent in His presence on the first Friday of the month, it can also be used for any quiet moment with Jesus this January, as we begin a new year."
+    },
+    {
+     "title": "2026: a year to give thanks",
+     "url": "https://opusdei.org/en/article/rewind-2026-thank-you/",
+     "published": "2026-12-30T21:07:36.346597+00:00",
+     "summary": "The year is ending, and we can’t close it without saying a few thank-yous."
+    },
+    {
+     "title": "Cardinal Herranz, a life of \"profound love for the Church\"",
+     "url": "https://opusdei.org/en/article/vatican-news-cardinal-julian-herranz/",
+     "published": "2026-12-29T16:23:12.211344+00:00",
+     "summary": "The following is a Vatican News report, published on the Holy See's official news site, containing Pope Leo XIV's words on the death of Cardinal Julián Herranz. The Prelate of Opus Dei remembers the cardinal as \"a sower of peace and unity.\""
+    },
+    {
+     "title": "Resources for the Feast of the Holy Family",
+     "url": "https://opusdei.org/en/article/holy-family-feast-resources/",
+     "published": "2026-12-26T19:20:36.835940+00:00",
+     "summary": "In the home at Nazareth, God shared the daily life of a family, with its work, its worries and its quiet joys. He wishes to be close to ours too."
+    }
+   ]
+  },
+  {
+   "name": "EWTN News / CNA",
+   "feed": "https://www.ewtnnews.com/rss",
+   "for": [
+    "church"
+   ],
+   "items": [
+    {
+     "title": "At New Year’s Angelus, Pope Leo urges Catholics to imitate Mary, hope in what ‘may seem impossible’",
+     "url": "https://www.ewtnnews.com/vatican/at-new-year-s-angelus-pope-leo-invites-catholics-to-imitate-the-virgin-mary",
+     "published": "2027-01-01T14:00:00+00:00",
+     "summary": "The pontiff also recalled that peace is a gift that comes from God."
+    },
+    {
+     "title": "Thousands of youth gather in Poland for Taizé European Youth Meeting",
+     "url": "https://www.ewtnnews.com/world/europe/thousands-of-youth-gather-in-poland-for-taize-european-youth-meeting",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "Philippine bishops’ leader calls for defense of life; Kyrgyzstan investigates surrogacy cases; two French priests die in crash; and more in this week’s world news roundup."
+    },
+    {
+     "title": "Pope Leo XIV deplores attacks on Christians in Mozambique",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-deplores-attacks-on-christians-in-mozambique",
+     "published": "2027-01-01T12:08:37+00:00",
+     "summary": "The pontiff appealed to authorities to protect religious freedom following deadly attacks on Christian communities in northern Mozambique."
+    },
+    {
+     "title": "EWTN relaunches Holy Habits at SEEK 2027 with AI-powered path to sainthood",
+     "url": "https://www.ewtnnews.com/world/us/ewtn-relaunches-holy-habits-at-seek-2027-with-ai-powered-path-to-sainthood",
+     "published": "2027-01-01T12:00:00+00:00",
+     "summary": "Holy Habits will relaunch at SEEK 2027. Using AI, the habit-tracking app uses Church teaching and the lives of the saints to help users take practical daily steps toward holiness."
+    },
+    {
+     "title": "Pope Leo XIV: Salvation calls us to fight modern forms of slavery",
+     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-salvation-calls-us-to-fight-modern-forms-of-slavery",
+     "published": "2027-01-01T11:42:21+00:00",
+     "summary": "At his first Mass of 2027, Pope Leo XIV said humanity has a profound need for salvation that neither the pursuit of power nor technological progress can satisfy."
+    },
+    {
+     "title": "Your guide to building the Sagrada Família Lego set",
+     "url": "https://www.ewtnnews.com/world/us/your-guide-to-building-the-sagrada-familia-lego-set",
+     "published": "2027-01-01T11:00:00+00:00",
+     "summary": "The largest-ever Lego set pays homage to the world’s largest church, the Sagrada Família, designed by devout Catholic Antoni Gaudí."
+    },
+    {
+     "title": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
+     "url": "https://www.ewtnnews.com/world/us/jan-1-the-solemnity-of-mary-mother-of-god-is-not-a-day-of-penance",
+     "published": "2027-01-01T09:00:00+00:00",
+     "summary": "Just as was the case on Dec. 25, Catholics may eat meat on Friday, Jan. 1, 2027, with no need to substitute another penitential practice."
+    }
+   ]
+  },
+  {
+   "name": "OilPrice.com",
+   "feed": "https://oilprice.com/rss/main",
+   "for": [
+    "commodities"
+   ],
+   "items": [
+    {
+     "title": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
+     "url": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
+     "published": "2027-01-01T17:00:00-06:00",
+     "summary": "The U.S. strike on Cuba has brought into sharp focus the Cuba-China trade in critical minerals and energy as analysts question whether Cuba’s cobalt and nickel deposits may have played a role in the Trump Administration’s decision to hit a naval shipyard and military facility in Havana. US…"
+    },
+    {
+     "title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+     "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+     "published": "2027-01-01T16:00:00-06:00",
+     "summary": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and…"
+    },
+    {
+     "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+     "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+     "published": "2027-01-01T12:00:00-06:00",
+     "summary": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and renewed investment…"
+    }
+   ]
+  }
+ ]
+}

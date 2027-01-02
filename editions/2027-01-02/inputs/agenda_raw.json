@@ -1,0 +1,166 @@
+{
+  "today_summary": {
+    "headline": "A full day in Ibiúna",
+    "steps": [
+      {
+        "time": "07:30",
+        "text": "Meditation, Holy Mass and breakfast"
+      },
+      {
+        "time": "09:30",
+        "text": "Class, then free time and sport from 10:15"
+      },
+      {
+        "time": "12:55",
+        "text": "Prayers, lunch, visit and get-together; rosary at 14:10"
+      },
+      {
+        "time": "18:25",
+        "text": "Talk or work session"
+      },
+      {
+        "time": "19:25",
+        "text": "Benediction"
+      },
+      {
+        "time": "20:00",
+        "text": "Dinner and get-together; examination of conscience to close"
+      }
+    ]
+  },
+  "events": [
+    {
+      "calendar": "Opus Dei",
+      "role": "liturgical",
+      "title": "D - Tempo de Natal",
+      "start": "2026-12-26",
+      "all_day": true,
+      "end": "2027-01-10",
+      "title_en": "Christmas Time"
+    },
+    {
+      "calendar": "Calendário Litúrgico",
+      "role": "liturgical",
+      "title": "[M] S. Basílio Magno e S. Gregório Nazianzeno",
+      "start": "2027-01-02",
+      "all_day": true,
+      "title_en": "Saints Basil the Great and Gregory Nazianzen"
+    },
+    {
+      "calendar": "Opus Dei",
+      "role": "liturgical",
+      "title": "A - Epifania",
+      "start": "2027-01-03",
+      "all_day": true,
+      "title_en": "The Epiphany of the Lord"
+    },
+    {
+      "calendar": "Calendário Litúrgico",
+      "role": "liturgical",
+      "title": "[m] Santíssimo Nome de Jesus",
+      "start": "2027-01-03",
+      "all_day": true,
+      "title_en": "The Most Holy Name of Jesus"
+    },
+    {
+      "calendar": "Intenções de oração",
+      "role": "intentions",
+      "title": "Amigos",
+      "start": "2027-01-02",
+      "all_day": true
+    },
+    {
+      "calendar": "Intenções de oração",
+      "role": "intentions",
+      "title": "Avô",
+      "start": "2027-01-03",
+      "all_day": true
+    },
+    {
+      "calendar": "Aniversários",
+      "role": "birthdays",
+      "title": "Pedido de Admissão: João Bosco",
+      "start": "2027-01-03",
+      "all_day": true
+    },
+    {
+      "calendar": "Aniversários",
+      "role": "birthdays",
+      "title": "Aniversário de Gil Teixeira",
+      "start": "2027-01-03",
+      "all_day": true
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "ca Ibiúna",
+      "start": "2026-12-31",
+      "all_day": true,
+      "end": "2027-01-04",
+      "city": "Ibiúna, São Paulo"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Meditação, Santa Missa e café",
+      "start": "2027-01-02T07:30:00-03:00",
+      "end": "2027-01-02T09:30:00-03:00"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Aula",
+      "start": "2027-01-02T09:30:00-03:00",
+      "end": "2027-01-02T10:15:00-03:00"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Tempo livre e esporte",
+      "start": "2027-01-02T10:15:00-03:00",
+      "end": "2027-01-02T12:55:00-03:00"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Preces, almoço, visita e tertúlia",
+      "start": "2027-01-02T12:55:00-03:00",
+      "end": "2027-01-02T14:10:00-03:00"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Terço",
+      "start": "2027-01-02T14:10:00-03:00",
+      "end": "2027-01-02T14:30:00-03:00"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Palestra ou sessão de trabalho",
+      "start": "2027-01-02T18:25:00-03:00",
+      "end": "2027-01-02T19:25:00-03:00"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Bênção",
+      "start": "2027-01-02T19:25:00-03:00",
+      "end": "2027-01-02T20:00:00-03:00"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Jantar e tertúlia",
+      "start": "2027-01-02T20:00:00-03:00",
+      "end": "2027-01-02T21:10:00-03:00"
+    },
+    {
+      "calendar": "diegotblima@gmail.com",
+      "role": "events",
+      "title": "Fim da tertúlia e exame",
+      "start": "2027-01-02T21:10:00-03:00",
+      "end": "2027-01-02T21:30:00-03:00"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "module": "quote",
+  "generated_at": "2027-01-02T06:46:39.564588Z",
+  "status": "ok",
+  "candidates": [
+    {
+      "id": "quote-caminho-22",
+      "module": "quote",
+      "kind": "quote",
+      "title": "Caminho",
+      "body": {
+        "short": "Sê enérgico. — Sê viril. — Sê homem. — E depois... sê anjo."
+      },
+      "data": {
+        "book": "caminho",
+        "number": 22,
+        "author": "São Josemaria Escrivá",
+        "work": "Caminho",
+        "chapter": "Caráter"
+      },
+      "relevance": 0.3,
+      "reason": "fills leftover space on the last page",
+      "tags": [],
+      "sources": [],
+      "empty": false
+    }
+  ],
+  "metadata": {
+    "liturgical_notes": []
+  }
+}

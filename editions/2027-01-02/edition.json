@@ -1,0 +1,257 @@
+{
+  "date": "2027-01-02",
+  "number": 28,
+  "built_at": "2027-01-02T06:48:33.045117+00:00",
+  "style": "classic",
+  "template": "lead",
+  "pages": 2,
+  "pdf": "/home/user/newspaper/editions/2027-01-02/nuntius-aurorae-2027-01-02.pdf",
+  "sha256": "7d910c24aaeb1cb47f1b76ce55b8e07ecfef2a8be9f9803e14f0d41a8a1b65cb",
+  "stories": [
+    {
+      "id": "us-israel-strikes-iran-january-2027",
+      "key": "https-www-cbsnews-com-live-updates-us-airstrikes-iran-trump-tehran",
+      "title": "US and Israel Launch Major New Strikes on Iran, Targeting Its Supreme Leader",
+      "code": "1",
+      "topic": "geopolitics",
+      "tags": [
+        "iran",
+        "united states",
+        "israel",
+        "gulf"
+      ],
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+      "id": "oil-expected-jump-monday-iran-strikes",
+      "key": "https-www-thenationalnews-com-business-energy-2027-01-02-oil-prices-expected-to-surge-further-after-latest-strikes-on-iran",
+      "title": "Analysts Expect Oil to Jump on Monday After Iran Strikes",
+      "code": "4",
+      "topic": "commodities",
+      "tags": [
+        "oil",
+        "iran",
+        "hormuz"
+      ],
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    },
+    {
+      "id": "democrats-congress-iran-war-push",
+      "key": "https-www-aljazeera-com-news-2027-1-2-democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+      "title": "Democrats Vow to Use New Majority to Halt Iran War",
+      "code": "5",
+      "topic": "world",
+      "tags": [
+        "united states",
+        "congress",
+        "iran"
+      ],
+      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
+    },
+    {
+      "id": "pope-mozambique-appeal-new-year",
+      "key": "https-www-vaticannews-va-en-pope-news-2027-01-pope-appeals-for-protection-of-christian-communities-mozambique-html",
+      "title": "Pope Appeals for Christians Under Attack in Mozambique",
+      "code": "2",
+      "topic": "church",
+      "tags": [
+        "pope",
+        "mozambique",
+        "peace"
+      ],
+      "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html"
+    },
+    {
+      "id": "ukraine-new-year-truce-violations",
+      "key": "https-www-cbsnews-com-news-ukraine-russia-war-new-year-ceasefire-violations-deaths",
+      "title": "Kyiv Says Russian Attacks Killed Six During New Year Truce",
+      "code": "3",
+      "topic": "geopolitics",
+      "tags": [
+        "ukraine",
+        "russia",
+        "ceasefire"
+      ],
+      "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+    },
+    {
+      "id": "opus-dei-pause-pray-january",
+      "key": "https-opusdei-org-en-article-pause-january-recollection-divine-filiation",
+      "title": "A January Pause to Remember We Are Children of God",
+      "code": "6",
+      "topic": "church",
+      "tags": [
+        "opus dei",
+        "prayer"
+      ],
+      "url": "https://opusdei.org/en/article/pause-january-recollection-divine-filiation/"
+    }
+  ],
+  "modules": [
+    "agenda",
+    "email",
+    "news",
+    "quote",
+    "weather"
+  ],
+  "quote": {
+    "book": "caminho",
+    "number": 22,
+    "author": "São Josemaria Escrivá",
+    "work": "Caminho",
+    "chapter": "Caráter"
+  },
+  "errors": [],
+  "log": [
+    "Iran leads: major operations resumed overnight; Khamenei's fate was unconfirmed at press time.",
+    "Left out for space: Storm Eric in France, the Chinese car ban, the second Kashmir avalanche, the California floods.",
+    "BBC article pages are blocked; only its feed was read (Gaza toll). The Guardian's feed was refused.",
+    "editor: clear top story, preferring the 'lead' template",
+    "layout: dropped 'Israeli Strikes Kill at Least 14 in Gaza on New Year's Day' (the news fits on the front page only)",
+    "layout: dropped 'Trump Raises Tariff on Canadian Cars to 35%' (the news fits on the front page only)",
+    "layout: template 'lead', sizes {'news': 'medium', 'weather': 'long', 'agenda': 'long'}, 2 pages"
+  ],
+  "email": {
+    "enabled": true,
+    "to": "diegotblima@gmail.com",
+    "subject": "Nuntius Aurorae — No. 28 — Saturday, Jan 2, 2027"
+  },
+  "plan": {
+    "template": "lead",
+    "pages": [
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "masthead",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "brief",
+              "width": "full"
+            }
+          },
+          {
+            "type": "columns",
+            "cols": [
+              {
+                "top": [
+                  {
+                    "kind": "story",
+                    "id": "us-israel-strikes-iran-january-2027",
+                    "size": "long",
+                    "style": "lead",
+                    "width": "wide"
+                  }
+                ],
+                "sub": [
+                  [
+                    {
+                      "kind": "story",
+                      "id": "pope-mozambique-appeal-new-year",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ],
+                  [
+                    {
+                      "kind": "story",
+                      "id": "ukraine-new-year-truce-violations",
+                      "size": "medium",
+                      "style": "normal",
+                      "width": "col"
+                    }
+                  ]
+                ]
+              },
+              {
+                "items": [
+                  {
+                    "kind": "story",
+                    "id": "oil-expected-jump-monday-iran-strikes",
+                    "size": "medium",
+                    "style": "top",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "democrats-congress-iran-war-push",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  },
+                  {
+                    "kind": "story",
+                    "id": "opus-dei-pause-pray-january",
+                    "size": "medium",
+                    "style": "normal",
+                    "width": "col"
+                  }
+                ]
+              }
+            ],
+            "widths": [
+              "wide",
+              "col"
+            ]
+          }
+        ]
+      },
+      {
+        "blocks": [
+          {
+            "type": "item",
+            "item": {
+              "kind": "weather",
+              "id": "weather",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "agenda",
+              "id": "agenda",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "email",
+              "id": "email",
+              "size": "long",
+              "width": "full"
+            }
+          },
+          {
+            "type": "item",
+            "item": {
+              "kind": "quote",
+              "id": "quote-caminho-22",
+              "width": "full"
+            }
+          }
+        ]
+      }
+    ],
+    "score": 4.275649788101943,
+    "off_front": [
+      "Israeli Strikes Kill at Least 14 in Gaza on New Year's Day",
+      "Trump Raises Tariff on Canadian Cars to 35%"
+    ],
+    "dropped": [],
+    "sizes": {
+      "news": "medium",
+      "weather": "long",
+      "agenda": "long"
+    }
+  }
+}

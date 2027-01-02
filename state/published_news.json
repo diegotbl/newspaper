@@ -2600,5 +2600,89 @@
       "markets"
     ],
     "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "us-israel-strikes-iran-january-2027",
+    "key": "https-www-cbsnews-com-live-updates-us-airstrikes-iran-trump-tehran",
+    "title": "US and Israel Launch Major New Strikes on Iran, Targeting Its Supreme Leader",
+    "code": "1",
+    "topic": "geopolitics",
+    "tags": [
+      "iran",
+      "united states",
+      "israel",
+      "gulf"
+    ],
+    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "oil-expected-jump-monday-iran-strikes",
+    "key": "https-www-thenationalnews-com-business-energy-2027-01-02-oil-prices-expected-to-surge-further-after-latest-strikes-on-iran",
+    "title": "Analysts Expect Oil to Jump on Monday After Iran Strikes",
+    "code": "4",
+    "topic": "commodities",
+    "tags": [
+      "oil",
+      "iran",
+      "hormuz"
+    ],
+    "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "democrats-congress-iran-war-push",
+    "key": "https-www-aljazeera-com-news-2027-1-2-democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+    "title": "Democrats Vow to Use New Majority to Halt Iran War",
+    "code": "5",
+    "topic": "world",
+    "tags": [
+      "united states",
+      "congress",
+      "iran"
+    ],
+    "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "pope-mozambique-appeal-new-year",
+    "key": "https-www-vaticannews-va-en-pope-news-2027-01-pope-appeals-for-protection-of-christian-communities-mozambique-html",
+    "title": "Pope Appeals for Christians Under Attack in Mozambique",
+    "code": "2",
+    "topic": "church",
+    "tags": [
+      "pope",
+      "mozambique",
+      "peace"
+    ],
+    "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "ukraine-new-year-truce-violations",
+    "key": "https-www-cbsnews-com-news-ukraine-russia-war-new-year-ceasefire-violations-deaths",
+    "title": "Kyiv Says Russian Attacks Killed Six During New Year Truce",
+    "code": "3",
+    "topic": "geopolitics",
+    "tags": [
+      "ukraine",
+      "russia",
+      "ceasefire"
+    ],
+    "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "opus-dei-pause-pray-january",
+    "key": "https-opusdei-org-en-article-pause-january-recollection-divine-filiation",
+    "title": "A January Pause to Remember We Are Children of God",
+    "code": "6",
+    "topic": "church",
+    "tags": [
+      "opus dei",
+      "prayer"
+    ],
+    "url": "https://opusdei.org/en/article/pause-january-recollection-divine-filiation/"
   }
 ]
